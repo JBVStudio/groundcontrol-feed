@@ -1,0 +1,1333 @@
+{
+ "meta": {
+  "edition": "Thu 10 Dec 2026 · 15:54 CT",
+  "updated": "2026-12-10T21:54:00Z",
+  "sweep_hours_ct": [
+   5,
+   11,
+   15,
+   17
+  ],
+  "sweep_minute": 47
+ },
+ "stories": [
+  {
+   "id": "dow",
+   "layer": "news",
+   "place": "New York · US stock market",
+   "lat": 40.71,
+   "lon": -74.01,
+   "when": "Thu 10 Dec · close 4 p.m. ET",
+   "headline": "Dow closes down 1,586.58 points (−3.13%) at 49,148.59; S&P 500 −2.91%, Nasdaq −3.03%, Russell 2000 −2.99%",
+   "facts": [
+    "S&P 500 7,046.57; Nasdaq 23,334.34; VIX 26.23, +26.5%",
+    "Nvidia closed −5.46% at $125.57; Ciena −11.63%, AMD −6.94%; Broadcom +1.99%",
+    "November CPI −0.1% m/m, 3.7% y/y, as forecast (BLS)",
+    "10-yr yield 4.929%; dollar index +1.0% to 105.70 (Trading Economics)"
+   ],
+   "sources": [
+    {
+     "name": "VistaP Global",
+     "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+    },
+    {
+     "name": "FourWeekMBA (Yahoo Finance data)",
+     "url": "https://fourweekmba.com/ai-ciena-falls-11-6-broadcom-rises-2-as-ai-stocks-sell-off/"
+    },
+    {
+     "name": "Trading Economics",
+     "url": "https://tradingeconomics.com/commodity/gold"
+    }
+   ]
+  },
+  {
+   "id": "kyiv",
+   "layer": "news",
+   "place": "Kyiv · Dnipro · Ukraine",
+   "lat": 50.45,
+   "lon": 30.52,
+   "when": "Thu 10 Dec · evening local time",
+   "headline": "Russian ballistic missiles strike Kyiv; at least 3 injured and an infrastructure facility hit, city authorities say",
+   "facts": [
+    "Air Force warned of incoming ballistic missiles shortly before explosions",
+    "Klitschko: preliminary information indicates an infrastructure facility was hit",
+    "Gov. Hanzha: Dnipro also attacked; no immediate casualty details"
+   ],
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russian-ballistic-missiles-rock-kyiv-infrastructure-facility-reportedly-hit/"
+    }
+   ]
+  },
+  {
+   "id": "woolies",
+   "layer": "news",
+   "place": "Sydney · Australia and New Zealand",
+   "lat": -33.87,
+   "lon": 151.21,
+   "when": "Tue 8 Dec – Fri 11 Dec AEDT · ongoing",
+   "headline": "Woolworths websites and apps still offline; Wesfarmers says about 70,000 Bunnings customer and supplier records accessed",
+   "facts": [
+    "Bunnings: names, emails, some phone numbers; no cards or passwords, per Wesfarmers",
+    "Bunnings businesses remain fully operational (SBS)",
+    "Queensland Government investigating a cyber incident at its justice department",
+    "Woolworths says it is still investigating the attacks (ABC)"
+   ],
+   "sources": [
+    {
+     "name": "SBS News",
+     "url": "https://www.sbs.com.au/news/article/bunnings-hit-by-cyber-attack-with-70-000-customer-and-supplier-details-accessed/5fs3sa7bq"
+    },
+    {
+     "name": "ABC News live",
+     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496"
+    }
+   ]
+  },
+  {
+   "id": "nemesiis",
+   "layer": "news",
+   "place": "Australia · UK · US · Microsoft .NET",
+   "lat": -35.28,
+   "lon": 149.13,
+   "when": "Patched 8 Dec · ASD alert Thu 10 Dec",
+   "headline": "ASD issues critical alert: Microsoft .NET Framework flaw 'NemesIIS' (CVE-2026-142748) actively exploited against Australian organisations",
+   "facts": [
+    "CVSS 9.8; unauthenticated remote code execution on ASP.NET under IIS",
+    "Huntress: 1,579+ servers at ~1,437 organisations hit by 21:00 UTC Wed",
+    "UK NCSC confirmed exploitation; CISA added it to KEV, deadline 12 Dec",
+    "Exchange, SharePoint, RD Web Access and WSUS named in ASD alert (ABC)"
+   ],
+   "sources": [
+    {
+     "name": "iTWire",
+     "url": "https://itwire.com/business-it-news/security/asds-acsc-the-patch-now-people-has-issued-a-new-statement-as-hackers-hit-australian-net-servers"
+    },
+    {
+     "name": "ABC News live",
+     "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
+    }
+   ]
+  },
+  {
+   "id": "mines",
+   "layer": "news",
+   "place": "Strait of Hormuz · Gulf of Oman",
+   "lat": 25.6,
+   "lon": 56.9,
+   "when": "Tue 8 – Thu 10 Dec",
+   "headline": "At least six tankers bound for Fujairah and Sohar transfer hubs idle in the Gulf of Oman and Arabian Sea after Iranian attacks, per ship-tracking (Bloomberg)",
+   "facts": [
+    "Two Japanese supertankers bound for the UAE turned back and stopped (Bloomberg)",
+    "US Central Command: record crude volumes exiting Hormuz despite attacks (Bloomberg)",
+    "US hosted London meeting with traders, Gulf producers and shippers on Mideast flows",
+    "IRGC says two tankers exploded east of Hormuz Wed; none named or verified"
+   ],
+   "sources": [
+    {
+     "name": "gCaptain (Bloomberg)",
+     "url": "https://gcaptain.com/more-oil-tankers-appear-reluctant-to-pick-up-cargoes-near-hormuz/"
+    },
+    {
+     "name": "Rigzone (Bloomberg)",
+     "url": "https://rigzone.com/news/oil_drifts_in_thin_trading-10-dec-2026-185288-article"
+    },
+    {
+     "name": "IntelliNews",
+     "url": "https://www.intellinews.com/iran-reports-tanker-fires-in-eastern-hormuz-as-army-says-ship-hit-mine/"
+    }
+   ]
+  },
+  {
+   "id": "btc",
+   "layer": "crypto",
+   "place": "Global · crypto markets",
+   "lat": 40.71,
+   "lon": -74.01,
+   "when": "Thu 10 Dec · after US CPI",
+   "headline": "Bitcoin falls more than 6% in 24h to about $47,500, a day after trading above $50,000",
+   "facts": [
+    "Coinbase: $47,487.19 at 1:48 p.m. AST; CoinMarketCap −6.4%, CoinGecko −6.15%",
+    "Total crypto market value $1.73T, nearly 31% below a month ago (CMC)",
+    "Crypto Fear & Greed 5, extreme fear (CMC)"
+   ],
+   "sources": [
+    {
+     "name": "The Circuitry (CMC, CoinGecko)",
+     "url": "https://thecircuitry.to/article/bitcoin-falls-more-than-6-to-about-47500-mxhuvex5"
+    }
+   ]
+  }
+ ],
+ "status": [
+  {
+   "name": "Woolworths online · AU/NZ",
+   "state": "Offline",
+   "s": "var(--down)",
+   "note": "Sites, apps still down Fri AEDT.",
+   "src": {
+    "name": "ABC News live",
+    "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496"
+   }
+  },
+  {
+   "name": "Microsoft .NET · NemesIIS",
+   "state": "Exploited",
+   "s": "var(--down)",
+   "note": "ASD critical alert; CISA deadline 12 Dec.",
+   "src": {
+    "name": "iTWire",
+    "url": "https://itwire.com/business-it-news/security/asds-acsc-the-patch-now-people-has-issued-a-new-statement-as-hackers-hit-australian-net-servers"
+   }
+  },
+  {
+   "name": "Shipping · Fujairah/Sohar",
+   "state": "Tankers idling",
+   "s": "var(--down)",
+   "note": "6+ vessels waiting at sea (Bloomberg).",
+   "src": {
+    "name": "gCaptain (Bloomberg)",
+    "url": "https://gcaptain.com/more-oil-tankers-appear-reluctant-to-pick-up-cargoes-near-hormuz/"
+   }
+  },
+  {
+   "name": "Kyiv infrastructure",
+   "state": "Struck",
+   "s": "var(--down)",
+   "note": "Ballistic attack Thu evening; 3 injured.",
+   "src": {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/russian-ballistic-missiles-rock-kyiv-infrastructure-facility-reportedly-hit/"
+   }
+  },
+  {
+   "name": "Maldives · Cyclone Kaani",
+   "state": "Landfall due Fri",
+   "s": "var(--down)",
+   "note": "Velana airport disruption plan active.",
+   "src": {
+    "name": "ITIJ (FCDO)",
+    "url": "https://www.itij.com/latest/news/maldives-prepares-travel-disruption-cyclone-kaani-intensifies"
+   }
+  },
+  {
+   "name": "US federal funding",
+   "state": "Deadline Fri",
+   "s": "var(--warn)",
+   "note": "Senate vote on House stopgap set Fri.",
+   "src": {
+    "name": "The Boston Report",
+    "url": "https://thebostonreport.com/2026/12/10/government-shutdown-update-senate-house-stopgap"
+   }
+  },
+  {
+   "name": "GitHub · PRs, Issues, Actions",
+   "state": "Monitoring",
+   "s": "var(--warn)",
+   "note": "Mitigated 17:28 UTC; not yet resolved.",
+   "src": {
+    "name": "GitHub Status",
+    "url": "https://www.githubstatus.com/?date=now"
+   }
+  },
+  {
+   "name": "Bunnings · Wesfarmers",
+   "state": "Breach",
+   "s": "var(--warn)",
+   "note": "~70,000 records; stores operating.",
+   "src": {
+    "name": "SBS News",
+    "url": "https://www.sbs.com.au/news/article/bunnings-hit-by-cyber-attack-with-70-000-customer-and-supplier-details-accessed/5fs3sa7bq"
+   }
+  }
+ ],
+ "kpis": [
+  {
+   "v": 1586.58,
+   "fmt": "n",
+   "what": "points Dow fell Thursday, to 49,148.59 (−3.13%)",
+   "c": "var(--c-markets)",
+   "src": {
+    "name": "VistaP Global",
+    "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+   }
+  },
+  {
+   "v": 5.46,
+   "fmt": "n",
+   "what": "% Nvidia fell, closing at $125.57",
+   "c": "var(--c-markets)",
+   "src": {
+    "name": "FourWeekMBA (Yahoo Finance data)",
+    "url": "https://fourweekmba.com/ai-ciena-falls-11-6-broadcom-rises-2-as-ai-stocks-sell-off/"
+   }
+  },
+  {
+   "v": 70000,
+   "fmt": "n",
+   "what": "Bunnings customer and supplier records accessed, about (Wesfarmers)",
+   "c": "var(--c-news)",
+   "src": {
+    "name": "SBS News",
+    "url": "https://www.sbs.com.au/news/article/bunnings-hit-by-cyber-attack-with-70-000-customer-and-supplier-details-accessed/5fs3sa7bq"
+   }
+  },
+  {
+   "v": 6,
+   "fmt": "n",
+   "what": "tankers idling near Fujairah/Sohar hubs, at least (Bloomberg)",
+   "c": "var(--c-war)",
+   "src": {
+    "name": "gCaptain (Bloomberg)",
+    "url": "https://gcaptain.com/more-oil-tankers-appear-reluctant-to-pick-up-cargoes-near-hormuz/"
+   }
+  },
+  {
+   "v": 5,
+   "fmt": "n",
+   "what": "Crypto Fear & Greed, extreme fear (CoinMarketCap)",
+   "c": "var(--c-crypto)",
+   "src": {
+    "name": "The Circuitry (CMC, CoinGecko)",
+    "url": "https://thecircuitry.to/article/bitcoin-falls-more-than-6-to-about-47500-mxhuvex5"
+   }
+  },
+  {
+   "v": 130,
+   "fmt": "n",
+   "what": "km/h gusts forecast for Cyclone Kaani near the Maldives (ITIJ)",
+   "c": "var(--c-weather)",
+   "src": {
+    "name": "ITIJ (FCDO)",
+    "url": "https://www.itij.com/latest/news/maldives-prepares-travel-disruption-cyclone-kaani-intensifies"
+   }
+  }
+ ],
+ "econ": [
+  {
+   "name": "S&P 500",
+   "val": "7,046.57",
+   "chg": [
+    [
+     "Thu close",
+     -2.91
+    ],
+    [
+     "Week to date",
+     -3.46
+    ]
+   ],
+   "ctx": "−211.50 pts; ~95% of S&P 500 stocks fell (AP via VistaP)",
+   "src": {
+    "name": "VistaP Global",
+    "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+   }
+  },
+  {
+   "name": "Nasdaq Composite",
+   "val": "23,334.34",
+   "chg": [
+    [
+     "Thu close",
+     -3.03
+    ],
+    [
+     "Week to date",
+     -3.49
+    ]
+   ],
+   "ctx": "−729.04 pts",
+   "src": {
+    "name": "VistaP Global",
+    "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+   }
+  },
+  {
+   "name": "Dow Jones",
+   "val": "49,148.59",
+   "chg": [
+    [
+     "Thu close",
+     -3.13
+    ],
+    [
+     "Week to date",
+     -3.2
+    ]
+   ],
+   "ctx": "−1,586.58 pts",
+   "src": {
+    "name": "VistaP Global",
+    "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+   }
+  },
+  {
+   "name": "Russell 2000",
+   "val": "2,653.03",
+   "chg": [
+    [
+     "Thu close",
+     -2.99
+    ],
+    [
+     "Week to date",
+     -4.41
+    ]
+   ],
+   "ctx": "−81.83 pts",
+   "src": {
+    "name": "VistaP Global",
+    "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+   }
+  },
+  {
+   "name": "VIX",
+   "val": "26.23",
+   "chg": [
+    [
+     "Thu close",
+     26.51
+    ]
+   ],
+   "ctx": "+5.50 points",
+   "src": {
+    "name": "VistaP Global",
+    "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+   }
+  },
+  {
+   "name": "10-yr Treasury",
+   "val": "4.93",
+   "unit": "%",
+   "bp": [
+    [
+     "Thu close",
+     -1
+    ]
+   ],
+   "ctx": "4.929%, −0.008 pt (VistaP)",
+   "src": {
+    "name": "VistaP Global",
+    "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+   }
+  },
+  {
+   "name": "Brent crude",
+   "val": "$90.18",
+   "chg": [
+    [
+     "Thu settle",
+     0.5
+    ]
+   ],
+   "ctx": "February contract (Bloomberg via Rigzone)",
+   "src": {
+    "name": "Rigzone (Bloomberg)",
+    "url": "https://rigzone.com/news/oil_drifts_in_thin_trading-10-dec-2026-185288-article"
+   }
+  },
+  {
+   "name": "WTI crude",
+   "val": "$81.91",
+   "chg": [
+    [
+     "Thu settle",
+     -0.1
+    ]
+   ],
+   "ctx": "January contract; CENTCOM cites record Hormuz outflows",
+   "src": {
+    "name": "Rigzone (Bloomberg)",
+    "url": "https://rigzone.com/news/oil_drifts_in_thin_trading-10-dec-2026-185288-article"
+   }
+  },
+  {
+   "name": "Gold",
+   "val": "$3,686.51",
+   "chg": [
+    [
+     "Day",
+     -3.8
+    ],
+    [
+     "Month",
+     -7.56
+    ],
+    [
+     "Year",
+     -13.87
+    ]
+   ],
+   "ctx": "Spot, Thu (Trading Economics)",
+   "src": {
+    "name": "Trading Economics",
+    "url": "https://tradingeconomics.com/commodity/gold"
+   }
+  },
+  {
+   "name": "Silver",
+   "val": "$43.39",
+   "chg": [
+    [
+     "Day",
+     -7.67
+    ],
+    [
+     "Month",
+     -16.02
+    ],
+    [
+     "Year",
+     -31.72
+    ]
+   ],
+   "ctx": "Spot, Thu (Trading Economics)",
+   "src": {
+    "name": "Trading Economics",
+    "url": "https://tradingeconomics.com/commodity/gold"
+   }
+  },
+  {
+   "name": "Dollar index",
+   "val": "105.70",
+   "chg": [
+    [
+     "Day",
+     1.0
+    ]
+   ],
+   "ctx": "DXY 105.699 (Trading Economics)",
+   "src": {
+    "name": "Trading Economics",
+    "url": "https://tradingeconomics.com/commodity/gold"
+   }
+  },
+  {
+   "name": "Movers Thu close",
+   "val": "Ciena −11.63%",
+   "chg": [
+    [
+     "Nvidia",
+     -5.46
+    ],
+    [
+     "AMD",
+     -6.94
+    ],
+    [
+     "Broadcom",
+     1.99
+    ]
+   ],
+   "ctx": "VanEck Semiconductor ETF −5.11% (FourWeekMBA)",
+   "src": {
+    "name": "FourWeekMBA (Yahoo Finance data)",
+    "url": "https://fourweekmba.com/ai-ciena-falls-11-6-broadcom-rises-2-as-ai-stocks-sell-off/"
+   }
+  },
+  {
+   "name": "TSMC · November",
+   "val": "NT$561.91B",
+   "chg": [
+    [
+     "y/y",
+     63.5
+    ],
+    [
+     "m/m",
+     -4.3
+    ]
+   ],
+   "ctx": "Jan–Nov NT$5,047.52B, +45.3% y/y",
+   "src": {
+    "name": "TSMC 6-K (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000870/tsm-revenue20261210.htm"
+   }
+  }
+ ],
+ "mkt": [
+  {
+   "label": "S&P 500",
+   "day": -2.91,
+   "wk": -3.46
+  },
+  {
+   "label": "Nasdaq",
+   "day": -3.03,
+   "wk": -3.49
+  },
+  {
+   "label": "Dow",
+   "day": -3.13,
+   "wk": -3.2
+  },
+  {
+   "label": "Russell 2000",
+   "day": -2.99,
+   "wk": -4.41
+  },
+  {
+   "label": "Nvidia",
+   "day": -5.46,
+   "wk": -10.87
+  }
+ ],
+ "infl": [
+  {
+   "k": "CPI · November",
+   "v": "−0.1% m/m",
+   "sub": "3.7% y/y; core +0.2% m/m, 2.9% y/y; all matched forecasts (BLS)",
+   "src": {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/economy/article/november-cpi-report-gas-got-cheaper-but-inflation-trend-still-looks-worrying-141115511.html"
+   }
+  },
+  {
+   "k": "CPI energy · November",
+   "v": "−4.6%",
+   "sub": "gasoline −8.6% m/m; food +0.5%; OER +0.3% (BLS via Yahoo)",
+   "src": {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/economy/article/november-cpi-report-gas-got-cheaper-but-inflation-trend-still-looks-worrying-141115511.html"
+   }
+  },
+  {
+   "k": "Fed · Dec 9",
+   "v": "4.00–4.25%",
+   "sub": "+25 bp; projected at least two more hikes in 2027",
+   "src": {
+    "name": "FinanceFeeds",
+    "url": "https://financefeeds.com/why-is-the-stock-market-down-today-dow-1200-points-cpi/"
+   }
+  },
+  {
+   "k": "Fed · January odds",
+   "v": "~80% hike",
+   "sub": "CME FedWatch, cited by CNBC (FinanceFeeds)",
+   "src": {
+    "name": "FinanceFeeds",
+    "url": "https://financefeeds.com/why-is-the-stock-market-down-today-dow-1200-points-cpi/"
+   }
+  },
+  {
+   "k": "Brazil IPCA · Nov (Fri)",
+   "v": "0.35% est.",
+   "sub": "m/m consensus; 4.8% y/y; Selic held 13.75% (Rio Times)",
+   "src": {
+    "name": "Rio Times Global Economy",
+    "url": "https://www.riotimesonline.com/global-economy-briefing-december-10-2026"
+   }
+  },
+  {
+   "k": "Peru policy rate",
+   "v": "4.50%",
+   "sub": "decision Thu 6 p.m. Lima; consensus 4.75% (Rio Times)",
+   "src": {
+    "name": "Rio Times expat guide",
+    "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-thursday-december-10-2026/"
+   }
+  }
+ ],
+ "chain": [
+  [
+   "Wed 2:00 p.m. ET",
+   "Fed raises 25 bp to 4.00–4.25%, projects 2+ hikes in 2027"
+  ],
+  [
+   "Wed 4:41 p.m. ET",
+   "Nvidia files delayed 10-Q disclosing grand jury subpoena, possible fines"
+  ],
+  [
+   "Thu 8:30 a.m. ET",
+   "November CPI −0.1% m/m, 3.7% y/y, core 2.9%, as forecast"
+  ],
+  [
+   "After CPI",
+   "10-yr yield touches 4.99%; FedWatch ~80% for January hike (CNBC)"
+  ],
+  [
+   "4:00 p.m. ET",
+   "Dow closes −1,586.58 at 49,148.59; Nvidia −5.46%, S&P 500 −2.91%"
+  ]
+ ],
+ "coins": [
+  {
+   "sym": "BTC",
+   "name": "Bitcoin",
+   "px": "$47,358",
+   "ch": -5.2,
+   "cc": "#f7931a",
+   "src": {
+    "name": "CoinGecko",
+    "url": "https://www.coingecko.com/"
+   },
+   "note": "CoinGecko, read ~21:30 UTC Thu; 24h change"
+  },
+  {
+   "sym": "ETH",
+   "name": "Ethereum",
+   "px": "$1,459",
+   "ch": -2.0,
+   "cc": "#8c9eff",
+   "src": {
+    "name": "CoinGecko",
+    "url": "https://www.coingecko.com/"
+   },
+   "note": "CoinGecko, read ~21:30 UTC Thu; 24h change"
+  },
+  {
+   "sym": "XRP",
+   "name": "XRP",
+   "px": "$0.7872",
+   "ch": -2.0,
+   "cc": "#9fb6c8",
+   "src": {
+    "name": "CoinGecko",
+    "url": "https://www.coingecko.com/"
+   },
+   "note": "CoinGecko, read ~21:30 UTC Thu; 24h change"
+  },
+  {
+   "sym": "BNB",
+   "name": "BNB",
+   "px": "$442.56",
+   "ch": -2.7,
+   "cc": "#f3ba2f",
+   "src": {
+    "name": "CoinGecko",
+    "url": "https://www.coingecko.com/"
+   },
+   "note": "CoinGecko, read ~21:30 UTC Thu; 24h change"
+  },
+  {
+   "sym": "SOL",
+   "name": "Solana",
+   "px": "$58.75",
+   "ch": -4.5,
+   "cc": "#14f195",
+   "src": {
+    "name": "CoinGecko",
+    "url": "https://www.coingecko.com/"
+   },
+   "note": "CoinGecko, read ~21:30 UTC Thu; 24h change"
+  },
+  {
+   "sym": "DOGE",
+   "name": "Dogecoin",
+   "px": "$0.04743",
+   "ch": -2.5,
+   "cc": "#c2a633",
+   "src": {
+    "name": "CoinGecko",
+    "url": "https://www.coingecko.com/"
+   },
+   "note": "CoinGecko, read ~21:30 UTC Thu; 24h change"
+  }
+ ],
+ "cstats": [
+  [
+   "$1.81T",
+   "total crypto market cap; 24h volume $75.36B; BTC dominance 52.6% (CoinGecko)",
+   {
+    "name": "CoinGecko",
+    "url": "https://www.coingecko.com/"
+   }
+  ],
+  [
+   "~$47.5K",
+   "BTC down more than 6% in 24h after trading above $50,000 Wed (CMC via The Circuitry)",
+   {
+    "name": "The Circuitry (CMC, CoinGecko)",
+    "url": "https://thecircuitry.to/article/bitcoin-falls-more-than-6-to-about-47500-mxhuvex5"
+   }
+  ],
+  [
+   "$657.08M",
+   "24h liquidations; shorts $339.73M; BTC $398.71M (CoinGlass via DailyCoin, 10:00 GMT)",
+   {
+    "name": "DailyCoin (CoinGlass)",
+    "url": "https://dailycoin.com/bitcoin-pulls-back-48000-fed-rate-hike-2027-outlook-etf-inflows"
+   }
+  ],
+  [
+   "+$809.12M",
+   "US spot BTC ETF net inflows Dec 7–9, after ~$7.7B out over six prior sessions (SoSoValue)",
+   {
+    "name": "DailyCoin (CoinGlass)",
+    "url": "https://dailycoin.com/bitcoin-pulls-back-48000-fed-rate-hike-2027-outlook-etf-inflows"
+   }
+  ],
+  [
+   "$172.27B",
+   "USDT supply; USDC $69.90B; all stablecoins $278.74B (DefiLlama, Dec 10)",
+   {
+    "name": "DefiLlama",
+    "url": "https://defillama.com/stablecoins"
+   }
+  ],
+  [
+   "$93.53B",
+   "crypto derivatives open interest, +0.87% (CoinGlass via DailyCoin)",
+   {
+    "name": "DailyCoin (CoinGlass)",
+    "url": "https://dailycoin.com/bitcoin-pulls-back-48000-fed-rate-hike-2027-outlook-etf-inflows"
+   }
+  ],
+  [
+   "5",
+   "Crypto Fear & Greed, extreme fear (CoinMarketCap via The Circuitry)",
+   {
+    "name": "The Circuitry (CMC, CoinGecko)",
+    "url": "https://thecircuitry.to/article/bitcoin-falls-more-than-6-to-about-47500-mxhuvex5"
+   }
+  ]
+ ],
+ "fear_greed": 5,
+ "platforms": [
+  {
+   "name": "Robinhood",
+   "badge": "Robinhood Chain · Bitstamp",
+   "facts": [
+    "HOOD lower in Thursday premarket with other crypto stocks (TipRanks)",
+    "Bitcoin and US stocks slipped further after CPI (CoinDesk)"
+   ],
+   "sources": [
+    {
+     "name": "TipRanks",
+     "url": "https://tipranks.com/news/why-are-crypto-stocks-coin-mara-and-riot-falling-in-premarket-trading-today-dec-10"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/10/u-s-cpi-fell-in-november-but-core-inflation-pressures-remained-well-above-fed-s-2-target"
+    }
+   ]
+  },
+  {
+   "name": "Coinbase",
+   "badge": "Base · USDC",
+   "facts": [
+    "Coinbase BTC last $47,487.19 at 1:48 p.m. AST Thu (The Circuitry)",
+    "USDC supply $69.90B on Dec 10 (DefiLlama)"
+   ],
+   "sources": [
+    {
+     "name": "The Circuitry (CMC, CoinGecko)",
+     "url": "https://thecircuitry.to/article/bitcoin-falls-more-than-6-to-about-47500-mxhuvex5"
+    },
+    {
+     "name": "DefiLlama",
+     "url": "https://defillama.com/stablecoins"
+    }
+   ]
+  },
+  {
+   "name": "Wall Street rails",
+   "badge": "Banks · ETFs · custody",
+   "facts": [
+    "Spot BTC ETFs +$809.12M Dec 7–9 (SoSoValue via DailyCoin)",
+    "Dec 9: $177.11M in; Dec 8: $418.13M; Dec 7: $213.88M"
+   ],
+   "sources": [
+    {
+     "name": "DailyCoin (CoinGlass)",
+     "url": "https://dailycoin.com/bitcoin-pulls-back-48000-fed-rate-hike-2027-outlook-etf-inflows"
+    }
+   ]
+  }
+ ],
+ "wx": [
+  {
+   "id": "wx-bob",
+   "icon": "trop",
+   "sev": "hi",
+   "lat": 1.9,
+   "lon": 73.5,
+   "place": "Indian Ocean · Maldives, Laamu Atoll",
+   "title": "Severe Cyclonic Storm Kaani nears the Maldives; sustained winds 110–120 km/h, gusts to 130 km/h; FCDO expects landfall 11 Dec",
+   "text": "Velana International Airport has activated disruption arrangements; tourism ministry suspended diving, water sports and excursions. State of disaster declared Thursday (AP).",
+   "src": {
+    "name": "ITIJ (FCDO)",
+    "url": "https://www.itij.com/latest/news/maldives-prepares-travel-disruption-cyclone-kaani-intensifies"
+   }
+  },
+  {
+   "id": "wx-bert",
+   "icon": "trop",
+   "sev": "lo",
+   "lat": -7.7,
+   "lon": 79.1,
+   "place": "South Indian Ocean · open water",
+   "title": "Cyclone Bertrand (JTWC 05S) 105 kt, drifting southwest; forecast to stay at sea",
+   "text": "406 nm east of Diego Garcia per JTWC warning 16; forecast peak 120 kt.",
+   "src": {
+    "name": "Weather Underground (JTWC)",
+    "url": "https://www.wunderground.com/hurricane/southern-hemisphere/2027/tropical-cyclone-bertrand"
+   }
+  },
+  {
+   "id": "wx-py",
+   "icon": "flood",
+   "sev": "hi",
+   "lat": -25.28,
+   "lon": -57.63,
+   "place": "Paraguay · Asunción, Central, Cordillera",
+   "title": "Storm kills at least 12; 30-day emergency in Asunción and five departments; Paraguay River flooding",
+   "text": "Gusts to 101 km/h; 3,000+ families evacuated; capital power ~40% restored by ANDE (Reuters).",
+   "src": {
+    "name": "Daily Maverick (Reuters)",
+    "url": "https://www.dailymaverick.co.za/article/2026-12-10-storm-kills-at-least-12-in-paraguay-knocks-out-power-across-country/"
+   }
+  },
+  {
+   "id": "wx-gaza",
+   "icon": "flood",
+   "sev": "hi",
+   "lat": 31.52,
+   "lon": 34.45,
+   "place": "Gaza City · Tal al-Hawa, Rimal",
+   "title": "Heavy rain collapses damaged buildings in Gaza City; AP reports 4 dead, Gaza Civil Defence 3",
+   "text": "11 families evacuated; 120,000+ tents flooded or damaged in storms (The National).",
+   "src": {
+    "name": "KSAT (AP)",
+    "url": "https://www.ksat.com/news/world/2026/12/10/israeli-parliament-set-to-vote-on-eisenkot-coalition-government-and-other-mideast-news/"
+   }
+  },
+  {
+   "id": "wx-pnw",
+   "icon": "flood",
+   "sev": "md",
+   "lat": 47.32,
+   "lon": -123.17,
+   "place": "US · Mason County, Washington",
+   "title": "NWS flood warning for the Skokomish River; crest about 17.3 ft, flooding through Friday evening",
+   "text": "Atmospheric river; 3–6 in of rain on southern Olympic slopes through Friday morning (NWS via Weatherboy).",
+   "src": {
+    "name": "RusTourismNews (NWS)",
+    "url": "https://www.rustourismnews.com/2026/12/10/washington-issues-flood-warning-as-atmospheric-river-threatens-holiday-travel/"
+   }
+  },
+  {
+   "id": "wx-za",
+   "icon": "heat",
+   "sev": "md",
+   "lat": -29.5,
+   "lon": 18.5,
+   "place": "South Africa · Northern and Western Cape",
+   "title": "SAWS heatwave advisory Thursday; Level 2 severe thunderstorm warning for Gauteng, Free State, parts of KZN and Mpumalanga",
+   "text": "Heat: Namakwa, West Coast, Cape Town, Cape Winelands, Beaufort West. Extremely high fire danger over most of Northern Cape.",
+   "src": {
+    "name": "The Citizen (SAWS)",
+    "url": "https://www.citizen.co.za/news/south-africa/weather/weather-forecast-10-december-2026/"
+   }
+  },
+  {
+   "id": "wx-ec",
+   "icon": "flood",
+   "sev": "hi",
+   "lat": -2.19,
+   "lon": -79.89,
+   "place": "Ecuador · Guayas, Los Ríos, Manabí",
+   "title": "SNGR: El Niño rains have killed 46 and affected 178,979 since 29 Aug (to 7 Dec)",
+   "text": "73,890 displaced; 2,767 events in 185 cantons. Rio Times reports 55 dead, not officially confirmed.",
+   "src": {
+    "name": "Al Día (SNGR)",
+    "url": "https://www.aldia.com.ec/balance-oficial-46-fallecidos-en-ecuador-por-el-fenomeno-de-el-nino-corte-al-7-de-diciembre-de-2026/"
+   }
+  }
+ ],
+ "wxside": [
+  {
+   "k": "Cyclone Kaani",
+   "v": "Landfall due Fri",
+   "sub": "Gusts to 130 km/h; FCDO landfall 11 Dec",
+   "src": {
+    "name": "ITIJ (FCDO)",
+    "url": "https://www.itij.com/latest/news/maldives-prepares-travel-disruption-cyclone-kaani-intensifies"
+   }
+  },
+  {
+   "k": "Cyclone Bertrand",
+   "v": "105 kt",
+   "sub": "JTWC 05S, South Indian Ocean; staying at sea",
+   "src": {
+    "name": "Weather Underground (JTWC)",
+    "url": "https://www.wunderground.com/hurricane/southern-hemisphere/2027/tropical-cyclone-bertrand"
+   }
+  },
+  {
+   "k": "November 2026",
+   "v": "+2.05 °C",
+   "sub": "Copernicus: first month above 2 °C over pre-industrial (Times of Israel)",
+   "src": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog-december-10-2026/"
+   }
+  }
+ ],
+ "fronts": [
+  {
+   "id": "w-me",
+   "name": "Middle East",
+   "lat": 26.6,
+   "lon": 56.0,
+   "place": "Hormuz · Fujairah · Jerusalem · Riyadh",
+   "stats": [
+    [
+     "6+",
+     "tankers idling off Fujairah/Sohar hubs, per ship-tracking (Bloomberg)"
+    ],
+    [
+     "~120",
+     "tankers at Fujairah anchorage after 40+ left Dec 3–6 (JMIC)"
+    ]
+   ],
+   "facts": [
+    "Knesset approves Eisenkot government 58–50; Netanyahu moves to opposition (AP)",
+    "CENTCOM: record crude volumes exiting Hormuz despite attacks (Bloomberg)",
+    "IRGC says two tankers exploded during a transfer east of Hormuz Wed (IntelliNews)",
+    "Houthi strike on Riyadh's Kingdom Tower injured 13 (Saudi Civil Defence)"
+   ],
+   "sources": [
+    {
+     "name": "gCaptain (Bloomberg)",
+     "url": "https://gcaptain.com/more-oil-tankers-appear-reluctant-to-pick-up-cargoes-near-hormuz/"
+    },
+    {
+     "name": "Rigzone (Bloomberg)",
+     "url": "https://rigzone.com/news/oil_drifts_in_thin_trading-10-dec-2026-185288-article"
+    },
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament"
+    },
+    {
+     "name": "IntelliNews",
+     "url": "https://www.intellinews.com/iran-reports-tanker-fires-in-eastern-hormuz-as-army-says-ship-hit-mine/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site"
+    }
+   ]
+  },
+  {
+   "id": "w-ua",
+   "name": "Russia · Ukraine",
+   "lat": 51.5,
+   "lon": 31.3,
+   "place": "Kyiv · Dnipro · Ternopil · Chernihiv",
+   "stats": [
+    [
+     "105 · 81",
+     "drones launched · downed, to 8 a.m. Thu (Air Force via Kyiv Independent)"
+    ],
+    [
+     "5 · 60+",
+     "killed · injured over past day (regional authorities via Kyiv Independent)"
+    ]
+   ],
+   "facts": [
+    "Ballistic missiles hit Kyiv Thu evening; 3+ injured, infrastructure facility hit (KCMA)",
+    "Dnipro also attacked, Gov. Hanzha said",
+    "Chernihiv: 1 killed, 37 injured (Gov. Chaus)",
+    "Zelenskyy, citing HUR: Russia plans 40,000+ army in Kaliningrad"
+   ],
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russian-ballistic-missiles-rock-kyiv-infrastructure-facility-reportedly-hit/"
+    },
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russian-attacks-kill-5-injure-60-across-ukraine-over-past-day-with-strikes-reaching-western-ukraine/"
+    },
+    {
+     "name": "Censor.NET",
+     "url": "https://censor.net/en/news/4038013/russia-strikes-eight-regions-of-ukraine-energy-infrastructure-homes-and-civilian-facilities-damaged"
+    },
+    {
+     "name": "Türkiye Today",
+     "url": "https://www.turkiyetoday.com/region/zelenskyy-says-russia-plans-40000-strong-army-in-kaliningrad-3234272"
+    },
+    {
+     "name": "UNN",
+     "url": "https://unn.ua/en/news/on-december-10-schedules-will-be-in-effect-in-ukraine-how-long-ukrainians-will-have-to-sit-without-electricity"
+    }
+   ]
+  },
+  {
+   "id": "w-sd",
+   "name": "Africa · Sudan",
+   "lat": 13.63,
+   "lon": 25.35,
+   "place": "el-Fasher · Khartoum · Gedaref border",
+   "stats": [
+    [
+     "6,000+",
+     "killed in el-Fasher over three days in late 2025 (UN, via AP)"
+    ],
+    [
+     "460+",
+     "patients and relatives shot at Saudi Hospital (UN, via AP)"
+    ]
+   ],
+   "facts": [
+    "HRW: UAE trained Colombian contractors and RSF fighters; UAE rejects claims (Reuters)",
+    "Burhan rules out reconciliation; says RSF must disarm and assemble in set areas",
+    "Sudan's Geneva envoy raised RSF buildup on Ethiopian border with UN's Türk"
+   ],
+   "sources": [
+    {
+     "name": "Yahoo News (Reuters)",
+     "url": "https://www.yahoo.com/news/articles/uae-trained-colombian-mercenaries-rsf-050251263.html"
+    },
+    {
+     "name": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322117"
+    },
+    {
+     "name": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322188"
+    },
+    {
+     "name": "Arab News (AP)",
+     "url": "https://arabnews.com/middle-east/ap-finds-traces-of-a-massacre-in-sudan-as-group-accused-of-killings-tries-to-erase-them-3016001"
+    }
+   ]
+  },
+  {
+   "id": "w-cn",
+   "name": "China · Taiwan",
+   "lat": 23.7,
+   "lon": 120.9,
+   "place": "Waters around Taiwan",
+   "stats": [
+    [
+     "0 · 7 · 2",
+     "PLA sorties · navy ships · official ships, to 6 a.m. Thu (MND)"
+    ],
+    [
+     "78 · 62",
+     "PLA sorties · ADIZ entries, Nov 30–Dec 6 (MND)"
+    ]
+   ],
+   "facts": [
+    "MND: no PLA aircraft in the Thursday reporting window",
+    "Dec 5 peak: 42 sorties, 33 crossed median line; MND called it a joint exercise",
+    "Week also logged 52 PLAN and 9 government vessel detections"
+   ],
+   "sources": [
+    {
+     "name": "Defcon Level (MND)",
+     "url": "https://www.defconlevel.com/alert/2026-12-10-ministry-of-national-defense-roc-taiwan-7-plan-vessels-and-2-official-ships-operating-around-taiwan-detected-up-until-6-a-m-utc-8-today"
+    },
+    {
+     "name": "Zona Militar (MND)",
+     "url": "https://www.zona-militar.com/en/2026/12/10/from-j-16-fighters-to-h-6k-bombers-taiwan-recorded-78-chinese-military-aircraft-sorties-in-just-seven-days"
+    }
+   ]
+  }
+ ],
+ "diplo": [
+  {
+   "id": "d-eisen",
+   "layer": "diplo",
+   "place": "Jerusalem",
+   "lat": 31.78,
+   "lon": 35.22,
+   "headline": "Knesset approves Eisenkot's minority government 58–50; Eisenkot sworn in as prime minister, Netanyahu moves to opposition",
+   "src": {
+    "name": "PBS NewsHour (AP)",
+    "url": "https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament"
+   }
+  },
+  {
+   "id": "d-shut",
+   "layer": "diplo",
+   "place": "Washington, D.C.",
+   "lat": 38.89,
+   "lon": -77.01,
+   "headline": "Thune files cloture on House-passed stopgap to March 19, setting a Senate vote Friday; funding lapses midnight Friday",
+   "src": {
+    "name": "The Boston Report",
+    "url": "https://thebostonreport.com/2026/12/10/government-shutdown-update-senate-house-stopgap"
+   }
+  },
+  {
+   "id": "d-swap",
+   "layer": "diplo",
+   "place": "Abu Dhabi · Moscow · Kyiv",
+   "lat": 24.45,
+   "lon": 54.38,
+   "headline": "Kushner says the US is working to finalise a large-scale Russia–Ukraine prisoner exchange before Christmas; allied military reps to meet in Brussels",
+   "src": {
+    "name": "The Defense Post",
+    "url": "https://thedefensepost.com/2026/12/09/us-russia-ukraine-prisoner-swap/"
+   }
+  },
+  {
+   "id": "d-ven",
+   "layer": "diplo",
+   "place": "Caracas",
+   "lat": 10.49,
+   "lon": -66.88,
+   "headline": "Fifth round of US-backed government–opposition talks opens in Venezuela; no election date set; Foro Penal counts 319 political prisoners",
+   "src": {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/10/fifth-round-of-us-backed-talks-begin-in-venezuela-but-no-elections-in-sight"
+   }
+  },
+  {
+   "id": "d-sdun",
+   "layer": "diplo",
+   "place": "Geneva",
+   "lat": 46.2,
+   "lon": 6.14,
+   "headline": "Sudan tells UN human rights chief Türk of RSF buildups and cross-border attacks on its Ethiopian frontier, per Sudan's foreign ministry",
+   "src": {
+    "name": "Sudan Tribune",
+    "url": "https://sudantribune.com/article/322188"
+   }
+  }
+ ],
+ "latam": [
+  {
+   "id": "l-br",
+   "place": "São Paulo · Brasília",
+   "flag": "Brazil",
+   "lat": -23.55,
+   "lon": -46.63,
+   "headline": "Copom holds Selic at 13.75% unanimously; lower house passes fiscal package base text 361–122",
+   "facts": [
+    "Ibovespa 168,112.33, +0.23%; USD/BRL 5.68",
+    "Package: 5% big-tech revenue levy; bank profit tax 20%→25%",
+    "November IPCA due Fri; consensus 0.35% m/m, 4.8% y/y"
+   ],
+   "sources": [
+    {
+     "name": "Rio Times Pulse",
+     "url": "https://www.riotimesonline.com/latin-american-pulse-for-thursday-december-10-2026"
+    },
+    {
+     "name": "Rio Times Global Economy",
+     "url": "https://www.riotimesonline.com/global-economy-briefing-december-10-2026"
+    }
+   ]
+  },
+  {
+   "id": "l-ar",
+   "place": "Buenos Aires",
+   "flag": "Argentina",
+   "lat": -34.6,
+   "lon": -58.38,
+   "headline": "October industry −2.7% y/y; ATE sets partial stoppages at 24 airports 15–31 Dec",
+   "facts": [
+    "Wholesale peso 1,625 per US$; MERVAL 2,848,945",
+    "UCA puts Q3 poverty at 43.4%; November CPI due 15 Dec"
+   ],
+   "sources": [
+    {
+     "name": "Rio Times Pulse",
+     "url": "https://www.riotimesonline.com/latin-american-pulse-for-thursday-december-10-2026"
+    },
+    {
+     "name": "Rio Times expat guide",
+     "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-thursday-december-10-2026/"
+    }
+   ]
+  },
+  {
+   "id": "l-pe",
+   "place": "Lima",
+   "flag": "Peru",
+   "lat": -12.05,
+   "lon": -77.04,
+   "headline": "BCRP rate decision 6 p.m. Lima Thursday; consensus 4.75% from 4.50%; Congress loosens 2027 deficit ceiling to 2.4% of GDP",
+   "facts": [
+    "Congress vote 86–13, 19 abstentions (Rio Times)",
+    "Consumer confidence 53.1 in December from 54.9 (LSEG/Ipsos)",
+    "Lima November CPI +1.08% m/m, 6.27% y/y"
+   ],
+   "sources": [
+    {
+     "name": "Rio Times expat guide",
+     "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-thursday-december-10-2026/"
+    },
+    {
+     "name": "Rio Times Pulse",
+     "url": "https://www.riotimesonline.com/latin-american-pulse-for-thursday-december-10-2026"
+    },
+    {
+     "name": "Rio Times (Peru)",
+     "url": "https://www.riotimesonline.com/peru-consumer-confidence-december-2026-rate-decision"
+    }
+   ]
+  },
+  {
+   "id": "l-reg",
+   "place": "Asunción · Caracas · Pasto",
+   "flag": "Region",
+   "lat": -25.28,
+   "lon": -57.63,
+   "headline": "Paraguay storm toll rises to 12; Venezuela opens fifth round of US-backed talks; Colombia mourns Pasto drone victims",
+   "facts": [
+    "Paraguay: 30-day emergency in Asunción and five departments (Reuters)",
+    "Venezuela: Machado, González excluded from talks (Reuters via Al Jazeera)",
+    "Andean dengue cases up 40%, including Peru (Al Jazeera)"
+   ],
+   "sources": [
+    {
+     "name": "Daily Maverick (Reuters)",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-10-storm-kills-at-least-12-in-paraguay-knocks-out-power-across-country/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/fifth-round-of-us-backed-talks-begin-in-venezuela-but-no-elections-in-sight"
+    },
+    {
+     "name": "Al Jazeera Latin America",
+     "url": "https://www.aljazeera.com/latin-america/"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/colombian-president-chopper-targeted-drone-strike-abelardo-de-la-espriella/"
+    }
+   ]
+  }
+ ],
+ "crowd": [
+  {
+   "label": "Bell (Tue 8, 12:02 ET)",
+   "v": 8607
+  },
+  {
+   "label": "Apple (Wed 9, peak)",
+   "v": 2000
+  }
+ ],
+ "rumors": [
+  {
+   "text": "Claims circulated that the overnight Apple and Cloudflare disruption on 8–9 Dec was a cyberattack. Beinsure reports no confirmed cyberattack and no confirmed link between the two problems.",
+   "src": {
+    "name": "Beinsure",
+    "url": "https://beinsure.com/news/cloudflare-outage-reports-surge-as-apple-services-fail-and-net-stock-drops/"
+   }
+  },
+  {
+   "text": "Iran's IRGC and army navies say five tankers were hit in the Strait of Hormuz over two days. No ship has been named and the claims have not been independently verified; it is unclear whether two statements describe the same incident.",
+   "src": {
+    "name": "IntelliNews",
+    "url": "https://www.intellinews.com/iran-reports-tanker-fires-in-eastern-hormuz-as-army-says-ship-hit-mine/"
+   }
+  }
+ ],
+ "ripple": {
+  "origin": [
+   -74.01,
+   40.71
+  ],
+  "to": [],
+  "label": "Dow closes down 1,586.58 points (−3.13%) as November CPI and a hawkish Fed weigh; Nvidia −5.46%"
+ }
+}
