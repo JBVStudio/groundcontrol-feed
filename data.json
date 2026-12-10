@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "Thu 10 Dec 2026 · 15:54 CT",
-  "updated": "2026-12-10T21:54:00Z",
+  "edition": "Thu 10 Dec 2026 · 17:47 CT",
+  "updated": "2026-12-10T23:47:00Z",
   "sweep_hours_ct": [
    5,
    11,
@@ -23,7 +23,7 @@
     "S&P 500 7,046.57; Nasdaq 23,334.34; VIX 26.23, +26.5%",
     "Nvidia closed −5.46% at $125.57; Ciena −11.63%, AMD −6.94%; Broadcom +1.99%",
     "November CPI −0.1% m/m, 3.7% y/y, as forecast (BLS)",
-    "10-yr yield 4.929%; dollar index +1.0% to 105.70 (Trading Economics)"
+    "Fri pre-open: ASX 200 futures −1.3% to 9,006; A$ −1.4% to 65.12 US cents (ABC)"
    ],
    "sources": [
     {
@@ -37,26 +37,10 @@
     {
      "name": "Trading Economics",
      "url": "https://tradingeconomics.com/commodity/gold"
-    }
-   ]
-  },
-  {
-   "id": "kyiv",
-   "layer": "news",
-   "place": "Kyiv · Dnipro · Ukraine",
-   "lat": 50.45,
-   "lon": 30.52,
-   "when": "Thu 10 Dec · evening local time",
-   "headline": "Russian ballistic missiles strike Kyiv; at least 3 injured and an infrastructure facility hit, city authorities say",
-   "facts": [
-    "Air Force warned of incoming ballistic missiles shortly before explosions",
-    "Klitschko: preliminary information indicates an infrastructure facility was hit",
-    "Gov. Hanzha: Dnipro also attacked; no immediate casualty details"
-   ],
-   "sources": [
+    },
     {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/russian-ballistic-missiles-rock-kyiv-infrastructure-facility-reportedly-hit/"
+     "name": "ABC News markets live",
+     "url": "https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372"
     }
    ]
   },
@@ -67,46 +51,25 @@
    "lat": -33.87,
    "lon": 151.21,
    "when": "Tue 8 Dec – Fri 11 Dec AEDT · ongoing",
-   "headline": "Woolworths websites and apps still offline; Wesfarmers says about 70,000 Bunnings customer and supplier records accessed",
+   "headline": "Woolworths and BIG W websites and apps still offline Friday; all online orders being refunded; distribution centres open, Woolworths says",
    "facts": [
-    "Bunnings: names, emails, some phone numbers; no cards or passwords, per Wesfarmers",
-    "Bunnings businesses remain fully operational (SBS)",
-    "Queensland Government investigating a cyber incident at its justice department",
-    "Woolworths says it is still investigating the attacks (ABC)"
+    "Stores take EFTPOS, cards and cash; Woolworths working with ASD (ABC)",
+    "Bunnings: ~70,000 customer and supplier records accessed, per Wesfarmers",
+    "Monash IVF: hackers threaten to release data of 18,000+ patients, Sunday deadline (ABC)",
+    "PM Albanese and Home Affairs Minister Burke due to give cyber update ~midday AEDT"
    ],
    "sources": [
+    {
+     "name": "ABC News live",
+     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496"
+    },
     {
      "name": "SBS News",
      "url": "https://www.sbs.com.au/news/article/bunnings-hit-by-cyber-attack-with-70-000-customer-and-supplier-details-accessed/5fs3sa7bq"
     },
     {
-     "name": "ABC News live",
-     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496"
-    }
-   ]
-  },
-  {
-   "id": "nemesiis",
-   "layer": "news",
-   "place": "Australia · UK · US · Microsoft .NET",
-   "lat": -35.28,
-   "lon": 149.13,
-   "when": "Patched 8 Dec · ASD alert Thu 10 Dec",
-   "headline": "ASD issues critical alert: Microsoft .NET Framework flaw 'NemesIIS' (CVE-2026-142748) actively exploited against Australian organisations",
-   "facts": [
-    "CVSS 9.8; unauthenticated remote code execution on ASP.NET under IIS",
-    "Huntress: 1,579+ servers at ~1,437 organisations hit by 21:00 UTC Wed",
-    "UK NCSC confirmed exploitation; CISA added it to KEV, deadline 12 Dec",
-    "Exchange, SharePoint, RD Web Access and WSUS named in ASD alert (ABC)"
-   ],
-   "sources": [
-    {
-     "name": "iTWire",
-     "url": "https://itwire.com/business-it-news/security/asds-acsc-the-patch-now-people-has-issued-a-new-statement-as-hackers-hit-australian-net-servers"
-    },
-    {
-     "name": "ABC News live",
-     "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
+     "name": "ABC News markets live",
+     "url": "https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372"
     }
    ]
   },
@@ -140,19 +103,72 @@
    ]
   },
   {
+   "id": "nemesiis",
+   "layer": "news",
+   "place": "Australia · UK · US · Microsoft .NET",
+   "lat": -35.28,
+   "lon": 149.13,
+   "when": "Patched 8 Dec · ASD alert Thu 10 Dec",
+   "headline": "ASD issues critical alert: Microsoft .NET Framework flaw 'NemesIIS' (CVE-2026-142748) actively exploited against Australian organisations",
+   "facts": [
+    "CVSS 9.8; unauthenticated remote code execution on ASP.NET under IIS",
+    "Huntress: 1,579+ servers at ~1,437 organisations hit by 21:00 UTC Wed",
+    "UK NCSC confirmed exploitation; CISA added it to KEV, deadline 12 Dec",
+    "Exchange, SharePoint, RD Web Access and WSUS named in ASD alert (ABC)"
+   ],
+   "sources": [
+    {
+     "name": "iTWire",
+     "url": "https://itwire.com/business-it-news/security/asds-acsc-the-patch-now-people-has-issued-a-new-statement-as-hackers-hit-australian-net-servers"
+    },
+    {
+     "name": "ABC News live",
+     "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
+    }
+   ]
+  },
+  {
+   "id": "kyiv",
+   "layer": "news",
+   "place": "Kyiv · Dnipro · Ukraine",
+   "lat": 50.45,
+   "lon": 30.52,
+   "when": "Thu 10 Dec · evening local time",
+   "headline": "Russian ballistic missiles strike Kyiv; at least 3 injured and an infrastructure facility hit, city authorities say",
+   "facts": [
+    "Air Force warned of incoming ballistic missiles shortly before explosions",
+    "Klitschko: preliminary information indicates an infrastructure facility was hit",
+    "Gov. Hanzha: Dnipro also attacked; no immediate casualty details"
+   ],
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russian-ballistic-missiles-rock-kyiv-infrastructure-facility-reportedly-hit/"
+    }
+   ]
+  },
+  {
    "id": "btc",
    "layer": "crypto",
    "place": "Global · crypto markets",
    "lat": 40.71,
    "lon": -74.01,
-   "when": "Thu 10 Dec · after US CPI",
-   "headline": "Bitcoin falls more than 6% in 24h to about $47,500, a day after trading above $50,000",
+   "when": "Thu 10 Dec · 22:00 UTC",
+   "headline": "Bitcoin at $47,340, −4.96% in 24h; about $531M in crypto positions liquidated over a day, per CoinGlass",
    "facts": [
-    "Coinbase: $47,487.19 at 1:48 p.m. AST; CoinMarketCap −6.4%, CoinGecko −6.15%",
-    "Total crypto market value $1.73T, nearly 31% below a month ago (CMC)",
-    "Crypto Fear & Greed 5, extreme fear (CMC)"
+    "101,000+ traders liquidated; longs $375.32M, shorts $156.14M (CoinGlass via Wisevoter)",
+    "Largest single liquidation $11.44M, Binance BTCUSDT",
+    "Total crypto market $1.73T, −3.87% in 24h; Fear & Greed 5 (The Daily Coins)"
    ],
    "sources": [
+    {
+     "name": "The Daily Coins",
+     "url": "https://thedailycoins.io/2026/12/crypto-market-today-2026-12-10/"
+    },
+    {
+     "name": "Wisevoter (TASS, CoinGlass)",
+     "url": "https://wisevoter.com/world/2026/12/10/bitcoin-ethereum-prices-fall-liquidations"
+    },
     {
      "name": "The Circuitry (CMC, CoinGecko)",
      "url": "https://thecircuitry.to/article/bitcoin-falls-more-than-6-to-about-47500-mxhuvex5"
@@ -165,7 +181,7 @@
    "name": "Woolworths online · AU/NZ",
    "state": "Offline",
    "s": "var(--down)",
-   "note": "Sites, apps still down Fri AEDT.",
+   "note": "Online offline Fri; orders refunded.",
    "src": {
     "name": "ABC News live",
     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496"
@@ -203,12 +219,12 @@
   },
   {
    "name": "Maldives · Cyclone Kaani",
-   "state": "Landfall due Fri",
+   "state": "Crossing Fri",
    "s": "var(--down)",
-   "note": "Velana airport disruption plan active.",
+   "note": "IMD: 20 km ESE of Kadhdhoo, 23:30 IST.",
    "src": {
-    "name": "ITIJ (FCDO)",
-    "url": "https://www.itij.com/latest/news/maldives-prepares-travel-disruption-cyclone-kaani-intensifies"
+    "name": "The Tribune (ANI, IMD)",
+    "url": "https://tribuneindia.com/news/cyclone-kaani/cyclone-kaani-likely-to-cross-maldives-on-december-11-us-embassy-issues-advisory-for-citizens-amid-heavy-rain-strong-winds"
    }
   },
   {
@@ -225,7 +241,7 @@
    "name": "GitHub · PRs, Issues, Actions",
    "state": "Monitoring",
    "s": "var(--warn)",
-   "note": "Mitigated 17:28 UTC; not yet resolved.",
+   "note": "Mitigated 17:28 UTC; resolution unconfirmed.",
    "src": {
     "name": "GitHub Status",
     "url": "https://www.githubstatus.com/?date=now"
@@ -254,13 +270,13 @@
    }
   },
   {
-   "v": 5.46,
+   "v": 531.48,
    "fmt": "n",
-   "what": "% Nvidia fell, closing at $125.57",
-   "c": "var(--c-markets)",
+   "what": "$M crypto positions liquidated in 24h, 101,000+ traders (CoinGlass)",
+   "c": "var(--c-crypto)",
    "src": {
-    "name": "FourWeekMBA (Yahoo Finance data)",
-    "url": "https://fourweekmba.com/ai-ciena-falls-11-6-broadcom-rises-2-as-ai-stocks-sell-off/"
+    "name": "Wisevoter (TASS, CoinGlass)",
+    "url": "https://wisevoter.com/world/2026/12/10/bitcoin-ethereum-prices-fall-liquidations"
    }
   },
   {
@@ -286,11 +302,11 @@
   {
    "v": 5,
    "fmt": "n",
-   "what": "Crypto Fear & Greed, extreme fear (CoinMarketCap)",
+   "what": "Crypto Fear & Greed, extreme fear (alternative.me via The Daily Coins)",
    "c": "var(--c-crypto)",
    "src": {
-    "name": "The Circuitry (CMC, CoinGecko)",
-    "url": "https://thecircuitry.to/article/bitcoin-falls-more-than-6-to-about-47500-mxhuvex5"
+    "name": "The Daily Coins",
+    "url": "https://thedailycoins.io/2026/12/crypto-market-today-2026-12-10/"
    }
   },
   {
@@ -410,6 +426,21 @@
    "src": {
     "name": "VistaP Global",
     "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+   }
+  },
+  {
+   "name": "ASX 200 futures",
+   "val": "9,006",
+   "chg": [
+    [
+     "Fri pre-open",
+     -1.3
+    ]
+   ],
+   "ctx": "A$ 65.12 US cents, −1.4%; prices ~6:30am AEDT (ABC)",
+   "src": {
+    "name": "ABC News markets live",
+    "url": "https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372"
    }
   },
   {
@@ -620,12 +651,12 @@
    }
   },
   {
-   "k": "Peru policy rate",
-   "v": "4.50%",
-   "sub": "decision Thu 6 p.m. Lima; consensus 4.75% (Rio Times)",
+   "k": "Peru policy rate · Dec 10",
+   "v": "4.50% held",
+   "sub": "8 of 13 Bloomberg analysts expected 4.75%; next meeting 14 Jan (El Comercio)",
    "src": {
-    "name": "Rio Times expat guide",
-    "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-thursday-december-10-2026/"
+    "name": "El Comercio",
+    "url": "https://elcomercio.pe/economia/bcr-mantiene-su-tasa-de-referencia-en-450-pese-al-repunte-de-la-inflacion-noticia/"
    }
   }
  ],
@@ -655,62 +686,62 @@
   {
    "sym": "BTC",
    "name": "Bitcoin",
-   "px": "$47,358",
-   "ch": -5.2,
+   "px": "$47,340",
+   "ch": -4.96,
    "cc": "#f7931a",
    "src": {
-    "name": "CoinGecko",
-    "url": "https://www.coingecko.com/"
+    "name": "The Daily Coins",
+    "url": "https://thedailycoins.io/2026/12/crypto-market-today-2026-12-10/"
    },
-   "note": "CoinGecko, read ~21:30 UTC Thu; 24h change"
+   "note": "The Daily Coins ticker, 22:00 UTC Thu; 24h change"
   },
   {
    "sym": "ETH",
    "name": "Ethereum",
    "px": "$1,459",
-   "ch": -2.0,
+   "ch": -2.84,
    "cc": "#8c9eff",
    "src": {
-    "name": "CoinGecko",
-    "url": "https://www.coingecko.com/"
+    "name": "The Daily Coins",
+    "url": "https://thedailycoins.io/2026/12/crypto-market-today-2026-12-10/"
    },
-   "note": "CoinGecko, read ~21:30 UTC Thu; 24h change"
+   "note": "The Daily Coins ticker, 22:00 UTC Thu; 24h change"
   },
   {
    "sym": "XRP",
    "name": "XRP",
-   "px": "$0.7872",
-   "ch": -2.0,
+   "px": "$0.7871",
+   "ch": -3.4,
    "cc": "#9fb6c8",
    "src": {
-    "name": "CoinGecko",
-    "url": "https://www.coingecko.com/"
+    "name": "The Daily Coins",
+    "url": "https://thedailycoins.io/2026/12/crypto-market-today-2026-12-10/"
    },
-   "note": "CoinGecko, read ~21:30 UTC Thu; 24h change"
+   "note": "The Daily Coins ticker, 22:00 UTC Thu; 24h change"
   },
   {
    "sym": "BNB",
    "name": "BNB",
-   "px": "$442.56",
-   "ch": -2.7,
+   "px": "$442.44",
+   "ch": -2.54,
    "cc": "#f3ba2f",
    "src": {
-    "name": "CoinGecko",
-    "url": "https://www.coingecko.com/"
+    "name": "The Daily Coins",
+    "url": "https://thedailycoins.io/2026/12/crypto-market-today-2026-12-10/"
    },
-   "note": "CoinGecko, read ~21:30 UTC Thu; 24h change"
+   "note": "The Daily Coins ticker, 22:00 UTC Thu; 24h change"
   },
   {
    "sym": "SOL",
    "name": "Solana",
-   "px": "$58.75",
-   "ch": -4.5,
+   "px": "$58.73",
+   "ch": -5.2,
    "cc": "#14f195",
    "src": {
-    "name": "CoinGecko",
-    "url": "https://www.coingecko.com/"
+    "name": "The Daily Coins",
+    "url": "https://thedailycoins.io/2026/12/crypto-market-today-2026-12-10/"
    },
-   "note": "CoinGecko, read ~21:30 UTC Thu; 24h change"
+   "note": "The Daily Coins ticker, 22:00 UTC Thu; 24h change"
   },
   {
    "sym": "DOGE",
@@ -727,11 +758,11 @@
  ],
  "cstats": [
   [
-   "$1.81T",
-   "total crypto market cap; 24h volume $75.36B; BTC dominance 52.6% (CoinGecko)",
+   "$1.73T",
+   "total crypto market cap, −3.87% 24h; volume $86.06B; BTC dominance 54.7% (The Daily Coins, 22:00 UTC)",
    {
-    "name": "CoinGecko",
-    "url": "https://www.coingecko.com/"
+    "name": "The Daily Coins",
+    "url": "https://thedailycoins.io/2026/12/crypto-market-today-2026-12-10/"
    }
   ],
   [
@@ -743,11 +774,11 @@
    }
   ],
   [
-   "$657.08M",
-   "24h liquidations; shorts $339.73M; BTC $398.71M (CoinGlass via DailyCoin, 10:00 GMT)",
+   "$531.48M",
+   "24h liquidations, 101,000+ traders; longs $375.32M (CoinGlass via Wisevoter)",
    {
-    "name": "DailyCoin (CoinGlass)",
-    "url": "https://dailycoin.com/bitcoin-pulls-back-48000-fed-rate-hike-2027-outlook-etf-inflows"
+    "name": "Wisevoter (TASS, CoinGlass)",
+    "url": "https://wisevoter.com/world/2026/12/10/bitcoin-ethereum-prices-fall-liquidations"
    }
   ],
   [
@@ -776,10 +807,10 @@
   ],
   [
    "5",
-   "Crypto Fear & Greed, extreme fear (CoinMarketCap via The Circuitry)",
+   "Crypto Fear & Greed, extreme fear (alternative.me via The Daily Coins)",
    {
-    "name": "The Circuitry (CMC, CoinGecko)",
-    "url": "https://thecircuitry.to/article/bitcoin-falls-more-than-6-to-about-47500-mxhuvex5"
+    "name": "The Daily Coins",
+    "url": "https://thedailycoins.io/2026/12/crypto-market-today-2026-12-10/"
    }
   ]
  ],
@@ -841,14 +872,14 @@
    "id": "wx-bob",
    "icon": "trop",
    "sev": "hi",
-   "lat": 1.9,
-   "lon": 73.5,
+   "lat": 1.8,
+   "lon": 73.7,
    "place": "Indian Ocean · Maldives, Laamu Atoll",
-   "title": "Severe Cyclonic Storm Kaani nears the Maldives; sustained winds 110–120 km/h, gusts to 130 km/h; FCDO expects landfall 11 Dec",
-   "text": "Velana International Airport has activated disruption arrangements; tourism ministry suspended diving, water sports and excursions. State of disaster declared Thursday (AP).",
+   "title": "Severe Cyclonic Storm Kaani 20 km ESE of Kadhdhoo, moving WNW at 15 km/h; projected to cross the Maldives 11 Dec (IMD)",
+   "text": "Maldives MET Office and US Embassy expect heavy rain, flooding, strong winds and rough seas through 14 Dec. NDMA urges island councils to take precautions.",
    "src": {
-    "name": "ITIJ (FCDO)",
-    "url": "https://www.itij.com/latest/news/maldives-prepares-travel-disruption-cyclone-kaani-intensifies"
+    "name": "The Tribune (ANI, IMD)",
+    "url": "https://tribuneindia.com/news/cyclone-kaani/cyclone-kaani-likely-to-cross-maldives-on-december-11-us-embassy-issues-advisory-for-citizens-amid-heavy-rain-strong-winds"
    }
   },
   {
@@ -939,11 +970,11 @@
  "wxside": [
   {
    "k": "Cyclone Kaani",
-   "v": "Landfall due Fri",
-   "sub": "Gusts to 130 km/h; FCDO landfall 11 Dec",
+   "v": "Crossing Fri",
+   "sub": "IMD: 1.8°N 73.7°E at 23:30 IST Thu",
    "src": {
-    "name": "ITIJ (FCDO)",
-    "url": "https://www.itij.com/latest/news/maldives-prepares-travel-disruption-cyclone-kaani-intensifies"
+    "name": "The Tribune (ANI, IMD)",
+    "url": "https://tribuneindia.com/news/cyclone-kaani/cyclone-kaani-likely-to-cross-maldives-on-december-11-us-embassy-issues-advisory-for-citizens-amid-heavy-rain-strong-winds"
    }
   },
   {
@@ -1243,24 +1274,24 @@
    "flag": "Peru",
    "lat": -12.05,
    "lon": -77.04,
-   "headline": "BCRP rate decision 6 p.m. Lima Thursday; consensus 4.75% from 4.50%; Congress loosens 2027 deficit ceiling to 2.4% of GDP",
+   "headline": "BCRP holds reference rate at 4.50% Thursday; most analysts surveyed by Bloomberg expected a hike to 4.75%",
    "facts": [
-    "Congress vote 86–13, 19 abstentions (Rio Times)",
-    "Consumer confidence 53.1 in December from 54.9 (LSEG/Ipsos)",
-    "Lima November CPI +1.08% m/m, 6.27% y/y"
+    "Annual inflation 6.3% in Nov from 5.3%; core 4.9% (BCRP via El Comercio)",
+    "BCRP expects inflation to return to ~2%; cites El Niño, Middle East risks",
+    "Congress loosened 2027 deficit ceiling to 2.4% of GDP, 86–13 (Rio Times)"
    ],
    "sources": [
     {
+     "name": "El Comercio",
+     "url": "https://elcomercio.pe/economia/bcr-mantiene-su-tasa-de-referencia-en-450-pese-al-repunte-de-la-inflacion-noticia/"
+    },
+    {
+     "name": "Gestión",
+     "url": "https://gestion.pe/tu-dinero/bcrp-mantuvo-su-tasa-de-referencia-en-45-pese-a-alta-inflacion-por-que-noticia/"
+    },
+    {
      "name": "Rio Times expat guide",
      "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-thursday-december-10-2026/"
-    },
-    {
-     "name": "Rio Times Pulse",
-     "url": "https://www.riotimesonline.com/latin-american-pulse-for-thursday-december-10-2026"
-    },
-    {
-     "name": "Rio Times (Peru)",
-     "url": "https://www.riotimesonline.com/peru-consumer-confidence-december-2026-rate-decision"
     }
    ]
   },
@@ -1327,7 +1358,12 @@
    -74.01,
    40.71
   ],
-  "to": [],
-  "label": "Dow closes down 1,586.58 points (−3.13%) as November CPI and a hawkish Fed weigh; Nvidia −5.46%"
+  "to": [
+   [
+    151.21,
+    -33.87
+   ]
+  ],
+  "label": "Dow closes down 1,586.58 points (−3.13%); ASX 200 futures −1.3% before Friday's open (ABC)"
  }
 }
