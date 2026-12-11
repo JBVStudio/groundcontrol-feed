@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "Fri 11 Dec 2026 · 15:47 CT",
-  "updated": "2026-12-11T21:50:00Z",
+  "edition": "Fri 11 Dec 2026 · 17:47 CT",
+  "updated": "2026-12-11T23:50:00Z",
   "sweep_hours_ct": [
    5,
    11,
@@ -18,21 +18,25 @@
    "lat": 47.84,
    "lon": 35.14,
    "when": "Fri 11 Dec",
-   "headline": "Russian strike on a bus in Zaporizhzhia kills 20, injures 11, regional head says; car explosion in central Kyiv kills 4 incl. a brigadier general",
+   "headline": "Russian strikes on a city bus and a minibus in Zaporizhzhia kill 25, Ukrainian officials say; Kyiv car blast kills 4 incl. a brigadier general",
    "facts": [
-    "Bus toll from Gov. Mykhailo Semikin, via AP; a child among the injured",
-    "Kyiv car blast killed 4 incl. Brig. Gen. Serhii Sirchenko; prosecutors call it terrorism (AP)",
-    "Zelenskyy: 16 ballistic missiles fired at Kyiv and Dnipro within an hour overnight (Al Jazeera)",
-    "Kyiv: Southern Bridge traffic restricted after a strike, per city officials (Al Jazeera)"
+    "20 killed on a municipal bus; 5 killed, 7 injured on a minibus (Gov. Semikin via EU Today)",
+    "Bus injured count revised to 16, including a child (Semikin via EU Today)",
+    "Zelenskyy: 28 missiles and 150+ drones across 12 regions overnight (The Independent)",
+    "Kyiv blast killed Brig. Gen. Serhii Sirchenko and 3 others; SBU calls it terrorism (The Independent)"
    ],
    "sources": [
     {
-     "name": "CP24 (AP)",
-     "url": "https://www.cp24.com/news/world/2026/12/11/20-killed-in-russian-strike-on-a-bus-in-southeastern-ukraine/"
+     "name": "Yahoo News UK (The Independent)",
+     "url": "https://uk.news.yahoo.com/25-dead-bus-blasts-general-174013089.html"
     },
     {
-     "name": "News4JAX (AP)",
-     "url": "https://www.news4jax.com/news/world/2026/12/11/a-deadly-russian-strike-hits-ukraines-kyiv-region-after-a-16-missile-barrage-officials-say/"
+     "name": "EU Today",
+     "url": "https://eutoday.net/russian-strikes-zaporizhzhia-buses-kill-25/"
+    },
+    {
+     "name": "CP24 (AP)",
+     "url": "https://www.cp24.com/news/world/2026/12/11/20-killed-in-russian-strike-on-a-bus-in-southeastern-ukraine/"
     },
     {
      "name": "Al Jazeera",
@@ -107,14 +111,18 @@
    "lat": 26.57,
    "lon": 56.25,
    "when": "Fri 11 Dec",
-   "headline": "IRGC says two 'rogue' tankers hit mines in Hormuz; CENTCOM says 170 vessels redirected under blockade",
+   "headline": "IRGC says it seized a US underwater drone in Hormuz and that two tankers hit mines; CENTCOM says 170 vessels redirected under blockade",
    "facts": [
-    "IRGC claim: one tanker north of Qeshm Island, one in eastern strait; ships not named (Al Jazeera)",
+    "IRGC spokesman says a REMUS 600 drone was seized; CENTCOM commander says shipping continues normally (Anadolu)",
+    "IRGC mine claim: tankers not named; no maritime authority confirmation reported (Al Jazeera)",
     "UKMTO: 161 corroborated transits in 7 days; traffic about 80% below pre-conflict (Gulf News)",
-    "Iran bars ships that call at Israeli ports for up to 24 months from 1 Jan (Al Jazeera)",
-    "Iran declares Saturday a public holiday to manage fuel use (Al Jazeera live)"
+    "Iran bars ships that call at Israeli ports for up to 24 months from 1 Jan (Al Jazeera)"
    ],
    "sources": [
+    {
+     "name": "A News (Anadolu)",
+     "url": "https://www.anews.com.tr/world/2026/12/11/iran-says-it-seized-us-underwater-drone-in-strait-of-hormuz"
+    },
     {
      "name": "Al Jazeera live",
      "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit"
@@ -234,12 +242,12 @@
   },
   {
    "name": "US federal funding",
-   "state": "Cloture 85–14",
+   "state": "Final vote pending",
    "s": "var(--warn)",
-   "note": "Stopgap to March 19; funds lapse at midnight.",
+   "note": "Cloture 85–14; stopgap to March 19; deadline midnight.",
    "src": {
-    "name": "Heritage Review",
-    "url": "https://heritagereview.com/senate-clears-stopgap-funding-bill-nearly-dodging-a-holiday-shutdown"
+    "name": "Particle",
+    "url": "https://particle.news/story/senate-advances-house-stopgap-to-avert-shutdown-sends-final-vote-to-trump"
    }
   },
   {
@@ -305,13 +313,13 @@
    }
   },
   {
-   "v": 20,
+   "v": 25,
    "fmt": "n",
-   "what": "killed in a strike on a bus in Zaporizhzhia (Gov. Semikin via AP)",
+   "what": "killed in strikes on a bus and a minibus in Zaporizhzhia (Gov. Semikin via EU Today)",
    "c": "var(--c-war)",
    "src": {
-    "name": "CP24 (AP)",
-    "url": "https://www.cp24.com/news/world/2026/12/11/20-killed-in-russian-strike-on-a-bus-in-southeastern-ukraine/"
+    "name": "EU Today",
+    "url": "https://eutoday.net/russian-strikes-zaporizhzhia-buses-kill-25/"
    }
   },
   {
@@ -325,13 +333,13 @@
    }
   },
   {
-   "v": 85,
+   "v": 3404,
    "fmt": "n",
-   "what": "Senate votes to advance the stopgap, 85–14",
+   "what": "prisoners in Russia–Ukraine exchange Trump says was finalized with Putin (AP)",
    "c": "var(--c-news)",
    "src": {
-    "name": "Heritage Review",
-    "url": "https://heritagereview.com/senate-clears-stopgap-funding-bill-nearly-dodging-a-holiday-shutdown"
+    "name": "ClickOnDetroit (AP)",
+    "url": "https://www.clickondetroit.com/news/politics/2026/12/11/trump-says-putin-agreed-to-2-holiday-ceasefires-with-ukraine-and-finalized-a-prisoner-exchange"
    }
   },
   {
@@ -1040,12 +1048,16 @@
     ]
    ],
    "facts": [
+    "IRGC says it seized a US REMUS 600 underwater drone in Hormuz (Anadolu)",
     "IRGC Navy says 2 tankers hit mines and caught fire; ships not named (Al Jazeera)",
     "Iran: ships calling at Israeli ports barred from Hormuz for up to 24 months from 1 Jan",
-    "At least five Iranian provinces close schools until 21 Dec to save energy (Al Jazeera)",
     "Red Sea: no attacks since 24 Aug, 107 days (UKMTO via Gulf News)"
    ],
    "sources": [
+    {
+     "name": "A News (Anadolu)",
+     "url": "https://www.anews.com.tr/world/2026/12/11/iran-says-it-seized-us-underwater-drone-in-strait-of-hormuz"
+    },
     {
      "name": "Gulf News",
      "url": "https://gulfnews.com/world/mena/strait-of-hormuz-crisis-us-redirects-170-ships-as-blockade-of-iran-continues-1.500780736"
@@ -1068,31 +1080,35 @@
    "place": "Zaporizhzhia · Kyiv · Dnipro · Sumy",
    "stats": [
     [
-     "20",
-     "killed in strike on a bus in Zaporizhzhia, 11 injured (Gov. Semikin via AP)"
+     "25",
+     "killed in strikes on a bus and a minibus in Zaporizhzhia (Gov. Semikin via EU Today)"
     ],
     [
-     "16",
-     "ballistic missiles fired at Kyiv and Dnipro within an hour overnight (Zelenskyy via Al Jazeera)"
+     "3,404",
+     "prisoners in an exchange Trump says was finalized on a call with Putin (AP)"
     ]
    ],
    "facts": [
-    "Kyiv car explosion kills 4 incl. Brig. Gen. Serhii Sirchenko; prosecutors call it terrorism (AP)",
-    "UN mission: 2,087 civilians killed Jun 1–Nov 30, up 76% y/y (AP)",
-    "Russia's MoD says 482 Ukrainian drones downed overnight; fire at Ust-Luga port (AP)"
+    "Trump says Putin agreed to pause fighting Dec 31–Jan 2 and Jan 6–8; Dec 24–26 under consideration (AP)",
+    "Kyiv car explosion kills 4 incl. Brig. Gen. Serhii Sirchenko; SBU calls it terrorism (The Independent)",
+    "Ukraine Air Force: 33 Kh-101 and 158 drones launched overnight Dec 11 (Kyiv Independent)"
    ],
    "sources": [
     {
-     "name": "CP24 (AP)",
-     "url": "https://www.cp24.com/news/world/2026/12/11/20-killed-in-russian-strike-on-a-bus-in-southeastern-ukraine/"
+     "name": "EU Today",
+     "url": "https://eutoday.net/russian-strikes-zaporizhzhia-buses-kill-25/"
     },
     {
-     "name": "News4JAX (AP)",
-     "url": "https://www.news4jax.com/news/world/2026/12/11/a-deadly-russian-strike-hits-ukraines-kyiv-region-after-a-16-missile-barrage-officials-say/"
+     "name": "ClickOnDetroit (AP)",
+     "url": "https://www.clickondetroit.com/news/politics/2026/12/11/trump-says-putin-agreed-to-2-holiday-ceasefires-with-ukraine-and-finalized-a-prisoner-exchange"
     },
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine"
+     "name": "Yahoo News UK (The Independent)",
+     "url": "https://uk.news.yahoo.com/25-dead-bus-blasts-general-174013089.html"
+    },
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russian-attacks-kill-8-injure-67-across-ukraine-over-past-day-as-dnipropetrovsk-oblast-among-hardest-hit/"
     }
    ]
   },
@@ -1170,6 +1186,18 @@
  ],
  "diplo": [
   {
+   "id": "d-truce",
+   "layer": "diplo",
+   "place": "Washington · Moscow",
+   "lat": 38.9,
+   "lon": -77.04,
+   "headline": "Trump says Putin agreed to two holiday ceasefires in Ukraine, Dec 31–Jan 2 and Jan 6–8, and a 3,404-prisoner exchange",
+   "src": {
+    "name": "ClickOnDetroit (AP)",
+    "url": "https://www.clickondetroit.com/news/politics/2026/12/11/trump-says-putin-agreed-to-2-holiday-ceasefires-with-ukraine-and-finalized-a-prisoner-exchange"
+   }
+  },
+  {
    "id": "d-eisen",
    "layer": "diplo",
    "place": "Jerusalem",
@@ -1187,22 +1215,10 @@
    "place": "Washington, D.C.",
    "lat": 38.89,
    "lon": -77.01,
-   "headline": "Senate votes 85–14 to advance House stopgap funding most agencies to March 19; funds lapse at midnight",
+   "headline": "Senate votes 85–14 to advance House stopgap funding most agencies to March 19; final vote pending ahead of midnight",
    "src": {
-    "name": "Heritage Review",
-    "url": "https://heritagereview.com/senate-clears-stopgap-funding-bill-nearly-dodging-a-holiday-shutdown"
-   }
-  },
-  {
-   "id": "d-farm",
-   "layer": "diplo",
-   "place": "US Capitol",
-   "lat": 38.89,
-   "lon": -77.0,
-   "headline": "House passes the farm bill; Senate GOP weighs NDAA, farm bill and judges before recess (Axios)",
-   "src": {
-    "name": "Axios",
-    "url": "https://www.axios.com/2026/12/11/government-shutdown-senate-congress-midnight-deadline"
+    "name": "Particle",
+    "url": "https://particle.news/story/senate-advances-house-stopgap-to-avert-shutdown-sends-final-vote-to-trump"
    }
   },
   {
@@ -1352,10 +1368,10 @@
  ],
  "rumors": [
   {
-   "text": "Iran's IRGC Navy says two 'rogue' tankers exploded and caught fire after hitting mines in the Strait of Hormuz on Friday. Neither ship was named, and Gulf News reporting on UKMTO data did not confirm the mine claim.",
+   "text": "Iran's IRGC says two 'rogue' tankers hit mines in the Strait of Hormuz and that it seized a US underwater drone. Neither tanker was named, no maritime authority had confirmed a mine strike, and CENTCOM's commander said shipping continues normally.",
    "src": {
-    "name": "Al Jazeera live",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit"
+    "name": "A News (Anadolu)",
+    "url": "https://www.anews.com.tr/world/2026/12/11/iran-says-it-seized-us-underwater-drone-in-strait-of-hormuz"
    }
   },
   {
@@ -1372,6 +1388,6 @@
    47.84
   ],
   "to": [],
-  "label": "Russian strike on a bus in Zaporizhzhia kills 20, regional head says"
+  "label": "Russian strikes on two buses in Zaporizhzhia kill 25, Ukrainian officials say"
  }
 }
