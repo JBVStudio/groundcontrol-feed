@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "Sat 12 Dec 2026 · 05:47 CT",
-  "updated": "2026-12-12T11:52:17Z",
+  "edition": "Sat 12 Dec 2026 · 11:47 CT",
+  "updated": "2026-12-12T17:54:54Z",
   "sweep_hours_ct": [
    5,
    11,
@@ -17,30 +17,30 @@
    "place": "Baric · Obrenovac · Serbia",
    "lat": 44.65,
    "lon": 20.26,
-   "when": "Sat 12 Dec · ~03:30 local",
-   "headline": "Blast at Prva Iskra explosives factory in Baric, near Belgrade; fatalities incl. a firefighter, at least 600 injured (AP)",
+   "when": "Sat 12 Dec · ~03:30–03:40 local",
+   "headline": "Prva Iskra explosives factory blast near Belgrade kills at least 11, injures more than 1,770 (AP)",
    "facts": [
-    "First detonation hit a site storing 'a lot of explosives,' setting off a chain reaction, GM Stanoje Biocanin told RTS (AP)",
-    "Entire town of about 6,000 evacuated; Obrenovac declared a state of emergency (AP, Al Jazeera)",
-    "Serbian authorities confirmed fatalities; no death toll stated in AP alert (KSAT)",
-    "Seismology institute recorded a tremor (N1 via ABC News)"
+    "Health Ministry: 41 children among the injured, one in intensive care (AP)",
+    "Government declares three days of mourning from Sunday, PM Djuro Macut said; Obrenovac under state of emergency (AP, ABC)",
+    "Organized-crime prosecutor investigating with police and army; cause not determined (AP)",
+    "Seismological Survey: 2.8 tremor, more than 10 detonations within 15 minutes (AP)"
    ],
    "sources": [
     {
-     "name": "CBS News (AP)",
-     "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/"
+     "name": "WHEC (AP)",
+     "url": "https://www.whec.com/ap-top-news/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1700/"
     },
     {
-     "name": "KSAT (AP)",
-     "url": "https://www.ksat.com/news/2026/12/12/a-huge-blast-at-a-serbian-explosives-factory-injures-many-forcing-evacuations/"
+     "name": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070"
     },
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents"
+     "name": "ABC7 Chicago (AP)",
+     "url": "https://abc7chicago.com/post/serbia-explosion-today-prva-iskra-baric-factory-belgrade-causes-fatalities-injures-hundreds/20151742/"
     },
     {
-     "name": "ABC News (AP)",
-     "url": "https://abcnews.com/International/wireStory/huge-blast-serbian-explosives-factory-injures-forcing-evacuations-138867034"
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated"
     }
    ]
   },
@@ -51,29 +51,80 @@
    "lat": 47.84,
    "lon": 35.14,
    "when": "Fri 11 – Sat 12 Dec",
-   "headline": "Zaporizhzhia bus strikes toll rises to at least 26 killed, 33 injured (Kyiv Independent); 151 Russian drones launched overnight",
+   "headline": "Zaporizhzhia bus strikes toll rises to at least 27 killed (Kyiv Independent); 31 killed across Ukraine in a day",
    "facts": [
-    "Air Force: 151 drones from 18:00 Dec 11; 134 downed or suppressed by 07:30; hits at 9 locations (h.ua)",
-    "Poltava supermarket hit and set on fire; 2 injured in Dnipro (h.ua)",
-    "Monitoring channels report Ukrainian drone strikes on Azot plant (Tula) and Planeta plant (Veliky Novgorod) (Kyiv Independent)",
-    "Ushakov: 3,404-prisoner swap tentatively set for Dec 15–16 (AFP)"
+    "Gov. Ivan Fedorov: 27 killed, 71 injured in Zaporizhzhia Oblast over the past day (Kyiv Independent)",
+    "151 drones launched overnight, 134 intercepted; 3 wounded in Dnipro, 3 in Zaporizhzhia city (112.ua)",
+    "General Staff says Ukraine struck Planeta plant in Veliky Novgorod (Kyiv Independent)",
+    "Trump and Zelensky announce exchange of 3,404 prisoners, 1,702 per side (Kyiv Independent)"
    ],
    "sources": [
     {
      "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/"
+     "url": "https://kyivindependent.com/russian-attacks-kill-31-injure-92-across-ukraine-over-past-day-as-russia-strikes-zaporizhzhia-public-transport/"
     },
     {
-     "name": "h.ua (Ukraine Air Force)",
-     "url": "https://en.h.ua/2026/12/12/russia-launches-151-drones-at-ukraine"
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/"
+    },
+    {
+     "name": "112.ua",
+     "url": "https://112.ua/en/rosijski-ataki-12-grudna-udari-po-cerkasam-zaporizzu-ta-dnipru-z-postrazdalimi-ta-rujnuvannami-204340"
     },
     {
      "name": "Kyiv Independent",
      "url": "https://kyivindependent.com/ukraine-reportedly-strikes-russian-chemical-semiconductor-plants-in-attack-on-several-regions/"
     },
     {
-     "name": "Malay Mail (AFP)",
-     "url": "https://www.malaymail.com/news/world/2026/12/12/russia-kills-25-in-ukraine-bus-strikes-as-putin-agrees-to-holiday-truce/246892"
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/"
+    }
+   ]
+  },
+  {
+   "id": "hormuz-tkr",
+   "layer": "news",
+   "place": "Strait of Hormuz · off Khasab, Oman",
+   "lat": 26.4,
+   "lon": 56.45,
+   "when": "Fri 11 – Sat 12 Dec",
+   "headline": "UKMTO: outbound tanker hit by unknown projectile 15 nm NE of Khasab; crew safe",
+   "facts": [
+    "No environmental impact; vessel not named, responsibility not identified (AP)",
+    "UKMTO says ships increasingly reluctant to report attacks (AP)",
+    "CENTCOM: 170 commercial vessels redirected under US blockade of Iran as of Dec 11 (UNI)"
+   ],
+   "sources": [
+    {
+     "name": "Times of Israel live",
+     "url": "https://www.timesofisrael.com/liveblog-december-12-2026/"
+    },
+    {
+     "name": "ClickOrlando (AP)",
+     "url": "https://www.clickorlando.com/news/world/2026/12/12/death-toll-from-strike-on-houthi-run-prison-climbs-to-41-and-more-mideast-news/"
+    },
+    {
+     "name": "UNI India (CENTCOM)",
+     "url": "https://www.uniindia.com/world/hormuz-shipping-80-below-prewar/274873"
+    }
+   ]
+  },
+  {
+   "id": "saada",
+   "layer": "news",
+   "place": "Saada · Yemen",
+   "lat": 16.94,
+   "lon": 43.76,
+   "when": "Fri 11 Dec · toll updated Sat",
+   "headline": "Toll from airstrike on Houthi-run prison in Saada rises to 41, per Houthi-run Health Ministry",
+   "facts": [
+    "Up from 32; more than two dozen wounded, rescuers still searching (AP)",
+    "Houthis blame Saudi Arabia; AP could not verify, Saudi authorities did not respond"
+   ],
+   "sources": [
+    {
+     "name": "ClickOrlando (AP)",
+     "url": "https://www.clickorlando.com/news/world/2026/12/12/death-toll-from-strike-on-houthi-run-prison-climbs-to-41-and-more-mideast-news/"
     }
    ]
   },
@@ -84,25 +135,24 @@
    "lat": -33.87,
    "lon": 151.21,
    "when": "Since Tue 8 Dec AEDT · ongoing",
-   "headline": "Woolworths online still down; Everyday Rewards back in-store Saturday; stock gaps in Vic, Qld, SA and NT",
+   "headline": "Woolworths online shopping down for a fifth day; Everyday Rewards redemption back in store",
    "facts": [
-    "Website and apps still offline; online groceries directed to DoorDash; no return date (Ticker News)",
-    "Supply-chain systems hit; Mulgrave national distribution centre affected (ABC)",
-    "Woolworths asked pork producers to cut pig deliveries by about 50% (APL email via ABC)",
-    "Spokesperson calls gaps temporary; deliveries to stores rose Sat vs Fri (ABC)"
+    "Website, apps, home delivery and click-and-collect offline in Australia and NZ; no return date (Yahoo)",
+    "About 1,500 deliveries reached more than 1,000 stores; more than 2,000 expected Saturday (Yahoo)",
+    "Woolworths confirmed data of 14 million customers accessed in a Dec 4 breach (The Nightly)"
    ],
    "sources": [
     {
-     "name": "ABC News (Australia)",
-     "url": "https://www.abc.net.au/news/2026-12-12/woolworths-hack-impacts-supply-everyday-rewards-points-back/107492774"
+     "name": "Yahoo News Australia",
+     "url": "https://au.news.yahoo.com/woolworths-customers-get-first-good-news-in-days-as-key-service-returns-online-030615150.html"
     },
     {
-     "name": "Ticker News",
-     "url": "https://tickernews.co/woolworths-begins-restoring-services-after-cyber-attack/"
+     "name": "The Nightly",
+     "url": "https://thenightly.com.au/business/woolworths-cyber-attack-grocery-giant-issues-update-and-another-apology-to-customers-c-23289694"
     },
     {
-     "name": "Woolworths Group",
-     "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html"
+     "name": "Newsy Today",
+     "url": "https://www.newsy-today.com/14-million-records-breached-as-woolworths-online-services-remain-down/"
     }
    ]
   },
@@ -112,58 +162,21 @@
    "place": "Des Moines · Principal Financial",
    "lat": 41.59,
    "lon": -93.62,
-   "when": "Since Thu 3 Dec · day 10",
-   "headline": "Principal 401(k) lockout continues; Labor Department's EBSA opens investigation, spokesperson told CNN",
+   "when": "Since early Dec · day 10",
+   "headline": "Principal 401(k) accounts still inaccessible; two customers sue in Southern District of Iowa",
    "facts": [
-    "Customers still cannot access accounts; pension/annuity ACH and some insurance claims restored (CNBC)",
-    "Amex, McCormick, Casey's, Fidelity National Financial, First Community Bankshares filed blackout notices (CNBC)",
-    "Principal: 42,000 plans, 11.3M eligible participants (SEC annual report via News USA Today)",
-    "CEO Deanna Strable: 'we will not sacrifice security for speed' (ABC News)"
+    "Website, app and call centers offline; 11.3M people across 42,000 plans (Kiplinger)",
+    "Principal: savings secure and remain invested; no restoration date given (Kiplinger, CBS)",
+    "Suit seeks relief for participants with losses and unresolved requests (CBS)"
    ],
    "sources": [
     {
-     "name": "Business Insider (CNBC)",
-     "url": "https://www.bizinsider.org/principal-outage-american-express-mccormick-warn-of-ongoing-disruptions-from-401k-provider/"
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/principal-financial-outage-lawsuit-401k-locked-out/"
     },
     {
-     "name": "News USA Today (CNN)",
-     "url": "https://news-usa.today/principal-financial-401k-outage-enters-ninth-day-as-labor-department-opens-investigation-lawsuit-filed/"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/US/employees-large-companies-shut-401k-access-amid-provider/story?id=138855185"
-    }
-   ]
-  },
-  {
-   "id": "oil",
-   "layer": "news",
-   "place": "Global oil markets",
-   "lat": 51.51,
-   "lon": -0.13,
-   "when": "Fri 11 Dec · settlement",
-   "headline": "Brent settles at $84.77, down $5.41 (about 6%); WTI settles at $77.20, down 5.75%",
-   "facts": [
-    "Brent touched a four-month low; airlines led US gains (AP)",
-    "Yahoo cites hopes for an end to the Iran war after Netanyahu's ouster, and 2027 supply growth",
-    "United +10.8%, JETS +7.2%; Exxon −5.3%, Chevron −5.5% (Company Chronicle)"
-   ],
-   "sources": [
-    {
-     "name": "GlobalEye24",
-     "url": "https://globaleye24.com/news/oil-settles-about-6-pct-lower-on-friday-4845"
-    },
-    {
-     "name": "Yahoo Finance (AP)",
-     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html"
-    },
-    {
-     "name": "Yahoo Finance live",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
-    },
-    {
-     "name": "The Company Chronicle",
-     "url": "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026"
+     "name": "Kiplinger",
+     "url": "https://www.kiplinger.com/retirement/401ks/locked-out-of-your-principal-financial-401-k-account-why-systems-are-still-down-and-how-to-stay-safe"
     }
    ]
   },
@@ -173,29 +186,25 @@
    "place": "Global · crypto markets",
    "lat": 40.71,
    "lon": -74.01,
-   "when": "Sat 12 Dec · 06:00 UTC",
-   "headline": "Bitcoin near $47,460, up 1.8% in 24h; Fear & Greed at 7 after 5 on Thu and Fri",
+   "when": "Sat 12 Dec · 16:45 UTC",
+   "headline": "Bitcoin back above $48,000, up about 3% in 24h; Fear & Greed at 7",
    "facts": [
-    "Total crypto market cap $1.72T, +1.36% in 24h; BTC dominance 55.65% (CoinCodex)",
-    "24h liquidations $381M, 72.7% longs (UkrMedia)",
-    "Spot BTC ETFs: +$809.3M Dec 7–9, −$238M Dec 10–11 (Farside via crypto.news)"
+    "BTC $48,096 on Kraken at 16:45 UTC; still 62% below Oct 2025 high (CryptoTicker)",
+    "Total market cap $1.77T; BTC dominance 54.36% (CoinGecko via Cryptonomist)",
+    "US spot BTC ETFs −$197.2M on Dec 11, second outflow day (ByKaranteli)"
    ],
    "sources": [
     {
-     "name": "CoinCodex",
-     "url": "https://coincodex.com/article/96875/daily-market-update-for-december-12-2026"
+     "name": "CryptoTicker (CoinGecko)",
+     "url": "https://cryptoticker.io/en/bitcoin-rebound-crypto-news-48000-dollars/"
     },
     {
-     "name": "UkrMedia",
-     "url": "https://ukrmedia.news/en/economics/crypto-prices-december-12-bitcoin-fed/"
+     "name": "The Cryptonomist (CoinGecko)",
+     "url": "https://en.cryptonomist.ch/2026/12/12/bitcoin-price-can-clear-daily-trend-stays-december-12-2026/"
     },
     {
-     "name": "CryptoTicker",
-     "url": "https://cryptoticker.io/en/bitcoin-nine-losing-weeks-weekly-close-47500/"
-    },
-    {
-     "name": "crypto.news (Farside)",
-     "url": "https://crypto.news/bitcoin-price-weekly-analysis-37500-support"
+     "name": "ByKaranteli brief",
+     "url": "https://bykaranteli.com/brief/2026-12-12"
     }
    ]
   }
@@ -205,102 +214,112 @@
    "name": "Prva Iskra · Baric, Serbia",
    "state": "Town evacuated",
    "s": "var(--down)",
-   "note": "After explosives factory blast; 600+ injured (AP).",
+   "note": "11+ killed, 1,770+ injured (AP).",
    "src": {
-    "name": "KSAT (AP)",
-    "url": "https://www.ksat.com/news/2026/12/12/a-huge-blast-at-a-serbian-explosives-factory-injures-many-forcing-evacuations/"
+    "name": "WHEC (AP)",
+    "url": "https://www.whec.com/ap-top-news/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1700/"
    }
   },
   {
    "name": "Woolworths online · AU/NZ",
    "state": "Offline",
    "s": "var(--down)",
-   "note": "Rewards back in-store; apps, site still down.",
+   "note": "Day 5; Rewards back in store.",
    "src": {
-    "name": "Ticker News",
-    "url": "https://tickernews.co/woolworths-begins-restoring-services-after-cyber-attack/"
+    "name": "Yahoo News Australia",
+    "url": "https://au.news.yahoo.com/woolworths-customers-get-first-good-news-in-days-as-key-service-returns-online-030615150.html"
    }
   },
   {
    "name": "Principal Financial · 401(k)",
    "state": "Down",
    "s": "var(--down)",
-   "note": "Day 10; DOL's EBSA investigating.",
+   "note": "Accounts inaccessible; lawsuit filed.",
    "src": {
-    "name": "News USA Today (CNN)",
-    "url": "https://news-usa.today/principal-financial-401k-outage-enters-ninth-day-as-labor-department-opens-investigation-lawsuit-filed/"
-   }
-  },
-  {
-   "name": "US federal funding",
-   "state": "Passed Senate",
-   "s": "var(--warn)",
-   "note": "82–14; to March 19; sent to Trump.",
-   "src": {
-    "name": "WUNC (NPR)",
-    "url": "https://www.wunc.org/news/2026-12-11/senate-passes-stopgap-bill-to-extend-government-funding-averting-a-shutdown"
+    "name": "CBS News",
+    "url": "https://www.cbsnews.com/news/principal-financial-outage-lawsuit-401k-locked-out/"
    }
   },
   {
    "name": "Shipping · Hormuz",
    "state": "Blockade",
    "s": "var(--warn)",
-   "note": "Traffic ~80% below pre-conflict; 170 redirected.",
+   "note": "~80% below pre-conflict; 170 redirected.",
    "src": {
     "name": "UNI India (CENTCOM)",
     "url": "https://www.uniindia.com/world/hormuz-shipping-80-below-prewar/274873"
    }
   },
   {
-   "name": "Zaporizhzhia NPP",
-   "state": "Off-site power lost",
+   "name": "Iran · nationwide shutdown",
+   "state": "Closed",
    "s": "var(--warn)",
-   "note": "Again, four days after repairs.",
+   "note": "Second in four days; fuel shortages cited.",
    "src": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/"
+    "name": "Iran International live",
+    "url": "https://iranintl.com/en/liveblog/202612126297"
+   }
+  },
+  {
+   "name": "US federal funding",
+   "state": "Awaits signature",
+   "s": "var(--warn)",
+   "note": "Senate passed stopgap 82–14.",
+   "src": {
+    "name": "CoinGabbar (CBS News)",
+    "url": "https://www.coingabbar.com/en/why-is-crypto-market-up-today-buying-government-shutdown-news"
    }
   },
   {
    "name": "SE Australia heat · BoM",
    "state": "Severe heatwave",
    "s": "var(--warn)",
-   "note": "Sat–Mon; extreme pockets in eastern NSW.",
+   "note": "Penrith 44C Sun; Sydney ~40C Mon.",
    "src": {
     "name": "Sydney Times (BoM)",
     "url": "https://www.sydneytimes.net.au/city-of-sydney-news/sydney-and-nsw-brace-for-three-day-severe-heatwave-as-western-suburbs-face-43c-peak/"
+   }
+  },
+  {
+   "name": "Ledger · Bitcoin app",
+   "state": "Fix released",
+   "s": "var(--muted)",
+   "note": "Taproot key flaw; older versions affected.",
+   "src": {
+    "name": "Cointelegraph",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today"
    }
   }
  ],
  "kpis": [
   {
-   "v": 600,
+   "v": 11,
    "fmt": "n",
-   "what": "injured, at least, in Serbian explosives factory blast (AP)",
+   "what": "killed, at least, in Serbian explosives factory blast; 1,770+ injured (AP)",
    "c": "var(--c-news)",
    "src": {
-    "name": "CBS News (AP)",
-    "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/"
+    "name": "WHEC (AP)",
+    "url": "https://www.whec.com/ap-top-news/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1700/"
    }
   },
   {
-   "v": 26,
+   "v": 27,
    "fmt": "n",
-   "what": "killed in Russian strikes on two Zaporizhzhia buses (Kyiv Independent)",
+   "what": "killed in Zaporizhzhia Oblast over a day, incl. bus strikes (Gov. Fedorov)",
    "c": "var(--c-war)",
    "src": {
     "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/"
+    "url": "https://kyivindependent.com/russian-attacks-kill-31-injure-92-across-ukraine-over-past-day-as-russia-strikes-zaporizhzhia-public-transport/"
    }
   },
   {
-   "v": 151,
+   "v": 41,
    "fmt": "n",
-   "what": "drones Russia launched at Ukraine overnight; 134 downed (Air Force via h.ua)",
+   "what": "killed in strike on Houthi-run Saada prison (Houthi-run Health Ministry)",
    "c": "var(--c-war)",
    "src": {
-    "name": "h.ua (Ukraine Air Force)",
-    "url": "https://en.h.ua/2026/12/12/russia-launches-151-drones-at-ukraine"
+    "name": "ClickOrlando (AP)",
+    "url": "https://www.clickorlando.com/news/world/2026/12/12/death-toll-from-strike-on-houthi-run-prison-climbs-to-41-and-more-mideast-news/"
    }
   },
   {
@@ -316,21 +335,21 @@
   {
    "v": 7,
    "fmt": "n",
-   "what": "Crypto Fear & Greed Sat, extreme fear (alternative.me via CryptoTicker)",
+   "what": "Crypto Fear & Greed Sat, extreme fear (alternative.me)",
    "c": "var(--c-crypto)",
    "src": {
-    "name": "CryptoTicker",
-    "url": "https://cryptoticker.io/en/bitcoin-nine-losing-weeks-weekly-close-47500/"
+    "name": "CryptoTicker (CoinGecko)",
+    "url": "https://cryptoticker.io/en/bitcoin-rebound-crypto-news-48000-dollars/"
    }
   },
   {
    "v": 125,
    "fmt": "n",
-   "what": "kt, Cyclone Bertrand winds, 12 UTC Fri; JTWC forecast 125 kt to 13 Dec",
+   "what": "kt, Cyclone Bertrand winds, Category 4, over open ocean (JTWC)",
    "c": "var(--c-weather)",
    "src": {
-    "name": "CycloneScanner (JTWC)",
-    "url": "https://cyclonescanner.com/storms/2026/bertrand/"
+    "name": "CycloneScanner",
+    "url": "https://cyclonescanner.com/"
    }
   }
  ],
@@ -481,67 +500,26 @@
      0.1
     ]
    ],
-   "ctx": "Futures quote on AP page; Company Chronicle: near $3,750",
+   "ctx": "Futures quote on AP page",
    "src": {
     "name": "Yahoo Finance (AP)",
     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html"
    }
   },
   {
-   "name": "EUR/USD",
-   "val": "$1.0832",
+   "name": "Asia · Fri",
+   "val": "Kospi −5.4%",
    "chg": [
     [
-     "vs prior",
-     0.64
-    ]
-   ],
-   "ctx": "Early Fri, from $1.0763; USD/JPY 161.09 from 161.62 (AP)",
-   "src": {
-    "name": "BNN Bloomberg (AP)",
-    "url": "https://www.bnnbloomberg.ca/markets/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/"
-   }
-  },
-  {
-   "name": "Kospi",
-   "val": "5,064.32",
-   "chg": [
-    [
-     "Fri",
+     "Kospi",
      -5.4
-    ]
-   ],
-   "ctx": "Taiex −5.3%; ASX 200 −2.4% to 8,874.80 (AP)",
-   "src": {
-    "name": "BNN Bloomberg (AP)",
-    "url": "https://www.bnnbloomberg.ca/markets/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/"
-   }
-  },
-  {
-   "name": "Nikkei 225",
-   "val": "57,564.61",
-   "chg": [
+    ],
     [
-     "Fri",
+     "Nikkei",
      -3.8
     ]
    ],
-   "ctx": "Hang Seng −0.9% to 22,227.41; Shanghai −0.7% (AP)",
-   "src": {
-    "name": "BNN Bloomberg (AP)",
-    "url": "https://www.bnnbloomberg.ca/markets/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/"
-   }
-  },
-  {
-   "name": "DAX",
-   "val": "25,003.35",
-   "chg": [
-    [
-     "Fri early",
-     -2.4
-    ]
-   ],
-   "ctx": "FTSE 100 −1.7% to 10,697.22; CAC 40 −1.8% (AP)",
+   "ctx": "Much of Europe fell more than 1% Fri (AP)",
    "src": {
     "name": "BNN Bloomberg (AP)",
     "url": "https://www.bnnbloomberg.ca/markets/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/"
@@ -621,28 +599,28 @@
   {
    "k": "CPI · November",
    "v": "−0.1% m/m",
-   "sub": "3.7% y/y (BLS, released Dec 10)",
+   "sub": "3.7% y/y; core 2.9% y/y (BLS, released Dec 10)",
    "src": {
-    "name": "Rio Times Chile markets",
-    "url": "https://www.riotimesonline.com/chile-stocks-fall-wall-street-rout-december-10-2026/"
+    "name": "crypto.news",
+    "url": "https://crypto.news/bitcoin-retail-buying-exchange-outflows-december-2026"
    }
   },
   {
    "k": "Fed · Dec 9",
    "v": "4.00–4.25%",
-   "sub": "+25 bp, unanimous; dot plot shows two more hikes in 2027",
+   "sub": "+25 bp, unanimous; 2027 median projection 4.6%",
    "src": {
-    "name": "Investing.com Español",
-    "url": "https://es.investing.com/news/stock-market-news/mxn-ars-cop-clp-que-mueve-los-mercados-de-america-latina-hoy-11-de-diciembre-3962832"
+    "name": "crypto.news",
+    "url": "https://crypto.news/bitcoin-retail-buying-exchange-outflows-december-2026"
    }
   },
   {
    "k": "Brazil Selic",
    "v": "13.75%",
-   "sub": "IPCA Nov +0.36% vs 0.35% forecast (IBGE via Rio Times)",
+   "sub": "Held Dec 9 (Rio Times)",
    "src": {
-    "name": "Rio Times São Paulo",
-    "url": "https://www.riotimesonline.com/sao-paulo-daily-brief-for-saturday-december-12-2026/"
+    "name": "Rio Times",
+    "url": "https://www.riotimesonline.com/lula-ministers-livestream-saturday-12-december-2026/"
    }
   },
   {
@@ -671,151 +649,156 @@
     "name": "Rio Times Chile markets",
     "url": "https://www.riotimesonline.com/chile-stocks-fall-wall-street-rout-december-10-2026/"
    }
+  },
+  {
+   "k": "Argentina CPI · Nov",
+   "v": "Due Tue 15 Dec",
+   "sub": "Central bank survey expects 1.8%; October 2.2% (Rio Times)",
+   "src": {
+    "name": "Rio Times",
+    "url": "https://www.riotimesonline.com/argentina-december-2026-debt-auction-91-percent-rollover"
+   }
   }
  ],
  "chain": [
   [
    "Wed 9 Dec",
-   "Fed raises 25 bp to 4.00–4.25%; dot plot shows two more hikes in 2027"
+   "Fed raises 25 bp to 4.00–4.25%"
   ],
   [
    "Thu 10 Dec",
-   "November CPI 3.7% y/y; S&P 500 −2.9%, Dow −3.1% on inflation and AI-funding worries"
+   "November CPI 3.7% y/y"
   ],
   [
    "Fri Asia",
-   "Kospi −5.4%, Taiex −5.3%, Nikkei −3.8%"
-  ],
-  [
-   "Fri Europe",
-   "DAX −2.4%, FTSE 100 −1.7% in early trading"
+   "Kospi −5.4%, Nikkei −3.8% (AP)"
   ],
   [
    "Fri US",
-   "Brent settles −6% at $84.77; easing oil helps support stocks (AP); S&P 500 +0.28%, Nasdaq +1.09%"
+   "Brent settles −6% at $84.77; S&P 500 +0.28%, Nasdaq +1.09%; airlines up on cheaper fuel"
   ]
  ],
  "coins": [
   {
    "sym": "BTC",
    "name": "Bitcoin",
-   "px": "$47,464",
-   "ch": 1.82,
+   "px": "$48,088",
+   "ch": 3.21,
    "cc": "#f7931a",
    "src": {
-    "name": "CoinCodex",
-    "url": "https://coincodex.com/article/96875/daily-market-update-for-december-12-2026"
+    "name": "CryptoTicker (CoinGecko)",
+    "url": "https://cryptoticker.io/en/bitcoin-rebound-crypto-news-48000-dollars/"
    },
-   "note": "CoinCodex, 06:00 UTC Sat; 24h change"
+   "note": "CoinGecko via CryptoTicker, 16:43 UTC Sat; 24h change"
   },
   {
    "sym": "ETH",
    "name": "Ethereum",
-   "px": "$1,457.10",
-   "ch": 0.91,
+   "px": "$1,468",
+   "ch": 2.03,
    "cc": "#8c9eff",
    "src": {
-    "name": "CoinCodex",
-    "url": "https://coincodex.com/article/96875/daily-market-update-for-december-12-2026"
+    "name": "CryptoTicker (CoinGecko)",
+    "url": "https://cryptoticker.io/en/bitcoin-rebound-crypto-news-48000-dollars/"
    },
-   "note": "CoinCodex, 06:00 UTC Sat; 24h change"
+   "note": "CoinGecko via CryptoTicker, 16:43 UTC Sat; 24h change"
   },
   {
    "sym": "XRP",
    "name": "XRP",
-   "px": "$0.7798",
-   "ch": 0.7,
+   "px": "$0.786",
+   "ch": 2.73,
    "cc": "#9fb6c8",
    "src": {
-    "name": "UkrMedia",
-    "url": "https://ukrmedia.news/en/economics/crypto-prices-december-12-bitcoin-fed/"
+    "name": "CryptoTicker (CoinGecko)",
+    "url": "https://cryptoticker.io/en/bitcoin-rebound-crypto-news-48000-dollars/"
    },
-   "note": "UkrMedia, ~06:30 UTC Sat; 24h change"
+   "note": "CoinGecko via CryptoTicker, 16:43 UTC Sat; 24h change"
   },
   {
    "sym": "BNB",
    "name": "BNB",
-   "px": "$449.80",
-   "ch": 1.43,
+   "px": "$450.76",
+   "ch": 2.5,
    "cc": "#f3ba2f",
    "src": {
-    "name": "CoinCodex",
-    "url": "https://coincodex.com/article/96875/daily-market-update-for-december-12-2026"
+    "name": "The Cryptonomist (CoinGecko)",
+    "url": "https://en.cryptonomist.ch/2026/12/12/bitcoin-price-can-clear-daily-trend-stays-december-12-2026/"
    },
-   "note": "CoinCodex, 06:00 UTC Sat; 24h change"
+   "note": "Cryptonomist ticker, ~13:00 UTC Sat; 24h change"
   },
   {
    "sym": "SOL",
    "name": "Solana",
-   "px": "$57.96",
-   "ch": 1.2,
+   "px": "$57.88",
+   "ch": 2.21,
    "cc": "#14f195",
    "src": {
-    "name": "UkrMedia",
-    "url": "https://ukrmedia.news/en/economics/crypto-prices-december-12-bitcoin-fed/"
+    "name": "CryptoTicker (CoinGecko)",
+    "url": "https://cryptoticker.io/en/bitcoin-rebound-crypto-news-48000-dollars/"
    },
-   "note": "UkrMedia, ~06:30 UTC Sat; 24h change"
+   "note": "CoinGecko via CryptoTicker, 16:43 UTC Sat; 24h change"
   },
   {
    "sym": "DOGE",
    "name": "Dogecoin",
-   "px": "$0.04769",
-   "ch": 0.47,
+   "px": "$0.0477",
+   "ch": 1.2,
    "cc": "#c2a633",
    "src": {
-    "name": "CoinCodex",
-    "url": "https://coincodex.com/article/96875/daily-market-update-for-december-12-2026"
+    "name": "The Cryptonomist (CoinGecko)",
+    "url": "https://en.cryptonomist.ch/2026/12/12/bitcoin-price-can-clear-daily-trend-stays-december-12-2026/"
    },
-   "note": "CoinCodex, 06:00 UTC Sat; 24h change"
+   "note": "Cryptonomist ticker, ~13:00 UTC Sat; 24h change"
   }
  ],
  "cstats": [
   [
-   "$1.72T",
-   "total crypto market cap, +1.36% 24h; volume $58.01B (CoinCodex, 06:00 UTC)",
+   "$1.77T",
+   "total crypto market cap (CoinGecko via Cryptonomist, Sat)",
    {
-    "name": "CoinCodex",
-    "url": "https://coincodex.com/article/96875/daily-market-update-for-december-12-2026"
+    "name": "The Cryptonomist (CoinGecko)",
+    "url": "https://en.cryptonomist.ch/2026/12/12/bitcoin-price-can-clear-daily-trend-stays-december-12-2026/"
    }
   ],
   [
-   "$381M",
-   "24h liquidations, 72.7% longs (UkrMedia)",
+   "$299.4M",
+   "24h liquidations: $141.0M longs, $158.4M shorts (ByKaranteli)",
    {
-    "name": "UkrMedia",
-    "url": "https://ukrmedia.news/en/economics/crypto-prices-december-12-bitcoin-fed/"
+    "name": "ByKaranteli brief",
+    "url": "https://bykaranteli.com/brief/2026-12-12"
    }
   ],
   [
-   "+$571.3M",
-   "US spot BTC ETF net flow for the week: +$809.3M Dec 7–9, −$238M Dec 10–11 (Farside)",
+   "$282.6B",
+   "stablecoin supply, +$546.2M in 24h (ByKaranteli)",
    {
-    "name": "crypto.news (Farside)",
-    "url": "https://crypto.news/bitcoin-price-weekly-analysis-37500-support"
+    "name": "ByKaranteli brief",
+    "url": "https://bykaranteli.com/brief/2026-12-12"
    }
   ],
   [
-   "55.65%",
-   "Bitcoin dominance (CoinCodex)",
+   "−$197.2M",
+   "US spot BTC ETF net flow Dec 11, second outflow day; ETH ETFs −$3.0M (ByKaranteli)",
    {
-    "name": "CoinCodex",
-    "url": "https://coincodex.com/article/96875/daily-market-update-for-december-12-2026"
+    "name": "ByKaranteli brief",
+    "url": "https://bykaranteli.com/brief/2026-12-12"
    }
   ],
   [
-   "$47,550",
-   "BTC on Coinbase 07:44 UTC Sat, 2.5% above weekly open (CryptoTicker)",
+   "54.36%",
+   "Bitcoin dominance (CoinGecko via Cryptonomist)",
    {
-    "name": "CryptoTicker",
-    "url": "https://cryptoticker.io/en/bitcoin-nine-losing-weeks-weekly-close-47500/"
+    "name": "The Cryptonomist (CoinGecko)",
+    "url": "https://en.cryptonomist.ch/2026/12/12/bitcoin-price-can-clear-daily-trend-stays-december-12-2026/"
    }
   ],
   [
    "7",
-   "Crypto Fear & Greed Sat; 5 on Thu and Fri (alternative.me via CryptoTicker)",
+   "Crypto Fear & Greed Sat; 5 on Fri (alternative.me via CryptoTicker)",
    {
-    "name": "CryptoTicker",
-    "url": "https://cryptoticker.io/en/bitcoin-nine-losing-weeks-weekly-close-47500/"
+    "name": "CryptoTicker (CoinGecko)",
+    "url": "https://cryptoticker.io/en/bitcoin-rebound-crypto-news-48000-dollars/"
    }
   ]
  ],
@@ -825,17 +808,12 @@
    "name": "Robinhood",
    "badge": "Robinhood Chain · Bitstamp",
    "facts": [
-    "November crypto volume $14.9B, nearly halved; prediction markets +117% (Bitcoin.com)",
-    "November net deposits $9B; funded customers 28.8M (Benzinga)"
+    "Event contracts up 117% as crypto trading volume nearly halves (Cointelegraph headline)"
    ],
    "sources": [
     {
-     "name": "CoinSpectator (Bitcoin.com)",
-     "url": "https://coinspectator.com/bitcoin-com/2026/12/12/robinhood-crypto-trading-volume-nearly-halves-as-prediction-markets-surge-117"
-    },
-    {
-     "name": "Benzinga",
-     "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64088796/robinhood-pulls-in-9b-as-crypto-trading-slumps-prediction-markets-boom"
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/what-happened-in-crypto-today"
     }
    ]
   },
@@ -843,17 +821,17 @@
    "name": "Coinbase",
    "badge": "Base · USDC",
    "facts": [
-    "Named among nine firms, with BlackRock and Fidelity Digital Assets, pledging to fund and test Bitcoin post-quantum signature upgrades (crypto.news)",
-    "Fedwire delays disclosed Dec 9 declared resolved Dec 10, 17:43 UTC (Crypto Basic)"
+    "Washington judge set aside proposed $4M fine, ruling staking service not a securities offering (The Block via BitPredict)",
+    "Coinbase expects all Bitcoin it stores to be quantum-ready by Jan 19 (The Coin Republic)"
    ],
    "sources": [
     {
-     "name": "crypto.news (Farside)",
-     "url": "https://crypto.news/bitcoin-price-weekly-analysis-37500-support"
+     "name": "BitPredict digest",
+     "url": "https://www.bitpredict.io/crypto-news/2026-12-12"
     },
     {
-     "name": "The Crypto Basic",
-     "url": "https://thecryptobasic.com/2026/12/11/coinbase-kraken-bullish-and-paxos-confirm-us-dollar-payment-disruptions-as-banking-infrastructure-faces-outages/"
+     "name": "The Coin Republic",
+     "url": "https://thecoinrepublic.com/2026/12/12/coinbase-ceo-says-crypto-will-become-ais-preferred-currency"
     }
    ]
   },
@@ -861,17 +839,13 @@
    "name": "Wall Street rails",
    "badge": "Banks · ETFs · custody",
    "facts": [
-    "SEC proposed easing broker-dealer crypto custody rules; Labor Dept changes could widen crypto in 401(k)s (Kalkine)",
-    "FDIC approved final GENIUS Act stablecoin rule Dec 10; effective 18 Jan 2027 (Gate)"
+    "FDIC approved final GENIUS Act rule: 1:1 reserves, two-day redemption, effective January 2027 (CoinDesk via BitPredict)",
+    "Goldman Sachs asked SEC to withdraw its Bitcoin Premium Income ETF filing after NEOS acquisition (The Block via BitPredict)"
    ],
    "sources": [
     {
-     "name": "Kalkine",
-     "url": "https://kalkine.com/news/general-news/crypto-stocks-roar-back-as-bitcoin-reclaims-a-key-level-coinbase-robinhood-and-strategy-rally"
-    },
-    {
-     "name": "Gate daily report",
-     "url": "https://www.gate.com/news/detail/gate-crypto-daily-market-report-december-11-2026-26206415"
+     "name": "BitPredict digest",
+     "url": "https://www.bitpredict.io/crypto-news/2026-12-12"
     }
    ]
   }
@@ -881,14 +855,14 @@
    "id": "wx-bert",
    "icon": "trop",
    "sev": "md",
-   "lat": -9.9,
-   "lon": 75.1,
+   "lat": -12.6,
+   "lon": 71.3,
    "place": "South Indian Ocean · open water",
-   "title": "Cyclone Bertrand 125 kt, Category 4, moving WSW; JTWC forecast keeps it over open ocean",
-   "text": "12 UTC Fri: 9.9S 75.1E, 936 mb (JTWC warning 23). JTWC forecast 120 kt by 12 UTC Sun, 100 kt by 12 UTC Mon, 50 kt by 16 Dec.",
+   "title": "Cyclone Bertrand 125 kt, Category 4, moving WSW; forecasts keep it over open ocean",
+   "text": "Latest: 12.6S 71.3E, 936 mb (CycloneScanner). JTWC forecast 100 kt by 12 UTC Mon, 50 kt by 16 Dec; subtropical transition in about 3 days (Zoom Earth).",
    "src": {
-    "name": "CycloneScanner (JTWC)",
-    "url": "https://cyclonescanner.com/storms/2026/bertrand/"
+    "name": "CycloneScanner",
+    "url": "https://cyclonescanner.com/"
    }
   },
   {
@@ -898,8 +872,8 @@
    "lat": -33.75,
    "lon": 150.69,
    "place": "Australia · NSW, ACT, south-east Queensland",
-   "title": "BoM: severe heatwave across most of NSW Sat–Mon, extreme pockets in the east; above 40C across Western Sydney",
-   "text": "Penrith 44C Sun, 43C Mon; Sydney CBD about 34C Sun, 40C Mon. RFS: no total fire bans Sat or Sun.",
+   "title": "BoM: severe heatwave for Sydney, Canberra, parts of Brisbane; extreme heatwave in north-east NSW",
+   "text": "Penrith 44C Sun, 43C Mon; Sydney CBD about 40C Mon; Marree 46C, Ivanhoe 45C Sun. Fire danger High Sun–Mon.",
    "src": {
     "name": "Sydney Times (BoM)",
     "url": "https://www.sydneytimes.net.au/city-of-sydney-news/sydney-and-nsw-brace-for-three-day-severe-heatwave-as-western-suburbs-face-43c-peak/"
@@ -913,7 +887,7 @@
    "lon": -79.89,
    "place": "Ecuador · coast and Guayaquil",
    "title": "Ecuador's El Niño rains have killed 55 since the 29 Aug red alert, per SNGRE",
-   "text": "2,934 adverse events in 24 provinces; 197,674 people affected; 221 homes destroyed (Xinhua, Dec 10).",
+   "text": "197,674 people affected since the alert began (Xinhua, Dec 10).",
    "src": {
     "name": "El Argentino Diario (Xinhua)",
     "url": "https://elargentinodiario.com.ar/mundo/10/12/2026/el-nino-ya-dejo-55-muertos-en-ecuador-y-paraguay-declaro-la-emergencia/"
@@ -927,38 +901,24 @@
    "lon": -57.63,
    "place": "Paraguay · Asunción and five departments",
    "title": "Storm toll at least 12; 30-day emergency declared",
-   "text": "Gusts near 100 km/h; about 80% of the Asunción metro area lost power Wednesday (AP).",
+   "text": "Emergency covers Asunción and five departments; toll per ABC Color count (Dec 10).",
    "src": {
-    "name": "El Argentino Diario (ABC Color)",
+    "name": "El Argentino Diario (Xinhua)",
     "url": "https://elargentinodiario.com.ar/mundo/10/12/2026/el-nino-ya-dejo-55-muertos-en-ecuador-y-paraguay-declaro-la-emergencia/"
    }
   },
   {
-   "id": "wx-ak",
+   "id": "wx-akb",
    "icon": "snow",
    "sev": "md",
-   "lat": 62.5,
-   "lon": -158.5,
-   "place": "US · Alaska, Lower Yukon and Upper Kuskokwim",
-   "title": "NWS Fairbanks winter storm warning: 7–12 in of snow until 9 a.m. AKST Saturday",
-   "text": "Gusts up to 25 mph in the Lower Yukon; visibility down to 1/2 mile at times.",
+   "lat": 64.5,
+   "lon": -165.4,
+   "place": "US · Alaska, Bering Strait coast and Nome",
+   "title": "NWS Fairbanks winter storm warning: 6–10 in of snow, gusts to 60 mph, until 3 p.m. AKST Monday",
+   "text": "Snow squalls moving from the Chukchi Sea; visibility 1/4 mile or less, whiteout possible.",
    "src": {
     "name": "GovOneStop (NWS Fairbanks)",
-    "url": "https://govonestop.com/nws/alaska-severe-winter-storm-warning-effective-12112026-1226-1"
-   }
-  },
-  {
-   "id": "wx-akn",
-   "icon": "snow",
-   "sev": "md",
-   "lat": 68.35,
-   "lon": -166.8,
-   "place": "US · Alaska, Northwest Arctic coast",
-   "title": "NWS Fairbanks winter storm warning: 4–8 in of snow, NE gusts to 40 mph, 3 p.m. Sat to 3 a.m. AKST Mon",
-   "text": "Blowing snow; visibility 1/4 mile or less at times; locally higher gusts at Point Hope.",
-   "src": {
-    "name": "GovOneStop (NWS Fairbanks)",
-    "url": "https://govonestop.com/nws/alaska-severe-winter-storm-warning-effective-12112026-2139"
+    "url": "https://govonestop.com/nws/alaska-severe-winter-storm-warning-effective-12122026-0652-0"
    }
   }
  ],
@@ -966,16 +926,16 @@
   {
    "k": "Cyclone Bertrand",
    "v": "125 kt",
-   "sub": "JTWC 12 UTC Fri; peak so far 130 kt on 9 Dec",
+   "sub": "Category 4, 936 mb; no further strengthening forecast",
    "src": {
-    "name": "CycloneScanner (JTWC)",
-    "url": "https://cyclonescanner.com/storms/2026/bertrand/"
+    "name": "CycloneScanner",
+    "url": "https://cyclonescanner.com/"
    }
   },
   {
    "k": "Active tropical cyclones",
    "v": "2",
-   "sub": "Bertrand and depression Kaani (final advisory); Invest 92P in South Pacific",
+   "sub": "Bertrand (S Indian Ocean) and Tropical Storm Yani (S Pacific, 45 kt)",
    "src": {
     "name": "CycloneScanner",
     "url": "https://cyclonescanner.com/"
@@ -997,22 +957,22 @@
    "name": "Middle East",
    "lat": 26.3,
    "lon": 56.4,
-   "place": "Hormuz · Gaza · southern Lebanon · Yemen",
+   "place": "Hormuz · Gaza · Yemen · Lebanon",
    "stats": [
     [
      "170",
      "commercial vessels redirected under US blockade of Iran as of Dec 11 (CENTCOM via UNI)"
     ],
     [
-     "~80%",
-     "Hormuz shipping below pre-conflict levels (UNI, Dec 12)"
+     "41",
+     "killed in strike on Houthi-run Saada prison (Houthi-run Health Ministry via AP)"
     ]
    ],
    "facts": [
-    "UKMTO: a tanker was struck by an unknown projectile 15 nm NE of Khasab; crew safe (Times of Israel)",
-    "Gaza Civil Defense: at least 8 killed Fri in Israeli drone strikes (L'Orient Today)",
-    "New Defense Minister Lieberman: Israel has no territorial ambitions in Lebanon, Syria or Gaza (L'Orient Today)",
-    "Houthis call Jeddah port a 'legitimate target'; coalition intercepted 2 missiles at Riyadh (AFP via L'Orient Today)"
+    "UKMTO: tanker hit by unknown projectile 15 nm NE of Khasab; crew safe (Times of Israel, AP)",
+    "At least 10 killed in Gaza strikes Fri, per local and medical sources; IDF says it killed a PIJ commander (The National)",
+    "Iran's Hormuz authority: ships calling at Israeli ports from 1 Jan barred for 24 months (Defense Post)",
+    "Defense Minister Lieberman: no territorial ambitions in Lebanon, Syria or Gaza (L'Orient Today)"
    ],
    "sources": [
     {
@@ -1020,16 +980,24 @@
      "url": "https://www.uniindia.com/world/hormuz-shipping-80-below-prewar/274873"
     },
     {
+     "name": "ClickOrlando (AP)",
+     "url": "https://www.clickorlando.com/news/world/2026/12/12/death-toll-from-strike-on-houthi-run-prison-climbs-to-41-and-more-mideast-news/"
+    },
+    {
      "name": "Times of Israel live",
      "url": "https://www.timesofisrael.com/liveblog-december-12-2026/"
     },
     {
-     "name": "L'Orient Today",
-     "url": "https://today.lorientlejour.com/article/1557511/evening-recap-israels-new-govt-outlines-policy-on-south-lebanon-israel-kills-8-palestinians-in-strikes-on-gaza-dahr-al-baidar-case-judge-appointed.html"
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/12/israeli-strikes-kill-at-least-10-in-gaza-on-eisenkots-first-full-day-as-pm/"
     },
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know"
+     "name": "The Defense Post",
+     "url": "https://thedefensepost.com/2026/12/11/iran-isreali-port-hormuz-ban"
+    },
+    {
+     "name": "L'Orient Today",
+     "url": "https://today.lorientlejour.com/article/1557511/evening-recap-israels-new-govt-outlines-policy-on-south-lebanon-israel-kills-8-palestinians-in-strikes-on-gaza-dahr-al-baidar-case-judge-appointed.html"
     }
    ]
   },
@@ -1038,34 +1006,34 @@
    "name": "Russia · Ukraine",
    "lat": 47.84,
    "lon": 35.14,
-   "place": "Zaporizhzhia · Poltava · Dnipro · Tula",
+   "place": "Zaporizhzhia · Dnipro · Veliky Novgorod",
    "stats": [
     [
-     "26",
-     "killed, 33 injured in strikes on two Zaporizhzhia buses (Kyiv Independent)"
+     "31 · 92",
+     "killed · injured across Ukraine over past day (Kyiv Independent)"
     ],
     [
      "151 · 134",
-     "drones launched · downed or suppressed overnight to 07:30 Sat (Air Force via h.ua)"
+     "drones launched · intercepted overnight to Sat (112.ua)"
     ]
    ],
    "facts": [
-    "Kremlin aide Ushakov: 3,404-prisoner swap tentatively Dec 15–16; ceasefires Dec 31–Jan 2 and Jan 6–8 (AFP)",
-    "Zelensky says Ukraine supports the ceasefire; Trump invited to Ukraine (Kyiv Independent)",
-    "Zaporizhzhia NPP lost external power again, four days after repairs (Kyiv Independent)"
+    "Trump and Zelensky announce 3,404-prisoner exchange, 1,702 per side (Kyiv Independent)",
+    "Trump says Putin agreed to ceasefires Dec 31–Jan 2 and Jan 6–8 (Kyiv Independent)",
+    "European Council President invites Zelensky to Brussels (Kyiv Independent)"
    ],
    "sources": [
     {
      "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russian-attacks-kill-31-injure-92-across-ukraine-over-past-day-as-russia-strikes-zaporizhzhia-public-transport/"
+    },
+    {
+     "name": "112.ua",
+     "url": "https://112.ua/en/rosijski-ataki-12-grudna-udari-po-cerkasam-zaporizzu-ta-dnipru-z-postrazdalimi-ta-rujnuvannami-204340"
+    },
+    {
+     "name": "Kyiv Independent",
      "url": "https://kyivindependent.com/"
-    },
-    {
-     "name": "h.ua (Ukraine Air Force)",
-     "url": "https://en.h.ua/2026/12/12/russia-launches-151-drones-at-ukraine"
-    },
-    {
-     "name": "Malay Mail (AFP)",
-     "url": "https://www.malaymail.com/news/world/2026/12/12/russia-kills-25-in-ukraine-bus-strikes-as-putin-agrees-to-holiday-truce/246892"
     },
     {
      "name": "Kyiv Independent",
@@ -1078,7 +1046,7 @@
    "name": "Africa · Sudan",
    "lat": 14.03,
    "lon": 35.38,
-   "place": "Darfur · Kordofan · Gedaref · Ethiopian border",
+   "place": "Kordofan · Darfur · Gedaref · Ethiopian border",
    "stats": [
     [
      "12 Feb 2027",
@@ -1086,13 +1054,12 @@
     ],
     [
      "3",
-     "killed, 3 wounded in shelling of Dilling, attributed by witnesses to RSF–SPLM-N (Sudan Tribune)"
+     "killed, 3 wounded in shelling of Dilling Fri, attributed by witnesses to RSF–SPLM-N (Sudan Tribune)"
     ]
    ],
    "facts": [
     "US proposals to widen the arms embargo to drones and mercenaries nationwide were rejected (Sudan Tribune)",
-    "Sudan's army says it detected large RSF concentrations in Ethiopia's Amhara region; claim not independently verified (Sudan Tribune)",
-    "Army chief Burhan rejects any truce imposed from outside (Defense Post)"
+    "Sudan raised alleged RSF buildup in Ethiopia's Amhara with UN rights chief; Ethiopia rejects claims (allAfrica)"
    ],
    "sources": [
     {
@@ -1101,15 +1068,11 @@
     },
     {
      "name": "Sudan Tribune",
-     "url": "https://sudantribune.com/article/322188"
-    },
-    {
-     "name": "Sudan Tribune",
      "url": "https://sudantribune.com/article/322249"
     },
     {
-     "name": "The Defense Post",
-     "url": "https://thedefensepost.com/2026/12/11/sudan-truce-imposed-outside/"
+     "name": "allAfrica (Addis Standard)",
+     "url": "https://allafrica.com/stories/202612100306.html"
     }
    ]
   },
@@ -1149,37 +1112,37 @@
   {
    "id": "d-truce",
    "layer": "diplo",
-   "place": "Moscow · Kyiv",
-   "lat": 55.75,
-   "lon": 37.62,
-   "headline": "Kremlin aide Ushakov: 3,404-prisoner exchange tentatively scheduled for Dec 15–16; Zelensky says Ukraine supports ceasefire",
+   "place": "Washington · Kyiv · Moscow",
+   "lat": 50.45,
+   "lon": 30.52,
+   "headline": "Trump and Zelensky announce 3,404-prisoner exchange; Trump says Putin agreed to two holiday ceasefires",
    "src": {
-    "name": "Malay Mail (AFP)",
-    "url": "https://www.malaymail.com/news/world/2026/12/12/russia-kills-25-in-ukraine-bus-strikes-as-putin-agrees-to-holiday-truce/246892"
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/"
    }
   },
   {
-   "id": "d-shut",
+   "id": "d-g20",
    "layer": "diplo",
-   "place": "Washington, D.C.",
-   "lat": 38.89,
-   "lon": -77.01,
-   "headline": "Senate passes stopgap 82–14 hours before deadline, funding most agencies to March 19; bill sent to Trump",
+   "place": "Miami, Florida",
+   "lat": 25.76,
+   "lon": -80.19,
+   "headline": "Macron calls for Zelensky invite to G20 summit in Miami, Dec 14–15; Putin declined, Lavrov to attend",
    "src": {
-    "name": "WUNC (NPR)",
-    "url": "https://www.wunc.org/news/2026-12-11/senate-passes-stopgap-bill-to-extend-government-funding-averting-a-shutdown"
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/"
    }
   },
   {
    "id": "d-eisen",
    "layer": "diplo",
-   "place": "Tel Aviv",
-   "lat": 32.07,
-   "lon": 34.79,
-   "headline": "Defense Minister Lieberman, at first General Staff meeting, says Israel has no territorial ambitions in Lebanon, Syria or Gaza",
+   "place": "Jerusalem",
+   "lat": 31.78,
+   "lon": 35.22,
+   "headline": "Eisenkot government sworn in after 58–50 Knesset vote; pledges to dismantle Hamas rule in Gaza",
    "src": {
-    "name": "L'Orient Today",
-    "url": "https://today.lorientlejour.com/article/1557511/evening-recap-israels-new-govt-outlines-policy-on-south-lebanon-israel-kills-8-palestinians-in-strikes-on-gaza-dahr-al-baidar-case-judge-appointed.html"
+    "name": "The National",
+    "url": "https://www.thenationalnews.com/news/mena/2026/12/12/israeli-strikes-kill-at-least-10-in-gaza-on-eisenkots-first-full-day-as-pm/"
    }
   },
   {
@@ -1195,15 +1158,15 @@
    }
   },
   {
-   "id": "d-g20",
+   "id": "d-shut",
    "layer": "diplo",
-   "place": "Miami, Florida",
-   "lat": 25.76,
-   "lon": -80.19,
-   "headline": "China's Xi to attend next week's G20 summit in Miami, in Florida 13–16 Dec",
+   "place": "Washington, D.C.",
+   "lat": 38.89,
+   "lon": -77.01,
+   "headline": "Senate-passed 82–14 funding bill awaits president's signature",
    "src": {
-    "name": "The Hill live",
-    "url": "https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/amp/"
+    "name": "CoinGabbar (CBS News)",
+    "url": "https://www.coingabbar.com/en/why-is-crypto-market-up-today-buying-government-shutdown-news"
    }
   }
  ],
@@ -1214,43 +1177,43 @@
    "flag": "Brazil",
    "lat": -15.79,
    "lon": -47.88,
-   "headline": "Work week cut from 44 to 42 hours set for 16 Dec under Amendment 141/2026; AGU asks Supreme Court to revoke injunction",
+   "headline": "Lula aims to name up to ten new ministers in a Saturday livestream; no list published",
    "facts": [
-    "Senate voted 47–25 on Dec 10 for a 5% tax on savings-note income (Rio Times)",
-    "Ibovespa 165,174 (−0.24%); USD/BRL 5.74 (−0.61%); Selic 13.75% (Rio Times)",
-    "November IPCA +0.36% m/m, 4.82% over 12 months (IBGE)"
+    "Work week cut from 44 to 42 hours set for 16 Dec; AGU asks Supreme Court to revoke injunction (Rio Times)",
+    "Ibovespa 165,174 (−0.24%); USD/BRL 5.74 (−0.61%) (Rio Times)",
+    "Lula starts fourth term 5 Jan 2027 (Rio Times)"
    ],
    "sources": [
     {
-     "name": "Rio Times Pulse",
-     "url": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-december-12-2026"
+     "name": "Rio Times",
+     "url": "https://www.riotimesonline.com/lula-ministers-livestream-saturday-12-december-2026/"
     },
     {
-     "name": "Rio Times São Paulo",
-     "url": "https://www.riotimesonline.com/sao-paulo-daily-brief-for-saturday-december-12-2026/"
+     "name": "Rio Times Pulse",
+     "url": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-december-12-2026"
     }
    ]
   },
   {
    "id": "l-ar",
-   "place": "Buenos Aires · Neuquén",
+   "place": "Buenos Aires",
    "flag": "Argentina",
    "lat": -34.6,
    "lon": -58.38,
-   "headline": "Energy Secretary Tettamanti: oil output about 980,000 b/d in October; Vaca Muerta about 70% of national output",
+   "headline": "Treasury rolls over 91.28% of maturing debt, raising 13.59 trillion pesos (Finance Secretariat)",
    "facts": [
-    "USD/ARS 1,629 (+0.11%) (Rio Times)",
-    "Deputies meet 16 Dec to debate primary elections (Rio Times)",
-    "Q3 GDP due Wed 16 Dec (Investing.com)"
+    "Average term 372 days; settlement Tue 15 Dec (Rio Times)",
+    "Oil output about 980,000 b/d in October, per Energy Secretary Tettamanti (Rio Times)",
+    "USD/ARS 1,629; November CPI due Tue 15 Dec (Rio Times)"
    ],
    "sources": [
     {
-     "name": "Rio Times Pulse",
-     "url": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-december-12-2026"
+     "name": "Rio Times",
+     "url": "https://www.riotimesonline.com/argentina-december-2026-debt-auction-91-percent-rollover"
     },
     {
-     "name": "Investing.com Español",
-     "url": "https://es.investing.com/news/stock-market-news/mxn-ars-cop-clp-que-mueve-los-mercados-de-america-latina-hoy-11-de-diciembre-3962832"
+     "name": "Rio Times Pulse",
+     "url": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-december-12-2026"
     }
    ]
   },
@@ -1260,19 +1223,15 @@
    "flag": "Colombia",
    "lat": 4.71,
    "lon": -74.07,
-   "headline": "Constitutional Court upholds 11 Nov economic emergency, with limits; Fitch keeps sovereign rating",
+   "headline": "Constitutional Court upholds 11 Nov economic emergency; Fitch keeps sovereign rating",
    "facts": [
     "Central bank rate decision 18 Dec; USD/COP 3,483 (−1.68%) (Rio Times)",
-    "Deaths rose to 2 in suspected attack targeting the president (Xinhua, Dec 10)"
+    "COLCAP 2,344.64 (+0.13%) (Rio Times)"
    ],
    "sources": [
     {
      "name": "Rio Times Pulse",
      "url": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-december-12-2026"
-    },
-    {
-     "name": "Xinhua",
-     "url": "https://english.news.cn/20261210/8c8f4b11def74f1b914cbb5549bf7630/c.html"
     }
    ]
   },
@@ -1282,28 +1241,24 @@
    "flag": "Region",
    "lat": -25.28,
    "lon": -57.63,
-   "headline": "Paraguay storm emergency continues; Ecuador rain deaths rise; Chile rate decision Tue 15 Dec",
+   "headline": "Paraguay storm emergency continues; Ecuador rain deaths at 55; Chile rate decision Tue 15 Dec",
    "facts": [
-    "Paraguay: at least 11 killed in severe storm (Xinhua, Dec 10); 30-day emergency (AP)",
-    "Chile: IPSA 10,700.92 (+0.18%); USD/CLP 1,023 (−1.69%) (Rio Times)",
-    "Bolivia: police arrested Judiciary Council president Carlos Spencer Arancibia Dec 11 on a complaint; no court ruling (Rio Times)"
+    "Paraguay: at least 12 killed; 30-day emergency (ABC Color via El Argentino Diario)",
+    "Chile: Venezuelan mobile consulate in Santiago runs to 22 Dec (Latin Times)",
+    "Bolivia: Judiciary Council president Carlos Spencer Arancibia arrested Dec 11 on a complaint; no court ruling (Rio Times)"
    ],
    "sources": [
     {
-     "name": "Xinhua",
-     "url": "https://english.news.cn/20261210/8469a47664eb40ed993663c69b4892c7/c.html"
+     "name": "El Argentino Diario (Xinhua)",
+     "url": "https://elargentinodiario.com.ar/mundo/10/12/2026/el-nino-ya-dejo-55-muertos-en-ecuador-y-paraguay-declaro-la-emergencia/"
     },
     {
-     "name": "Xinhua",
-     "url": "https://english.news.cn/20261210/a563a969657c4969b890c0c95f899d1a/c.html"
+     "name": "Latin Times",
+     "url": "https://www.latintimes.com/venezuela-temporary-consulate-santiago-passport-services-602306"
     },
     {
      "name": "Rio Times Pulse",
      "url": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-december-12-2026"
-    },
-    {
-     "name": "El Nuevo Día (AP)",
-     "url": "https://www.elnuevodia.com/noticias/mundo/notas/temporal-potenciado-por-el-nino-deja-al-menos-11-muertos-en-paraguay/"
     }
    ]
   }
@@ -1324,10 +1279,24 @@
  ],
  "rumors": [
   {
-   "text": "Iran's IRGC says two 'rogue' tankers hit mines in the Strait of Hormuz and that it seized a US underwater drone. Neither tanker was named, no maritime authority had confirmed a mine strike, and CENTCOM's commander said shipping continues normally.",
+   "text": "Iran's IRGC says a supertanker carrying more than two million barrels struck a naval mine and caught fire. No vessel was named; UKMTO separately reported a tanker hit by a projectile near Khasab with crew safe.",
    "src": {
-    "name": "A News (Anadolu)",
-    "url": "https://www.anews.com.tr/world/2026/12/11/iran-says-it-seized-us-underwater-drone-in-strait-of-hormuz"
+    "name": "Iran International live",
+    "url": "https://iranintl.com/en/liveblog/202612126297"
+   }
+  },
+  {
+   "text": "A screenshot of a Trump post demanding a 100% tariff on Niagara Falls circulated online. Snopes rated the screenshot fake.",
+   "src": {
+    "name": "Media Bias/Fact Check (Snopes)",
+    "url": "https://mediabiasfactcheck.com/2026/12/12/mbfcs-daily-vetted-fact-checks-for-12-12-2026-weekend-edition/"
+   }
+  },
+  {
+   "text": "An image of a TIME cover naming 'The Ordinary Man Who Fought Back' as 2026 Person of the Year spread online. Lead Stories found it was AI-generated, not a real cover.",
+   "src": {
+    "name": "Lead Stories",
+    "url": "https://leadstories.com/breaking/"
    }
   }
  ],
@@ -1337,6 +1306,6 @@
    44.65
   ],
   "to": [],
-  "label": "Explosion at Prva Iskra explosives factory in Baric, Serbia; town evacuated, 600+ injured (AP)"
+  "label": "Explosion at Prva Iskra explosives factory in Baric, Serbia; at least 11 killed, 1,770+ injured (AP)"
  }
 }
