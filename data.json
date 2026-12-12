@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "Sat 12 Dec 2026 · 11:47 CT",
-  "updated": "2026-12-12T17:54:54Z",
+  "edition": "Sat 12 Dec 2026 · 15:47 CT",
+  "updated": "2026-12-12T21:50:00Z",
   "sweep_hours_ct": [
    5,
    11,
@@ -54,9 +54,9 @@
    "headline": "Zaporizhzhia bus strikes toll rises to at least 27 killed (Kyiv Independent); 31 killed across Ukraine in a day",
    "facts": [
     "Gov. Ivan Fedorov: 27 killed, 71 injured in Zaporizhzhia Oblast over the past day (Kyiv Independent)",
-    "151 drones launched overnight, 134 intercepted; 3 wounded in Dnipro, 3 in Zaporizhzhia city (112.ua)",
-    "General Staff says Ukraine struck Planeta plant in Veliky Novgorod (Kyiv Independent)",
-    "Trump and Zelensky announce exchange of 3,404 prisoners, 1,702 per side (Kyiv Independent)"
+    "151 drones launched overnight, 134 downed or suppressed; impacts at nine locations (h.ua)",
+    "Kyiv car bombing Fri killed four, incl. Brig. Gen. Sergiy Sirchenko; SBU calls it terrorism (AFP)",
+    "3,404-prisoner swap tentatively set for Dec 15–16, per Kremlin aide Ushakov (AFP)"
    ],
    "sources": [
     {
@@ -64,67 +64,59 @@
      "url": "https://kyivindependent.com/russian-attacks-kill-31-injure-92-across-ukraine-over-past-day-as-russia-strikes-zaporizhzhia-public-transport/"
     },
     {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/"
+     "name": "Malay Mail (AFP)",
+     "url": "https://www.malaymail.com/news/world/2026/12/12/russia-kills-25-in-ukraine-bus-strikes-as-putin-agrees-to-holiday-truce/246892"
     },
     {
-     "name": "112.ua",
-     "url": "https://112.ua/en/rosijski-ataki-12-grudna-udari-po-cerkasam-zaporizzu-ta-dnipru-z-postrazdalimi-ta-rujnuvannami-204340"
+     "name": "h.ua",
+     "url": "https://en.h.ua/2026/12/12/russia-launches-151-drones-at-ukraine"
     },
     {
      "name": "Kyiv Independent",
      "url": "https://kyivindependent.com/ukraine-reportedly-strikes-russian-chemical-semiconductor-plants-in-attack-on-several-regions/"
-    },
-    {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/"
-    }
-   ]
-  },
-  {
-   "id": "hormuz-tkr",
-   "layer": "news",
-   "place": "Strait of Hormuz · off Khasab, Oman",
-   "lat": 26.4,
-   "lon": 56.45,
-   "when": "Fri 11 – Sat 12 Dec",
-   "headline": "UKMTO: outbound tanker hit by unknown projectile 15 nm NE of Khasab; crew safe",
-   "facts": [
-    "No environmental impact; vessel not named, responsibility not identified (AP)",
-    "UKMTO says ships increasingly reluctant to report attacks (AP)",
-    "CENTCOM: 170 commercial vessels redirected under US blockade of Iran as of Dec 11 (UNI)"
-   ],
-   "sources": [
-    {
-     "name": "Times of Israel live",
-     "url": "https://www.timesofisrael.com/liveblog-december-12-2026/"
-    },
-    {
-     "name": "ClickOrlando (AP)",
-     "url": "https://www.clickorlando.com/news/world/2026/12/12/death-toll-from-strike-on-houthi-run-prison-climbs-to-41-and-more-mideast-news/"
-    },
-    {
-     "name": "UNI India (CENTCOM)",
-     "url": "https://www.uniindia.com/world/hormuz-shipping-80-below-prewar/274873"
     }
    ]
   },
   {
    "id": "saada",
    "layer": "news",
-   "place": "Saada · Yemen",
+   "place": "Saada · Aden · Yemen",
    "lat": 16.94,
    "lon": 43.76,
    "when": "Fri 11 Dec · toll updated Sat",
-   "headline": "Toll from airstrike on Houthi-run prison in Saada rises to 41, per Houthi-run Health Ministry",
+   "headline": "Toll from airstrike on Houthi-run prison in Saada rises to 57, per Houthi health authorities",
    "facts": [
-    "Up from 32; more than two dozen wounded, rescuers still searching (AP)",
-    "Houthis blame Saudi Arabia; AP could not verify, Saudi authorities did not respond"
+    "Up from an initial 32; more than two dozen wounded (Health Ministry spokesman al-Asbahi via AP)",
+    "Houthis blame Saudi Arabia; AP could not verify, Saudi authorities did not respond",
+    "Aden: army spokesman says Houthis hit coast guard HQ with three drones; casualties reported (AP)"
    ],
    "sources": [
     {
-     "name": "ClickOrlando (AP)",
-     "url": "https://www.clickorlando.com/news/world/2026/12/12/death-toll-from-strike-on-houthi-run-prison-climbs-to-41-and-more-mideast-news/"
+     "name": "WHEC (AP)",
+     "url": "https://www.whec.com/ap-top-news/death-toll-from-strike-on-houthi-run-prison-climbs-to-57-and-more-mideast-news/"
+    },
+    {
+     "name": "WSB Radio (AP)",
+     "url": "https://www.wsbradio.com/news/world/death-toll-strike/NF77RMRSQA5NLFZHUNOF4YEGXQ/"
+    }
+   ]
+  },
+  {
+   "id": "riyadh",
+   "layer": "news",
+   "place": "Riyadh · Saudi Arabia",
+   "lat": 24.71,
+   "lon": 46.68,
+   "when": "Sat 12 Dec",
+   "headline": "Saudi-led coalition: two Houthi ballistic missiles and two drones intercepted",
+   "facts": [
+    "Coalition spokesman Maj. Gen. Turki al-Malki: missiles were launched toward Riyadh (Al Arabiya)",
+    "Drones were aimed at the Riyadh region and western Saudi Arabia; no damage reported (Al Arabiya)"
+   ],
+   "sources": [
+    {
+     "name": "Al Arabiya",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/12/saudi-air-defenses-intercept-two-houthi-ballistic-missiles-two-drones"
     }
    ]
   },
@@ -135,24 +127,24 @@
    "lat": -33.87,
    "lon": 151.21,
    "when": "Since Tue 8 Dec AEDT · ongoing",
-   "headline": "Woolworths online shopping down for a fifth day; Everyday Rewards redemption back in store",
+   "headline": "Woolworths warns of weekend grocery shortages as online services stay offline after cyber attack",
    "facts": [
-    "Website, apps, home delivery and click-and-collect offline in Australia and NZ; no return date (Yahoo)",
-    "About 1,500 deliveries reached more than 1,000 stores; more than 2,000 expected Saturday (Yahoo)",
-    "Woolworths confirmed data of 14 million customers accessed in a Dec 4 breach (The Nightly)"
+    "Websites, apps, home delivery, Direct to Boot and MILKRUN offline; no restoration date (Nacionale)",
+    "Shortages hardest in Qld, Vic, SA and NT; every store received a delivery in 24h (SBS)",
+    "Rewards dollars redeemable in store from Sat; first breach involved ~14M records (Nacionale)"
    ],
    "sources": [
     {
+     "name": "SBS News",
+     "url": "https://www.sbs.com.au/news/article/woolworths-warns-grocery-shortages-cyber-attack-disrupts-services/3hmma05a1"
+    },
+    {
+     "name": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/when-will-woolworths-online-shopping-be-back-cyber-attack-app-delivery-rewards"
+    },
+    {
      "name": "Yahoo News Australia",
      "url": "https://au.news.yahoo.com/woolworths-customers-get-first-good-news-in-days-as-key-service-returns-online-030615150.html"
-    },
-    {
-     "name": "The Nightly",
-     "url": "https://thenightly.com.au/business/woolworths-cyber-attack-grocery-giant-issues-update-and-another-apology-to-customers-c-23289694"
-    },
-    {
-     "name": "Newsy Today",
-     "url": "https://www.newsy-today.com/14-million-records-breached-as-woolworths-online-services-remain-down/"
     }
    ]
   },
@@ -162,21 +154,21 @@
    "place": "Des Moines · Principal Financial",
    "lat": 41.59,
    "lon": -93.62,
-   "when": "Since early Dec · day 10",
+   "when": "Since Dec 2 · day 11",
    "headline": "Principal 401(k) accounts still inaccessible; two customers sue in Southern District of Iowa",
    "facts": [
-    "Website, app and call centers offline; 11.3M people across 42,000 plans (Kiplinger)",
-    "Principal: savings secure and remain invested; no restoration date given (Kiplinger, CBS)",
-    "Suit seeks relief for participants with losses and unresolved requests (CBS)"
+    "Principal identified suspicious activity Dec 2 and took customer services offline (Fast Company)",
+    "FAQ: no confirmed date for full restoration; investigation ongoing (Fast Company)",
+    "PFG shares closed −8.71% Thu; class action filed Dec 9 in Southern District of Iowa (Fast Company)"
    ],
    "sources": [
     {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/principal-financial-outage-lawsuit-401k-locked-out/"
+     "name": "Fast Company",
+     "url": "https://www.fastcompany.com/91656836/principal-financial-group-outage-update-stock-sinks-lawsuit-filed-as-401k-disruption-drags-on"
     },
     {
-     "name": "Kiplinger",
-     "url": "https://www.kiplinger.com/retirement/401ks/locked-out-of-your-principal-financial-401-k-account-why-systems-are-still-down-and-how-to-stay-safe"
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/principal-financial-outage-lawsuit-401k-locked-out/"
     }
    ]
   },
@@ -205,6 +197,10 @@
     {
      "name": "ByKaranteli brief",
      "url": "https://bykaranteli.com/brief/2026-12-12"
+    },
+    {
+     "name": "Around Prague (Coinbase)",
+     "url": "https://aroundprague.cz/en/news/us/why-is-bitcoin-up-today-price-jumps-5-35-to-48-131-as-it-recovers-part-of-its"
     }
    ]
   }
@@ -224,20 +220,20 @@
    "name": "Woolworths online · AU/NZ",
    "state": "Offline",
    "s": "var(--down)",
-   "note": "Day 5; Rewards back in store.",
+   "note": "Shortage warning; Rewards back in store.",
    "src": {
-    "name": "Yahoo News Australia",
-    "url": "https://au.news.yahoo.com/woolworths-customers-get-first-good-news-in-days-as-key-service-returns-online-030615150.html"
+    "name": "SBS News",
+    "url": "https://www.sbs.com.au/news/article/woolworths-warns-grocery-shortages-cyber-attack-disrupts-services/3hmma05a1"
    }
   },
   {
    "name": "Principal Financial · 401(k)",
    "state": "Down",
    "s": "var(--down)",
-   "note": "Accounts inaccessible; lawsuit filed.",
+   "note": "Day 11; no restoration date.",
    "src": {
-    "name": "CBS News",
-    "url": "https://www.cbsnews.com/news/principal-financial-outage-lawsuit-401k-locked-out/"
+    "name": "Fast Company",
+    "url": "https://www.fastcompany.com/91656836/principal-financial-group-outage-update-stock-sinks-lawsuit-filed-as-401k-disruption-drags-on"
    }
   },
   {
@@ -281,13 +277,13 @@
    }
   },
   {
-   "name": "Ledger · Bitcoin app",
-   "state": "Fix released",
-   "s": "var(--muted)",
-   "note": "Taproot key flaw; older versions affected.",
+   "name": "Saudi air defense · Riyadh",
+   "state": "Intercepts",
+   "s": "var(--warn)",
+   "note": "2 missiles, 2 drones downed (coalition).",
    "src": {
-    "name": "Cointelegraph",
-    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today"
+    "name": "Al Arabiya",
+    "url": "https://english.alarabiya.net/News/middle-east/2026/12/12/saudi-air-defenses-intercept-two-houthi-ballistic-missiles-two-drones"
    }
   }
  ],
@@ -313,13 +309,13 @@
    }
   },
   {
-   "v": 41,
+   "v": 57,
    "fmt": "n",
-   "what": "killed in strike on Houthi-run Saada prison (Houthi-run Health Ministry)",
+   "what": "killed in strike on Houthi-run Saada prison (Houthi health authorities)",
    "c": "var(--c-war)",
    "src": {
-    "name": "ClickOrlando (AP)",
-    "url": "https://www.clickorlando.com/news/world/2026/12/12/death-toll-from-strike-on-houthi-run-prison-climbs-to-41-and-more-mideast-news/"
+    "name": "WHEC (AP)",
+    "url": "https://www.whec.com/ap-top-news/death-toll-from-strike-on-houthi-run-prison-climbs-to-57-and-more-mideast-news/"
    }
   },
   {
@@ -858,11 +854,11 @@
    "lat": -12.6,
    "lon": 71.3,
    "place": "South Indian Ocean · open water",
-   "title": "Cyclone Bertrand 125 kt, Category 4, moving WSW; forecasts keep it over open ocean",
-   "text": "Latest: 12.6S 71.3E, 936 mb (CycloneScanner). JTWC forecast 100 kt by 12 UTC Mon, 50 kt by 16 Dec; subtropical transition in about 3 days (Zoom Earth).",
+   "title": "Cyclone Bertrand 125 kt, Category 4, moving WSW over open ocean",
+   "text": "12 UTC Sat: 12.6S 71.3E, 936 mb. JTWC forecast 100 kt by 12 UTC 14 Dec, 45 kt by 12 UTC 16 Dec.",
    "src": {
-    "name": "CycloneScanner",
-    "url": "https://cyclonescanner.com/"
+    "name": "CycloneScanner (JTWC)",
+    "url": "https://cyclonescanner.com/storms/2026/bertrand/"
    }
   },
   {
@@ -920,22 +916,36 @@
     "name": "GovOneStop (NWS Fairbanks)",
     "url": "https://govonestop.com/nws/alaska-severe-winter-storm-warning-effective-12122026-0652-0"
    }
+  },
+  {
+   "id": "wx-pnw",
+   "icon": "snow",
+   "sev": "md",
+   "lat": 45.6,
+   "lon": -118.0,
+   "place": "US · Blue Mountains, Oregon and Washington",
+   "title": "NWS Pendleton winter storm warning: 9–14 in above 4,500 ft, 4 a.m. Sun to 4 a.m. PST Mon",
+   "text": "3–7 in at lower elevations, especially along I-84; gusts to 30 mph.",
+   "src": {
+    "name": "GovOneStop (NWS Pendleton)",
+    "url": "https://govonestop.com/nws/oregon-washington-severe-winter-storm-warning-effective-12122026-1018"
+   }
   }
  ],
  "wxside": [
   {
    "k": "Cyclone Bertrand",
    "v": "125 kt",
-   "sub": "Category 4, 936 mb; no further strengthening forecast",
+   "sub": "Category 4, 936 mb; JTWC forecasts weakening from Sun",
    "src": {
-    "name": "CycloneScanner",
-    "url": "https://cyclonescanner.com/"
+    "name": "CycloneScanner (JTWC)",
+    "url": "https://cyclonescanner.com/storms/2026/bertrand/"
    }
   },
   {
    "k": "Active tropical cyclones",
    "v": "2",
-   "sub": "Bertrand (S Indian Ocean) and Tropical Storm Yani (S Pacific, 45 kt)",
+   "sub": "Bertrand (S Indian Ocean) and Tropical Storm Yani (S Pacific, 45 kt, forecast Cat 1 by 14 Dec)",
    "src": {
     "name": "CycloneScanner",
     "url": "https://cyclonescanner.com/"
@@ -957,22 +967,22 @@
    "name": "Middle East",
    "lat": 26.3,
    "lon": 56.4,
-   "place": "Hormuz · Gaza · Yemen · Lebanon",
+   "place": "Hormuz · Gaza · Yemen · Saudi Arabia",
    "stats": [
     [
      "170",
      "commercial vessels redirected under US blockade of Iran as of Dec 11 (CENTCOM via UNI)"
     ],
     [
-     "41",
-     "killed in strike on Houthi-run Saada prison (Houthi-run Health Ministry via AP)"
+     "57",
+     "killed in strike on Houthi-run Saada prison (Houthi health authorities via AP)"
     ]
    ],
    "facts": [
-    "UKMTO: tanker hit by unknown projectile 15 nm NE of Khasab; crew safe (Times of Israel, AP)",
-    "At least 10 killed in Gaza strikes Fri, per local and medical sources; IDF says it killed a PIJ commander (The National)",
-    "Iran's Hormuz authority: ships calling at Israeli ports from 1 Jan barred for 24 months (Defense Post)",
-    "Defense Minister Lieberman: no territorial ambitions in Lebanon, Syria or Gaza (L'Orient Today)"
+    "Saudi-led coalition says it intercepted two Houthi missiles and two drones aimed at Riyadh (Al Arabiya)",
+    "UKMTO: tanker hit by unknown projectile 15 nm NE of Khasab; crew safe (AP)",
+    "Gaza Health Ministry: more than 1,750 killed by Israeli fire since Oct 2025 ceasefire (AP)",
+    "Iran's Hormuz authority: ships calling at Israeli ports from 1 Jan barred for 24 months (Defense Post)"
    ],
    "sources": [
     {
@@ -980,24 +990,16 @@
      "url": "https://www.uniindia.com/world/hormuz-shipping-80-below-prewar/274873"
     },
     {
-     "name": "ClickOrlando (AP)",
-     "url": "https://www.clickorlando.com/news/world/2026/12/12/death-toll-from-strike-on-houthi-run-prison-climbs-to-41-and-more-mideast-news/"
+     "name": "WHEC (AP)",
+     "url": "https://www.whec.com/ap-top-news/death-toll-from-strike-on-houthi-run-prison-climbs-to-57-and-more-mideast-news/"
     },
     {
-     "name": "Times of Israel live",
-     "url": "https://www.timesofisrael.com/liveblog-december-12-2026/"
-    },
-    {
-     "name": "The National",
-     "url": "https://www.thenationalnews.com/news/mena/2026/12/12/israeli-strikes-kill-at-least-10-in-gaza-on-eisenkots-first-full-day-as-pm/"
+     "name": "Al Arabiya",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/12/saudi-air-defenses-intercept-two-houthi-ballistic-missiles-two-drones"
     },
     {
      "name": "The Defense Post",
      "url": "https://thedefensepost.com/2026/12/11/iran-isreali-port-hormuz-ban"
-    },
-    {
-     "name": "L'Orient Today",
-     "url": "https://today.lorientlejour.com/article/1557511/evening-recap-israels-new-govt-outlines-policy-on-south-lebanon-israel-kills-8-palestinians-in-strikes-on-gaza-dahr-al-baidar-case-judge-appointed.html"
     }
    ]
   },
@@ -1018,9 +1020,9 @@
     ]
    ],
    "facts": [
-    "Trump and Zelensky announce 3,404-prisoner exchange, 1,702 per side (Kyiv Independent)",
-    "Trump says Putin agreed to ceasefires Dec 31–Jan 2 and Jan 6–8 (Kyiv Independent)",
-    "European Council President invites Zelensky to Brussels (Kyiv Independent)"
+    "3,404-prisoner exchange tentatively set for Dec 15–16, per Kremlin aide Ushakov (AFP)",
+    "Kremlin: ceasefires Dec 31–Jan 2 and Jan 6–8; Zelensky says Ukraine supports the plan (AFP)",
+    "Kyiv car bombing Fri killed four, incl. Brig. Gen. Sergiy Sirchenko (AFP)"
    ],
    "sources": [
     {
@@ -1032,12 +1034,12 @@
      "url": "https://112.ua/en/rosijski-ataki-12-grudna-udari-po-cerkasam-zaporizzu-ta-dnipru-z-postrazdalimi-ta-rujnuvannami-204340"
     },
     {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/"
+     "name": "Malay Mail (AFP)",
+     "url": "https://www.malaymail.com/news/world/2026/12/12/russia-kills-25-in-ukraine-bus-strikes-as-putin-agrees-to-holiday-truce/246892"
     },
     {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/ukraine-reportedly-strikes-russian-chemical-semiconductor-plants-in-attack-on-several-regions/"
+     "name": "h.ua",
+     "url": "https://en.h.ua/2026/12/12/russia-launches-151-drones-at-ukraine"
     }
    ]
   },
@@ -1059,6 +1061,7 @@
    ],
    "facts": [
     "US proposals to widen the arms embargo to drones and mercenaries nationwide were rejected (Sudan Tribune)",
+    "CIR report: 94 attacks on critical infrastructure documented during RSF siege of El Fasher (Dabanga)",
     "Sudan raised alleged RSF buildup in Ethiopia's Amhara with UN rights chief; Ethiopia rejects claims (allAfrica)"
    ],
    "sources": [
@@ -1073,6 +1076,10 @@
     {
      "name": "allAfrica (Addis Standard)",
      "url": "https://allafrica.com/stories/202612100306.html"
+    },
+    {
+     "name": "Dabanga (CIR)",
+     "url": "https://www.dabangasudan.org/en/all-news/article/centre-for-information-resilience-sudans-warring-parties-using-starvation-as-a-weapon-of-war"
     }
    ]
   },
@@ -1084,23 +1091,19 @@
    "place": "Waters around Taiwan",
    "stats": [
     [
-     "2 · 6 · 2",
-     "PLA sorties · PLAN vessels · official ships, to 6 a.m. Fri (MND)"
+     "0 · 9",
+     "PLA sorties · PLA naval vessels, Dec 12 (MND data via PLA Tracker)"
     ],
     [
-     "222",
-     "PLA sorties in 30 days to Dec 11; 67% crossed the median line (MND data via PLA Tracker)"
+     "215",
+     "PLA sorties in 30 days to Dec 12, down 30%; 69% crossed the median line (MND data via PLA Tracker)"
     ]
    ],
    "facts": [
-    "December to Dec 11: 72 sorties, 46 median-line crossings (PLA Tracker)",
-    "2026 to Dec 11: 2,627 sorties, 48% fewer than same period of 2025 (PLA Tracker)"
+    "December to Dec 12: 72 sorties, 46 median-line crossings (PLA Tracker)",
+    "2026 to Dec 12: 2,627 sorties vs 5,104 same period 2025 (PLA Tracker)"
    ],
    "sources": [
-    {
-     "name": "Defcon Level (MND)",
-     "url": "https://www.defconlevel.com/alert/2026-12-11-2-sorties-of-pla-aircraft-6-plan-vessels-and-2-official-ships-operating-around-taiwan-detected-up-until-6-a-m-utc-8-today"
-    },
     {
      "name": "PLA Tracker (MND data)",
      "url": "https://pla-tracker.skyfaring.net/en/"
@@ -1115,10 +1118,10 @@
    "place": "Washington · Kyiv · Moscow",
    "lat": 50.45,
    "lon": 30.52,
-   "headline": "Trump and Zelensky announce 3,404-prisoner exchange; Trump says Putin agreed to two holiday ceasefires",
+   "headline": "Trump says Putin agreed to two holiday ceasefires; 3,404-prisoner swap tentatively Dec 15–16 (Kremlin)",
    "src": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/"
+    "name": "Malay Mail (AFP)",
+    "url": "https://www.malaymail.com/news/world/2026/12/12/russia-kills-25-in-ukraine-bus-strikes-as-putin-agrees-to-holiday-truce/246892"
    }
   },
   {
@@ -1177,16 +1180,20 @@
    "flag": "Brazil",
    "lat": -15.79,
    "lon": -47.88,
-   "headline": "Lula aims to name up to ten new ministers in a Saturday livestream; no list published",
+   "headline": "Lula postpones naming new ministers, citing G20 trip; lineup due on his return next week",
    "facts": [
-    "Work week cut from 44 to 42 hours set for 16 Dec; AGU asks Supreme Court to revoke injunction (Rio Times)",
-    "Ibovespa 165,174 (−0.24%); USD/BRL 5.74 (−0.61%) (Rio Times)",
-    "Lula starts fourth term 5 Jan 2027 (Rio Times)"
+    "Alckmin named to new Public Security ministry, Trabuco to Finance (DCM)",
+    "Lula: officials accused of corruption will be removed immediately (Folha via News Minimalist)",
+    "Work week cut from 44 to 42 hours set for 16 Dec; AGU asks Supreme Court to revoke injunction (Rio Times)"
    ],
    "sources": [
     {
-     "name": "Rio Times",
-     "url": "https://www.riotimesonline.com/lula-ministers-livestream-saturday-12-december-2026/"
+     "name": "News Minimalist (Folha)",
+     "url": "https://www.newsminimalist.com/articles/lula-postpones-minister-announcement-vows-to-remove-officials-accused-of-corruption-635c1c0f"
+    },
+    {
+     "name": "Diário do Centro do Mundo",
+     "url": "https://www.diariodocentrodomundo.com.br/ao-vivo-lula-anuncia-leva-de-ministros-para-novo-mandato"
     },
     {
      "name": "Rio Times Pulse",
