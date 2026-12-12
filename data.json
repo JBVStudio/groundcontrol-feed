@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "Sat 12 Dec 2026 · 15:47 CT",
-  "updated": "2026-12-12T21:50:00Z",
+  "edition": "Sat 12 Dec 2026 · 17:47 CT",
+  "updated": "2026-12-12T23:47:00Z",
   "sweep_hours_ct": [
    5,
    11,
@@ -20,10 +20,10 @@
    "when": "Sat 12 Dec · ~03:30–03:40 local",
    "headline": "Prva Iskra explosives factory blast near Belgrade kills at least 11, injures more than 1,770 (AP)",
    "facts": [
+    "Serbia's public broadcaster: 11 dead, 1,772 sought medical help as of late Sat morning (Fox News)",
     "Health Ministry: 41 children among the injured, one in intensive care (AP)",
-    "Government declares three days of mourning from Sunday, PM Djuro Macut said; Obrenovac under state of emergency (AP, ABC)",
-    "Organized-crime prosecutor investigating with police and army; cause not determined (AP)",
-    "Seismological Survey: 2.8 tremor, more than 10 detonations within 15 minutes (AP)"
+    "Defense Minister Gasic did not rule out sabotage; cause not determined (Fox News)",
+    "Factory manager Biocanin told RTS first blast was where large stocks of explosives were stored (ITV)"
    ],
    "sources": [
     {
@@ -35,12 +35,48 @@
      "url": "https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070"
     },
     {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/world/massive-factory-blasts-kill-least-11-injure-more-1600-officials-refuse-rule-out-sabotage"
+    },
+    {
+     "name": "ITV News",
+     "url": "https://www.itv.com/news/2026-12-12/huge-blast-at-a-serbian-explosives-factory-injures-many-forcing-evacuations"
+    },
+    {
      "name": "ABC7 Chicago (AP)",
      "url": "https://abc7chicago.com/post/serbia-explosion-today-prva-iskra-baric-factory-belgrade-causes-fatalities-injures-hundreds/20151742/"
     },
     {
      "name": "Euronews",
      "url": "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated"
+    }
+   ]
+  },
+  {
+   "id": "hormuz-mines",
+   "layer": "news",
+   "place": "Strait of Hormuz · Iran · Oman",
+   "lat": 26.35,
+   "lon": 56.45,
+   "when": "Fri 11 – Sat 12 Dec",
+   "headline": "IRGC says two oil tankers hit naval mines in Strait of Hormuz; tanker hit by projectile off Khasab (UKMTO)",
+   "facts": [
+    "IRGC: one tanker struck a mine north of Ganem Island, another in the eastern strait; no ships named (Trend)",
+    "UKMTO: outbound tanker hit by unknown projectile 15 nm NE of Khasab Fri; crew safe (Reuters via Al Arabiya)",
+    "India's shipping minister: MT Captain Leon struck in the strait; all 19 Indian crew safe (Anadolu via Pakistan Today)"
+   ],
+   "sources": [
+    {
+     "name": "Trend",
+     "url": "https://www.trend.az/iran/4256895.html"
+    },
+    {
+     "name": "Al Arabiya (Reuters)",
+     "url": "https://english.alarabiya.net/News/gulf/2026/12/12/tanker-struck-by-unknown-projectile-near-strait-of-hormuz-ukmto-says"
+    },
+    {
+     "name": "Pakistan Today",
+     "url": "https://www.pakistantoday.com.pk/2026/12/12/hormuz-tensions-escalate-as-tankers-come-under-attack-iran-faces-wartime-energy-crunch"
     }
    ]
   },
@@ -54,8 +90,8 @@
    "headline": "Zaporizhzhia bus strikes toll rises to at least 27 killed (Kyiv Independent); 31 killed across Ukraine in a day",
    "facts": [
     "Gov. Ivan Fedorov: 27 killed, 71 injured in Zaporizhzhia Oblast over the past day (Kyiv Independent)",
-    "151 drones launched overnight, 134 downed or suppressed; impacts at nine locations (h.ua)",
-    "Kyiv car bombing Fri killed four, incl. Brig. Gen. Sergiy Sirchenko; SBU calls it terrorism (AFP)",
+    "Air Force: 151 drones launched overnight, 134 downed or suppressed; impacts at nine locations",
+    "116 combat engagements on the front Sat, 6 attacks repelled near Pokrovsk (UA.NEWS)",
     "3,404-prisoner swap tentatively set for Dec 15–16, per Kremlin aide Ushakov (AFP)"
    ],
    "sources": [
@@ -74,6 +110,42 @@
     {
      "name": "Kyiv Independent",
      "url": "https://kyivindependent.com/ukraine-reportedly-strikes-russian-chemical-semiconductor-plants-in-attack-on-several-regions/"
+    },
+    {
+     "name": "UA.NEWS",
+     "url": "https://ua.news/en/war-vs-rf/12-grudnia-rosiiski-okupanti-zdiisnili-maizhe-30-atak-na-pokrovskomu-napriamku"
+    }
+   ]
+  },
+  {
+   "id": "woolies",
+   "layer": "news",
+   "place": "Sydney · Australia",
+   "lat": -33.87,
+   "lon": 151.21,
+   "when": "Since Tue 8 Dec AEDT · ongoing",
+   "headline": "Woolworths warns of weekend grocery shortages as online services stay offline after cyber attack",
+   "facts": [
+    "Rewards and Bank for Christmas dollars redeemable in store from Sat (Ticker)",
+    "Rewards app, Woolworths websites and apps still down; online shoppers told to use DoorDash (Ticker)",
+    "Stock gaps mainly in Qld, Vic, SA and NT; all stores and DCs open (Ticker)"
+   ],
+   "sources": [
+    {
+     "name": "Ticker News",
+     "url": "https://tickernews.co/woolworths-begins-restoring-services-after-cyber-attack/"
+    },
+    {
+     "name": "SBS News",
+     "url": "https://www.sbs.com.au/news/article/woolworths-warns-grocery-shortages-cyber-attack-disrupts-services/3hmma05a1"
+    },
+    {
+     "name": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/when-will-woolworths-online-shopping-be-back-cyber-attack-app-delivery-rewards"
+    },
+    {
+     "name": "Yahoo News Australia",
+     "url": "https://au.news.yahoo.com/woolworths-customers-get-first-good-news-in-days-as-key-service-returns-online-030615150.html"
     }
    ]
   },
@@ -102,53 +174,6 @@
    ]
   },
   {
-   "id": "riyadh",
-   "layer": "news",
-   "place": "Riyadh · Saudi Arabia",
-   "lat": 24.71,
-   "lon": 46.68,
-   "when": "Sat 12 Dec",
-   "headline": "Saudi-led coalition: two Houthi ballistic missiles and two drones intercepted",
-   "facts": [
-    "Coalition spokesman Maj. Gen. Turki al-Malki: missiles were launched toward Riyadh (Al Arabiya)",
-    "Drones were aimed at the Riyadh region and western Saudi Arabia; no damage reported (Al Arabiya)"
-   ],
-   "sources": [
-    {
-     "name": "Al Arabiya",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/12/saudi-air-defenses-intercept-two-houthi-ballistic-missiles-two-drones"
-    }
-   ]
-  },
-  {
-   "id": "woolies",
-   "layer": "news",
-   "place": "Sydney · Australia",
-   "lat": -33.87,
-   "lon": 151.21,
-   "when": "Since Tue 8 Dec AEDT · ongoing",
-   "headline": "Woolworths warns of weekend grocery shortages as online services stay offline after cyber attack",
-   "facts": [
-    "Websites, apps, home delivery, Direct to Boot and MILKRUN offline; no restoration date (Nacionale)",
-    "Shortages hardest in Qld, Vic, SA and NT; every store received a delivery in 24h (SBS)",
-    "Rewards dollars redeemable in store from Sat; first breach involved ~14M records (Nacionale)"
-   ],
-   "sources": [
-    {
-     "name": "SBS News",
-     "url": "https://www.sbs.com.au/news/article/woolworths-warns-grocery-shortages-cyber-attack-disrupts-services/3hmma05a1"
-    },
-    {
-     "name": "Nacionale",
-     "url": "https://www.nacionale.com/en/articles/when-will-woolworths-online-shopping-be-back-cyber-attack-app-delivery-rewards"
-    },
-    {
-     "name": "Yahoo News Australia",
-     "url": "https://au.news.yahoo.com/woolworths-customers-get-first-good-news-in-days-as-key-service-returns-online-030615150.html"
-    }
-   ]
-  },
-  {
    "id": "principal",
    "layer": "news",
    "place": "Des Moines · Principal Financial",
@@ -173,34 +198,26 @@
    ]
   },
   {
-   "id": "btc",
-   "layer": "crypto",
-   "place": "Global · crypto markets",
-   "lat": 40.71,
-   "lon": -74.01,
-   "when": "Sat 12 Dec · 16:45 UTC",
-   "headline": "Bitcoin back above $48,000, up about 3% in 24h; Fear & Greed at 7",
+   "id": "san",
+   "layer": "news",
+   "place": "San Diego International · California",
+   "lat": 32.73,
+   "lon": -117.19,
+   "when": "Fri 11 Dec · ~14:35–17:15 PST",
+   "headline": "Faulty runway light shuts San Diego's only runway for about 2 h 40 min; FAA ground stop",
    "facts": [
-    "BTC $48,096 on Kraken at 16:45 UTC; still 62% below Oct 2025 high (CryptoTicker)",
-    "Total market cap $1.77T; BTC dominance 54.36% (CoinGecko via Cryptonomist)",
-    "US spot BTC ETFs −$197.2M on Dec 11, second outflow day (ByKaranteli)"
+    "Ground stop for San Diego-bound departures from 14:51 PST, later widened to 10 centers (NonRev Travel News)",
+    "Runway reopened about 17:15 PST; ground delay program followed (NonRev Travel News)",
+    "50 cancellations and 231 delays for the day by about 19:00 (FlightAware via NonRev)"
    ],
    "sources": [
     {
-     "name": "CryptoTicker (CoinGecko)",
-     "url": "https://cryptoticker.io/en/bitcoin-rebound-crypto-news-48000-dollars/"
+     "name": "NonRev Travel News",
+     "url": "https://nonrevtravelnews.com/2026/12/12/san-broken-runway-light-shuts-san-diegos-only-runway-ground-stop-50-cancellations/"
     },
     {
-     "name": "The Cryptonomist (CoinGecko)",
-     "url": "https://en.cryptonomist.ch/2026/12/12/bitcoin-price-can-clear-daily-trend-stays-december-12-2026/"
-    },
-    {
-     "name": "ByKaranteli brief",
-     "url": "https://bykaranteli.com/brief/2026-12-12"
-    },
-    {
-     "name": "Around Prague (Coinbase)",
-     "url": "https://aroundprague.cz/en/news/us/why-is-bitcoin-up-today-price-jumps-5-35-to-48-131-as-it-recovers-part-of-its"
+     "name": "Rus Tourism News (CBS 8)",
+     "url": "https://www.rustourismnews.com/2026/12/12/san-diego-airport-resumes-flights-after-runway-repairs-cause-hours-of-delays/"
     }
    ]
   }
@@ -218,12 +235,12 @@
   },
   {
    "name": "Woolworths online · AU/NZ",
-   "state": "Offline",
+   "state": "Online down",
    "s": "var(--down)",
-   "note": "Shortage warning; Rewards back in store.",
+   "note": "Rewards back in store; apps still offline.",
    "src": {
-    "name": "SBS News",
-    "url": "https://www.sbs.com.au/news/article/woolworths-warns-grocery-shortages-cyber-attack-disrupts-services/3hmma05a1"
+    "name": "Ticker News",
+    "url": "https://tickernews.co/woolworths-begins-restoring-services-after-cyber-attack/"
    }
   },
   {
@@ -238,12 +255,12 @@
   },
   {
    "name": "Shipping · Hormuz",
-   "state": "Blockade",
+   "state": "Mines claimed",
    "s": "var(--warn)",
-   "note": "~80% below pre-conflict; 170 redirected.",
+   "note": "IRGC: 2 tankers hit mines; UKMTO strike off Khasab.",
    "src": {
-    "name": "UNI India (CENTCOM)",
-    "url": "https://www.uniindia.com/world/hormuz-shipping-80-below-prewar/274873"
+    "name": "Trend",
+    "url": "https://www.trend.az/iran/4256895.html"
    }
   },
   {
@@ -738,14 +755,14 @@
   {
    "sym": "DOGE",
    "name": "Dogecoin",
-   "px": "$0.0477",
-   "ch": 1.2,
+   "px": "$0.0481",
+   "ch": 3.85,
    "cc": "#c2a633",
    "src": {
-    "name": "The Cryptonomist (CoinGecko)",
-    "url": "https://en.cryptonomist.ch/2026/12/12/bitcoin-price-can-clear-daily-trend-stays-december-12-2026/"
+    "name": "CryptoTicker (Coinbase/CoinGecko)",
+    "url": "https://cryptoticker.io/en/dogecoin-price-recovery-0-048-on-chain-activity"
    },
-   "note": "Cryptonomist ticker, ~13:00 UTC Sat; 24h change"
+   "note": "Coinbase price ~14:45 UTC Sat; 24h change per CoinGecko"
   }
  ],
  "cstats": [
@@ -890,17 +907,17 @@
    }
   },
   {
-   "id": "wx-py",
+   "id": "wx-gulf",
    "icon": "flood",
-   "sev": "hi",
-   "lat": -25.28,
-   "lon": -57.63,
-   "place": "Paraguay · Asunción and five departments",
-   "title": "Storm toll at least 12; 30-day emergency declared",
-   "text": "Emergency covers Asunción and five departments; toll per ABC Color count (Dec 10).",
+   "sev": "md",
+   "lat": 30.44,
+   "lon": -84.28,
+   "place": "US · north Florida, south Georgia, Gulf Coast",
+   "title": "WPC: Slight Risk of excessive rainfall Sun; NWS Tallahassee projects 2–4 in, isolated 6+ in Sun–Mon",
+   "text": "NWS Melbourne: strong to severe storms possible on the Florida Peninsula Sunday through early Tuesday.",
    "src": {
-    "name": "El Argentino Diario (Xinhua)",
-    "url": "https://elargentinodiario.com.ar/mundo/10/12/2026/el-nino-ya-dejo-55-muertos-en-ecuador-y-paraguay-declaro-la-emergencia/"
+    "name": "Aktualita (NWS/WPC)",
+    "url": "https://aktualita.co/en/us/us-weather-forecast-december-13-2026-snow-severe-storms"
    }
   },
   {
@@ -929,6 +946,20 @@
    "src": {
     "name": "GovOneStop (NWS Pendleton)",
     "url": "https://govonestop.com/nws/oregon-washington-severe-winter-storm-warning-effective-12122026-1018"
+   }
+  },
+  {
+   "id": "wx-cas",
+   "icon": "snow",
+   "sev": "md",
+   "lat": 47.75,
+   "lon": -121.09,
+   "place": "US · Washington Cascades",
+   "title": "NWS Seattle winter storm watch Sat evening through Sun evening",
+   "text": "Stevens Pass 7–12 in, Snoqualmie Pass 5–12 in, Pierce/Lewis Cascades 7–16 in through Sunday.",
+   "src": {
+    "name": "Aktualita (NWS Seattle)",
+    "url": "https://aktualita.co/en/us/us-weather-forecast-december-13-2026-snow-severe-storms"
    }
   }
  ],
@@ -979,9 +1010,9 @@
     ]
    ],
    "facts": [
+    "IRGC says two tankers hit naval mines in the strait; India says MT Captain Leon was struck, 19 crew safe (Trend, Pakistan Today)",
     "Saudi-led coalition says it intercepted two Houthi missiles and two drones aimed at Riyadh (Al Arabiya)",
-    "UKMTO: tanker hit by unknown projectile 15 nm NE of Khasab; crew safe (AP)",
-    "Gaza Health Ministry: more than 1,750 killed by Israeli fire since Oct 2025 ceasefire (AP)",
+    "Gaza civil defence: four killed Sat; AFP tally from Health Ministry: more than 1,720 killed since ceasefire (AFP)",
     "Iran's Hormuz authority: ships calling at Israeli ports from 1 Jan barred for 24 months (Defense Post)"
    ],
    "sources": [
@@ -1000,6 +1031,14 @@
     {
      "name": "The Defense Post",
      "url": "https://thedefensepost.com/2026/12/11/iran-isreali-port-hormuz-ban"
+    },
+    {
+     "name": "Al-Monitor (AFP)",
+     "url": "https://www.al-monitor.com/originals/2026/12/israeli-strikes-kill-four-gaza-emergency-workers"
+    },
+    {
+     "name": "Trend",
+     "url": "https://www.trend.az/iran/4256895.html"
     }
    ]
   },
@@ -1021,7 +1060,7 @@
    ],
    "facts": [
     "3,404-prisoner exchange tentatively set for Dec 15–16, per Kremlin aide Ushakov (AFP)",
-    "Kremlin: ceasefires Dec 31–Jan 2 and Jan 6–8; Zelensky says Ukraine supports the plan (AFP)",
+    "Zelensky: Ukraine supports proposed holiday ceasefires Dec 24–26, Dec 31–Jan 2, Jan 6–8; not yet in force (Ukraine Daily)",
     "Kyiv car bombing Fri killed four, incl. Brig. Gen. Sergiy Sirchenko (AFP)"
    ],
    "sources": [
@@ -1040,6 +1079,10 @@
     {
      "name": "h.ua",
      "url": "https://en.h.ua/2026/12/12/russia-launches-151-drones-at-ukraine"
+    },
+    {
+     "name": "Ukraine Daily (Substack)",
+     "url": "https://thechrissampson.substack.com/p/ukraine-daily-december-12-2026-zaporizhzhia"
     }
    ]
   },
@@ -1061,7 +1104,7 @@
    ],
    "facts": [
     "US proposals to widen the arms embargo to drones and mercenaries nationwide were rejected (Sudan Tribune)",
-    "CIR report: 94 attacks on critical infrastructure documented during RSF siege of El Fasher (Dabanga)",
+    "About 7,000 people displaced by Kordofan fighting reached Um Rawaba in a week, per aid sources (Sudan Tribune)",
     "Sudan raised alleged RSF buildup in Ethiopia's Amhara with UN rights chief; Ethiopia rejects claims (allAfrica)"
    ],
    "sources": [
@@ -1080,6 +1123,10 @@
     {
      "name": "Dabanga (CIR)",
      "url": "https://www.dabangasudan.org/en/all-news/article/centre-for-information-resilience-sudans-warring-parties-using-starvation-as-a-weapon-of-war"
+    },
+    {
+     "name": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322258"
     }
    ]
   },
@@ -1286,10 +1333,10 @@
  ],
  "rumors": [
   {
-   "text": "Iran's IRGC says a supertanker carrying more than two million barrels struck a naval mine and caught fire. No vessel was named; UKMTO separately reported a tanker hit by a projectile near Khasab with crew safe.",
+   "text": "Iran's IRGC says tankers struck naval mines and caught fire in the Strait of Hormuz; accounts differ on one or two ships and none were named. UKMTO separately reported a tanker hit by a projectile near Khasab with crew safe.",
    "src": {
-    "name": "Iran International live",
-    "url": "https://iranintl.com/en/liveblog/202612126297"
+    "name": "Trend",
+    "url": "https://www.trend.az/iran/4256895.html"
    }
   },
   {
