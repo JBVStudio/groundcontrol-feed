@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "Sun 13 Dec 2026 · 15:55 CT",
-  "updated": "2026-12-13T21:55:02Z",
+  "edition": "Sun 13 Dec 2026 · 17:47 CT",
+  "updated": "2026-12-13T23:49:39Z",
   "sweep_hours_ct": [
    5,
    11,
@@ -18,14 +18,18 @@
    "lat": 44.65,
    "lon": 20.26,
    "when": "Sat 12 Dec ~03:40 local · Sun evening update",
-   "headline": "Serbian explosives factory blast: 13 dead, at least 1,772 injured; three days of national mourning began Sunday",
+   "headline": "Serbian explosives factory blast: at least 14 dead, 1,727 injured incl. 121 children (officials via ABC News); fire still burning",
    "facts": [
-    "Two more bodies found Sun in houses near the complex (Dragan Miković via Al Jazeera)",
-    "Acting President Cupić convened National Security Council Sun; cause still unknown (Al Jazeera)",
-    "Defense Minister Gašić: sabotage not ruled out; organized-crime prosecutors investigating (Al Jazeera)",
-    "Separate fire Sat at Zastava TERVO military vehicle plant; no injuries (CBS/AP)"
+    "Interior Minister Dačić: fire not yet extinguished Sun (ABC News)",
+    "Fire chief Miković: crews can enter deep into site Mon at earliest; no one reported missing (ABC News)",
+    "About 6,000 Baric residents evacuated; told not to drink tap water (ABC News)",
+    "Military Security Agency: unclear if sabotage, technical failure or human factor (ABC News)"
    ],
    "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/huge-blast-reported-serbian-explosives-factory-belgrade/story?id=138867932"
+    },
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13"
@@ -56,7 +60,7 @@
     "IRGC: one tanker hit north of Umm al-Ghanam island, one in eastern strait (TASS)",
     "CENTCOM: no ships have hit sea mines in recognized lanes, which remain clear (Gulf News, MEE)",
     "JMIC: mine claims unconfirmed; 4 tankers struck in Hormuz since Dec 1 per official sources (Gulf News)",
-    "Iran's strait authority: two-year passage ban for ships linked to Israeli ports from next year (Gulf News)"
+    "Straits brief: 42 AIS-visible vessels holding position at 20:00 UTC; last count 2 transits on Dec 6 (IMF PortWatch)"
    ],
    "sources": [
     {
@@ -66,6 +70,10 @@
     {
      "name": "Gulf News fact check",
      "url": "https://gulfnews.com/world/mena/fact-check-iran-reports-five-tankers-hit-mines-in-hormuz-us-disputes-irgc-claim-1.500782480"
+    },
+    {
+     "name": "Straits daily brief",
+     "url": "https://straits.live/briefs/2026-12-13"
     },
     {
      "name": "Middle East Eye",
@@ -84,17 +92,29 @@
    "lat": 49.59,
    "lon": 34.55,
    "when": "Overnight to Sun 13 Dec · evening alerts",
-   "headline": "Russia launched 105 drones overnight, 80 downed; Chernihiv Oblast 67,000 lose power (Air Force, Chernihivoblenergo)",
+   "headline": "Russia launched 105 drones overnight, 80 downed (Air Force); Zhytomyr briefly without power city-wide",
    "facts": [
-    "Sumy: drone hit shopping mall parking lot Sun; woman, 70, in critical condition (Hryhorov via RBC-Ukraine)",
-    "Air Force: jet-powered drones over Vinnytsia, Zaporizhzhia Sun evening; alerts in several regions (Censor.NET)",
-    "Zaporizhzhia: 4 injured Sun; Museum of Navigation on Khortytsia destroyed (Semikin via UA.News)",
-    "Ukrenergo: round-the-clock planned outages in most regions Sun (Bytes Europe)"
+    "Zhytomyr: whole city cut Sun for emergency repairs, up to 3 hours (City Council via Censor.NET)",
+    "Chernihiv region: about 67,000 customers without power after strike on power facility (Ukrainian News)",
+    "General Staff: 132 combat clashes in past day (via Ukraine desk note)",
+    "Zaporizhzhia: 4 injured Sun; Khortytsia navigation museum destroyed (Semikin via UA.News)"
    ],
    "sources": [
     {
      "name": "Kyiv Independent",
      "url": "https://kyivindependent.com/russian-attacks-kill-2-injure-23-across-ukraine-over-past-day-as-moscow-launches-105-drones-overnight/"
+    },
+    {
+     "name": "Censor.NET",
+     "url": "https://censor.net/en/news/4038448/zhytomyr-is-completely-without-power-energy-workers-are-working-to-stabilize-situation"
+    },
+    {
+     "name": "Ukrainian News",
+     "url": "https://ukranews.com/en/news/1193823-zhytomyr-completely-without-power-when-electricity-supply-is-expected-to-be-restored"
+    },
+    {
+     "name": "Ukraine desk note (Substack)",
+     "url": "https://oskarhallgrimsson.substack.com/p/ukraine-desk-note-13-december-2026"
     },
     {
      "name": "UA.News",
@@ -144,26 +164,22 @@
    ]
   },
   {
-   "id": "carlin",
+   "id": "path",
    "layer": "news",
-   "place": "Carlin Canyon · I-80 · Nevada",
-   "lat": 40.71,
-   "lon": -116.1,
-   "when": "Fri 11 Dec · repairs ongoing",
-   "headline": "14-vehicle crash and fire partially collapse westbound I-80 Carlin Tunnel; repairs could take months (Elko County)",
+   "place": "PATH · New York · New Jersey",
+   "lat": 40.73,
+   "lon": -74.03,
+   "when": "Sat 12 Dec 17:15 ET – Sun 13 Dec 14:00 ET",
+   "headline": "PATH trains halted system-wide twice over signal problem; service restored Sun 2 p.m. (Port Authority alert)",
    "facts": [
-    "Nine treated for minor injuries and released; no deaths reported (NewsNation)",
-    "Gov. Lombardo declared emergency in Elko County (NewsNation)",
-    "NDOT: eastbound tunnel reopened Sat evening; westbound detoured indefinitely"
+    "Sat 6:10 p.m.: full shutdown for over 3 hours; lines back ~9:30 p.m.",
+    "Sun ~11:30 a.m.: suspended again for over an hour during repairs",
+    "Signal issue unrelated to NJ Transit and Amtrak problems; Port Authority investigating cause"
    ],
    "sources": [
     {
-     "name": "Yahoo (NewsNation)",
-     "url": "https://www.yahoo.com/news/weather-news/articles/fiery-14-vehicle-crash-collapses-003400144.html"
-    },
-    {
-     "name": "Around Prague",
-     "url": "https://aroundprague.cz/en/news/us/carlin-tunnel-fire-is-i-80-open-closure-detours-and-what-happened"
+     "name": "TLDR Daily News (Gothamist)",
+     "url": "https://tldrdailynews.com/news/business/transportation/path-service-resumes-after-weekend-signal-outage-2engitfxvn"
     }
    ]
   },
@@ -176,11 +192,15 @@
    "when": "Since Tue 8 Dec AEDT · ongoing",
    "headline": "Woolworths: online shopping still down with no restore date; Qld, Vic, SA and NT stores short of groceries",
    "facts": [
-    "Online down for Woolworths Supermarkets (AU, NZ), BIG W and Milkrun; no restore date (iTWire)",
-    "Rewards dollars and 10% member discounts usable in store again from Sat (Woolworths email via iTWire)",
-    "Rewards app and website still down; points from Dec 8–12 to be added later (iTWire)"
+    "Woolworths AU/NZ, BIG W, Milkrun sites and apps remain offline; no timeline (Woolworths Group)",
+    "All stores open; home delivery and Direct to Boot unavailable (Woolworths Group)",
+    "Company cites criminal cyber attacks; working with ASD and OAIC (Woolworths Group)"
    ],
    "sources": [
+    {
+     "name": "Woolworths Group",
+     "url": "https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident-update.html"
+    },
     {
      "name": "iTWire",
      "url": "https://itwire.com/business-it-news/security/woolworths-has-issued-a-new-statement-as-rewards-dollars-return-to-the-checkout-and-the-app-stays-dark"
@@ -229,17 +249,17 @@
    "name": "Prva Iskra · Baric, Serbia",
    "state": "Mourning",
    "s": "var(--down)",
-   "note": "13 killed, 1,772+ injured; cause unknown.",
+   "note": "14 killed, 1,727 injured; fire still burning.",
    "src": {
-    "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13"
+    "name": "ABC News",
+    "url": "https://abcnews.com/International/huge-blast-reported-serbian-explosives-factory-belgrade/story?id=138867932"
    }
   },
   {
    "name": "Shipping · Hormuz",
    "state": "Claims disputed",
    "s": "var(--warn)",
-   "note": "IRGC: 5 tankers mined; CENTCOM: false.",
+   "note": "IRGC: 5 tankers mined; CENTCOM: false. 42 ships holding.",
    "src": {
     "name": "Gulf News fact check",
     "url": "https://gulfnews.com/world/mena/fact-check-iran-reports-five-tankers-hit-mines-in-hormuz-us-disputes-irgc-claim-1.500782480"
@@ -249,20 +269,20 @@
    "name": "Ukraine power grid",
    "state": "Outages",
    "s": "var(--down)",
-   "note": "Ukrenergo: planned outages most regions.",
+   "note": "Planned outages; Zhytomyr city-wide cut Sun.",
    "src": {
-    "name": "Bytes Europe",
-    "url": "https://www.byteseu.com/2585351/"
+    "name": "Censor.NET",
+    "url": "https://censor.net/en/news/4038448/zhytomyr-is-completely-without-power-energy-workers-are-working-to-stabilize-situation"
    }
   },
   {
    "name": "Woolworths online · AU/NZ",
    "state": "Online down",
    "s": "var(--down)",
-   "note": "No restore date; Rewards back in store.",
+   "note": "Sites and apps offline; stores open.",
    "src": {
-    "name": "iTWire",
-    "url": "https://itwire.com/business-it-news/security/woolworths-has-issued-a-new-statement-as-rewards-dollars-return-to-the-checkout-and-the-app-stays-dark"
+    "name": "Woolworths Group",
+    "url": "https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident-update.html"
    }
   },
   {
@@ -287,34 +307,34 @@
   },
   {
    "name": "Florida · flood watches",
-   "state": "Flood watch",
+   "state": "Storms tonight",
    "s": "var(--warn)",
-   "note": "SPC level 2 of 5 Sun & Mon; up to 10 in.",
+   "note": "Severe risk Sun 6 p.m.–Mon 6 a.m., again Mon pm.",
    "src": {
-    "name": "The Company Chronicle",
-    "url": "https://thecompanychronicle.com/story/florida-flood-watches-tornado-risk-sunday-monday-december-13-2026"
+    "name": "WESH",
+    "url": "https://www.wesh.com/article/severe-weather-sunday-central-florida-flood-watch/74687125"
    }
   },
   {
-   "name": "Saudi air defense · Riyadh",
-   "state": "Intercepts",
-   "s": "var(--warn)",
-   "note": "Houthi drone downed near Riyadh.",
+   "name": "PATH trains · NY/NJ",
+   "state": "Restored",
+   "s": "var(--up)",
+   "note": "Signal fault; service back Sun 2 p.m.",
    "src": {
-    "name": "Al Jazeera live",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza"
+    "name": "TLDR Daily News (Gothamist)",
+    "url": "https://tldrdailynews.com/news/business/transportation/path-service-resumes-after-weekend-signal-outage-2engitfxvn"
    }
   }
  ],
  "kpis": [
   {
-   "v": 13,
+   "v": 14,
    "fmt": "n",
-   "what": "killed in Serbian explosives factory blast; at least 1,772 injured (AFP/Reuters via Al Jazeera)",
+   "what": "killed in Serbian explosives factory blast; 1,727 injured incl. 121 children (officials via ABC News)",
    "c": "var(--c-news)",
    "src": {
-    "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13"
+    "name": "ABC News",
+    "url": "https://abcnews.com/International/huge-blast-reported-serbian-explosives-factory-belgrade/story?id=138867932"
    }
   },
   {
@@ -884,7 +904,7 @@
    "lon": -82.46,
    "place": "US · Florida Peninsula, Big Bend, SE Georgia",
    "title": "NWS flood watches Sun–Tue: 3–6 in widespread, locally up to 10 in Tampa Bay; SPC level 2 of 5 Sun and Mon",
-   "text": "NWS Melbourne: many St. Johns River points already in major flood stage. High surf warning, western Panhandle, waves 8–10 ft to 3 a.m. Mon.",
+   "text": "WESH: storms reach western Central Florida ~6 p.m. Sun, severe risk to ~6 a.m. Mon, second round Mon afternoon; front exits Tue. NWS Melbourne: many St. Johns River points in major flood.",
    "src": {
     "name": "The Company Chronicle",
     "url": "https://thecompanychronicle.com/story/florida-flood-watches-tornado-risk-sunday-monday-december-13-2026"
@@ -1023,7 +1043,7 @@
    ],
    "facts": [
     "CENTCOM: no ships have hit sea mines in recognized lanes (MEE)",
-    "Taiz: 2 children killed, 17 injured by Houthi shelling (Saba via Al Jazeera)",
+    "Axios: Saudi defence minister to urge Trump to de-escalate with Iran (via Khaleej Times)",
     "Houthis say Saudi strikes killed 9 incl. 6 children in Saada, Hodeidah (Gulf News)",
     "Gaza: at least 7 killed in Israeli attacks since dawn Sun (medical sources via Al Jazeera)"
    ],
@@ -1031,6 +1051,10 @@
     {
      "name": "Al Jazeera live",
      "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza"
+    },
+    {
+     "name": "Khaleej Times live",
+     "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-13-2026"
     },
     {
      "name": "PiQ (Reuters)",
@@ -1071,8 +1095,8 @@
     ]
    ],
    "facts": [
-    "Sumy: drone hit mall parking lot Sun; 70-year-old woman critical (Hryhorov via RBC-Ukraine)",
-    "Zelensky: ~1,740 drones, ~1,500 glide bombs, 80+ missiles in one week (112 Ukraine)",
+    "Zhytomyr: city-wide power cut Sun for emergency repairs (City Council via Censor.NET)",
+    "General Staff: 132 combat clashes in past day (via Ukraine desk note)",
     "Putin proposed Jan 6–8 truce, per UATV report; not independently confirmed (112 Ukraine)",
     "3,404-prisoner exchange tentatively set for Dec 15–16, per Kremlin aide Ushakov (AFP)"
    ],
@@ -1100,6 +1124,14 @@
     {
      "name": "RBC-Ukraine",
      "url": "https://newsukraine.rbc.ua/news/russian-drone-hits-shopping-mall-parking-1797193109.html"
+    },
+    {
+     "name": "Censor.NET",
+     "url": "https://censor.net/en/news/4038448/zhytomyr-is-completely-without-power-energy-workers-are-working-to-stabilize-situation"
+    },
+    {
+     "name": "Ukraine desk note (Substack)",
+     "url": "https://oskarhallgrimsson.substack.com/p/ukraine-desk-note-13-december-2026"
     }
    ]
   },
@@ -1202,6 +1234,18 @@
    }
   },
   {
+   "id": "d-lb",
+   "layer": "diplo",
+   "place": "Beirut, Lebanon",
+   "lat": 33.89,
+   "lon": 35.5,
+   "headline": "Hezbollah supporters' protests force Lebanon cabinet to postpone session; rallies in 13th day",
+   "src": {
+    "name": "Khaleej Times live",
+    "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-13-2026"
+   }
+  },
+  {
    "id": "d-eisen",
    "layer": "diplo",
    "place": "Tel Aviv",
@@ -1214,18 +1258,6 @@
    }
   },
   {
-   "id": "d-araghchi",
-   "layer": "diplo",
-   "place": "Tripoli, Libya",
-   "lat": 32.89,
-   "lon": 13.19,
-   "headline": "Iran's Foreign Minister Araghchi arrives in Libya for talks",
-   "src": {
-    "name": "Al Jazeera live",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza"
-   }
-  },
-  {
    "id": "d-shut",
    "layer": "diplo",
    "place": "Washington, D.C.",
@@ -1235,6 +1267,18 @@
    "src": {
     "name": "TIME",
     "url": "https://time.com/article/2026/12/12/trump-signs-stopgap-funding-bill-to-fund-government-through-march/"
+   }
+  },
+  {
+   "id": "d-saudi",
+   "layer": "diplo",
+   "place": "Riyadh · Washington",
+   "lat": 24.71,
+   "lon": 46.68,
+   "headline": "Axios: Saudi defence minister to urge Trump to de-escalate with Iran",
+   "src": {
+    "name": "Khaleej Times live",
+    "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-13-2026"
    }
   }
  ],
@@ -1378,6 +1422,6 @@
    44.65
   ],
   "to": [],
-  "label": "Explosion at Prva Iskra explosives factory in Baric, Serbia; 13 killed, 1,772+ injured (Al Jazeera)"
+  "label": "Explosion at Prva Iskra explosives factory in Baric, Serbia; at least 14 killed, 1,727 injured (ABC News)"
  }
 }
