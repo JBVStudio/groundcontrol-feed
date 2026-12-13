@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "Sat 12 Dec 2026 · 17:47 CT",
-  "updated": "2026-12-12T23:47:00Z",
+  "edition": "Sun 13 Dec 2026 · 05:47 CT",
+  "updated": "2026-12-13T11:57:29Z",
   "sweep_hours_ct": [
    5,
    11,
@@ -17,38 +17,26 @@
    "place": "Baric · Obrenovac · Serbia",
    "lat": 44.65,
    "lon": 20.26,
-   "when": "Sat 12 Dec · ~03:30–03:40 local",
-   "headline": "Prva Iskra explosives factory blast near Belgrade kills at least 11, injures more than 1,770 (AP)",
+   "when": "Sat 12 Dec ~03:40 local · toll updated Sun",
+   "headline": "Serbian explosives factory blast toll rises to 13 as rescuers find two more bodies (AP)",
    "facts": [
-    "Serbia's public broadcaster: 11 dead, 1,772 sought medical help as of late Sat morning (Fox News)",
-    "Health Ministry: 41 children among the injured, one in intensive care (AP)",
-    "Defense Minister Gasic did not rule out sabotage; cause not determined (Fox News)",
-    "Factory manager Biocanin told RTS first blast was where large stocks of explosives were stored (ITV)"
+    "More than 1,700 injured; about 6,000 Baric residents, the whole town, evacuated (AP)",
+    "Three days of mourning from Sunday; acting President Cupic says cause still unknown (Daily Sabah)",
+    "Defense Minister Gasic: sabotage not ruled out; organized-crime prosecutors lead probe (AP)",
+    "Interior Ministry: smaller detonations still occurring at the plant (Daily Sabah)"
    ],
    "sources": [
     {
+     "name": "KSAT (AP)",
+     "url": "https://www.ksat.com/news/world/2026/12/13/serbian-rescue-teams-find-2-more-bodies-after-explosives-factory-blast-raising-death-toll-to-13/"
+    },
+    {
+     "name": "Daily Sabah",
+     "url": "https://www.dailysabah.com/world/europe/serbia-mourns-probes-explosives-plant-blasts-as-death-toll-hits-13"
+    },
+    {
      "name": "WHEC (AP)",
      "url": "https://www.whec.com/ap-top-news/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1700/"
-    },
-    {
-     "name": "ABC News (Australia)",
-     "url": "https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070"
-    },
-    {
-     "name": "Fox News",
-     "url": "https://www.foxnews.com/world/massive-factory-blasts-kill-least-11-injure-more-1600-officials-refuse-rule-out-sabotage"
-    },
-    {
-     "name": "ITV News",
-     "url": "https://www.itv.com/news/2026-12-12/huge-blast-at-a-serbian-explosives-factory-injures-many-forcing-evacuations"
-    },
-    {
-     "name": "ABC7 Chicago (AP)",
-     "url": "https://abc7chicago.com/post/serbia-explosion-today-prva-iskra-baric-factory-belgrade-causes-fatalities-injures-hundreds/20151742/"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated"
     }
    ]
   },
@@ -58,62 +46,58 @@
    "place": "Strait of Hormuz · Iran · Oman",
    "lat": 26.35,
    "lon": 56.45,
-   "when": "Fri 11 – Sat 12 Dec",
-   "headline": "IRGC says two oil tankers hit naval mines in Strait of Hormuz; tanker hit by projectile off Khasab (UKMTO)",
+   "when": "Sat night – Sun 13 Dec",
+   "headline": "IRGC says three more tankers struck mines and caught fire in Strait of Hormuz; claims not verified",
    "facts": [
-    "IRGC: one tanker struck a mine north of Ganem Island, another in the eastern strait; no ships named (Trend)",
-    "UKMTO: outbound tanker hit by unknown projectile 15 nm NE of Khasab Fri; crew safe (Reuters via Al Arabiya)",
-    "India's shipping minister: MT Captain Leon struck in the strait; all 19 Indian crew safe (Anadolu via Pakistan Today)"
+    "IRGC: one hit in the eastern strait, two north of Ghannam Island; no ships named (Al Arabiya)",
+    "IRGC says it downed a US MQ-9 over Bushehr, its 59th US drone since February (Gulf News)",
+    "JMIC advisory Thu: traffic remains significantly below prewar levels (Al Arabiya)",
+    "US says its blockade has cut off Iran's oil exports to China (Al Jazeera)"
    ],
    "sources": [
     {
-     "name": "Trend",
-     "url": "https://www.trend.az/iran/4256895.html"
+     "name": "Al Arabiya",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/13/iran-says-three-tankers-struck-mines-caught-fire-in-strait-of-hormuz"
     },
     {
-     "name": "Al Arabiya (Reuters)",
-     "url": "https://english.alarabiya.net/News/gulf/2026/12/12/tanker-struck-by-unknown-projectile-near-strait-of-hormuz-ukmto-says"
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/gulf/middle-east-conflict-irgc-warns-us-after-downing-another-drone-houthis-claim-saudi-attacks-1.500781835"
     },
     {
-     "name": "Pakistan Today",
-     "url": "https://www.pakistantoday.com.pk/2026/12/12/hormuz-tensions-escalate-as-tankers-come-under-attack-iran-faces-wartime-energy-crunch"
+     "name": "ABC News (AP)",
+     "url": "https://abcnews.com/International/wireStory/houthis-saudi-strike-killed-6-children-mideast-news-138883465"
+    },
+    {
+     "name": "Al Jazeera live",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza"
     }
    ]
   },
   {
-   "id": "zap",
+   "id": "saada",
    "layer": "news",
-   "place": "Zaporizhzhia · Ukraine · Russia",
-   "lat": 47.84,
-   "lon": 35.14,
-   "when": "Fri 11 – Sat 12 Dec",
-   "headline": "Zaporizhzhia bus strikes toll rises to at least 27 killed (Kyiv Independent); 31 killed across Ukraine in a day",
+   "place": "Saada · Hodeida · Aden · Yemen",
+   "lat": 16.94,
+   "lon": 43.76,
+   "when": "Sun 13 Dec early",
+   "headline": "Houthis say airstrike on Saada house killed 9, including 6 children; blame Saudi Arabia (AP)",
    "facts": [
-    "Gov. Ivan Fedorov: 27 killed, 71 injured in Zaporizhzhia Oblast over the past day (Kyiv Independent)",
-    "Air Force: 151 drones launched overnight, 134 downed or suppressed; impacts at nine locations",
-    "116 combat engagements on the front Sat, 6 attacks repelled near Pokrovsk (UA.NEWS)",
-    "3,404-prisoner swap tentatively set for Dec 15–16, per Kremlin aide Ushakov (AFP)"
+    "Houthi health ministry: strike on Bajil cement factory, Hodeida, killed at least 2; AP could not verify",
+    "Saudi spokesman al-Malki: air defenses destroyed a Houthi drone aimed at Riyadh (AP)",
+    "Aden authority: Houthi attack on coastguard HQ killed 4, 2 missing (Gulf News)"
    ],
    "sources": [
     {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/russian-attacks-kill-31-injure-92-across-ukraine-over-past-day-as-russia-strikes-zaporizhzhia-public-transport/"
+     "name": "ABC News (AP)",
+     "url": "https://abcnews.com/International/wireStory/houthis-saudi-strike-killed-6-children-mideast-news-138883465"
     },
     {
-     "name": "Malay Mail (AFP)",
-     "url": "https://www.malaymail.com/news/world/2026/12/12/russia-kills-25-in-ukraine-bus-strikes-as-putin-agrees-to-holiday-truce/246892"
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/gulf/middle-east-conflict-irgc-warns-us-after-downing-another-drone-houthis-claim-saudi-attacks-1.500781835"
     },
     {
-     "name": "h.ua",
-     "url": "https://en.h.ua/2026/12/12/russia-launches-151-drones-at-ukraine"
-    },
-    {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/ukraine-reportedly-strikes-russian-chemical-semiconductor-plants-in-attack-on-several-regions/"
-    },
-    {
-     "name": "UA.NEWS",
-     "url": "https://ua.news/en/war-vs-rf/12-grudnia-rosiiski-okupanti-zdiisnili-maizhe-30-atak-na-pokrovskomu-napriamku"
+     "name": "Al Jazeera live",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza"
     }
    ]
   },
@@ -124,52 +108,24 @@
    "lat": -33.87,
    "lon": 151.21,
    "when": "Since Tue 8 Dec AEDT · ongoing",
-   "headline": "Woolworths warns of weekend grocery shortages as online services stay offline after cyber attack",
+   "headline": "Woolworths restores some systems Sunday; says grocery gaps to last at least a few more days",
    "facts": [
-    "Rewards and Bank for Christmas dollars redeemable in store from Sat (Ticker)",
-    "Rewards app, Woolworths websites and apps still down; online shoppers told to use DoorDash (Ticker)",
-    "Stock gaps mainly in Qld, Vic, SA and NT; all stores and DCs open (Ticker)"
+    "Online shopping and Everyday Rewards app still offline (Wisevoter, Archyde)",
+    "Qld, Vic, SA and NT most affected; all distribution centres open (Woolworths via Wisevoter)",
+    "Company says data of 14 million customers accessed in first breach Dec 4 (The Nightly)"
    ],
    "sources": [
     {
-     "name": "Ticker News",
-     "url": "https://tickernews.co/woolworths-begins-restoring-services-after-cyber-attack/"
+     "name": "Wisevoter (The Nightly)",
+     "url": "https://wisevoter.com/world/au/2026/12/13/woolworths-grocery-supply-gaps-cyber-attack"
     },
     {
-     "name": "SBS News",
-     "url": "https://www.sbs.com.au/news/article/woolworths-warns-grocery-shortages-cyber-attack-disrupts-services/3hmma05a1"
+     "name": "Archyde",
+     "url": "https://www.archyde.com/woolworths-warns-of-pre-christmas-grocery-gaps-as-cyberattack-forces-manual-supply-chain-operations/"
     },
     {
-     "name": "Nacionale",
-     "url": "https://www.nacionale.com/en/articles/when-will-woolworths-online-shopping-be-back-cyber-attack-app-delivery-rewards"
-    },
-    {
-     "name": "Yahoo News Australia",
-     "url": "https://au.news.yahoo.com/woolworths-customers-get-first-good-news-in-days-as-key-service-returns-online-030615150.html"
-    }
-   ]
-  },
-  {
-   "id": "saada",
-   "layer": "news",
-   "place": "Saada · Aden · Yemen",
-   "lat": 16.94,
-   "lon": 43.76,
-   "when": "Fri 11 Dec · toll updated Sat",
-   "headline": "Toll from airstrike on Houthi-run prison in Saada rises to 57, per Houthi health authorities",
-   "facts": [
-    "Up from an initial 32; more than two dozen wounded (Health Ministry spokesman al-Asbahi via AP)",
-    "Houthis blame Saudi Arabia; AP could not verify, Saudi authorities did not respond",
-    "Aden: army spokesman says Houthis hit coast guard HQ with three drones; casualties reported (AP)"
-   ],
-   "sources": [
-    {
-     "name": "WHEC (AP)",
-     "url": "https://www.whec.com/ap-top-news/death-toll-from-strike-on-houthi-run-prison-climbs-to-57-and-more-mideast-news/"
-    },
-    {
-     "name": "WSB Radio (AP)",
-     "url": "https://www.wsbradio.com/news/world/death-toll-strike/NF77RMRSQA5NLFZHUNOF4YEGXQ/"
+     "name": "The Nightly",
+     "url": "https://thenightly.com.au/business/woolworths-cyber-attack-grocery-giant-issues-update-and-another-apology-to-customers-c-23289694"
     }
    ]
   },
@@ -179,45 +135,45 @@
    "place": "Des Moines · Principal Financial",
    "lat": 41.59,
    "lon": -93.62,
-   "when": "Since Dec 2 · day 11",
-   "headline": "Principal 401(k) accounts still inaccessible; two customers sue in Southern District of Iowa",
+   "when": "Since Dec 2 · day 12",
+   "headline": "Principal 401(k) access still offline; three proposed class actions filed in Southern District of Iowa",
    "facts": [
-    "Principal identified suspicious activity Dec 2 and took customer services offline (Fast Company)",
-    "FAQ: no confirmed date for full restoration; investigation ongoing (Fast Company)",
-    "PFG shares closed −8.71% Thu; class action filed Dec 9 in Southern District of Iowa (Fast Company)"
+    "Exec Chris Littlefield told employers Thu no restore date can be given (Breitbart)",
+    "Suits filed Dec 9, 10 and 11 under ERISA; no class certified (OpenClassActions)",
+    "Principal: over 42,000 plans, 11.3 million participants (Breitbart)"
    ],
    "sources": [
     {
-     "name": "Fast Company",
-     "url": "https://www.fastcompany.com/91656836/principal-financial-group-outage-update-stock-sinks-lawsuit-filed-as-401k-disruption-drags-on"
+     "name": "Breitbart",
+     "url": "https://www.breitbart.com/tech/2026/12/12/principal-financial-tells-employers-it-cannot-say-when-locked-401k-accounts-reopen/"
     },
     {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/principal-financial-outage-lawsuit-401k-locked-out/"
+     "name": "OpenClassActions",
+     "url": "https://openclassactions.com/lawsuits/erisa/principal-401k-outage-class-action-lawsuits.php"
     }
    ]
   },
   {
-   "id": "san",
+   "id": "ua-1213",
    "layer": "news",
-   "place": "San Diego International · California",
-   "lat": 32.73,
-   "lon": -117.19,
-   "when": "Fri 11 Dec · ~14:35–17:15 PST",
-   "headline": "Faulty runway light shuts San Diego's only runway for about 2 h 40 min; FAA ground stop",
+   "place": "Poltava · Dnipro · Kherson · Ukraine",
+   "lat": 49.59,
+   "lon": 34.55,
+   "when": "Overnight to Sun 13 Dec",
+   "headline": "Russia launched 105 drones overnight, 80 intercepted; 2 killed, 23 injured over past day (Kyiv Independent)",
    "facts": [
-    "Ground stop for San Diego-bound departures from 14:51 PST, later widened to 10 centers (NonRev Travel News)",
-    "Runway reopened about 17:15 PST; ground delay program followed (NonRev Travel News)",
-    "50 cancellations and 231 delays for the day by about 19:00 (FlightAware via NonRev)"
+    "Air Force: 18 drones struck targets; Kherson Oblast 10 injured (Kyiv Independent)",
+    "Poltava: homes damaged in three districts, two people pulled from rubble (UNITED24)",
+    "Fires at a warehouse in Ivano-Frankivsk region and a house in Rivne region (UNITED24)"
    ],
    "sources": [
     {
-     "name": "NonRev Travel News",
-     "url": "https://nonrevtravelnews.com/2026/12/12/san-broken-runway-light-shuts-san-diegos-only-runway-ground-stop-50-cancellations/"
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russian-attacks-kill-2-injure-23-across-ukraine-over-past-day-as-moscow-launches-105-drones-overnight/"
     },
     {
-     "name": "Rus Tourism News (CBS 8)",
-     "url": "https://www.rustourismnews.com/2026/12/12/san-diego-airport-resumes-flights-after-runway-repairs-cause-hours-of-delays/"
+     "name": "UNITED24 Media",
+     "url": "https://united24media.com/war-in-ukraine/russian-overnight-attacks-hit-odesa-poltava-and-western-ukraine-injuring-at-least-two-25178"
     }
    ]
   }
@@ -227,112 +183,112 @@
    "name": "Prva Iskra · Baric, Serbia",
    "state": "Town evacuated",
    "s": "var(--down)",
-   "note": "11+ killed, 1,770+ injured (AP).",
+   "note": "13 killed, 1,700+ injured; mourning (AP).",
    "src": {
-    "name": "WHEC (AP)",
-    "url": "https://www.whec.com/ap-top-news/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1700/"
+    "name": "KSAT (AP)",
+    "url": "https://www.ksat.com/news/world/2026/12/13/serbian-rescue-teams-find-2-more-bodies-after-explosives-factory-blast-raising-death-toll-to-13/"
    }
   },
   {
    "name": "Woolworths online · AU/NZ",
    "state": "Online down",
    "s": "var(--down)",
-   "note": "Rewards back in store; apps still offline.",
+   "note": "Some systems back Sun; gaps persist.",
    "src": {
-    "name": "Ticker News",
-    "url": "https://tickernews.co/woolworths-begins-restoring-services-after-cyber-attack/"
+    "name": "Wisevoter (The Nightly)",
+    "url": "https://wisevoter.com/world/au/2026/12/13/woolworths-grocery-supply-gaps-cyber-attack"
    }
   },
   {
    "name": "Principal Financial · 401(k)",
    "state": "Down",
    "s": "var(--down)",
-   "note": "Day 11; no restoration date.",
+   "note": "Day 12; no restore date; 3 suits.",
    "src": {
-    "name": "Fast Company",
-    "url": "https://www.fastcompany.com/91656836/principal-financial-group-outage-update-stock-sinks-lawsuit-filed-as-401k-disruption-drags-on"
+    "name": "Breitbart",
+    "url": "https://www.breitbart.com/tech/2026/12/12/principal-financial-tells-employers-it-cannot-say-when-locked-401k-accounts-reopen/"
    }
   },
   {
    "name": "Shipping · Hormuz",
    "state": "Mines claimed",
    "s": "var(--warn)",
-   "note": "IRGC: 2 tankers hit mines; UKMTO strike off Khasab.",
+   "note": "IRGC: 3 more tankers hit since Sat night.",
    "src": {
-    "name": "Trend",
-    "url": "https://www.trend.az/iran/4256895.html"
+    "name": "Al Arabiya",
+    "url": "https://english.alarabiya.net/News/middle-east/2026/12/13/iran-says-three-tankers-struck-mines-caught-fire-in-strait-of-hormuz"
    }
   },
   {
-   "name": "Iran · nationwide shutdown",
-   "state": "Closed",
+   "name": "Florida · flood watches",
+   "state": "Flood watch",
    "s": "var(--warn)",
-   "note": "Second in four days; fuel shortages cited.",
+   "note": "Sun–Tue; Tampa Bay 3–6 in, local 10.",
    "src": {
-    "name": "Iran International live",
-    "url": "https://iranintl.com/en/liveblog/202612126297"
-   }
-  },
-  {
-   "name": "US federal funding",
-   "state": "Awaits signature",
-   "s": "var(--warn)",
-   "note": "Senate passed stopgap 82–14.",
-   "src": {
-    "name": "CoinGabbar (CBS News)",
-    "url": "https://www.coingabbar.com/en/why-is-crypto-market-up-today-buying-government-shutdown-news"
+    "name": "Beinsure (NWS)",
+    "url": "https://beinsure.com/news/flood-watch-central-florida-faces-severe-storms/"
    }
   },
   {
    "name": "SE Australia heat · BoM",
-   "state": "Severe heatwave",
+   "state": "Extreme heatwave",
    "s": "var(--warn)",
-   "note": "Penrith 44C Sun; Sydney ~40C Mon.",
+   "note": "Northern Rivers, Mid North Coast, Illawarra.",
    "src": {
-    "name": "Sydney Times (BoM)",
-    "url": "https://www.sydneytimes.net.au/city-of-sydney-news/sydney-and-nsw-brace-for-three-day-severe-heatwave-as-western-suburbs-face-43c-peak/"
+    "name": "Wisevoter (BoM)",
+    "url": "https://wisevoter.com/world/au/2026/12/12/heatwave-forecast-mainland-australia-december-2026"
    }
   },
   {
    "name": "Saudi air defense · Riyadh",
    "state": "Intercepts",
    "s": "var(--warn)",
-   "note": "2 missiles, 2 drones downed (coalition).",
+   "note": "Houthi drone downed Sun (al-Malki).",
    "src": {
-    "name": "Al Arabiya",
-    "url": "https://english.alarabiya.net/News/middle-east/2026/12/12/saudi-air-defenses-intercept-two-houthi-ballistic-missiles-two-drones"
+    "name": "ABC News (AP)",
+    "url": "https://abcnews.com/International/wireStory/houthis-saudi-strike-killed-6-children-mideast-news-138883465"
+   }
+  },
+  {
+   "name": "US federal funding",
+   "state": "Signed",
+   "s": "var(--up)",
+   "note": "Stopgap to Mar 19, 2027.",
+   "src": {
+    "name": "TIME",
+    "url": "https://time.com/article/2026/12/12/trump-signs-stopgap-funding-bill-to-fund-government-through-march/"
    }
   }
  ],
  "kpis": [
   {
-   "v": 11,
+   "v": 13,
    "fmt": "n",
-   "what": "killed, at least, in Serbian explosives factory blast; 1,770+ injured (AP)",
+   "what": "killed in Serbian explosives factory blast; 1,700+ injured (AP)",
    "c": "var(--c-news)",
    "src": {
-    "name": "WHEC (AP)",
-    "url": "https://www.whec.com/ap-top-news/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1700/"
+    "name": "KSAT (AP)",
+    "url": "https://www.ksat.com/news/world/2026/12/13/serbian-rescue-teams-find-2-more-bodies-after-explosives-factory-blast-raising-death-toll-to-13/"
    }
   },
   {
-   "v": 27,
+   "v": 3,
    "fmt": "n",
-   "what": "killed in Zaporizhzhia Oblast over a day, incl. bus strikes (Gov. Fedorov)",
+   "what": "tankers IRGC says hit mines in Hormuz since Sat night; unverified",
+   "c": "var(--c-war)",
+   "src": {
+    "name": "Al Arabiya",
+    "url": "https://english.alarabiya.net/News/middle-east/2026/12/13/iran-says-three-tankers-struck-mines-caught-fire-in-strait-of-hormuz"
+   }
+  },
+  {
+   "v": 105,
+   "fmt": "n",
+   "what": "Russian drones launched at Ukraine overnight, 80 intercepted (Air Force)",
    "c": "var(--c-war)",
    "src": {
     "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/russian-attacks-kill-31-injure-92-across-ukraine-over-past-day-as-russia-strikes-zaporizhzhia-public-transport/"
-   }
-  },
-  {
-   "v": 57,
-   "fmt": "n",
-   "what": "killed in strike on Houthi-run Saada prison (Houthi health authorities)",
-   "c": "var(--c-war)",
-   "src": {
-    "name": "WHEC (AP)",
-    "url": "https://www.whec.com/ap-top-news/death-toll-from-strike-on-houthi-run-prison-climbs-to-57-and-more-mideast-news/"
+    "url": "https://kyivindependent.com/russian-attacks-kill-2-injure-23-across-ukraine-over-past-day-as-moscow-launches-105-drones-overnight/"
    }
   },
   {
@@ -348,21 +304,21 @@
   {
    "v": 7,
    "fmt": "n",
-   "what": "Crypto Fear & Greed Sat, extreme fear (alternative.me)",
+   "what": "Crypto Fear & Greed Sun, extreme fear (alternative.me)",
    "c": "var(--c-crypto)",
    "src": {
-    "name": "CryptoTicker (CoinGecko)",
-    "url": "https://cryptoticker.io/en/bitcoin-rebound-crypto-news-48000-dollars/"
+    "name": "CryptoTicker (alternative.me)",
+    "url": "https://cryptoticker.io/en/crypto-market-week-50-2026-bitcoin-fed"
    }
   },
   {
-   "v": 125,
+   "v": 10,
    "fmt": "n",
-   "what": "kt, Cyclone Bertrand winds, Category 4, over open ocean (JTWC)",
+   "what": "in., local rain max forecast Tampa Bay area Sun–Tue (NWS)",
    "c": "var(--c-weather)",
    "src": {
-    "name": "CycloneScanner",
-    "url": "https://cyclonescanner.com/"
+    "name": "Beinsure (NWS)",
+    "url": "https://beinsure.com/news/flood-watch-central-florida-faces-severe-storms/"
    }
   }
  ],
@@ -517,6 +473,15 @@
    "src": {
     "name": "Yahoo Finance (AP)",
     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html"
+   }
+  },
+  {
+   "name": "US Dollar Index",
+   "val": "105.51",
+   "ctx": "Level cited Sun (Koin Bülteni)",
+   "src": {
+    "name": "Koin Bülteni",
+    "url": "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-13-2026-294848.html"
    }
   },
   {
@@ -695,104 +660,104 @@
   {
    "sym": "BTC",
    "name": "Bitcoin",
-   "px": "$48,088",
-   "ch": 3.21,
+   "px": "$48,434",
+   "ch": 1.8,
    "cc": "#f7931a",
    "src": {
-    "name": "CryptoTicker (CoinGecko)",
-    "url": "https://cryptoticker.io/en/bitcoin-rebound-crypto-news-48000-dollars/"
+    "name": "Koin Bülteni",
+    "url": "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-13-2026-294848.html"
    },
-   "note": "CoinGecko via CryptoTicker, 16:43 UTC Sat; 24h change"
+   "note": "Koin Bülteni, ~06:15 UTC Sun; change as reported"
   },
   {
    "sym": "ETH",
    "name": "Ethereum",
-   "px": "$1,468",
-   "ch": 2.03,
+   "px": "$1,488.74",
+   "ch": 1.9,
    "cc": "#8c9eff",
    "src": {
-    "name": "CryptoTicker (CoinGecko)",
-    "url": "https://cryptoticker.io/en/bitcoin-rebound-crypto-news-48000-dollars/"
+    "name": "Koin Bülteni",
+    "url": "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-13-2026-294848.html"
    },
-   "note": "CoinGecko via CryptoTicker, 16:43 UTC Sat; 24h change"
+   "note": "Koin Bülteni, ~06:15 UTC Sun; change as reported"
   },
   {
    "sym": "XRP",
    "name": "XRP",
-   "px": "$0.786",
-   "ch": 2.73,
+   "px": "$0.7907",
+   "ch": 1.3,
    "cc": "#9fb6c8",
    "src": {
-    "name": "CryptoTicker (CoinGecko)",
-    "url": "https://cryptoticker.io/en/bitcoin-rebound-crypto-news-48000-dollars/"
+    "name": "Koin Bülteni",
+    "url": "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-13-2026-294848.html"
    },
-   "note": "CoinGecko via CryptoTicker, 16:43 UTC Sat; 24h change"
+   "note": "Koin Bülteni, ~06:15 UTC Sun; change as reported"
   },
   {
    "sym": "BNB",
    "name": "BNB",
-   "px": "$450.76",
-   "ch": 2.5,
+   "px": "$456.18",
+   "ch": 1.7,
    "cc": "#f3ba2f",
    "src": {
-    "name": "The Cryptonomist (CoinGecko)",
-    "url": "https://en.cryptonomist.ch/2026/12/12/bitcoin-price-can-clear-daily-trend-stays-december-12-2026/"
+    "name": "Koin Bülteni",
+    "url": "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-13-2026-294848.html"
    },
-   "note": "Cryptonomist ticker, ~13:00 UTC Sat; 24h change"
+   "note": "Koin Bülteni, ~06:15 UTC Sun; change as reported"
   },
   {
    "sym": "SOL",
    "name": "Solana",
-   "px": "$57.88",
-   "ch": 2.21,
+   "px": "$58.10",
+   "ch": 0.3,
    "cc": "#14f195",
    "src": {
-    "name": "CryptoTicker (CoinGecko)",
-    "url": "https://cryptoticker.io/en/bitcoin-rebound-crypto-news-48000-dollars/"
+    "name": "Koin Bülteni",
+    "url": "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-13-2026-294848.html"
    },
-   "note": "CoinGecko via CryptoTicker, 16:43 UTC Sat; 24h change"
+   "note": "Koin Bülteni, ~06:15 UTC Sun; change as reported"
   },
   {
    "sym": "DOGE",
    "name": "Dogecoin",
-   "px": "$0.0481",
-   "ch": 3.85,
+   "px": "$0.04871",
+   "ch": 1.6,
    "cc": "#c2a633",
    "src": {
-    "name": "CryptoTicker (Coinbase/CoinGecko)",
-    "url": "https://cryptoticker.io/en/dogecoin-price-recovery-0-048-on-chain-activity"
+    "name": "Koin Bülteni",
+    "url": "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-13-2026-294848.html"
    },
-   "note": "Coinbase price ~14:45 UTC Sat; 24h change per CoinGecko"
+   "note": "Koin Bülteni, ~06:15 UTC Sun; change as reported"
   }
  ],
  "cstats": [
   [
-   "$1.77T",
-   "total crypto market cap (CoinGecko via Cryptonomist, Sat)",
+   "$1.828T",
+   "total crypto market cap (Koin Bülteni, Sun)",
    {
-    "name": "The Cryptonomist (CoinGecko)",
-    "url": "https://en.cryptonomist.ch/2026/12/12/bitcoin-price-can-clear-daily-trend-stays-december-12-2026/"
+    "name": "Koin Bülteni",
+    "url": "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-13-2026-294848.html"
    }
   ],
   [
-   "$299.4M",
-   "24h liquidations: $141.0M longs, $158.4M shorts (ByKaranteli)",
+   "$149.2M",
+   "24h liquidations; 74.19% of liquidated traders were shorts (Koin Bülteni)",
    {
-    "name": "ByKaranteli brief",
-    "url": "https://bykaranteli.com/brief/2026-12-12"
+    "name": "Koin Bülteni",
+    "url": "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-13-2026-294848.html"
+   }
+  ],
+  [
+   "+$571.3M",
+   "US spot BTC ETF net flow, week to Dec 11; ended outflow streak (Farside via crypto.news)",
+   {
+    "name": "crypto.news (Farside)",
+    "url": "https://crypto.news/why-bitcoin-price-up-today-etf-inflows-whale-selling"
    }
   ],
   [
    "$282.6B",
    "stablecoin supply, +$546.2M in 24h (ByKaranteli)",
-   {
-    "name": "ByKaranteli brief",
-    "url": "https://bykaranteli.com/brief/2026-12-12"
-   }
-  ],
-  [
-   "−$197.2M",
-   "US spot BTC ETF net flow Dec 11, second outflow day; ETH ETFs −$3.0M (ByKaranteli)",
    {
     "name": "ByKaranteli brief",
     "url": "https://bykaranteli.com/brief/2026-12-12"
@@ -808,10 +773,10 @@
   ],
   [
    "7",
-   "Crypto Fear & Greed Sat; 5 on Fri (alternative.me via CryptoTicker)",
+   "Crypto Fear & Greed Sun; 8 a week earlier (alternative.me via CryptoTicker)",
    {
-    "name": "CryptoTicker (CoinGecko)",
-    "url": "https://cryptoticker.io/en/bitcoin-rebound-crypto-news-48000-dollars/"
+    "name": "CryptoTicker (alternative.me)",
+    "url": "https://cryptoticker.io/en/crypto-market-week-50-2026-bitcoin-fed"
    }
   ]
  ],
@@ -821,12 +786,13 @@
    "name": "Robinhood",
    "badge": "Robinhood Chain · Bitstamp",
    "facts": [
-    "Event contracts up 117% as crypto trading volume nearly halves (Cointelegraph headline)"
+    "November report: 6.5B event contracts, +117% y/y (Briefs Finance)",
+    "November crypto notional volume $14.9B, −48% y/y, −12% m/m (Briefs Finance)"
    ],
    "sources": [
     {
-     "name": "Cointelegraph",
-     "url": "https://cointelegraph.com/news/what-happened-in-crypto-today"
+     "name": "Briefs Finance",
+     "url": "https://briefs.co/news/robinhood-s-prediction-contracts-jump-as-crypto-trading-cool"
     }
    ]
   },
@@ -865,17 +831,17 @@
  ],
  "wx": [
   {
-   "id": "wx-bert",
-   "icon": "trop",
-   "sev": "md",
-   "lat": -12.6,
-   "lon": 71.3,
-   "place": "South Indian Ocean · open water",
-   "title": "Cyclone Bertrand 125 kt, Category 4, moving WSW over open ocean",
-   "text": "12 UTC Sat: 12.6S 71.3E, 936 mb. JTWC forecast 100 kt by 12 UTC 14 Dec, 45 kt by 12 UTC 16 Dec.",
+   "id": "wx-fl",
+   "icon": "flood",
+   "sev": "hi",
+   "lat": 28.0,
+   "lon": -82.46,
+   "place": "US · Florida Peninsula, Big Bend, south Georgia",
+   "title": "NWS flood watches Sun–Tue: Tampa Bay 3–6 in, locally 10; Jacksonville 3–6, locally 9",
+   "text": "SPC slight risk of severe storms on the Peninsula Sun; WPC rates up to 2.5 in/hr in north Florida.",
    "src": {
-    "name": "CycloneScanner (JTWC)",
-    "url": "https://cyclonescanner.com/storms/2026/bertrand/"
+    "name": "Beinsure (NWS)",
+    "url": "https://beinsure.com/news/flood-watch-central-florida-faces-severe-storms/"
    }
   },
   {
@@ -885,11 +851,25 @@
    "lat": -33.75,
    "lon": 150.69,
    "place": "Australia · NSW, ACT, south-east Queensland",
-   "title": "BoM: severe heatwave for Sydney, Canberra, parts of Brisbane; extreme heatwave in north-east NSW",
-   "text": "Penrith 44C Sun, 43C Mon; Sydney CBD about 40C Mon; Marree 46C, Ivanhoe 45C Sun. Fire danger High Sun–Mon.",
+   "title": "BoM: extreme heatwave warning for Northern Rivers, Mid North Coast and Illawarra, NSW",
+   "text": "Sun highs: Penrith 42C, Parramatta 39C, Darwin 35C. Heatwave conditions all mainland states Sun; worst heat in Victoria Mon.",
    "src": {
-    "name": "Sydney Times (BoM)",
-    "url": "https://www.sydneytimes.net.au/city-of-sydney-news/sydney-and-nsw-brace-for-three-day-severe-heatwave-as-western-suburbs-face-43c-peak/"
+    "name": "Wisevoter (BoM)",
+    "url": "https://wisevoter.com/world/au/2026/12/12/heatwave-forecast-mainland-australia-december-2026"
+   }
+  },
+  {
+   "id": "wx-bert",
+   "icon": "trop",
+   "sev": "md",
+   "lat": -12.6,
+   "lon": 71.3,
+   "place": "South Indian Ocean · open water",
+   "title": "Cyclone Bertrand 125 kt, Category 4, moving WSW over open ocean; no landfall forecast",
+   "text": "12 UTC Sat: 12.6S 71.3E, 936 mb. JTWC forecast 120 kt 12 UTC Sun, 100 kt 12 UTC Mon, 45 kt by 12 UTC 16 Dec.",
+   "src": {
+    "name": "CycloneScanner (JTWC)",
+    "url": "https://cyclonescanner.com/storms/2026/bertrand/"
    }
   },
   {
@@ -904,20 +884,6 @@
    "src": {
     "name": "El Argentino Diario (Xinhua)",
     "url": "https://elargentinodiario.com.ar/mundo/10/12/2026/el-nino-ya-dejo-55-muertos-en-ecuador-y-paraguay-declaro-la-emergencia/"
-   }
-  },
-  {
-   "id": "wx-gulf",
-   "icon": "flood",
-   "sev": "md",
-   "lat": 30.44,
-   "lon": -84.28,
-   "place": "US · north Florida, south Georgia, Gulf Coast",
-   "title": "WPC: Slight Risk of excessive rainfall Sun; NWS Tallahassee projects 2–4 in, isolated 6+ in Sun–Mon",
-   "text": "NWS Melbourne: strong to severe storms possible on the Florida Peninsula Sunday through early Tuesday.",
-   "src": {
-    "name": "Aktualita (NWS/WPC)",
-    "url": "https://aktualita.co/en/us/us-weather-forecast-december-13-2026-snow-severe-storms"
    }
   },
   {
@@ -942,24 +908,24 @@
    "lon": -118.0,
    "place": "US · Blue Mountains, Oregon and Washington",
    "title": "NWS Pendleton winter storm warning: 9–14 in above 4,500 ft, 4 a.m. Sun to 4 a.m. PST Mon",
-   "text": "3–7 in at lower elevations, especially along I-84; gusts to 30 mph.",
+   "text": "3–7 in at lower elevations along I-84. NWS Seattle: Cascades advisory, 8–12 in through Sun night.",
    "src": {
-    "name": "GovOneStop (NWS Pendleton)",
-    "url": "https://govonestop.com/nws/oregon-washington-severe-winter-storm-warning-effective-12122026-1018"
+    "name": "Beinsure (NWS)",
+    "url": "https://beinsure.com/news/winter-weather-advisories-issued-across-us/"
    }
   },
   {
-   "id": "wx-cas",
+   "id": "wx-mo",
    "icon": "snow",
-   "sev": "md",
-   "lat": 47.75,
-   "lon": -121.09,
-   "place": "US · Washington Cascades",
-   "title": "NWS Seattle winter storm watch Sat evening through Sun evening",
-   "text": "Stevens Pass 7–12 in, Snoqualmie Pass 5–12 in, Pierce/Lewis Cascades 7–16 in through Sunday.",
+   "sev": "lo",
+   "lat": 38.63,
+   "lon": -90.2,
+   "place": "US · Missouri, Illinois, Ozarks",
+   "title": "NWS St. Louis winter weather advisory midnight Sun to 6 p.m. CST Mon: 1–3 in, locally 5",
+   "text": "NWS Springfield: 1–4 in, isolated 7, Sun 9 p.m. to Mon 6 p.m. CST.",
    "src": {
-    "name": "Aktualita (NWS Seattle)",
-    "url": "https://aktualita.co/en/us/us-weather-forecast-december-13-2026-snow-severe-storms"
+    "name": "Beinsure (NWS)",
+    "url": "https://beinsure.com/news/winter-weather-advisories-issued-across-us/"
    }
   }
  ],
@@ -967,7 +933,7 @@
   {
    "k": "Cyclone Bertrand",
    "v": "125 kt",
-   "sub": "Category 4, 936 mb; JTWC forecasts weakening from Sun",
+   "sub": "Category 4, 936 mb (12 UTC Sat); JTWC forecasts weakening",
    "src": {
     "name": "CycloneScanner (JTWC)",
     "url": "https://cyclonescanner.com/storms/2026/bertrand/"
@@ -1001,44 +967,44 @@
    "place": "Hormuz · Gaza · Yemen · Saudi Arabia",
    "stats": [
     [
-     "170",
-     "commercial vessels redirected under US blockade of Iran as of Dec 11 (CENTCOM via UNI)"
+     "3",
+     "tankers IRGC says hit mines since Sat night; not independently verified (Al Arabiya)"
     ],
     [
-     "57",
-     "killed in strike on Houthi-run Saada prison (Houthi health authorities via AP)"
+     "1,763",
+     "Palestinians killed since ceasefire (Gaza Health Ministry via Xinhua)"
     ]
    ],
    "facts": [
-    "IRGC says two tankers hit naval mines in the strait; India says MT Captain Leon was struck, 19 crew safe (Trend, Pakistan Today)",
-    "Saudi-led coalition says it intercepted two Houthi missiles and two drones aimed at Riyadh (Al Arabiya)",
-    "Gaza civil defence: four killed Sat; AFP tally from Health Ministry: more than 1,720 killed since ceasefire (AFP)",
-    "Iran's Hormuz authority: ships calling at Israeli ports from 1 Jan barred for 24 months (Defense Post)"
+    "Gaza: at least 9 killed Sat per hospitals; Israeli army says it killed 8 Hamas members (Xinhua)",
+    "Houthi health ministry: 72 dead over 24h in Saada, Sanaa, Dhamar, Taiz incl. prison strike (Gulf News)",
+    "Houthis claim attacks on Riyadh, Jeddah port and East-West pipeline; unverified (Gulf News)",
+    "US says blockade has cut Iran's oil exports to China (Al Jazeera)"
    ],
    "sources": [
     {
-     "name": "UNI India (CENTCOM)",
-     "url": "https://www.uniindia.com/world/hormuz-shipping-80-below-prewar/274873"
-    },
-    {
-     "name": "WHEC (AP)",
-     "url": "https://www.whec.com/ap-top-news/death-toll-from-strike-on-houthi-run-prison-climbs-to-57-and-more-mideast-news/"
-    },
-    {
      "name": "Al Arabiya",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/12/saudi-air-defenses-intercept-two-houthi-ballistic-missiles-two-drones"
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/13/iran-says-three-tankers-struck-mines-caught-fire-in-strait-of-hormuz"
     },
     {
-     "name": "The Defense Post",
-     "url": "https://thedefensepost.com/2026/12/11/iran-isreali-port-hormuz-ban"
+     "name": "Xinhua",
+     "url": "https://english.news.cn/20261213/55665c27efd04b589a62a23063dc4a3a/c.html"
     },
     {
-     "name": "Al-Monitor (AFP)",
-     "url": "https://www.al-monitor.com/originals/2026/12/israeli-strikes-kill-four-gaza-emergency-workers"
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/gulf/middle-east-conflict-irgc-warns-us-after-downing-another-drone-houthis-claim-saudi-attacks-1.500781835"
     },
     {
-     "name": "Trend",
-     "url": "https://www.trend.az/iran/4256895.html"
+     "name": "Al Jazeera live",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza"
+    },
+    {
+     "name": "ABC News (AP)",
+     "url": "https://abcnews.com/International/wireStory/houthis-saudi-strike-killed-6-children-mideast-news-138883465"
+    },
+    {
+     "name": "Taipei Times (AFP)",
+     "url": "https://www.taipeitimes.com/News/world/archives/2026/12/13/2003869392"
     }
    ]
   },
@@ -1047,42 +1013,38 @@
    "name": "Russia · Ukraine",
    "lat": 47.84,
    "lon": 35.14,
-   "place": "Zaporizhzhia · Dnipro · Veliky Novgorod",
+   "place": "Poltava · Dnipro · Kherson · Sumy",
    "stats": [
     [
-     "31 · 92",
-     "killed · injured across Ukraine over past day (Kyiv Independent)"
+     "105 · 80",
+     "drones launched · intercepted overnight to Sun (Air Force via Kyiv Independent)"
     ],
     [
-     "151 · 134",
-     "drones launched · intercepted overnight to Sat (112.ua)"
+     "2 · 23",
+     "killed · injured across Ukraine over past day (Kyiv Independent)"
     ]
    ],
    "facts": [
     "3,404-prisoner exchange tentatively set for Dec 15–16, per Kremlin aide Ushakov (AFP)",
-    "Zelensky: Ukraine supports proposed holiday ceasefires Dec 24–26, Dec 31–Jan 2, Jan 6–8; not yet in force (Ukraine Daily)",
-    "Kyiv car bombing Fri killed four, incl. Brig. Gen. Sergiy Sirchenko (AFP)"
+    "Ukraine not invited to G20 in Miami; Lavrov to lead Russian delegation (Peskov via IntelliNews)",
+    "Poltava homes damaged overnight; two pulled from rubble (UNITED24)"
    ],
    "sources": [
     {
      "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/russian-attacks-kill-31-injure-92-across-ukraine-over-past-day-as-russia-strikes-zaporizhzhia-public-transport/"
+     "url": "https://kyivindependent.com/russian-attacks-kill-2-injure-23-across-ukraine-over-past-day-as-moscow-launches-105-drones-overnight/"
     },
     {
-     "name": "112.ua",
-     "url": "https://112.ua/en/rosijski-ataki-12-grudna-udari-po-cerkasam-zaporizzu-ta-dnipru-z-postrazdalimi-ta-rujnuvannami-204340"
+     "name": "UNITED24 Media",
+     "url": "https://united24media.com/war-in-ukraine/russian-overnight-attacks-hit-odesa-poltava-and-western-ukraine-injuring-at-least-two-25178"
     },
     {
      "name": "Malay Mail (AFP)",
      "url": "https://www.malaymail.com/news/world/2026/12/12/russia-kills-25-in-ukraine-bus-strikes-as-putin-agrees-to-holiday-truce/246892"
     },
     {
-     "name": "h.ua",
-     "url": "https://en.h.ua/2026/12/12/russia-launches-151-drones-at-ukraine"
-    },
-    {
-     "name": "Ukraine Daily (Substack)",
-     "url": "https://thechrissampson.substack.com/p/ukraine-daily-december-12-2026-zaporizhzhia"
+     "name": "Yahoo (IntelliNews)",
+     "url": "https://www.yahoo.com/news/politics/articles/miami-g20-summit-proceed-without-223622096.html"
     }
    ]
   },
@@ -1094,20 +1056,28 @@
    "place": "Kordofan · Darfur · Gedaref · Ethiopian border",
    "stats": [
     [
-     "12 Feb 2027",
-     "Darfur sanctions extended to, under UNSC Resolution 2841, adopted unanimously (Sudan Tribune)"
+     "28",
+     "operations in West Kordofan claimed by army special forces; no toll given (Anadolu via MEMO)"
     ],
     [
-     "3",
-     "killed, 3 wounded in shelling of Dilling Fri, attributed by witnesses to RSF–SPLM-N (Sudan Tribune)"
+     "12 Feb 2027",
+     "Darfur sanctions extended to, under UNSC Resolution 2841, adopted unanimously (Sudan Tribune)"
     ]
    ],
    "facts": [
-    "US proposals to widen the arms embargo to drones and mercenaries nationwide were rejected (Sudan Tribune)",
-    "About 7,000 people displaced by Kordofan fighting reached Um Rawaba in a week, per aid sources (Sudan Tribune)",
-    "Sudan raised alleged RSF buildup in Ethiopia's Amhara with UN rights chief; Ethiopia rejects claims (allAfrica)"
+    "Army says it is preparing its largest special operation in West Kordofan (Anadolu via MEMO)",
+    "RSF raids in South Kordofan's Al-Mureib killed at least 14 civilians, per military sources (Al Jazeera)",
+    "About 7,000 displaced by Kordofan fighting reached Um Rawaba in a week, per aid sources (Sudan Tribune)"
    ],
    "sources": [
+    {
+     "name": "Middle East Monitor (Anadolu)",
+     "url": "https://www.middleeastmonitor.com/20261211-sudanese-army-says-rsf-commanders-killed-in-west-kordofan-operations/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/8/rsf-raids-in-south-kordofan-kill-14-civilians-force-thousands-to-flee"
+    },
     {
      "name": "Sudan Tribune",
      "url": "https://sudantribune.com/article/322261"
@@ -1115,18 +1085,6 @@
     {
      "name": "Sudan Tribune",
      "url": "https://sudantribune.com/article/322249"
-    },
-    {
-     "name": "allAfrica (Addis Standard)",
-     "url": "https://allafrica.com/stories/202612100306.html"
-    },
-    {
-     "name": "Dabanga (CIR)",
-     "url": "https://www.dabangasudan.org/en/all-news/article/centre-for-information-resilience-sudans-warring-parties-using-starvation-as-a-weapon-of-war"
-    },
-    {
-     "name": "Sudan Tribune",
-     "url": "https://sudantribune.com/article/322258"
     }
    ]
   },
@@ -1138,19 +1096,24 @@
    "place": "Waters around Taiwan",
    "stats": [
     [
-     "0 · 9",
-     "PLA sorties · PLA naval vessels, Dec 12 (MND data via PLA Tracker)"
+     "0 · 7",
+     "PLA sorties · PLAN vessels to 6 a.m. Dec 13, Taiwan time (MND)"
     ],
     [
-     "215",
-     "PLA sorties in 30 days to Dec 12, down 30%; 69% crossed the median line (MND data via PLA Tracker)"
+     "1",
+     "Chinese official ship detected in same window (MND)"
     ]
    ],
    "facts": [
+    "30 days to Dec 12: 215 PLA sorties, 69% crossed the median line (MND data via PLA Tracker)",
     "December to Dec 12: 72 sorties, 46 median-line crossings (PLA Tracker)",
     "2026 to Dec 12: 2,627 sorties vs 5,104 same period 2025 (PLA Tracker)"
    ],
    "sources": [
+    {
+     "name": "Defcon Level (MND)",
+     "url": "https://www.defconlevel.com/alert/2026-12-13-ministry-of-national-defense-roc-taiwan-7-plan-vessels-and-1-official-ship-operating-around-taiwan-detected-up-until-6-a-m-utc-8-today"
+    },
     {
      "name": "PLA Tracker (MND data)",
      "url": "https://pla-tracker.skyfaring.net/en/"
@@ -1177,34 +1140,34 @@
    "place": "Miami, Florida",
    "lat": 25.76,
    "lon": -80.19,
-   "headline": "Macron calls for Zelensky invite to G20 summit in Miami, Dec 14–15; Putin declined, Lavrov to attend",
+   "headline": "G20 summit in Miami Dec 14–15; Ukraine not invited, Lavrov leads Russian delegation (Kremlin)",
    "src": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/"
+    "name": "Yahoo (IntelliNews)",
+    "url": "https://www.yahoo.com/news/politics/articles/miami-g20-summit-proceed-without-223622096.html"
    }
   },
   {
    "id": "d-eisen",
    "layer": "diplo",
-   "place": "Jerusalem",
-   "lat": 31.78,
-   "lon": 35.22,
-   "headline": "Eisenkot government sworn in after 58–50 Knesset vote; pledges to dismantle Hamas rule in Gaza",
+   "place": "Tel Aviv",
+   "lat": 32.08,
+   "lon": 34.78,
+   "headline": "Rallies for and against Eisenkot government in Tel Aviv; police arrest dozens of protesters (AP)",
    "src": {
-    "name": "The National",
-    "url": "https://www.thenationalnews.com/news/mena/2026/12/12/israeli-strikes-kill-at-least-10-in-gaza-on-eisenkots-first-full-day-as-pm/"
+    "name": "ABC News (AP)",
+    "url": "https://abcnews.com/International/wireStory/houthis-saudi-strike-killed-6-children-mideast-news-138883465"
    }
   },
   {
-   "id": "d-unsc",
+   "id": "d-araghchi",
    "layer": "diplo",
-   "place": "UN, New York",
-   "lat": 40.75,
-   "lon": -73.97,
-   "headline": "Security Council unanimously extends Darfur sanctions to 12 Feb 2027 and Panel of Experts to 12 Mar 2027",
+   "place": "Tripoli, Libya",
+   "lat": 32.89,
+   "lon": 13.19,
+   "headline": "Iran's Foreign Minister Araghchi arrives in Libya for talks",
    "src": {
-    "name": "Sudan Tribune",
-    "url": "https://sudantribune.com/article/322261"
+    "name": "Al Jazeera live",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza"
    }
   },
   {
@@ -1213,10 +1176,10 @@
    "place": "Washington, D.C.",
    "lat": 38.89,
    "lon": -77.01,
-   "headline": "Senate-passed 82–14 funding bill awaits president's signature",
+   "headline": "Trump signs stopgap; most agencies funded through March 19, 2027 (TIME)",
    "src": {
-    "name": "CoinGabbar (CBS News)",
-    "url": "https://www.coingabbar.com/en/why-is-crypto-market-up-today-buying-government-shutdown-news"
+    "name": "TIME",
+    "url": "https://time.com/article/2026/12/12/trump-signs-stopgap-funding-bill-to-fund-government-through-march/"
    }
   }
  ],
@@ -1227,10 +1190,10 @@
    "flag": "Brazil",
    "lat": -15.79,
    "lon": -47.88,
-   "headline": "Lula postpones naming new ministers, citing G20 trip; lineup due on his return next week",
+   "headline": "Lula heads to G20 in Miami; new minister lineup due on his return",
    "facts": [
-    "Alckmin named to new Public Security ministry, Trabuco to Finance (DCM)",
-    "Lula: officials accused of corruption will be removed immediately (Folha via News Minimalist)",
+    "Ibovespa 165,174.38 (−0.24%), USD/BRL 5.74 at Friday close (Rio Times)",
+    "IPCA +0.36% in November, 4.82% over 12 months (IBGE via Rio Times)",
     "Work week cut from 44 to 42 hours set for 16 Dec; AGU asks Supreme Court to revoke injunction (Rio Times)"
    ],
    "sources": [
@@ -1239,8 +1202,8 @@
      "url": "https://www.newsminimalist.com/articles/lula-postpones-minister-announcement-vows-to-remove-officials-accused-of-corruption-635c1c0f"
     },
     {
-     "name": "Diário do Centro do Mundo",
-     "url": "https://www.diariodocentrodomundo.com.br/ao-vivo-lula-anuncia-leva-de-ministros-para-novo-mandato"
+     "name": "Rio Times São Paulo brief",
+     "url": "https://www.riotimesonline.com/sao-paulo-daily-brief-for-sunday-december-13-2026/"
     },
     {
      "name": "Rio Times Pulse",
@@ -1256,18 +1219,18 @@
    "lon": -58.38,
    "headline": "Treasury rolls over 91.28% of maturing debt, raising 13.59 trillion pesos (Finance Secretariat)",
    "facts": [
-    "Average term 372 days; settlement Tue 15 Dec (Rio Times)",
-    "Oil output about 980,000 b/d in October, per Energy Secretary Tettamanti (Rio Times)",
-    "USD/ARS 1,629; November CPI due Tue 15 Dec (Rio Times)"
+    "INDEC November CPI due Tue 15 Dec; October was 2.2% (Rio Times)",
+    "Q3 GDP due Wed 16 Dec; USD/ARS 1,629 (Rio Times)",
+    "Average term 372 days; settlement Tue 15 Dec (Rio Times)"
    ],
    "sources": [
     {
-     "name": "Rio Times",
-     "url": "https://www.riotimesonline.com/argentina-december-2026-debt-auction-91-percent-rollover"
+     "name": "Rio Times week ahead",
+     "url": "https://www.riotimesonline.com/key-market-events-for-the-week-of-december-14-18-2026/"
     },
     {
-     "name": "Rio Times Pulse",
-     "url": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-december-12-2026"
+     "name": "Rio Times",
+     "url": "https://www.riotimesonline.com/argentina-december-2026-debt-auction-91-percent-rollover"
     }
    ]
   },
@@ -1279,10 +1242,14 @@
    "lon": -74.07,
    "headline": "Constitutional Court upholds 11 Nov economic emergency; Fitch keeps sovereign rating",
    "facts": [
-    "Central bank rate decision 18 Dec; USD/COP 3,483 (−1.68%) (Rio Times)",
-    "COLCAP 2,344.64 (+0.13%) (Rio Times)"
+    "Banco de la República decision Fri 18 Dec; policy rate 12.25% (Rio Times)",
+    "USD/COP 3,483 (Rio Times)"
    ],
    "sources": [
+    {
+     "name": "Rio Times week ahead",
+     "url": "https://www.riotimesonline.com/key-market-events-for-the-week-of-december-14-18-2026/"
+    },
     {
      "name": "Rio Times Pulse",
      "url": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-december-12-2026"
@@ -1295,24 +1262,20 @@
    "flag": "Region",
    "lat": -25.28,
    "lon": -57.63,
-   "headline": "Paraguay storm emergency continues; Ecuador rain deaths at 55; Chile rate decision Tue 15 Dec",
+   "headline": "Chile and Mexico rate decisions this week; Paraguay storm emergency continues",
    "facts": [
-    "Paraguay: at least 12 killed; 30-day emergency (ABC Color via El Argentino Diario)",
-    "Chile: Venezuelan mobile consulate in Santiago runs to 22 Dec (Latin Times)",
-    "Bolivia: Judiciary Council president Carlos Spencer Arancibia arrested Dec 11 on a complaint; no court ruling (Rio Times)"
+    "Chile central bank decides Tue 15 Dec, rate 4.5%; Peru Q3 GDP same day (Rio Times)",
+    "Banxico decision Thu 17 Dec; USD/MXN 19.81 (Rio Times)",
+    "Paraguay: at least 12 killed; 30-day emergency (ABC Color via El Argentino Diario)"
    ],
    "sources": [
     {
+     "name": "Rio Times week ahead",
+     "url": "https://www.riotimesonline.com/key-market-events-for-the-week-of-december-14-18-2026/"
+    },
+    {
      "name": "El Argentino Diario (Xinhua)",
      "url": "https://elargentinodiario.com.ar/mundo/10/12/2026/el-nino-ya-dejo-55-muertos-en-ecuador-y-paraguay-declaro-la-emergencia/"
-    },
-    {
-     "name": "Latin Times",
-     "url": "https://www.latintimes.com/venezuela-temporary-consulate-santiago-passport-services-602306"
-    },
-    {
-     "name": "Rio Times Pulse",
-     "url": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-december-12-2026"
     }
    ]
   }
@@ -1333,24 +1296,24 @@
  ],
  "rumors": [
   {
-   "text": "Iran's IRGC says tankers struck naval mines and caught fire in the Strait of Hormuz; accounts differ on one or two ships and none were named. UKMTO separately reported a tanker hit by a projectile near Khasab with crew safe.",
-   "src": {
-    "name": "Trend",
-    "url": "https://www.trend.az/iran/4256895.html"
-   }
-  },
-  {
-   "text": "A screenshot of a Trump post demanding a 100% tariff on Niagara Falls circulated online. Snopes rated the screenshot fake.",
+   "text": "A video of Jackie Chan offering to escort the family of slain NYC chef Liang Jiecai spread online. Snopes rated it false: an AI deepfake built from a 2025 interview.",
    "src": {
     "name": "Media Bias/Fact Check (Snopes)",
-    "url": "https://mediabiasfactcheck.com/2026/12/12/mbfcs-daily-vetted-fact-checks-for-12-12-2026-weekend-edition/"
+    "url": "https://mediabiasfactcheck.com/2026/12/13/mbfcs-daily-vetted-fact-checks-for-12-13-2026-weekend-edition/"
    }
   },
   {
-   "text": "An image of a TIME cover naming 'The Ordinary Man Who Fought Back' as 2026 Person of the Year spread online. Lead Stories found it was AI-generated, not a real cover.",
+   "text": "A Fox News-style report said John Deere is leaving the US for Canada over tariffs. Snopes rated it false, made with AI images and audio.",
    "src": {
-    "name": "Lead Stories",
-    "url": "https://leadstories.com/breaking/"
+    "name": "Media Bias/Fact Check (Snopes)",
+    "url": "https://mediabiasfactcheck.com/2026/12/13/mbfcs-daily-vetted-fact-checks-for-12-13-2026-weekend-edition/"
+   }
+  },
+  {
+   "text": "A chart claiming Democrats 'manufactured' 20 million extra votes in the 2026 midterms persists. Lead Stories and Snopes found the figure was a projection, not confirmed results.",
+   "src": {
+    "name": "Yahoo (WTVO)",
+    "url": "https://www.yahoo.com/news/politics/articles/more-month-2026-midterms-false-215933674.html"
    }
   }
  ],
@@ -1360,6 +1323,6 @@
    44.65
   ],
   "to": [],
-  "label": "Explosion at Prva Iskra explosives factory in Baric, Serbia; at least 11 killed, 1,770+ injured (AP)"
+  "label": "Explosion at Prva Iskra explosives factory in Baric, Serbia; 13 killed, 1,700+ injured (AP)"
  }
 }
