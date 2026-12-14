@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "Mon 14 Dec 2026 · 05:59 CT",
-  "updated": "2026-12-14T11:59:53Z",
+  "edition": "Mon 14 Dec 2026 · 11:56 CT",
+  "updated": "2026-12-14T17:56:51Z",
   "sweep_hours_ct": [
    5,
    11,
@@ -12,64 +12,145 @@
  },
  "stories": [
   {
-   "id": "meta-outage",
+   "id": "fl-gstop",
    "layer": "news",
-   "place": "Meta · WhatsApp, Instagram, Facebook",
-   "lat": 37.48,
-   "lon": -122.15,
-   "when": "Mon 14 Dec from ~04:22 UTC",
-   "headline": "WhatsApp, Instagram and Facebook users report outages; Meta status page lists high disruption to WhatsApp Business API",
+   "place": "Miami · Orlando · Tampa, Florida",
+   "lat": 25.79,
+   "lon": -80.29,
+   "when": "Mon 14 Dec from 10:30 ET (MIA)",
+   "headline": "FAA ground stops at Miami and Orlando as thunderstorms hit Florida; 156 US flight cancellations by noon ET",
    "facts": [
-    "Downdetector: 10,280+ WhatsApp reports at 10:06 IST; Instagram 3,900+ (Goodreturns)",
-    "Reports from US, Spain, UK, Australia and India (Goodreturns)",
-    "UptimeRobot logged incident from 04:22 UTC (The Cyber Sec Guru)",
-    "Meta had not issued a root-cause statement (Philstar Tech)"
+    "MIA ground stop from 10:30 ET; MCO second stop, delays over 150 min (FAA via RusTourismNews)",
+    "JetBlue 57 cancellations, Southwest 31 with 724 delays (FlightAware via TheTravel)",
+    "Tampa stop lifted 9:45 ET; FLL departure delays 121–135 min (AviNews)",
+    "JetBlue, Southwest, Delta, American issued rebooking waivers (TheTravel)"
    ],
    "sources": [
     {
-     "name": "Goodreturns",
-     "url": "https://www.goodreturns.in/news/meta-outage-today-december-14-2026-why-your-whatsapp-instagram-facebook-whatsapp-business-is-down-1553551.html"
+     "name": "TheTravel",
+     "url": "https://www.thetravel.com/faa-halts-miami-international-airport-flights-cancellations-hit-triple-digits-us-airlines/"
     },
     {
-     "name": "The Cyber Sec Guru",
-     "url": "https://thecybersecguru.com/news/meta-outage-december-14-2026-instagram-whatsapp-facebook/"
+     "name": "RusTourismNews",
+     "url": "https://www.rustourismnews.com/2026/12/14/faa-issues-second-ground-stop-at-orlando-airport-as-flight-delays-exceed-150-minutes/"
     },
     {
-     "name": "Philstar Tech",
-     "url": "https://philstartech.com/news/2026/12/14/20784/whatsapp-instagram-facebook-outage-december-14-2026/"
-    },
-    {
-     "name": "Outage.com",
-     "url": "https://www.outage.com/whatsapp/outages/2026-12-14"
+     "name": "AviNews",
+     "url": "https://avi-go.com/news/articles/db47f4970d0b33cb9e4d03fe78bbdb52"
     }
    ]
   },
   {
    "id": "hormuz-mines",
    "layer": "news",
-   "place": "Strait of Hormuz · Iran · Oman",
-   "lat": 25.95,
-   "lon": 56.42,
-   "when": "Sun 13 – Mon 14 Dec · disputed",
-   "headline": "Iran's navy says three more tankers hit mines east of Hormuz; UKMTO reports projectile strike on outbound tanker",
+   "place": "Strait of Hormuz · Iran · Saudi Arabia",
+   "lat": 26.3,
+   "lon": 56.4,
+   "when": "Mon 14 Dec · disputed",
+   "headline": "Iran's navy says four tankers ablaze in eastern Hormuz, blames mines; says strait remains mined and closed",
    "facts": [
-    "UKMTO: tanker hit 00:05 GMT Mon ~11 nm NE of Limah, Oman; fire, no casualties (Cyprus Mail)",
-    "Iranian accounts: 8 vessels hit by mines since Dec 13 (IntelliNews via Yahoo)",
-    "CENTCOM: no ships hit mines in recognised lanes (IntelliNews via Yahoo)",
-    "IMO tally before latest strikes: 157 incidents, 27 seafarer deaths (Splash247)"
+    "Navy statement via Tasnim; says 4th tanker had switched off its transponder (Reuters)",
+    "Iran's navy says this stands despite a US Central Command statement to the contrary (Reuters)",
+    "Houthis claim 5 operations on Saudi targets Sat incl. Jeddah port, East-West pipeline (HDFC Sky)",
+    "Brent +0.8% to $85.47 at 13:59 UK time (Invezz)"
    ],
    "sources": [
     {
-     "name": "Cyprus Mail (Reuters)",
-     "url": "https://cyprus-mail.com/2026/12/14/fresh-tanker-attack-in-hormuz-puts-shipping-companies-on-alert"
+     "name": "BOE Report (Reuters)",
+     "url": "https://boereport.com/2026/12/14/four-tankers-ablaze-in-strait-of-hormuz-iran-says-blaming-mines/"
     },
     {
-     "name": "Yahoo (IntelliNews)",
-     "url": "https://www.yahoo.com/news/world/articles/iran-says-three-tankers-hit-083625783.html"
+     "name": "Quartz",
+     "url": "https://qz.com/oil-climbs-four-month-lows-houthi-attacks-saudi-121426"
     },
     {
-     "name": "Splash247",
-     "url": "https://splash247.com/no-respite-for-tankers-in-hormuz/"
+     "name": "Invezz",
+     "url": "https://invezz.com/news/2026/12/14/oil-price-today-opec-cuts-2026-demand-growth-saudi-output-falls/"
+    },
+    {
+     "name": "HDFC Sky",
+     "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-14-2026-brent-rises-0-8percent-to-85-5-after-four-month-low-houthi-attacks-stoke-supply-concerns"
+    }
+   ]
+  },
+  {
+   "id": "meta-outage",
+   "layer": "news",
+   "place": "Meta · Instagram, WhatsApp, Facebook",
+   "lat": 37.48,
+   "lon": -122.15,
+   "when": "Sun night – Mon 14 Dec",
+   "headline": "Meta apps disrupted worldwide; Meta says it is working to restore service and apologised (CNBC)",
+   "facts": [
+    "About 30,000 Instagram reports in the US by dawn (Sortiraparis)",
+    "Status page: major disruption to WhatsApp Business Platform, Ads Manager, Marketing API (AFP)",
+    "WhatsApp 10,280+ reports at 10:06 IST (Goodreturns)",
+    "No cause given by Meta (Cyber Security News)"
+   ],
+   "sources": [
+    {
+     "name": "Sortiraparis",
+     "url": "https://www.sortiraparis.com/en/news/in-paris/articles/361226-instagram-whatsapp-and-facebook-outage-meta-apps-disrupted-this-monday-december-14-2026"
+    },
+    {
+     "name": "Goodreturns",
+     "url": "https://www.goodreturns.in/news/meta-outage-today-december-14-2026-why-your-whatsapp-instagram-facebook-whatsapp-business-is-down-1553551.html"
+    },
+    {
+     "name": "Cyber Security News",
+     "url": "https://cybersecuritynews.com/meta-outage/"
+    }
+   ]
+  },
+  {
+   "id": "bmy-trial",
+   "layer": "news",
+   "place": "Bristol Myers Squibb · Princeton, NJ",
+   "lat": 40.35,
+   "lon": -74.66,
+   "when": "Mon 14 Dec",
+   "headline": "Bristol Myers Squibb shares fall about 8% after milvexian stroke-prevention trial misses main goal",
+   "facts": [
+    "BMY −8.3% at midday (AP via BNN Bloomberg)",
+    "Worst S&P 500 performer at 12:21 ET, −8.7% (TheStreet)"
+   ],
+   "sources": [
+    {
+     "name": "BNN Bloomberg (AP)",
+     "url": "https://bnnbloomberg.ca/markets/2026/12/14/us-stocks-remain-relatively-steady-following-last-weeks-sell-off"
+    },
+    {
+     "name": "TheStreet Pro",
+     "url": "https://pro.thestreet.com/stock-market-today/2026-12-14"
+    }
+   ]
+  },
+  {
+   "id": "ua-1214",
+   "layer": "news",
+   "place": "Zaporizhzhia · Dnipro · Taganrog",
+   "lat": 47.84,
+   "lon": 35.14,
+   "when": "Sun 13 – Mon 14 Dec",
+   "headline": "Russian attacks kill 3, injure 29 across Ukraine in a day; drone hits Zaporizhzhia hospital",
+   "facts": [
+    "Hospital fire; 6 injured, 29 patients evacuated (Emergency Service via Kyiv Independent)",
+    "Suburban train hit in Dnipropetrovsk region; 1 woman killed (Euronews)",
+    "Power outages in 7 oblasts after energy strikes (Energy Ministry via Kyiv Independent)",
+    "Taganrog fires; Russia's MoD says 248 Ukrainian drones intercepted (AP)"
+   ],
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russian-attacks-kill-3-injure-29-across-ukraine-over-past-day-as-russian-forces-strike-hospital-in-zaporizhzhia/"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/14/russia-hits-trains-hospitals-in-ukraine-ukraine-strikes-depots-in-taganrog-voronezh"
+    },
+    {
+     "name": "KSAT (AP)",
+     "url": "https://www.ksat.com/news/world/2026/12/14/russia-likely-to-escalate-attacks-on-ukraine-and-avoid-war-with-nato-uk-intelligence-says/"
     }
    ]
   },
@@ -80,718 +161,594 @@
    "lat": 29.35,
    "lon": 47.52,
    "when": "Mon 14 Dec dawn",
-   "headline": "IRGC says it struck Ali Al Salem air base used by US forces; Kuwait says air defences intercepted drones",
+   "headline": "IRGC says it targeted a communications centre at Ali Al Salem guiding US drones; Kuwait army says air defences responded",
    "facts": [
-    "IRGC: target was a command centre guiding US drones (IRNA via Al Jazeera)",
-    "Kuwait foreign ministry: a dangerous escalation and violation of sovereignty (AFP)",
-    "No damage or casualties reported (AP)",
-    "IRGC says a US strike on a Hengam Island telecom tower late Sun failed (AFP)"
+    "Kuwait army: explosions heard were air-defence interceptions (Al Jazeera)",
+    "IRGC also says a US strike on a Hengam Island telecom tower failed (IRNA via Al Jazeera)"
    ],
    "sources": [
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase"
-    },
-    {
-     "name": "Malay Mail (AFP)",
-     "url": "https://www.malaymail.com/news/world/2026/12/14/iran-hits-kuwait-with-drone-strike-gulf-nation-condemns-dangerous-escalation/247165"
-    },
-    {
-     "name": "KSAT (AP)",
-     "url": "https://www.ksat.com/news/world/2026/12/14/iran-claims-drone-attack-on-air-base-in-kuwait-used-by-the-us-military-and-other-mideast-news/"
-    }
-   ]
-  },
-  {
-   "id": "ua-1214",
-   "layer": "news",
-   "place": "Dnipro · Uman · Zaporizhzhia · Ukraine",
-   "lat": 48.46,
-   "lon": 35.05,
-   "when": "Overnight to Mon 14 Dec",
-   "headline": "Russia launched 123 drones overnight, 93 downed or suppressed (Air Force); commuter train hit in Dnipropetrovsk region",
-   "facts": [
-    "Train stopped and evacuated before strike; 1 woman killed (Ukrzaliznytsia via Kyiv Post)",
-    "Hits at 21 locations; 99 were jet-powered Shahed-type drones (Air Force via RBC-Ukraine)",
-    "Regional officials: 1 dead, at least 9 injured across regions (ZMINA)",
-    "Uman: power transmission line damaged (ZMINA)"
-   ],
-   "sources": [
-    {
-     "name": "Kyiv Post",
-     "url": "https://www.kyivpost.com/post/92885"
-    },
-    {
-     "name": "RBC-Ukraine",
-     "url": "https://newsukraine.rbc.ua/news/russia-launches-123-drones-at-ukraine-how-1797234779.html"
-    },
-    {
-     "name": "ZMINA",
-     "url": "https://zmina.info/en/news-en/one-dead-and-at-least-nine-injured-in-overnight-russian-drone-barrage/"
-    }
-   ]
-  },
-  {
-   "id": "serbia",
-   "layer": "news",
-   "place": "Baric · Obrenovac · Serbia",
-   "lat": 44.65,
-   "lon": 20.26,
-   "when": "Sat 12 Dec ~03:30 local · mourning Sun–Tue",
-   "headline": "Serbia holds 3 days of national mourning after Prva Iskra blasts; 14 dead, 1,727 injured (health minister)",
-   "facts": [
-    "Acting President Cupic: no timeline for evacuees' return amid occasional detonations (Kyiv Independent)",
-    "About 6,000 evacuated; Belgrade Fair halls prepared for housing (IOL)",
-    "VBA head: cannot yet say if sabotage, accident or human error (IOL)"
-   ],
-   "sources": [
-    {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/serbia-begins-3-days-of-mourning-as-more-victims-reported-killed-in-massive-blast/"
-    },
-    {
-     "name": "IOL (AFP)",
-     "url": "https://iol.co.za/news/world/2026-12-14-serbia-declares-three-days-of-mourning-after-factory-blasts-kill-14/"
-    }
-   ]
-  },
-  {
-   "id": "woolies",
-   "layer": "news",
-   "place": "Sydney · Australia",
-   "lat": -33.87,
-   "lon": 151.21,
-   "when": "Online down since 8 Dec · Mon update",
-   "headline": "Woolworths shares fall 4.7% as cyber attacks cost about A$180M in lost sales; online shopping still offline",
-   "facts": [
-    "A$140M of Australian food sales lost 8–13 Dec (Woolworths via ABC)",
-    "eCommerce closed; no restore timeframe given (ABC)",
-    "Distribution and store disruptions in Australia and New Zealand (ABC)",
-    "About 14M customer records in first breach (Retailbiz)"
-   ],
-   "sources": [
-    {
-     "name": "ABC News (Australia)",
-     "url": "https://www.abc.net.au/news/2026-12-14/woolworths-shares-drop-after-cyber-attack-hack/107498898"
-    },
-    {
-     "name": "Retailbiz",
-     "url": "https://www.retailbiz.com.au/latest-news/woolworths-cyber-attacks-so-far-cost-retailer-180m/"
     }
    ]
   }
  ],
  "status": [
   {
-   "name": "Meta apps · WhatsApp, Instagram",
-   "state": "Disrupted",
-   "s": "var(--warn)",
-   "note": "User reports from ~04:22 UTC Mon; WhatsApp Business API flagged.",
+   "name": "Airports · MIA, MCO",
+   "state": "Ground stops",
+   "s": "var(--down)",
+   "note": "Thunderstorms; MCO ground delays to 7:59 p.m. ET.",
    "src": {
-    "name": "Goodreturns",
-    "url": "https://www.goodreturns.in/news/meta-outage-today-december-14-2026-why-your-whatsapp-instagram-facebook-whatsapp-business-is-down-1553551.html"
+    "name": "RusTourismNews",
+    "url": "https://www.rustourismnews.com/2026/12/14/faa-issues-second-ground-stop-at-orlando-airport-as-flight-delays-exceed-150-minutes/"
    }
   },
   {
    "name": "Shipping · Hormuz",
-   "state": "Strikes reported",
+   "state": "Closed (Iran)",
    "s": "var(--down)",
-   "note": "UKMTO: tanker hit off Limah; Iran claims mine hits.",
+   "note": "Iran navy says strait mined and closed; US disputes.",
    "src": {
-    "name": "Cyprus Mail (Reuters)",
-    "url": "https://cyprus-mail.com/2026/12/14/fresh-tanker-attack-in-hormuz-puts-shipping-companies-on-alert"
+    "name": "BOE Report (Reuters)",
+    "url": "https://boereport.com/2026/12/14/four-tankers-ablaze-in-strait-of-hormuz-iran-says-blaming-mines/"
    }
   },
   {
-   "name": "Ukraine rail · Dnipropetrovsk",
-   "state": "Struck",
-   "s": "var(--down)",
-   "note": "Commuter train hit; 1 killed.",
+   "name": "Meta apps · Instagram, WhatsApp",
+   "state": "Restoring",
+   "s": "var(--warn)",
+   "note": "Meta says working to restore service.",
    "src": {
-    "name": "Kyiv Post",
-    "url": "https://www.kyivpost.com/post/92885"
+    "name": "Sortiraparis",
+    "url": "https://www.sortiraparis.com/en/news/in-paris/articles/361226-instagram-whatsapp-and-facebook-outage-meta-apps-disrupted-this-monday-december-14-2026"
    }
   },
   {
-   "name": "Prva Iskra · Baric, Serbia",
-   "state": "Mourning",
+   "name": "Ukraine power grid",
+   "state": "Outages",
    "s": "var(--down)",
-   "note": "14 dead; occasional detonations; evacuees not back.",
+   "note": "Consumers cut in 7 oblasts after strikes.",
    "src": {
     "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/serbia-begins-3-days-of-mourning-as-more-victims-reported-killed-in-massive-blast/"
-   }
-  },
-  {
-   "name": "Woolworths online · AU/NZ",
-   "state": "Online down",
-   "s": "var(--down)",
-   "note": "No restore timeframe; A$180M sales lost.",
-   "src": {
-    "name": "ABC News (Australia)",
-    "url": "https://www.abc.net.au/news/2026-12-14/woolworths-shares-drop-after-cyber-attack-hack/107498898"
-   }
-  },
-  {
-   "name": "Principal Financial · 401(k)",
-   "state": "Down",
-   "s": "var(--down)",
-   "note": "Offline since Dec 2; no restore date.",
-   "src": {
-    "name": "Fast Company",
-    "url": "https://www.fastcompany.com/91655460/is-my-401k-safe-principal-financial-outage-and-lack-of-communication-pushes-customers-to-the-brink"
+    "url": "https://kyivindependent.com/russian-attacks-kill-3-injure-29-across-ukraine-over-past-day-as-russian-forces-strike-hospital-in-zaporizhzhia/"
    }
   },
   {
    "name": "Florida · flood watch",
    "state": "Storms",
    "s": "var(--warn)",
-   "note": "Watch through Tue evening; 3–6 in, locally 10.",
+   "note": "Watch through 7 p.m. Tue; WPC level 3 of 4.",
    "src": {
     "name": "WKMG ClickOrlando",
     "url": "https://www.clickorlando.com/weather/2026/12/14/heavy-rain-and-strong-storms-increasing-flooding-threat-heres-the-latest-timeline/"
    }
   },
   {
-   "name": "G20 · Florida's Turnpike",
-   "state": "Closures",
-   "s": "var(--warn)",
-   "note": "~70-mile closures in 4-hour windows from Dec 14.",
+   "name": "St. Johns River · Lake Harney",
+   "state": "Record crest",
+   "s": "var(--down)",
+   "note": "11.5 ft Sun night, above previous record.",
    "src": {
-    "name": "CBS Miami",
-    "url": "https://www.cbsnews.com/miami/news/south-florida-g20-traffic-impacts-december-2026/"
+    "name": "Weatherboy",
+    "url": "https://weatherboy.com/tornado-warnings-flash-flooding-hit-florida-as-storms-intensify/"
+   }
+  },
+  {
+   "name": "Beirut · central bank entrance",
+   "state": "Blocked",
+   "s": "var(--warn)",
+   "note": "Pro-Hezbollah protesters; rally called for Tue.",
+   "src": {
+    "name": "Al Jazeera (Reuters)",
+    "url": "https://www.aljazeera.com/news/2026/12/14/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank"
+   }
+  },
+  {
+   "name": "DFW · approach control",
+   "state": "Recovered",
+   "s": "var(--up)",
+   "note": "Two staffing ground stops Sun evening, lifted.",
+   "src": {
+    "name": "RusTourismNews (DFW)",
+    "url": "https://www.rustourismnews.com/2026/12/14/dallas-fort-worth-airport-hit-by-two-faa-ground-stops-due-to-staffing-shortage/"
    }
   }
  ],
  "kpis": [
   {
-   "v": 10280,
+   "v": 156,
    "fmt": "n",
-   "what": "WhatsApp outage reports on Downdetector at 10:06 IST Mon (Goodreturns)",
+   "what": "US flight cancellations by noon ET Mon as Florida storms trigger ground stops (FlightAware via TheTravel)",
    "c": "var(--c-news)",
    "src": {
-    "name": "Goodreturns",
-    "url": "https://www.goodreturns.in/news/meta-outage-today-december-14-2026-why-your-whatsapp-instagram-facebook-whatsapp-business-is-down-1553551.html"
+    "name": "TheTravel",
+    "url": "https://www.thetravel.com/faa-halts-miami-international-airport-flights-cancellations-hit-triple-digits-us-airlines/"
    }
   },
   {
-   "v": 8,
+   "v": 4,
    "fmt": "n",
-   "what": "vessels Iranian accounts say hit mines since Dec 13; CENTCOM denies mine strikes",
+   "what": "tankers Iran's navy says caught fire in eastern Hormuz Mon, blaming mines (Reuters)",
    "c": "var(--c-war)",
    "src": {
-    "name": "Yahoo (IntelliNews)",
-    "url": "https://www.yahoo.com/news/world/articles/iran-says-three-tankers-hit-083625783.html"
+    "name": "BOE Report (Reuters)",
+    "url": "https://boereport.com/2026/12/14/four-tankers-ablaze-in-strait-of-hormuz-iran-says-blaming-mines/"
    }
   },
   {
    "v": 123,
    "fmt": "n",
-   "what": "Russian drones launched at Ukraine overnight, 93 downed or suppressed (Air Force)",
+   "what": "Russian drones launched overnight, 93 intercepted by 8:30 a.m. (Air Force via Kyiv Independent)",
    "c": "var(--c-war)",
    "src": {
-    "name": "Kyiv Post",
-    "url": "https://www.kyivpost.com/post/92885"
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/russian-attacks-kill-3-injure-29-across-ukraine-over-past-day-as-russian-forces-strike-hospital-in-zaporizhzhia/"
    }
   },
   {
-   "v": 85.68,
+   "v": 85.47,
    "fmt": "n",
-   "what": "$ Brent at 03:59 GMT Mon, +1.07% (Reuters)",
+   "what": "$ Brent at 13:59 UK time Mon, +0.8% (Invezz)",
    "c": "var(--c-markets)",
    "src": {
-    "name": "Cyprus Mail (Reuters)",
-    "url": "https://cyprus-mail.com/2026/12/14/fresh-tanker-attack-in-hormuz-puts-shipping-companies-on-alert"
+    "name": "Invezz",
+    "url": "https://invezz.com/news/2026/12/14/oil-price-today-opec-cuts-2026-demand-growth-saudi-output-falls/"
    }
   },
   {
    "v": 6,
    "fmt": "n",
-   "what": "Crypto Fear & Greed, extreme fear (alternative.me)",
+   "what": "Crypto Fear & Greed, extreme fear (NewsBTC)",
    "c": "var(--c-crypto)",
    "src": {
-    "name": "CryptoTicker",
-    "url": "https://cryptoticker.io/en/efg-bank-solana-tokenized-trades-sol-price-57"
+    "name": "NewsBTC",
+    "url": "https://www.newsbtc.com/bitcoin-news/is-crypto-a-good-investment/"
    }
   },
   {
-   "v": 10,
+   "v": 11.5,
    "fmt": "n",
-   "what": "in. of rain possible in spots along Central Florida's I-4 corridor through Mon night (WKMG)",
+   "what": "ft St. Johns River crest at Lake Harney, above previous record (Weatherboy)",
    "c": "var(--c-weather)",
    "src": {
-    "name": "WKMG ClickOrlando",
-    "url": "https://www.clickorlando.com/weather/2026/12/14/heavy-rain-and-strong-storms-increasing-flooding-threat-heres-the-latest-timeline/"
+    "name": "Weatherboy",
+    "url": "https://weatherboy.com/tornado-warnings-flash-flooding-hit-florida-as-storms-intensify/"
    }
   }
  ],
  "econ": [
   {
    "name": "S&P 500",
-   "val": "7,066.17",
+   "val": "7,023.86",
    "chg": [
     [
-     "Fri close",
-     0.28
-    ],
-    [
-     "Week",
-     -3.16
+     "Mon ~12:44 ET",
+     -0.6
     ]
    ],
-   "ctx": "YTD +3.22%; futures +0.5% Mon (AP)",
+   "ctx": "Early high +0.9% (AP); last week down more than 3% (24/7 Wall St.)",
    "src": {
-    "name": "CEO Economy",
-    "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-11"
+    "name": "Yahoo Finance (Motley Fool)",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-14-173425426.html"
    }
   },
   {
    "name": "Nasdaq Composite",
-   "val": "23,587.96",
+   "val": "23,470.43",
    "chg": [
     [
-     "Fri close",
-     1.09
-    ],
-    [
-     "Week",
-     -2.48
+     "Mon ~12:44 ET",
+     -0.5
     ]
    ],
-   "ctx": "YTD +1.49%",
+   "ctx": "Up 1.03% at ~10:11 ET; last week −2.5%",
    "src": {
-    "name": "CEO Economy",
-    "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-11"
+    "name": "Yahoo Finance (Motley Fool)",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-14-173425426.html"
    }
   },
   {
    "name": "Dow Jones",
-   "val": "48,993.88",
+   "val": "48,668.32",
    "chg": [
     [
-     "Fri close",
-     -0.31
-    ],
-    [
-     "Week",
-     -3.48
+     "Mon ~12:44 ET",
+     -0.66
     ]
    ],
-   "ctx": "−154.71 pts Fri; YTD +1.94%",
+   "ctx": "−325.56 pts; last week −3.5%",
    "src": {
-    "name": "CEO Economy",
-    "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-11"
+    "name": "Yahoo Finance (Motley Fool)",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-14-173425426.html"
    }
   },
   {
    "name": "Russell 2000",
-   "val": "2,646.16",
+   "val": "2,627.26",
    "chg": [
     [
-     "Fri close",
-     -0.26
-    ],
-    [
-     "Week",
-     -4.57
+     "Mon ~12:44 ET",
+     -0.71
     ]
    ],
-   "ctx": "YTD +6.62%",
+   "ctx": "−18.90 pts",
    "src": {
-    "name": "Portfolio Terminal",
-    "url": "https://portfolio-terminal.com/markets/stock-market-close/december-11-2026"
+    "name": "Yahoo Finance (Motley Fool)",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-14-173425426.html"
    }
   },
   {
    "name": "VIX",
-   "val": "23.25",
+   "val": "24.53",
    "chg": [
     [
-     "Fri",
-     -11.36
-    ],
-    [
-     "Week",
-     7.29
+     "Mon ~12:44 ET",
+     5.5
     ]
    ],
-   "ctx": "Down 2.98 pts Fri",
+   "ctx": "+1.28 pts",
    "src": {
-    "name": "CEO Economy",
-    "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-11"
+    "name": "Yahoo Finance (Motley Fool)",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-14-173425426.html"
    }
   },
   {
    "name": "10-yr Treasury",
-   "val": "4.88",
+   "val": "4.85",
    "unit": "%",
    "bp": [
     [
-     "Fri",
+     "Mon 12:21 ET",
      -5
     ]
    ],
-   "ctx": "2-yr 4.74%, 30-yr 5.26%",
+   "ctx": "From 4.88% Fri; 5.08% earlier this month (AP)",
    "src": {
-    "name": "CEO Economy",
-    "url": "https://ceoeconomy.com/article/markets-wrap-2026-12-11"
+    "name": "TheStreet Pro",
+    "url": "https://pro.thestreet.com/stock-market-today/2026-12-14"
    }
   },
   {
    "name": "Brent crude",
-   "val": "$85.68",
+   "val": "$85.47",
    "chg": [
     [
-     "Mon 03:59 GMT",
-     1.07
+     "Mon 13:59 UK",
+     0.8
     ]
    ],
-   "ctx": "Fri fell 6% to $84.77, lowest since August (AP)",
+   "ctx": "Fri settle $84.77, −6%; Mon high $86.19",
    "src": {
-    "name": "Cyprus Mail (Reuters)",
-    "url": "https://cyprus-mail.com/2026/12/14/fresh-tanker-attack-in-hormuz-puts-shipping-companies-on-alert"
+    "name": "Invezz",
+    "url": "https://invezz.com/news/2026/12/14/oil-price-today-opec-cuts-2026-demand-growth-saudi-output-falls/"
    }
   },
   {
    "name": "WTI crude",
-   "val": "$77.91",
-   "ctx": "Mon 03:59 GMT (Reuters)",
+   "val": "$77.83",
+   "chg": [
+    [
+     "Mon 13:59 UK",
+     0.8
+    ]
+   ],
+   "ctx": "January contract",
    "src": {
-    "name": "Cyprus Mail (Reuters)",
-    "url": "https://cyprus-mail.com/2026/12/14/fresh-tanker-attack-in-hormuz-puts-shipping-companies-on-alert"
+    "name": "Invezz",
+    "url": "https://invezz.com/news/2026/12/14/oil-price-today-opec-cuts-2026-demand-growth-saudi-output-falls/"
    }
   },
   {
    "name": "Gold",
-   "val": "$3,753.40",
+   "val": "$3,685.30",
    "chg": [
     [
-     "Fri",
-     0.2
-    ],
-    [
-     "Month",
-     2.39
+     "Mon ~12:44 ET",
+     -1.56
     ]
    ],
-   "ctx": "Futures; near $3,700 Mon (FinancialJuice)",
+   "ctx": "Futures, −58.40",
    "src": {
-    "name": "CEO Economy",
-    "url": "https://ceoeconomy.com/article/markets-wrap-2026-12-11"
+    "name": "Yahoo Finance (Motley Fool)",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-14-173425426.html"
    }
   },
   {
    "name": "US Dollar Index",
-   "val": "105.49",
+   "val": "105.92",
    "chg": [
     [
-     "Fri",
-     -0.17
+     "Mon 12:21 ET",
+     0.4
     ]
    ],
-   "ctx": "EUR/USD 1.0791; USD/JPY 161.37",
+   "ctx": "Near highest since March 2025 (TheStreet)",
    "src": {
-    "name": "CEO Economy",
-    "url": "https://ceoeconomy.com/article/markets-wrap-2026-12-11"
+    "name": "TheStreet Pro",
+    "url": "https://pro.thestreet.com/stock-market-today/2026-12-14"
    }
   },
   {
-   "name": "Asia · Mon",
-   "val": "Nikkei +2.1%",
+   "name": "OPEC · Dec report",
+   "val": "0.12 mb/d",
+   "ctx": "2026 demand growth, cut from 0.18; Saudi Nov output 9.30 mb/d, −12% m/m",
+   "src": {
+    "name": "Invezz",
+    "url": "https://invezz.com/news/2026/12/14/oil-price-today-opec-cuts-2026-demand-growth-saudi-output-falls/"
+   }
+  },
+  {
+   "name": "Movers Mon",
+   "val": "BMY −8.3%",
    "chg": [
     [
-     "Nikkei",
+     "Oracle",
+     3.4
+    ],
+    [
+     "JPMorgan",
+     -2.4
+    ],
+    [
+     "Micron",
      2.1
     ],
     [
-     "Kospi",
-     1.9
-    ],
-    [
-     "Hang Seng",
-     0.4
-    ],
-    [
-     "ASX 200",
-     -0.1
+     "Broadcom",
+     0.9
     ]
    ],
-   "ctx": "Nikkei 58,771.65; Kospi 5,160.50 (AP)",
+   "ctx": "Midday (AP); Oracle reports after close",
    "src": {
-    "name": "ClickOnDetroit (AP)",
-    "url": "https://www.clickondetroit.com/business/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off/"
+    "name": "BNN Bloomberg (AP)",
+    "url": "https://bnnbloomberg.ca/markets/2026/12/14/us-stocks-remain-relatively-steady-following-last-weeks-sell-off"
    }
   },
   {
-   "name": "Movers Fri",
-   "val": "Broadcom +8.72%",
+   "name": "Movers · TheStreet",
+   "val": "Chipotle −7.9%",
    "chg": [
     [
-     "Micron",
-     6.62
+     "Skydance",
+     11.4
     ],
     [
-     "Meta",
-     5.85
+     "Datadog",
+     7.3
     ],
     [
-     "Exxon",
-     -5.26
-    ],
-    [
-     "Chevron",
-     -5.53
+     "BMY",
+     -8.7
     ]
    ],
-   "ctx": "SOX +4.24%; CoreWeave −7.24%",
+   "ctx": "12:21 ET",
    "src": {
-    "name": "CEO Economy",
-    "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-11"
-   }
-  },
-  {
-   "name": "Airlines Fri",
-   "val": "United +10.8%",
-   "chg": [
-    [
-     "JETS ETF",
-     7.2
-    ],
-    [
-     "XLE",
-     -4.8
-    ]
-   ],
-   "ctx": "Company Chronicle",
-   "src": {
-    "name": "The Company Chronicle",
-    "url": "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026"
+    "name": "TheStreet Pro",
+    "url": "https://pro.thestreet.com/stock-market-today/2026-12-14"
    }
   }
  ],
  "mkt": [
   {
    "label": "S&P 500",
-   "day": 0.28,
-   "wk": -3.16
+   "day": -0.6,
+   "wk": -0.6
   },
   {
    "label": "Nasdaq",
-   "day": 1.09,
-   "wk": -2.48
+   "day": -0.5,
+   "wk": -0.5
   },
   {
    "label": "Dow",
-   "day": -0.31,
-   "wk": -3.48
+   "day": -0.66,
+   "wk": -0.66
   },
   {
    "label": "Russell 2000",
-   "day": -0.26,
-   "wk": -4.57
+   "day": -0.71,
+   "wk": -0.71
   },
   {
-   "label": "Semis (SOX)",
-   "day": 4.24,
-   "wk": -2.08
+   "label": "Bristol Myers",
+   "day": -8.3,
+   "wk": -8.3
+  },
+  {
+   "label": "Oracle",
+   "day": 3.4,
+   "wk": 3.4
   }
  ],
  "infl": [
   {
-   "k": "CPI · November",
-   "v": "−0.1% m/m",
-   "sub": "3.7% y/y; core 2.9% y/y (BLS)",
-   "src": {
-    "name": "CBS News",
-    "url": "https://cbsnews.com/news/cpi-report-inflation-november-2026"
-   }
-  },
-  {
    "k": "Fed · Dec 9",
    "v": "4.00–4.25%",
-   "sub": "+25 bp, 12-0 vote; next FOMC 26–27 Jan",
+   "sub": "+25 bp; median end-2027 projection 4.6% (NewsBTC)",
    "src": {
-    "name": "MAS Economics",
-    "url": "https://maseconomics.com/us-cpi-november-2026/"
+    "name": "NewsBTC",
+    "url": "https://www.newsbtc.com/bitcoin-news/is-crypto-a-good-investment/"
    }
   },
   {
    "k": "PPI · November",
    "v": "Due Tue 15 Dec",
-   "sub": "Forecast −0.2% m/m; FedWatch ~85% odds of Jan hike (Cointelegraph)",
+   "sub": "Retail sales Wed 16 Dec (AP)",
    "src": {
-    "name": "Cointelegraph",
-    "url": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?amp=&amp="
+    "name": "BNN Bloomberg (AP)",
+    "url": "https://bnnbloomberg.ca/markets/2026/12/14/us-stocks-remain-relatively-steady-following-last-weeks-sell-off"
+   }
+  },
+  {
+   "k": "Fed · Musalem",
+   "v": "“A few more rate increases”",
+   "sub": "St. Louis Fed; core inflation near 3.5% (TheStreet)",
+   "src": {
+    "name": "TheStreet Pro",
+    "url": "https://pro.thestreet.com/stock-market-today/2026-12-14"
    }
   },
   {
    "k": "Brazil Selic",
    "v": "13.75%",
-   "sub": "Rio Times",
+   "sub": "Held Dec 9; Nov 12-month inflation 4.82%",
    "src": {
-    "name": "Rio Times Rio brief",
-    "url": "https://www.riotimesonline.com/rio-de-janeiro-daily-brief-for-monday-december-14-2026"
+    "name": "Rio Times expat guide",
+    "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-monday-december-14-2026/"
    }
   },
   {
    "k": "Chile policy rate",
-   "v": "4.5%",
-   "sub": "Decision Tue 15 Dec, 21:00 UTC",
+   "v": "4.50%",
+   "sub": "Decision Tue 15 Dec",
    "src": {
-    "name": "Rio Times Pulse",
-    "url": "https://www.riotimesonline.com/latin-american-pulse-for-monday-december-14-2026/"
+    "name": "Rio Times expat guide",
+    "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-monday-december-14-2026/"
    }
   },
   {
    "k": "Argentina CPI · Nov",
    "v": "Due Tue 15 Dec",
-   "sub": "INDEC, 19:00 UTC; October 2.2%",
+   "sub": "Country risk 940 pts Dec 11",
    "src": {
-    "name": "Rio Times week ahead",
-    "url": "https://www.riotimesonline.com/key-market-events-for-the-week-of-december-14-18-2026/"
-   }
-  },
-  {
-   "k": "Colombia policy rate",
-   "v": "12.25%",
-   "sub": "Decision Fri 18 Dec",
-   "src": {
-    "name": "Rio Times week ahead",
-    "url": "https://www.riotimesonline.com/key-market-events-for-the-week-of-december-14-18-2026/"
+    "name": "Rio Times expat guide",
+    "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-monday-december-14-2026/"
    }
   }
  ],
  "chain": [
   [
-   "Wed 9 Dec",
-   "Fed raises 25 bp to 4.00–4.25%"
-  ],
-  [
-   "Thu 10 Dec",
-   "November CPI 3.7% y/y"
-  ],
-  [
    "Fri 11 Dec",
-   "Wall Street halts global sell-off: Nasdaq +1.1%, S&P 500 +0.3% (AP)"
+   "Brent settles $84.77, down 6% (Invezz)"
+  ],
+  [
+   "Sat 13 Dec",
+   "Houthis claim attacks on Saudi targets incl. East-West pipeline (HDFC Sky)"
   ],
   [
    "Mon 14 Dec",
-   "Asian shares mostly gain: Nikkei +2.1%, Kospi +1.9% (AP)"
+   "Oil climbs from four-month lows after Houthi attacks (Quartz)"
+  ],
+  [
+   "Mon 14 Dec",
+   "Brent +0.8% to $85.47 at 13:59 UK (Invezz)"
   ]
  ],
  "coins": [
   {
    "sym": "BTC",
    "name": "Bitcoin",
-   "px": "$47,278",
-   "ch": -2.44,
+   "px": "$47,306",
+   "ch": -2.26,
    "cc": "#f7931a",
    "src": {
-    "name": "Cointelegraph",
-    "url": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?amp=&amp="
+    "name": "FinFly (CoinGecko)",
+    "url": "https://finfly.news/en/crypto/crypto-prices-2026-12-14"
    },
-   "note": "Cointelegraph ticker, Mon 14 Dec"
+   "note": "CoinGecko via FinFly, Mon 14 Dec"
   },
   {
    "sym": "ETH",
    "name": "Ethereum",
-   "px": "$1,484",
-   "ch": -0.3,
+   "px": "$1,474",
+   "ch": -0.85,
    "cc": "#8c9eff",
    "src": {
-    "name": "Cointelegraph",
-    "url": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?amp=&amp="
+    "name": "FinFly (CoinGecko)",
+    "url": "https://finfly.news/en/crypto/crypto-prices-2026-12-14"
    },
-   "note": "Cointelegraph ticker, Mon 14 Dec"
+   "note": "CoinGecko via FinFly, Mon 14 Dec"
   },
   {
    "sym": "XRP",
    "name": "XRP",
-   "px": "$0.782",
-   "ch": -1.17,
+   "px": "$0.785",
+   "ch": -0.79,
    "cc": "#9fb6c8",
    "src": {
-    "name": "Cointelegraph",
-    "url": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?amp=&amp="
+    "name": "FinFly (CoinGecko)",
+    "url": "https://finfly.news/en/crypto/crypto-prices-2026-12-14"
    },
-   "note": "Cointelegraph ticker, Mon 14 Dec"
+   "note": "CoinGecko via FinFly, Mon 14 Dec"
   },
   {
    "sym": "BNB",
    "name": "BNB",
-   "px": "$447.11",
-   "ch": -1.96,
+   "px": "$445.95",
+   "ch": -2.35,
    "cc": "#f3ba2f",
    "src": {
-    "name": "Cointelegraph",
-    "url": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?amp=&amp="
+    "name": "FinFly (CoinGecko)",
+    "url": "https://finfly.news/en/crypto/crypto-prices-2026-12-14"
    },
-   "note": "Cointelegraph ticker, Mon 14 Dec"
+   "note": "CoinGecko via FinFly, Mon 14 Dec"
   },
   {
    "sym": "SOL",
    "name": "Solana",
-   "px": "$57.65",
-   "ch": -0.72,
+   "px": "$57.90",
+   "ch": -0.74,
    "cc": "#14f195",
    "src": {
-    "name": "Cointelegraph",
-    "url": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?amp=&amp="
+    "name": "FinFly (CoinGecko)",
+    "url": "https://finfly.news/en/crypto/crypto-prices-2026-12-14"
    },
-   "note": "Cointelegraph ticker, Mon 14 Dec"
+   "note": "CoinGecko via FinFly, Mon 14 Dec"
   },
   {
    "sym": "DOGE",
    "name": "Dogecoin",
-   "px": "$0.0478",
-   "ch": -2.37,
+   "px": "$0.0475",
+   "ch": -0.9,
    "cc": "#c2a633",
    "src": {
-    "name": "Cointelegraph",
-    "url": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?amp=&amp="
+    "name": "The Company Chronicle",
+    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-14-2026"
    },
-   "note": "Cointelegraph ticker, Mon 14 Dec"
+   "note": "Coinbase ~13:06 UTC via Company Chronicle"
   }
  ],
  "cstats": [
   [
-   "$1.79T",
-   "total crypto market cap, −1.8% in 24h; volume ~$42.7B (CoinGecko)",
+   "+500 BTC",
+   "Strategy bought Dec 7–13 for $23.8M at avg $47,590; holds 853,500 BTC (8-K via Company Chronicle)",
    {
-    "name": "Analytics Insight (CoinGecko)",
-    "url": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-slips-below-us48000-as-extreme-fear-weighs-on-sentiment"
+    "name": "The Company Chronicle",
+    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-14-2026"
    }
   ],
   [
    "+$571.3M",
-   "US spot BTC ETF net flow, five sessions to Dec 11; FBTC +$606.1M (Farside)",
+   "US spot BTC ETF net flow, week to Dec 11; −$238M over Thu–Fri (NewsBTC)",
    {
-    "name": "NewsBTC (Farside)",
+    "name": "NewsBTC",
     "url": "https://www.newsbtc.com/bitcoin-news/is-crypto-a-good-investment/"
    }
   ],
   [
-   "−20%+",
-   "BTC month to date; on pace for worst December since 2013 (CoinGlass via Cointelegraph)",
+   "−$21.8M",
+   "US spot ETH ETF flow last week, 11th straight weekly outflow (Company Chronicle)",
    {
-    "name": "Cointelegraph",
-    "url": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?amp=&amp="
+    "name": "The Company Chronicle",
+    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-14-2026"
    }
   ],
   [
-   "~$31M",
-   "XRP ETF outflows over two days (BitcoinWorld)",
+   "$30B+",
+   "BTC moved out of addresses with exposed public keys, Dec 3–10 (Chainalysis via Company Chronicle)",
    {
-    "name": "BitcoinWorld",
-    "url": "https://bitcoinworld.co.in/xrp-monero-dogecoin-bounce-december-14/"
+    "name": "The Company Chronicle",
+    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-14-2026"
    }
   ],
   [
-   "$5.13B",
-   "tokenized funds on Solana as of Nov 12 (CryptoTicker)",
+   "−$14.8M",
+   "Solana ETF outflow last week (ROIC.ai)",
    {
-    "name": "CryptoTicker",
-    "url": "https://cryptoticker.io/en/efg-bank-solana-tokenized-trades-sol-price-57"
+    "name": "ROIC.ai",
+    "url": "https://www.roic.ai/news/crypto-fear-index-plunges-to-6100-as-bitcoin-rally-fades-12-14-2026"
    }
   ]
  ],
@@ -801,13 +758,13 @@
    "name": "Robinhood",
    "badge": "Robinhood Chain · Bitstamp",
    "facts": [
-    "November crypto notional $14.9B, −12% m/m, −48% y/y; Bitstamp $8.4B (Crowdfund Insider)",
-    "Prediction markets +117% y/y; equity volume $348B, +73% y/y (Crowdfund Insider)"
+    "Event-contract revenue up more than 10x to $156M; crypto revenue −38% (24/7 Wall St.)",
+    "Market cap $53.26B vs Coinbase $21.82B (24/7 Wall St.)"
    ],
    "sources": [
     {
-     "name": "Crowdfund Insider",
-     "url": "https://www.crowdfundinsider.com/2026/12/329111-robinhood-crypto-trading-down-stock-trading-prediction-markets-up/"
+     "name": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/14/coinbases-biggest-opportunity-may-have-little-to-do-with-bitcoin"
     }
    ]
   },
@@ -815,17 +772,13 @@
    "name": "Coinbase",
    "badge": "Base · USDC",
    "facts": [
-    "Coinbase: all stored Bitcoin quantum-proof by Jan 19; 85% of assets by Feb 28 (Decrypt)",
-    "Coinbase Asset Management ~$44.9M tokenized funds vs BlackRock $2.9B (RWA.xyz via BeInCrypto)"
+    "Q3 stablecoin revenue $307M; average USDC in Coinbase products a record $22B (24/7 Wall St.)",
+    "COIN down about 57% year to date at Mon publication (24/7 Wall St.)"
    ],
    "sources": [
     {
-     "name": "Decrypt",
-     "url": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january"
-    },
-    {
-     "name": "BeInCrypto (RWA.xyz)",
-     "url": "https://beincrypto.com/coinbase-overtakes-blackrock-tokenized-funds/"
+     "name": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/14/coinbases-biggest-opportunity-may-have-little-to-do-with-bitcoin"
     }
    ]
   },
@@ -833,13 +786,17 @@
    "name": "Wall Street rails",
    "badge": "Banks · ETFs · custody",
    "facts": [
-    "EFG Bank completed two pilot tokenized trades on Solana; SBI Digital Markets issued tokens (CryptoTicker)",
-    "JPMorgan's MONY and JLTXX funds on Solana since Oct 22 (CryptoTicker)"
+    "PNC launched stablecoin payments with Coinbase Nov 9 (24/7 Wall St.)",
+    "Strategy raised its preferred buyback limit to $5B from $4B (Company Chronicle)"
    ],
    "sources": [
     {
-     "name": "CryptoTicker",
-     "url": "https://cryptoticker.io/en/efg-bank-solana-tokenized-trades-sol-price-57"
+     "name": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/14/coinbases-biggest-opportunity-may-have-little-to-do-with-bitcoin"
+    },
+    {
+     "name": "The Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-14-2026"
     }
    ]
   }
@@ -852,11 +809,39 @@
    "lat": 28.54,
    "lon": -81.38,
    "place": "US · Florida Peninsula, north Florida, SE Georgia",
-   "title": "Flood watch through Tue evening; 3–6 in. along I-4, spots near 10 in.; SPC level 2 of 5 Mon",
-   "text": "Second line with isolated tornado risk near Mon evening commute (WKMG). Hernando and Citrus schools closed Mon (Nacionale). River flood warnings in Alachua, Union, Baker, Nassau.",
+   "title": "Tornado Watch 726 for 22 counties to noon ET; WPC moderate (3 of 4) flood risk; flood watch through 7 p.m. Tue",
+   "text": "Radar estimates 2–6 in. already in Dixie, Lafayette, Taylor counties (NWS via Weatherboy). Forecast 3–6 in. on I-4, locally 10+ (WKMG). Coastal flood warning Levy, Citrus.",
    "src": {
-    "name": "WKMG ClickOrlando",
-    "url": "https://www.clickorlando.com/weather/2026/12/14/heavy-rain-and-strong-storms-increasing-flooding-threat-heres-the-latest-timeline/"
+    "name": "Weatherboy",
+    "url": "https://weatherboy.com/tornado-warnings-flash-flooding-hit-florida-as-storms-intensify/"
+   }
+  },
+  {
+   "id": "wx-sjr",
+   "icon": "flood",
+   "sev": "md",
+   "lat": 28.75,
+   "lon": -81.06,
+   "place": "US · St. Johns River, Central Florida",
+   "title": "Lake Harney crested above record at 11.5 ft Sun night; Sanford 8.4 ft vs 5.5 ft flood stage",
+   "text": "Astor forecast to crest near 4.3 ft early Tue afternoon, in major flood (Weatherboy).",
+   "src": {
+    "name": "Weatherboy",
+    "url": "https://weatherboy.com/tornado-warnings-flash-flooding-hit-florida-as-storms-intensify/"
+   }
+  },
+  {
+   "id": "wx-snow",
+   "icon": "snow",
+   "sev": "md",
+   "lat": 37.21,
+   "lon": -93.29,
+   "place": "US · Ozarks to Lower Michigan",
+   "title": "5–7 in. heavy wet snow in Springfield, MO; 4–6 in. in spots central Illinois to southern Michigan into Tue",
+   "text": "About 10.7M people in a winter-weather slight risk; Nashville from 65 F Mon to 23 F Tue night (Ryan Hall Y'all).",
+   "src": {
+    "name": "Ryan Hall Y'all",
+    "url": "https://ryanhallyall.com/news/florida-flash-flooding-and-level-2-storms-monday-snow-from-the-ozarks-to-michigan"
    }
   },
   {
@@ -866,8 +851,8 @@
    "lat": -15.9,
    "lon": 67.7,
    "place": "South Indian Ocean · open water",
-   "title": "Cyclone Bertrand 100 kt, 959 mb, moving SSW; JTWC forecasts subtropical by Wed",
-   "text": "JTWC warning 29, 03 UTC Mon. Mauritius: Class 1 warning for Rodrigues; pass ~400 km east, dangerous seas (Météo-France via Imaz Press).",
+   "title": "Cyclone Bertrand 100 kt, 959 mb, 575 nm SSW of Diego Garcia, moving SSW at 7 kt",
+   "text": "JTWC warning 29, 03 UTC Mon; forecast 90 kt by 00 UTC Tue. No land threat forecast.",
    "src": {
     "name": "Cyclocane (JTWC)",
     "url": "https://www.cyclocane.com/bertrand-storm-tracker/"
@@ -880,53 +865,25 @@
    "lat": -9.8,
    "lon": -166.1,
    "place": "South Pacific · NE of American Samoa",
-   "title": "Cyclone Yani 155 km/h, 970 hPa, 713 km NE of Pago Pago, moving SSE",
-   "text": "06 UTC Mon (Zoom Earth). CIMSS: reached Category 2 by 00 UTC Mon; models disagree on track.",
+   "title": "Cyclone Yani reached Category 2 by 00 UTC Mon",
+   "text": "Category 1 by 06 UTC Sun 13 Dec (CIMSS).",
    "src": {
-    "name": "Zoom Earth",
-    "url": "https://zoom.earth/storms/yani-2027/"
+    "name": "CIMSS",
+    "url": "https://cimss.ssec.wisc.edu/satellite-blog/archives/73351"
    }
   },
   {
-   "id": "wx-ne",
-   "icon": "snow",
-   "sev": "md",
-   "lat": 41.8,
-   "lon": -71.0,
-   "place": "US · Midwest to SE New England",
-   "title": "2–4 in. snow Missouri to Lower Michigan through Mon; high wind watches, gusts to 60 mph in SE New England Mon night",
-   "text": "About 50 mph gusts possible in eastern NYC, Long Island and coastal Connecticut (Newsweek via Nacionale).",
-   "src": {
-    "name": "Nacionale",
-    "url": "https://www.nacionale.com/en/articles/severe-weather-right-now-us-florida-storms-tonight-monday-december-14-outlook"
-   }
-  },
-  {
-   "id": "wx-ar",
+   "id": "wx-ecpe",
    "icon": "flood",
    "sev": "md",
-   "lat": -33.0,
-   "lon": -61.0,
-   "place": "Argentina · Buenos Aires, Santa Fe, Córdoba",
-   "title": "SMN orange storm alerts for central provinces; local flooding and hail risk, easing Tue",
-   "text": "Alerts issued Sun 13 Dec (Rio Times).",
+   "lat": -2.19,
+   "lon": -79.89,
+   "place": "Ecuador · Peru",
+   "title": "IOM: thousands affected by El Niño floods in each of Ecuador and Peru",
+   "text": "Peru declared a 90-day national health emergency Sun 13 Dec over El Niño risks (Rio Times).",
    "src": {
-    "name": "Rio Times Pulse",
-    "url": "https://www.riotimesonline.com/latin-american-pulse-for-monday-december-14-2026/"
-   }
-  },
-  {
-   "id": "wx-pe",
-   "icon": "heat",
-   "sev": "lo",
-   "lat": -12.05,
-   "lon": -77.04,
-   "place": "Peru · nationwide",
-   "title": "Peru declares 90-day national health emergency over El Niño risks",
-   "text": "Supreme decree Sun 13 Dec cites disease outbreaks and hospital overload risk (Rio Times).",
-   "src": {
-    "name": "Rio Times Pulse",
-    "url": "https://www.riotimesonline.com/latin-american-pulse-for-monday-december-14-2026/"
+    "name": "Americas Migration Brief",
+    "url": "https://www.migrationbrief.com/p/americas-migration-brief-december-14-26"
    }
   }
  ],
@@ -950,12 +907,12 @@
    }
   },
   {
-   "k": "Florida November rain",
-   "v": "3 records",
-   "sub": "Melbourne, Daytona Beach, Fort Lauderdale wettest Novembers on record",
+   "k": "Lake Harney, FL",
+   "v": "11.5 ft",
+   "sub": "Record crest Sun 9:30 p.m. (Weatherboy)",
    "src": {
-    "name": "The Weather Channel",
-    "url": "https://weather.com/2026/12/14/news/weather/florida-el-nino-flood-rain-forecast"
+    "name": "Weatherboy",
+    "url": "https://weatherboy.com/tornado-warnings-flash-flooding-hit-florida-as-storms-intensify/"
    }
   }
  ],
@@ -965,87 +922,78 @@
    "name": "Middle East",
    "lat": 26.3,
    "lon": 56.4,
-   "place": "Hormuz · Kuwait · Gaza · Yemen · Lebanon",
+   "place": "Hormuz · Kuwait · Saudi Arabia · Lebanon",
    "stats": [
     [
-     "8",
-     "vessels Iranian accounts say hit mines since Dec 13; CENTCOM denies (IntelliNews)"
+     "4",
+     "tankers Iran's navy says caught fire Mon, blaming mines; US disputes (Reuters)"
     ],
     [
-     "1,735",
-     "Palestinians killed since ceasefire (Gaza Health Ministry via Euronews)"
+     "5",
+     "operations Houthis say they ran against Saudi targets Sat (Houthi military spokesperson via HDFC Sky)"
     ]
    ],
    "facts": [
-    "UKMTO: projectile struck tanker off Limah, Oman, Mon; no casualties (Cyprus Mail)",
-    "IRGC claims strike on Kuwait's Ali Al Salem base; Kuwait says drones intercepted (AFP)",
-    "Gaza civil defence: 7 killed Sun incl. a 7-year-old girl (Euronews)",
-    "Houthis say airstrike hit Hodeida hospital, killing 7; blame Saudi Arabia (AP)"
+    "Iran's navy: strait remained mined and closed to violating vessels (Reuters)",
+    "IRGC says it targeted a communications centre at Kuwait's Ali Al Salem base (Al Jazeera)",
+    "Pro-Hezbollah protesters blocked Lebanon central bank entrance in Beirut (Reuters via Al Jazeera)"
    ],
    "sources": [
     {
-     "name": "Cyprus Mail (Reuters)",
-     "url": "https://cyprus-mail.com/2026/12/14/fresh-tanker-attack-in-hormuz-puts-shipping-companies-on-alert"
+     "name": "BOE Report (Reuters)",
+     "url": "https://boereport.com/2026/12/14/four-tankers-ablaze-in-strait-of-hormuz-iran-says-blaming-mines/"
     },
     {
-     "name": "Yahoo (IntelliNews)",
-     "url": "https://www.yahoo.com/news/world/articles/iran-says-three-tankers-hit-083625783.html"
+     "name": "HDFC Sky",
+     "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-14-2026-brent-rises-0-8percent-to-85-5-after-four-month-low-houthi-attacks-stoke-supply-concerns"
     },
     {
-     "name": "Splash247",
-     "url": "https://splash247.com/no-respite-for-tankers-in-hormuz/"
-    },
-    {
-     "name": "Malay Mail (AFP)",
-     "url": "https://www.malaymail.com/news/world/2026/12/14/iran-hits-kuwait-with-drone-strike-gulf-nation-condemns-dangerous-escalation/247165"
+     "name": "Quartz",
+     "url": "https://qz.com/oil-climbs-four-month-lows-houthi-attacks-saudi-121426"
     },
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase"
     },
     {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/14/at-least-seven-palestinians-including-one-child-killed-in-israeli-attacks-across-gaza-civi"
-    },
-    {
-     "name": "KSAT (AP)",
-     "url": "https://www.ksat.com/news/world/2026/12/14/iran-claims-drone-attack-on-air-base-in-kuwait-used-by-the-us-military-and-other-mideast-news/"
+     "name": "Al Jazeera (Reuters)",
+     "url": "https://www.aljazeera.com/news/2026/12/14/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank"
     }
    ]
   },
   {
    "id": "w-ua",
    "name": "Russia · Ukraine",
-   "lat": 48.46,
-   "lon": 35.05,
-   "place": "Dnipropetrovsk · Zaporizhzhia · Cherkasy",
+   "lat": 47.84,
+   "lon": 35.14,
+   "place": "Zaporizhzhia · Dnipropetrovsk · Taganrog",
    "stats": [
     [
      "123 · 93",
-     "drones launched · downed or suppressed overnight to Mon (Air Force via Kyiv Post)"
+     "drones launched · intercepted overnight to 8:30 a.m. Mon (Air Force via Kyiv Independent)"
     ],
     [
-     "21",
-     "locations hit by drones (Air Force via RBC-Ukraine)"
+     "248",
+     "Ukrainian drones Russia's Defense Ministry says it intercepted overnight (AP)"
     ]
    ],
    "facts": [
-    "Commuter train hit in Dnipropetrovsk region; 1 woman killed (Kyiv Post)",
-    "Dnipro: 1 killed, 4 injured; Zaporizhzhia: 3 injured (ZMINA)",
-    "Uman: 2 elderly injured; power line damaged (ZMINA)"
+    "3 killed, 29 injured across Ukraine in past day (local authorities via Kyiv Independent)",
+    "Zaporizhzhia hospital hit; 29 patients evacuated (Emergency Service)",
+    "UK JIC: Russia likely to escalate in Ukraine, avoid war with NATO (AP)"
    ],
    "sources": [
     {
-     "name": "Kyiv Post",
-     "url": "https://www.kyivpost.com/post/92885"
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russian-attacks-kill-3-injure-29-across-ukraine-over-past-day-as-russian-forces-strike-hospital-in-zaporizhzhia/"
     },
     {
-     "name": "RBC-Ukraine",
-     "url": "https://newsukraine.rbc.ua/news/russia-launches-123-drones-at-ukraine-how-1797234779.html"
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/14/russia-hits-trains-hospitals-in-ukraine-ukraine-strikes-depots-in-taganrog-voronezh"
     },
     {
-     "name": "ZMINA",
-     "url": "https://zmina.info/en/news-en/one-dead-and-at-least-nine-injured-in-overnight-russian-drone-barrage/"
+     "name": "KSAT (AP)",
+     "url": "https://www.ksat.com/news/world/2026/12/14/russia-likely-to-escalate-attacks-on-ukraine-and-avoid-war-with-nato-uk-intelligence-says/"
     }
    ]
   },
@@ -1054,34 +1002,38 @@
    "name": "Africa · Sudan",
    "lat": 15.6,
    "lon": 32.55,
-   "place": "Khartoum · Blue Nile · Sennar · Kordofan",
+   "place": "Khartoum · Blue Nile · Kordofan · Nyala",
    "stats": [
     [
-     "382,252",
-     "displaced from Kordofan states, Oct 2025–Oct 2026 (IOM via Tasnim)"
+     "14",
+     "civilians killed in RSF raids in South Kordofan, Dec 8 (sources to Al Jazeera)"
     ],
     [
-     "1,830",
-     "displaced from Kordofan in one day, Dec 6 (IOM via Tasnim)"
+     "30,000+",
+     "displaced families, official statistics cited by Al Jazeera"
     ]
    ],
    "facts": [
-    "Army says RSF drones launched from Ethiopia targeted Khartoum at dawn Mon; intercepted (Sudan Tribune)",
-    "Drone attacks also hit Ed Damazin and Singah; no casualties reported (Sudan Tribune)",
-    "RSF and Ethiopia made no immediate comment; Addis Ababa has denied past claims (Anadolu)"
+    "SAF: air defences repelled suicide drones over Khartoum Mon; says launched from Ethiopia (SUNA)",
+    "Army says RSF massing in Ethiopia's Amhara region; Egypt raised border buildup with US (Sudan Tribune)",
+    "RSF-led Ta'sis government launched a news agency in Nyala Sat (Radio Tamazuj)"
    ],
    "sources": [
     {
+     "name": "allAfrica (SUNA)",
+     "url": "https://allafrica.com/stories/202612140320.html"
+    },
+    {
      "name": "Sudan Tribune",
-     "url": "https://sudantribune.com/article/322336"
+     "url": "https://sudantribune.com/article/322222"
     },
     {
-     "name": "Anadolu",
-     "url": "https://www.aa.com.tr/en/middle-east/sudanese-army-says-rsf-drones-launched-from-ethiopia-target-khartoum/4157859"
+     "name": "Radio Tamazuj",
+     "url": "https://www.radiotamazuj.org/en/news/article/rsf-led-government-launches-new-sudan-news-agency-in-nyala"
     },
     {
-     "name": "Tasnim (IOM)",
-     "url": "https://www.tasnimnews.ir/en/news/2026/12/08/3767974/1-830-displaced-from-sudan-s-kordofan-states-in-1-day-un-migration-agency/amp"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/8/rsf-raids-in-south-kordofan-kill-14-civilians-force-thousands-to-flee"
     }
    ]
   },
@@ -1103,8 +1055,7 @@
    ],
    "facts": [
     "All 3 sorties entered Taiwan's northern and southwestern ADIZ (MND)",
-    "Xi Jinping expected at G20 in Miami (Al Jazeera)",
-    "Trump to host Xi for dinner this week (Bloomberg via Swissinfo)"
+    "Xi at G20 in Miami; Trump–Xi bilateral dinner expected Tue (ABC News)"
    ],
    "sources": [
     {
@@ -1112,12 +1063,8 @@
      "url": "https://www.defconlevel.com/alert/2026-12-14-3-sorties-of-pla-aircraft-6-plan-vessels-and-1-official-ship-operating-around-taiwan-detected-up-until-6-a-m-utc-8-today"
     },
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda"
-    },
-    {
-     "name": "Swissinfo (Bloomberg)",
-     "url": "https://www.swissinfo.ch/eng/us-stock-futures-open-higher,-oil-holds-losses:-markets-wrap/92535621"
+     "name": "ABC News",
+     "url": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178"
     }
    ]
   }
@@ -1129,34 +1076,46 @@
    "place": "Doral · Miami, Florida",
    "lat": 25.81,
    "lon": -80.34,
-   "headline": "G20 opens Mon at Trump National Doral, ~35 countries; Putin by video, Lavrov in person; Zelenskyy and South Africa not invited",
+   "headline": "G20 opens at Trump National Doral with about 35 countries; Lavrov in person, Putin by video; Ukraine and South Africa not invited",
    "src": {
     "name": "Al Jazeera",
     "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda"
    }
   },
   {
-   "id": "d-tripp",
+   "id": "d-vn",
    "layer": "diplo",
-   "place": "Miami · South Caucasus · Central Asia",
+   "place": "Miami · Hanoi",
    "lat": 25.78,
    "lon": -80.19,
-   "headline": "Trump expected at TRIPP corridor signing with Armenia, Azerbaijan, Uzbekistan, Kazakhstan, and a Vietnam trade deal",
+   "headline": "White House official: Trump expected to announce Vietnam trade agreement at G20; Xi dinner set for Tue",
    "src": {
-    "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda"
+    "name": "ABC News",
+    "url": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178"
    }
   },
   {
-   "id": "d-kw",
+   "id": "d-uk",
    "layer": "diplo",
-   "place": "Kuwait City",
-   "lat": 29.37,
-   "lon": 47.98,
-   "headline": "Kuwait foreign ministry calls Iranian drone strike a dangerous escalation and violation of sovereignty",
+   "place": "London",
+   "lat": 51.51,
+   "lon": -0.13,
+   "headline": "UK declassifies JIC assessment: Russia does not want war with the West, likely to escalate against Ukraine",
    "src": {
-    "name": "Malay Mail (AFP)",
-    "url": "https://www.malaymail.com/news/world/2026/12/14/iran-hits-kuwait-with-drone-strike-gulf-nation-condemns-dangerous-escalation/247165"
+    "name": "KSAT (AP)",
+    "url": "https://www.ksat.com/news/world/2026/12/14/russia-likely-to-escalate-attacks-on-ukraine-and-avoid-war-with-nato-uk-intelligence-says/"
+   }
+  },
+  {
+   "id": "d-eg",
+   "layer": "diplo",
+   "place": "Cairo",
+   "lat": 30.04,
+   "lon": 31.24,
+   "headline": "Egypt's FM held calls with Sudan's FM and US adviser Boulos on military buildup on Sudan's eastern border",
+   "src": {
+    "name": "Sudan Tribune",
+    "url": "https://sudantribune.com/article/322222"
    }
   },
   {
@@ -1165,46 +1124,34 @@
    "place": "Beirut, Lebanon",
    "lat": 33.89,
    "lon": 35.5,
-   "headline": "Hezbollah supporters block roads and central bank entrance; government says 100+ security personnel wounded",
+   "headline": "Hezbollah calls rally outside Justice Ministry Tue after supporters block central bank entrance",
    "src": {
-    "name": "KSAT (AP)",
-    "url": "https://www.ksat.com/news/world/2026/12/14/iran-claims-drone-attack-on-air-base-in-kuwait-used-by-the-us-military-and-other-mideast-news/"
-   }
-  },
-  {
-   "id": "d-br",
-   "layer": "diplo",
-   "place": "Brasília · Miami",
-   "lat": -15.79,
-   "lon": -47.88,
-   "headline": "Lula flew to Miami for G20; no one-on-one with Trump confirmed; 25% US tariff on some Brazilian goods remains",
-   "src": {
-    "name": "Rio Times Pulse",
-    "url": "https://www.riotimesonline.com/latin-american-pulse-for-monday-december-14-2026/"
+    "name": "Al Jazeera (Reuters)",
+    "url": "https://www.aljazeera.com/news/2026/12/14/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank"
    }
   }
  ],
  "latam": [
   {
    "id": "l-br",
-   "place": "Brasília · São Paulo",
+   "place": "Brasília · Rio de Janeiro",
    "flag": "Brazil",
    "lat": -15.79,
    "lon": -47.88,
-   "headline": "Supreme Court votes online through Tue on 42-hour work week; reporting justice backs start Wed 16 Dec",
+   "headline": "Rio council passes R$20-per-night tourist fee for foreign visitors; LCI/LCA tax bill awaits Lula",
    "facts": [
-    "Justice Dino's provisional decision: days up to 8h24 where no collective agreement (Rio Times)",
-    "Ibovespa 165,174.38 (−0.24%); USD/BRL 5.74 (Rio Times)",
-    "Current account data Fri 18 Dec (Rio Times)"
+    "Fee passed 34–11 Dec 10; R$10 for other Brazilians; not yet charged (Rio Times)",
+    "Selic 13.75%; November 12-month inflation 4.82% (Rio Times)",
+    "Lula at G20 in Miami; no one-on-one with Trump confirmed (Rio Times)"
    ],
    "sources": [
     {
-     "name": "Rio Times Pulse",
-     "url": "https://www.riotimesonline.com/latin-american-pulse-for-monday-december-14-2026/"
+     "name": "Rio Times expat guide",
+     "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-monday-december-14-2026/"
     },
     {
-     "name": "Rio Times week ahead",
-     "url": "https://www.riotimesonline.com/key-market-events-for-the-week-of-december-14-18-2026/"
+     "name": "Rio Times Pulse",
+     "url": "https://www.riotimesonline.com/latin-american-pulse-for-monday-december-14-2026/"
     }
    ]
   },
@@ -1214,11 +1161,11 @@
    "flag": "Colombia",
    "lat": 8.08,
    "lon": -73.22,
-   "headline": "Army says 6 soldiers killed, 4 wounded in drone ambush in Catatumbo; military intelligence blames ELN",
+   "headline": "Army says 6 soldiers killed, 4 wounded in drone ambush in Catatumbo; attributes it to ELN",
    "facts": [
-    "Separate drone attack on Santa Rosa del Sur garrison wounded 5; unclaimed (Army via Rio Times)",
-    "Banco de la República decides Fri 18 Dec; rate 12.25% (Rio Times)",
-    "USD/COP 3,483 (Rio Times)"
+    "Separate drone attack on Santa Rosa del Sur garrison wounded 5 (Rio Times)",
+    "TRM 3,507.07 pesos per US$ (Rio Times)",
+    "1,379 people removed Aug 7–Dec 1 (El País via Migration Brief)"
    ],
    "sources": [
     {
@@ -1226,8 +1173,12 @@
      "url": "https://www.riotimesonline.com/latin-american-pulse-for-monday-december-14-2026/"
     },
     {
-     "name": "Rio Times week ahead",
-     "url": "https://www.riotimesonline.com/key-market-events-for-the-week-of-december-14-18-2026/"
+     "name": "Rio Times expat guide",
+     "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-monday-december-14-2026/"
+    },
+    {
+     "name": "Americas Migration Brief",
+     "url": "https://www.migrationbrief.com/p/americas-migration-brief-december-14-26"
     }
    ]
   },
@@ -1237,16 +1188,16 @@
    "flag": "Argentina",
    "lat": -34.6,
    "lon": -58.38,
-   "headline": "INDEC November CPI due Tue 15 Dec; SMN orange storm alerts across central provinces",
+   "headline": "ATE union announces stoppages at 24 airports Dec 15–31; November CPI due Tue",
    "facts": [
-    "October CPI was 2.2% (Rio Times)",
-    "Q3 GDP Wed 16 Dec; unemployment and trade Fri 18 Dec (Rio Times)",
-    "USD/ARS 1,629 (Rio Times)"
+    "Union says at least 75% of flights covered (Rio Times)",
+    "Wholesale rate 1,629.14 pesos per US$; country risk 940 (Rio Times)",
+    "SMN orange storm alerts for central provinces (Rio Times)"
    ],
    "sources": [
     {
-     "name": "Rio Times week ahead",
-     "url": "https://www.riotimesonline.com/key-market-events-for-the-week-of-december-14-18-2026/"
+     "name": "Rio Times expat guide",
+     "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-monday-december-14-2026/"
     },
     {
      "name": "Rio Times Pulse",
@@ -1256,15 +1207,15 @@
   },
   {
    "id": "l-reg",
-   "place": "Santiago · Lima · Mexico City",
+   "place": "Santiago · Lima · Asunción",
    "flag": "Region",
    "lat": -33.45,
    "lon": -70.67,
-   "headline": "Chile rate decision Tue; Kast approval falls to 22% (Cadem); Peru declares El Niño health emergency",
+   "headline": "Chile rate decision Tue; Kast approval 22% (Cadem); Paraguay emergency after storm killed 11",
    "facts": [
-    "Chile central bank Tue 15 Dec, rate 4.5% (Rio Times)",
-    "Peru October GDP Tue 15 Dec; 90-day health emergency from Sun (Rio Times)",
-    "Banxico decides Thu 17 Dec; USD/MXN 19.86 (Rio Times)"
+    "Chile central bank rate 4.50% (Rio Times)",
+    "7,000+ Venezuelans at Chile mobile consulate's first two days (Migration Brief)",
+    "Peru 90-day El Niño health emergency from Sun (Rio Times)"
    ],
    "sources": [
     {
@@ -1272,76 +1223,56 @@
      "url": "https://www.riotimesonline.com/latin-american-pulse-for-monday-december-14-2026/"
     },
     {
-     "name": "Rio Times week ahead",
-     "url": "https://www.riotimesonline.com/key-market-events-for-the-week-of-december-14-18-2026/"
+     "name": "Rio Times expat guide",
+     "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-monday-december-14-2026/"
+    },
+    {
+     "name": "Americas Migration Brief",
+     "url": "https://www.migrationbrief.com/p/americas-migration-brief-december-14-26"
     }
    ]
   }
  ],
  "crowd": [
   {
-   "label": "WhatsApp (Mon 14, 10:06 IST)",
-   "v": 10280
+   "label": "Instagram US (Mon 14, dawn)",
+   "v": 30000
   },
   {
-   "label": "Bell (Tue 8, 12:02 ET)",
-   "v": 8607
+   "label": "WhatsApp (Mon 14, 10:06 IST)",
+   "v": 10280
   },
   {
    "label": "Instagram (Mon 14, ~10:08 IST)",
    "v": 3900
   },
   {
-   "label": "Apple (Wed 9, peak)",
-   "v": 2000
+   "label": "WhatsApp Business (Mon 14)",
+   "v": 2600
   }
  ],
  "rumors": [
   {
-   "text": "A video of Jackie Chan offering to escort the family of slain NYC chef Liang Jiecai spread online. Snopes rated it false: an AI deepfake.",
+   "text": "A post said Dallas passed a law requiring Christians to get a permit to celebrate Christmas at home. Lead Stories rated it false: the ordinance covers displays needing emergency traffic regulation.",
    "src": {
-    "name": "Media Bias/Fact Check",
-    "url": "https://mediabiasfactcheck.com/2026/12/13/mbfcs-daily-vetted-fact-checks-for-12-13-2026-weekend-edition/"
+    "name": "Lead Stories",
+    "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-dallas-government-did-not-pass-law-requiring-permit-to-celebrate-christmas-at-home.html"
    }
   },
   {
-   "text": "A photo said to show a crying ICE agent kicked in the head in Los Angeles spread online. Lead Stories rated it false: AI-generated.",
+   "text": "A post said 62 Christians were killed by Fulani militias in Plateau State in 48 hours. Fact Check Africa rated it misleading: victims' religion and attackers' identity were not established.",
    "src": {
-    "name": "Media Bias/Fact Check",
-    "url": "https://mediabiasfactcheck.com/2026/12/13/mbfcs-daily-vetted-fact-checks-for-12-13-2026-weekend-edition/"
-   }
-  },
-  {
-   "text": "A video said John Deere is leaving the US for Canada over tariffs. Snopes rated it false: an AI-generated fake news report.",
-   "src": {
-    "name": "Media Bias/Fact Check",
-    "url": "https://mediabiasfactcheck.com/2026/12/13/mbfcs-daily-vetted-fact-checks-for-12-13-2026-weekend-edition/"
+    "name": "Fact Check Africa",
+    "url": "https://factcheckafrica.net/fact-check-viral-post-misrepresents-plateau-attacks-unverified-claims-about-62-christians-and-fulani-militias/"
    }
   }
  ],
  "ripple": {
   "origin": [
-   -122.15,
-   37.48
+   -80.29,
+   25.79
   ],
-  "to": [
-   [
-    -3.7,
-    40.42
-   ],
-   [
-    -0.13,
-    51.51
-   ],
-   [
-    151.21,
-    -33.87
-   ],
-   [
-    77.21,
-    28.61
-   ]
-  ],
-  "label": "Meta apps outage reports: US, Spain, UK, Australia, India (Goodreturns)"
+  "to": [],
+  "label": "FAA ground stops at Miami and Orlando; delays at FLL and Tampa (AviNews)"
  }
 }
