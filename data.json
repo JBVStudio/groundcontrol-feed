@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "Tue 15 Dec 2026 · 15:57 CT",
-  "updated": "2026-12-15T21:57:10Z",
+  "edition": "Tue 15 Dec 2026 · 17:58 CT",
+  "updated": "2026-12-15T23:58:45Z",
   "sweep_hours_ct": [
    5,
    11,
@@ -12,31 +12,60 @@
  },
  "stories": [
   {
+   "id": "kyiv-1215",
+   "layer": "news",
+   "place": "Obolonskyi district · Kyiv",
+   "lat": 50.5,
+   "lon": 30.5,
+   "when": "Tue 15 Dec · about 9:20 p.m. Kyiv time",
+   "headline": "Russian ballistic missile strike on Kyiv kills seven, including four people at a bus stop",
+   "facts": [
+    "Mayor Klitschko: 10 wounded incl. four children (Meduza, Kyiv Post); later AFP report says 12",
+    "Critical infrastructure facility damaged; heating cuts in two districts (Klitschko)",
+    "One woman killed in Dnipro around the same time (Governor Hanzha)",
+    "Strike came during a prisoner exchange at the Belarus border"
+   ],
+   "sources": [
+    {
+     "name": "Meduza",
+     "url": "https://meduza.io/en/news/2026/12/16/russian-missile-strike-on-kyiv-kills-seven-including-four-at-a-bus-stop-as-trump-envoys-witkoff-and-kushner-head-back-to-ukraine"
+    },
+    {
+     "name": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/93060"
+    },
+    {
+     "name": "Gulf News (AFP)",
+     "url": "https://gulfnews.com/world/europe/russian-missile-attack-on-kyiv-kills-seven-mayor-1.500785249"
+    }
+   ]
+  },
+  {
    "id": "in-mine",
    "layer": "news",
    "place": "Chinakuri mine · Asansol, West Bengal",
    "lat": 23.68,
    "lon": 86.87,
    "when": "Sun 13 Dec · rescue continuing Tue",
-   "headline": "West Bengal coal mine toll at five; 53 miners feared trapped as army and Australian teams are called in",
+   "headline": "West Bengal coal mine toll at five; 53 miners feared trapped as army and Australian teams join rescue",
    "facts": [
-    "53 is the initial count of 57 minus four bodies found Tue; officials' figures differ (Onmanorama)",
+    "Rescue paused Tue morning after a hydrogen spike left five rescuers unconscious (UPI)",
     "31 teams had entered by 4:30 p.m. IST, advancing about 1,190 m (Eastern Coalfields)",
-    "Suspected blast site is about 2.2 km from the entrance (Eastern Coalfields)",
-    "Army team due Tue night, Australian team Wed (Chief Minister Adhikari)"
+    "53 is an estimate: initial 57 minus four bodies found Tue; officials' figures differ",
+    "85 army personnel sent Tue night; Australian team expected Wed"
    ],
    "sources": [
     {
-     "name": "ThePrint (PTI)",
-     "url": "https://theprint.in/india/bengal-mine-blast-death-toll-rises-to-five-53-trapped-army-australian-teams-to-join-rescue-ops/3127643/"
+     "name": "Yahoo News (UPI)",
+     "url": "https://www.yahoo.com/news/world/articles/4-bodies-found-dozens-trapped-201249680.html"
     },
     {
-     "name": "Onmanorama",
-     "url": "https://www.onmanorama.com/news/india/2026/12/15/death-toll-rises-to-five-in-bengal-mine-blast-53-miners-remain-trapped.html"
+     "name": "Asianet Newsable",
+     "url": "https://newsable.asianetnews.com/gallery/india/west-bengal-coal-mine-blast-update-death-toll-rises-many-trapped-army-australian-experts-to-join-chinakuri-mine-rescue-vpfvom4"
     },
     {
-     "name": "Daily Pioneer",
-     "url": "https://dailypioneer.com/india/four-more-bodies-located-in-chinakuri-coal-mine-army-australian-experts-to-join-rescue"
+     "name": "Nation Press",
+     "url": "https://www.nationpress.com/national/85-army-personnel-for-chinakuri-mine-rescue"
     }
    ]
   },
@@ -47,25 +76,29 @@
    "lat": 26.2,
    "lon": 56.05,
    "when": "Mon 14 Dec · cause disputed",
-   "headline": "Qatari LNG carrier Al Kharsaah damaged in Strait of Hormuz; owner Nakilat reports no crew injured",
+   "headline": "UKMTO counts four ship attacks in Strait of Hormuz on Monday, including a Qatari LNG carrier",
    "facts": [
-    "UKMTO: LNG tanker hit by unidentified projectile 11 nm west of Khasab; engine-room fire, crew safe",
-    "UKMTO: second tanker hit, no significant damage",
-    "IRGC Navy says two tankers struck naval mines; Iran's forces claim eight in a day",
-    "Dhow hit Sun: 3 crew injured, 2 missing (UKMTO)"
+    "Nakilat: LNG carrier Al Kharsaah damaged by “unidentified object”; no crew injured",
+    "UKMTO cites unidentified projectiles; Iran's forces say eight tankers hit naval mines",
+    "CENTCOM: no vessels struck mines in recognized shipping lanes",
+    "Dhow incident Sun: 3 crew injured, 2 missing (UKMTO)"
    ],
    "sources": [
+    {
+     "name": "ABC News live",
+     "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
+    },
     {
      "name": "Arab News (Reuters)",
      "url": "https://www.arabnews.com/middle-east/lng-tanker-hit-by-projectile-in-strait-of-hormuz-ukmto-says-3016500"
     },
     {
-     "name": "Al Jazeera live",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks"
+     "name": "NewsCord",
+     "url": "https://newscord.org/article/ukmto-reports-four-confirmed-ship-attacks-in-strait-of-hormuz-on-monday--Story_20261215_78519ca166"
     },
     {
-     "name": "ABC News live",
-     "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
+     "name": "Al Jazeera live",
+     "url": "https://aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks"
     }
    ]
   },
@@ -81,12 +114,16 @@
     "Magnitude 5.8 (state media), 5.4 (USGS); depth 10 km",
     "Over 150 injured (AP)",
     "Search and rescue largely complete by Mon evening (local officials)",
-    "Snow Tue; temperatures could fall to −15 °C (state media)"
+    "Snow forecast for three more days; lows could reach −15 °C"
    ],
    "sources": [
     {
-     "name": "News4JAX (AP)",
-     "url": "https://www.news4jax.com/news/world/2026/12/15/people-displaced-by-deadly-earthquake-in-northwest-china-face-freezing-temperatures/"
+     "name": "KSAT (AP)",
+     "url": "https://www.ksat.com/news/world/2026/12/15/people-displaced-by-deadly-earthquake-in-northwest-china-face-freezing-temperatures/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/15/thousands-displaced-by-earthquake-in-northwest-china-face-extreme-cold"
     }
    ]
   },
@@ -100,8 +137,8 @@
    "headline": "Dow falls 786 points for fifth straight decline; Dow and Nasdaq now down for 2026",
    "facts": [
     "S&P 500 −1.30%, Nasdaq −0.87%; all 11 S&P sectors fell",
-    "NY Fed's Williams said inflation is “much too high” and some further tightening is likely next year",
-    "Nvidia −3.6% to $119.22 after Reuters report of halted China chip shipments"
+    "NY Fed's Williams said some further tightening will likely be appropriate next year",
+    "Nvidia −3.6% to $119.22; Oracle +9.9% to $108.32"
    ],
    "sources": [
     {
@@ -109,8 +146,8 @@
      "url": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
     },
     {
-     "name": "TechFlow",
-     "url": "https://www.techflowpost.com/en-US/article/36181/us-stocks-dec-15-indexes-fall-over-1pct-nvidia-18-month-low-oracle-beats"
+     "name": "Yahoo Finance (AP)",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"
     }
    ]
   },
@@ -123,39 +160,18 @@
    "when": "Tue 15 Dec · about 12:11 a.m. ET",
    "headline": "El Al and Delta Connection jets collide at JFK during pushback; three minor injuries",
    "facts": [
-    "El Al Flight 8's tail hit Endeavor Air-operated Flight 5264 (WABC)",
-    "310 passengers taken off the two aircraft; Tel Aviv flight canceled",
-    "FAA and Port Authority times differ: about 12:30 and 12:11 a.m.",
-    "Airport operating normally afterward (Port Authority)"
+    "El Al Flight 8, under tow at pushback, struck the tail of Endeavor Flight 5264 (FAA)",
+    "310 passengers on the two aircraft; both flights canceled (Axios)",
+    "FAA will investigate; airport operating normally (Port Authority)"
    ],
    "sources": [
     {
-     "name": "ABC7 New York",
-     "url": "https://abc7ny.com/post/el-al-delta-connection-planes-collide-jfk-airport-new-york/20164543/"
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/15/jfk-airport-planes-collide-clips"
     },
     {
-     "name": "NonRev Travel News",
-     "url": "https://nonrevtravelnews.com/2026/12/15/jfk-storm-ground-stops-hit-all-three-new-york-airports-el-al-and-delta-connection-jets-clip-tails-overnight/"
-    }
-   ]
-  },
-  {
-   "id": "sd-nyala",
-   "layer": "news",
-   "place": "Nyala, South Darfur, Sudan",
-   "lat": 12.05,
-   "lon": 24.88,
-   "when": "Reported Tue 15 Dec · strikes over the weekend",
-   "headline": "Sudanese military drone strikes on RSF camp near Nyala kill at least 160 fighters, officials say",
-   "facts": [
-    "About 200 wounded, per two anonymous officials (AP)",
-    "Strike hit during a roll call, per a military official (AP)",
-    "RSF-allied official: some civilians near the camp among the dead (AP)"
-   ],
-   "sources": [
-    {
-     "name": "KRMG (AP)",
-     "url": "https://krmg.com/2026/12/15/sudanese-army-drone-strikes-kill-at-least-160-fighters-at-darfur-camp-officials-say/"
+     "name": "Weather.com",
+     "url": "https://weather.com/2026/12/15/travel/news/planes-clip-tails-at-new-york-jfk-airport-3-injured"
     }
    ]
   },
@@ -166,10 +182,10 @@
    "lat": 40.72,
    "lon": -74.02,
    "when": "Tue 15 Dec",
-   "headline": "Bitcoin trades at $45,423 after overnight low near $43,600; $793M in crypto positions liquidated",
+   "headline": "Bitcoin at $45,423, down 2.11% in 24 hours; $793M in crypto positions liquidated",
    "facts": [
-    "Low of $43,632 around 1:45 a.m. ET (Bitcoin.com)",
-    "Nearly $623M of liquidations were longs (Coinglass)",
+    "About $623M of liquidations were longs (Coinglass)",
+    "US spot bitcoin ETFs: $288.9M net outflow Mon (SoSoValue)",
     "Total crypto market cap $1.70T, −4.56% in 24 hours (TokenPost)"
    ],
    "sources": [
@@ -179,11 +195,11 @@
     },
     {
      "name": "Bitcoin.com News",
-     "url": "https://news.bitcoin.com/market-updates/bitcoin-price-battles-hold-45k-bulls-suffer-349-million-liquidation-blow/"
+     "url": "https://news.bitcoin.com/market-updates/bitcoin-price-battles-hold-45k-bulls-suffer-349-million-liquidation-blow"
     },
     {
-     "name": "KuCoin News",
-     "url": "https://www.kucoin.com/news/flash/bitcoin-drops-below-45-000-amid-wall-street-sell-off-and-trezor-data-leak"
+     "name": "CoinGape",
+     "url": "https://coingape.com/crypto-price-today-btc-crashes-back-under-45k-eth-below-1400-as-liquidations-hit-728m/"
     }
    ]
   }
@@ -193,10 +209,20 @@
    "name": "Shipping · Hormuz",
    "state": "Ships struck",
    "s": "var(--down)",
-   "note": "Two tankers hit by projectiles Mon (UKMTO).",
+   "note": "Four attacks Mon, two Sun (UKMTO).",
    "src": {
-    "name": "Arab News (Reuters)",
-    "url": "https://www.arabnews.com/middle-east/lng-tanker-hit-by-projectile-in-strait-of-hormuz-ukmto-says-3016500"
+    "name": "ABC News live",
+    "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
+   }
+  },
+  {
+   "name": "Heating · Kyiv",
+   "state": "Disrupted",
+   "s": "var(--down)",
+   "note": "Cuts in two districts after missile strike.",
+   "src": {
+    "name": "Gulf News (AFP)",
+    "url": "https://gulfnews.com/world/europe/russian-missile-attack-on-kyiv-kills-seven-mayor-1.500785249"
    }
   },
   {
@@ -205,48 +231,38 @@
    "s": "var(--down)",
    "note": "5 dead; 53 feared trapped.",
    "src": {
-    "name": "Onmanorama",
-    "url": "https://www.onmanorama.com/news/india/2026/12/15/death-toll-rises-to-five-in-bengal-mine-blast-53-miners-remain-trapped.html"
+    "name": "Asianet Newsable",
+    "url": "https://newsable.asianetnews.com/gallery/india/west-bengal-coal-mine-blast-update-death-toll-rises-many-trapped-army-australian-experts-to-join-chinakuri-mine-rescue-vpfvom4"
    }
   },
   {
    "name": "St. Johns River · Florida",
    "state": "Major flood",
    "s": "var(--down)",
-   "note": "Sanford 8.75 ft at 3:30 p.m. ET; forecast 9 ft Sat.",
+   "note": "Sanford about 8.75 ft Tue; about 9 ft forecast late week.",
    "src": {
-    "name": "St. Johns gauge (NWS via WeatherForYou)",
-    "url": "https://www.weatherforyou.com/rivers-lakes/aloma-fl/snff1"
+    "name": "ClickOrlando (WKMG)",
+    "url": "https://www.clickorlando.com/weather/2026/12/15/st-johns-river-rising-again-deland-and-sanford-nearing-record-levels/"
    }
   },
   {
    "name": "SpiceJet · India",
    "state": "Grounded",
    "s": "var(--down)",
-   "note": "Scheduled flights off to 31 Dec; day 27.",
+   "note": "Scheduled flights off to 31 Dec (PTI sources).",
    "src": {
-    "name": "NewsDrum",
-    "url": "https://www.newsdrum.in/business/spicejet-flight-cancellations-extended-december-31-financial-crisis-sat-bse-trading-suspension-12911494"
+    "name": "Business Standard (PTI)",
+    "url": "https://www.business-standard.com/industry/aviation/crisis-hit-spicejet-extends-flight-cancellations-till-december-31-126121500673_1.html"
    }
   },
   {
-   "name": "Power · Sydney",
-   "state": "Storm outages",
+   "name": "Pukapuka · Nassau",
+   "state": "Emergency",
    "s": "var(--warn)",
-   "note": "About 15,800 customers out after Tue storm.",
+   "note": "State of emergency after Cyclone Yani.",
    "src": {
-    "name": "The Watchers",
-    "url": "https://watchers.news/2026/12/15/sydney-severe-thunderstorm-flash-flooding/"
-   }
-  },
-  {
-   "name": "Trezor customer data",
-   "state": "Leak widened",
-   "s": "var(--warn)",
-   "note": "114,133 customers affected via shipping partner.",
-   "src": {
-    "name": "KuCoin News",
-    "url": "https://www.kucoin.com/news/flash/bitcoin-drops-below-45-000-amid-wall-street-sell-off-and-trezor-data-leak"
+    "name": "1News",
+    "url": "https://www.1news.co.nz/2026/12/16/cook-islands-cyclone-yani-downgraded-to-category-2/"
    }
   },
   {
@@ -260,25 +276,35 @@
    }
   },
   {
-   "name": "JFK Airport",
-   "state": "Operating",
+   "name": "US airports",
+   "state": "No ground stops",
    "s": "var(--up)",
-   "note": "Normal after overnight collision (Port Authority).",
+   "note": "As of 5:47 p.m. CT; delay program at Boston.",
    "src": {
-    "name": "ABC7 New York",
-    "url": "https://abc7ny.com/post/el-al-delta-connection-planes-collide-jfk-airport-new-york/20164543/"
+    "name": "GroundStop.app",
+    "url": "https://www.groundstop.app/"
    }
   }
  ],
  "kpis": [
   {
+   "v": 7,
+   "fmt": "n",
+   "what": "killed in Tuesday's missile strike on Kyiv (Mayor Klitschko)",
+   "c": "var(--c-war)",
+   "src": {
+    "name": "Meduza",
+    "url": "https://meduza.io/en/news/2026/12/16/russian-missile-strike-on-kyiv-kills-seven-including-four-at-a-bus-stop-as-trump-envoys-witkoff-and-kushner-head-back-to-ukraine"
+   }
+  },
+  {
    "v": 53,
    "fmt": "n",
-   "what": "miners feared trapped in Chinakuri, India; five confirmed dead (Onmanorama)",
+   "what": "miners feared trapped in Chinakuri, India; five confirmed dead",
    "c": "var(--c-news)",
    "src": {
-    "name": "Onmanorama",
-    "url": "https://www.onmanorama.com/news/india/2026/12/15/death-toll-rises-to-five-in-bengal-mine-blast-53-miners-remain-trapped.html"
+    "name": "Asianet Newsable",
+    "url": "https://newsable.asianetnews.com/gallery/india/west-bengal-coal-mine-blast-update-death-toll-rises-many-trapped-army-australian-experts-to-join-chinakuri-mine-rescue-vpfvom4"
    }
   },
   {
@@ -292,23 +318,13 @@
    }
   },
   {
-   "v": 131,
-   "fmt": "n",
-   "what": "drones launched at Ukraine overnight; 113 intercepted (Air Force)",
-   "c": "var(--c-war)",
-   "src": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/russian-attacks-kill-5-injure-46-across-ukraine-over-past-day-as-russian-forces-launch-deadly-strike-on-railway-infrastructure-in-dnipro/"
-   }
-  },
-  {
    "v": 62,
    "fmt": "n",
    "what": "people at least killed in Gansu, China earthquake (AP)",
    "c": "var(--c-news)",
    "src": {
-    "name": "News4JAX (AP)",
-    "url": "https://www.news4jax.com/news/world/2026/12/15/people-displaced-by-deadly-earthquake-in-northwest-china-face-freezing-temperatures/"
+    "name": "KSAT (AP)",
+    "url": "https://www.ksat.com/news/world/2026/12/15/people-displaced-by-deadly-earthquake-in-northwest-china-face-freezing-temperatures/"
    }
   },
   {
@@ -317,18 +333,18 @@
    "what": "Crypto Fear & Greed, extreme fear; 6 the previous day",
    "c": "var(--c-crypto)",
    "src": {
-    "name": "Bitcoin Sistemi",
-    "url": "https://en.bitcoinsistemi.com/bitcoin-and-altcoins-continue-to-fall-here-s-the-general-market-data-tuesday-december-15/"
+    "name": "CoinGape",
+    "url": "https://coingape.com/crypto-price-today-btc-crashes-back-under-45k-eth-below-1400-as-liquidations-hit-728m/"
    }
   },
   {
    "v": 8.75,
    "fmt": "n",
-   "what": "ft St. Johns River at Sanford 3:30 p.m. ET Tue; forecast 9 ft Sat (NWS)",
+   "what": "ft, approx., St. Johns River at Sanford Tue morning; flood stage 5.5 ft",
    "c": "var(--c-weather)",
    "src": {
-    "name": "St. Johns gauge (NWS via WeatherForYou)",
-    "url": "https://www.weatherforyou.com/rivers-lakes/aloma-fl/snff1"
+    "name": "ClickOrlando (WKMG)",
+    "url": "https://www.clickorlando.com/weather/2026/12/15/st-johns-river-rising-again-deland-and-sanford-nearing-record-levels/"
    }
   }
  ],
@@ -348,8 +364,8 @@
    ],
    "ctx": "−91.12 pts; +0.7% for 2026",
    "src": {
-    "name": "The Company Chronicle",
-    "url": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+    "name": "Yahoo Finance (AP)",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"
    }
   },
   {
@@ -367,8 +383,8 @@
    ],
    "ctx": "−202.32 pts; −0.6% for 2026",
    "src": {
-    "name": "The Company Chronicle",
-    "url": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+    "name": "Yahoo Finance (AP)",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"
    }
   },
   {
@@ -386,8 +402,8 @@
    ],
    "ctx": "−786.04 pts; −0.7% for 2026",
    "src": {
-    "name": "The Company Chronicle",
-    "url": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+    "name": "Yahoo Finance (AP)",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"
    }
   },
   {
@@ -403,25 +419,25 @@
      -2.29
     ]
    ],
-   "ctx": "−35.03 pts",
+   "ctx": "−35.03 pts; +4.2% for 2026",
    "src": {
-    "name": "The Company Chronicle",
-    "url": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+    "name": "Yahoo Finance (AP)",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"
    }
   },
   {
    "name": "VIX",
-   "val": "25.40",
+   "val": "25.32",
    "chg": [
     [
      "Tue close",
-     3.21
+     2.89
     ]
    ],
-   "ctx": "Mon close 24.61",
+   "ctx": "Up 0.71 pts",
    "src": {
-    "name": "The Company Chronicle",
-    "url": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+    "name": "Yahoo Finance (AP)",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"
    }
   },
   {
@@ -449,7 +465,7 @@
      -1.82
     ]
    ],
-   "ctx": "February, near 4:45 p.m. ET; Mon $84.78",
+   "ctx": "February, after the close",
    "src": {
     "name": "The Company Chronicle",
     "url": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
@@ -487,17 +503,32 @@
   },
   {
    "name": "Silver",
-   "val": "$41.94",
+   "val": "$42.99",
    "chg": [
     [
-     "Mon",
-     -4.33
+     "Day",
+     2.07
     ]
    ],
-   "ctx": "Spot, Mon 14 Dec",
+   "ctx": "Futures, 11:40 a.m. ET Tue",
    "src": {
-    "name": "TechFlow",
-    "url": "https://www.techflowpost.com/en-US/article/36181/us-stocks-dec-15-indexes-fall-over-1pct-nvidia-18-month-low-oracle-beats"
+    "name": "Eastern Herald",
+    "url": "https://easternherald.com/market/silver-price-today-december-15-2026/"
+   }
+  },
+  {
+   "name": "Dollar index",
+   "val": "105.83",
+   "chg": [
+    [
+     "Day",
+     -0.08
+    ]
+   ],
+   "ctx": "Near a 21-month high (FinScans)",
+   "src": {
+    "name": "Trading Economics",
+    "url": "https://tradingeconomics.com/commodity/silver"
    }
   },
   {
@@ -522,13 +553,9 @@
     [
      "Tue close",
      -3.6
-    ],
-    [
-     "Mon",
-     -3.07
     ]
    ],
-   "ctx": "China shipment halt reported (Reuters)",
+   "ctx": "S&P technology sector −0.8%",
    "src": {
     "name": "The Company Chronicle",
     "url": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
@@ -584,30 +611,39 @@
  ],
  "infl": [
   {
+   "k": "US CPI · Nov",
+   "v": "3.7% y/y",
+   "sub": "−0.1% m/m; core 2.9% y/y",
+   "src": {
+    "name": "Babypips",
+    "url": "https://www.babypips.com/news/headline-us-cpi-november-2026-fell-0-1-percent-core-rises"
+   }
+  },
+  {
    "k": "US PPI · Nov",
    "v": "−0.1% m/m",
-   "sub": "Released Tue",
+   "sub": "5.7% y/y; released Tue",
    "src": {
-    "name": "The Company Chronicle",
-    "url": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+    "name": "Vista Partners",
+    "url": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
    }
   },
   {
    "k": "US core PPI · Nov",
    "v": "+0.4% m/m",
-   "sub": "Released Tue",
+   "sub": "Estimate was +0.2%",
    "src": {
-    "name": "The Company Chronicle",
-    "url": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+    "name": "Vista Partners",
+    "url": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
    }
   },
   {
    "k": "Fed · Dec 9",
    "v": "4.00–4.25%",
-   "sub": "Williams expects inflation at 2% only in 2029",
+   "sub": "About 85% odds of a January hike priced in (Vista)",
    "src": {
-    "name": "The Company Chronicle",
-    "url": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+    "name": "Vista Partners",
+    "url": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
    }
   },
   {
@@ -615,8 +651,8 @@
    "v": "1.5% m/m",
    "sub": "31.9% y/y; Oct 2.2% m/m (INDEC)",
    "src": {
-    "name": "617 News",
-    "url": "https://617.news/inflacion-de-noviembre-2026/"
+    "name": "Diario Río Negro",
+    "url": "https://www.rionegro.com.ar/economia/la-inflacion-bajo-al-15-en-noviembre-2026-segun-el-indec-cuales-fueron-los-principales-aumentos-4838001/"
    }
   },
   {
@@ -624,17 +660,8 @@
    "v": "4.75%",
    "sub": "+25 bp, first rise in four years",
    "src": {
-    "name": "BioBioChile",
-    "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/15/banco-central-sube-la-tasa-de-interes-en-25-puntos-base-y-llega-a-475.shtml"
-   }
-  },
-  {
-   "k": "Chile CPI · Nov",
-   "v": "4.8% y/y",
-   "sub": "Central bank sees about 5% in coming months",
-   "src": {
-    "name": "Puranoticia",
-    "url": "https://puranoticia.pnt.cl/negocios/en-decision-dividida-banco-central-acuerda-subir-la-tasa-de-interes-hasta"
+    "name": "Infobae (EFE)",
+    "url": "https://www.infobae.com/america/agencias/2026/12/15/chile-sube-el-tipo-de-interes-por-primera-vez-en-cuatro-anos-y-lo-situa-en-475/"
    }
   }
  ],
@@ -736,7 +763,7 @@
    "24h liquidations, nearly $623M longs (Coinglass)",
    {
     "name": "Bitcoin.com News",
-    "url": "https://news.bitcoin.com/market-updates/bitcoin-price-battles-hold-45k-bulls-suffer-349-million-liquidation-blow/"
+    "url": "https://news.bitcoin.com/market-updates/bitcoin-price-battles-hold-45k-bulls-suffer-349-million-liquidation-blow"
    }
   ],
   [
@@ -771,7 +798,7 @@
    "badge": "Robinhood Chain · Bitstamp",
    "facts": [
     "At CFTC roundtable Tue: over 50% of customers' futures trades fall outside regular hours",
-    "Futures head JB Mackenzie named crypto, prediction markets as candidates for continuous trading"
+    "Futures head JB Mackenzie said banks and institutions must also be able to support 24/7 trading"
    ],
    "sources": [
     {
@@ -784,14 +811,14 @@
    "name": "Coinbase",
    "badge": "Base · USDC",
    "facts": [
-    "Lists perpetual futures on 57 US stocks and ETFs Tue, incl. Apple, Nvidia, SPY",
-    "Trade 24 hours, five days a week on Coinbase Derivatives",
-    "Cboe- and Citadel Securities-backed group has sued over single-stock perps"
+    "Launched perpetual futures on 55 US stocks plus SPY and QQQ Tue",
+    "Cash-settled; trade 24 hours, five days a week",
+    "Cboe- and Citadel Securities-backed group sued the CFTC over stock perps in November"
    ],
    "sources": [
     {
-     "name": "Yahoo Finance (CryptoProwl)",
-     "url": "https://finance.yahoo.com/markets/options/articles/coinbase-launches-u-stock-perps-161300233.html"
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631"
     }
    ]
   },
@@ -799,18 +826,22 @@
    "name": "Wall Street rails",
    "badge": "Banks · ETFs · custody",
    "facts": [
-    "CFTC Chairman Selig: crypto, precious metals potentially suited to 24/7 trading",
-    "Nasdaq said Dec 7 US stock trading would extend to 23 hours, five days a week",
-    "CME Group separately suing CFTC over an earlier decision"
+    "SEC staff no-action letter Tue covers tokenized shares of a WisdomTree 500-company ETF",
+    "CME: broader 24/7 trading needs more bank and Federal Reserve infrastructure",
+    "Nasdaq announced 23-hour, five-day trading Dec 7"
    ],
    "sources": [
     {
-     "name": "Crypto Times",
-     "url": "https://www.cryptotimes.io/2026/12/16/robinhood-makes-case-for-24-7-stock-trading-at-cftc-roundtable/"
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657"
     },
     {
-     "name": "Yahoo Finance (CryptoProwl)",
-     "url": "https://finance.yahoo.com/markets/options/articles/coinbase-launches-u-stock-perps-161300233.html"
+     "name": "Crypto Times",
+     "url": "https://www.cryptotimes.io/2026/12/16/cme-outlines-infrastructure-gaps-for-wider-24-7-trading-at-cftc-panel/"
+    },
+    {
+     "name": "Crypto Times",
+     "url": "https://www.cryptotimes.io/2026/12/16/robinhood-makes-case-for-24-7-stock-trading-at-cftc-roundtable/"
     }
    ]
   }
@@ -823,11 +854,11 @@
    "lat": 28.8,
    "lon": -81.27,
    "place": "US · St. Johns River, Florida",
-   "title": "Major flooding at Sanford: 8.75 ft, forecast to reach 9 ft Saturday evening",
-   "text": "Highest listed historical crest is 8.96 ft, Oct 9, 2022. Major flood stage 8 ft (NWS data).",
+   "title": "Flooding at Sanford: about 8.75 ft Tuesday, forecast near 9 ft late this week",
+   "text": "Flood stage 5.5 ft. DeLand about 6.3 ft, forecast about 6.5 ft (WKMG).",
    "src": {
-    "name": "St. Johns gauge (NWS via WeatherForYou)",
-    "url": "https://www.weatherforyou.com/rivers-lakes/aloma-fl/snff1"
+    "name": "ClickOrlando (WKMG)",
+    "url": "https://www.clickorlando.com/weather/2026/12/15/st-johns-river-rising-again-deland-and-sanford-nearing-record-levels/"
    }
   },
   {
@@ -838,10 +869,10 @@
    "lon": 105.1,
    "place": "China · Gansu",
    "title": "Snow and cold in earthquake zone; temperatures could fall to −15 °C",
-   "text": "Snow forecast for three days; more than 7,000 people relocated (state media via AP).",
+   "text": "Snow forecast for three more days; more than 7,000 people relocated (AP).",
    "src": {
-    "name": "News4JAX (AP)",
-    "url": "https://www.news4jax.com/news/world/2026/12/15/people-displaced-by-deadly-earthquake-in-northwest-china-face-freezing-temperatures/"
+    "name": "KSAT (AP)",
+    "url": "https://www.ksat.com/news/world/2026/12/15/people-displaced-by-deadly-earthquake-in-northwest-china-face-freezing-temperatures/"
    }
   },
   {
@@ -851,11 +882,11 @@
    "lat": -11.5,
    "lon": -165.5,
    "place": "Northern Cook Islands · Nassau, Pukapuka",
-   "title": "Cyclone Yani near Nassau: winds about 110 km/h, gusts to 155",
-   "text": "Category 2 in Fiji Met bulletin 24 (14:33 UTC Tue); another advisory listed Category 3. Weakening forecast.",
+   "title": "Cyclone Yani downgraded to Category 2 near Nassau; gusts up to 155 km/h",
+   "text": "Category 2; homes and buildings damaged, no injuries reported. State of emergency on both atolls.",
    "src": {
-    "name": "Fiji Met Service",
-    "url": "https://www.met.gov.fj/warnings/"
+    "name": "1News",
+    "url": "https://www.1news.co.nz/2026/12/16/cook-islands-cyclone-yani-downgraded-to-category-2/"
    }
   },
   {
@@ -917,12 +948,12 @@
  ],
  "wxside": [
   {
-   "k": "South Pacific season",
-   "v": "3rd system",
-   "sub": "Yani; outlook is 11–15 cyclones across the region",
+   "k": "US lake-effect snow",
+   "v": "3–6 in",
+   "sub": "Forecast, NE Ohio, to 1 p.m. ET Wed (NWS advisory)",
    "src": {
-    "name": "PACNEWS (Fiji Sun)",
-    "url": "https://islandsbusiness.com/pacnews/pacnews-two-15-december-2026/"
+    "name": "Nacionale",
+    "url": "https://www.nacionale.com/en/articles/weather-today-tuesday-december-15-east-coast-storms-lake-effect-snow-cold-by-region"
    }
   },
   {
@@ -950,11 +981,11 @@
    "name": "Middle East",
    "lat": 26.25,
    "lon": 56.1,
-   "place": "Hormuz · Gaza · Kuwait",
+   "place": "Hormuz · Gaza",
    "stats": [
     [
-     "2",
-     "tankers hit by projectiles in Hormuz Mon (UKMTO via Reuters)"
+     "4",
+     "ship attacks in Hormuz area Mon (UKMTO via ABC)"
     ],
     [
      "1,785",
@@ -962,54 +993,62 @@
     ]
    ],
    "facts": [
-    "Gaza: 2 killed, 11 injured in 24 hours (health ministry)",
+    "Gaza: at least 2 killed in 24 hours (health ministry)",
     "Iran security chief Rezaei threatens “any location” used by US and Israel (Al Jazeera)",
-    "Kuwait's army reported countering drone attacks early Mon (ABC)"
+    "Pentagon's US war death toll at 25 after two soldiers added (ABC)"
    ],
    "sources": [
     {
-     "name": "Arab News (Reuters)",
-     "url": "https://www.arabnews.com/middle-east/lng-tanker-hit-by-projectile-in-strait-of-hormuz-ukmto-says-3016500"
+     "name": "ABC News live",
+     "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
     },
     {
-     "name": "Express Tribune (Anadolu)",
-     "url": "https://tribune.com.pk/story/2645737/gaza-death-toll-tops-74900-as-2-more-palestinians-killed-by-israeli-fire"
+     "name": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-kill-two-gaza-brining-death-toll-74905"
     },
     {
      "name": "Al Jazeera live",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks"
-    },
-    {
-     "name": "ABC News live",
-     "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
+     "url": "https://aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks"
     }
    ]
   },
   {
    "id": "w-ua",
    "name": "Russia · Ukraine",
-   "lat": 48.46,
-   "lon": 35.04,
-   "place": "Dnipro · Zaporizhzhia · Sumy",
+   "lat": 50.5,
+   "lon": 30.52,
+   "place": "Kyiv · Dnipro",
    "stats": [
     [
-     "131 · 113",
-     "drones launched · intercepted to 07:30 Tue (Air Force)"
+     "7",
+     "killed in Kyiv Tue evening (Mayor Klitschko)"
     ],
     [
-     "5 · 46",
-     "killed · injured across Ukraine over past day (local authorities)"
+     "500",
+     "Ukrainian soldiers returned in first exchange stage (Coordination HQ for POWs)"
     ]
    ],
    "facts": [
-    "Dnipro: 3 killed, 15 injured Mon in strikes on rail and industrial sites (Governor Hanzha)",
-    "Zaporizhzhia: 13 injured, incl. a child (local authorities)",
-    "Drones hit 12 locations overnight (Air Force)"
+    "Wounded in Kyiv: 10 to 12 across reports citing Klitschko",
+    "Dnipro: woman, 37, killed (Governor Hanzha)",
+    "Kyiv under ballistic missile alert from 9:19 p.m. (Air Force)"
    ],
    "sources": [
     {
+     "name": "Meduza",
+     "url": "https://meduza.io/en/news/2026/12/16/russian-missile-strike-on-kyiv-kills-seven-including-four-at-a-bus-stop-as-trump-envoys-witkoff-and-kushner-head-back-to-ukraine"
+    },
+    {
+     "name": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/93060"
+    },
+    {
+     "name": "Gulf News (AFP)",
+     "url": "https://gulfnews.com/world/europe/russian-missile-attack-on-kyiv-kills-seven-mayor-1.500785249"
+    },
+    {
      "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/russian-attacks-kill-5-injure-46-across-ukraine-over-past-day-as-russian-forces-launch-deadly-strike-on-railway-infrastructure-in-dnipro/"
+     "url": "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/"
     }
    ]
   },
@@ -1031,12 +1070,12 @@
    ],
    "facts": [
     "RSF-allied official says some civilians among the dead (AP)",
-    "Egypt, Saudi Arabia, Turkey, Qatar and three others call for “maximum restraint” (AP)"
+    "Nearly 60,000 killed in the war so far (AP)"
    ],
    "sources": [
     {
-     "name": "KRMG (AP)",
-     "url": "https://krmg.com/2026/12/15/sudanese-army-drone-strikes-kill-at-least-160-fighters-at-darfur-camp-officials-say/"
+     "name": "ABC News (AP)",
+     "url": "https://abcnews.com/International/wireStory/sudanese-military-drone-strikes-paramilitary-camp-darfur-kill-138936541"
     }
    ]
   },
@@ -1058,7 +1097,8 @@
    ],
    "facts": [
     "One Chinese official ship also detected (MND)",
-    "US–China trade truce expires Jan 10, 2027 (USA TODAY)"
+    "US–China trade truce expires Jan 10 (Reuters)",
+    "A $14 billion US arms package for Taiwan has been held up (Reuters)"
    ],
    "sources": [
     {
@@ -1066,8 +1106,12 @@
      "url": "https://www.defconlevel.com/alert/2026-12-15-3-sorties-of-pla-aircraft-7-plan-vessels-and-1-official-ship-operating-around-taiwan-detected-up-until-6-a-m-utc-8-today"
     },
     {
-     "name": "Yahoo News (USA TODAY)",
-     "url": "https://www.yahoo.com/news/politics/articles/trump-meet-xi-jinping-g20-135352557.html"
+     "name": "WHTC (Reuters)",
+     "url": "https://whtc.com/2026/12/15/us-trade-chief-eyes-short-term-china-truce-extension-ahead-of-trump-xi-dinner/"
+    },
+    {
+     "name": "Jerusalem Post (Reuters)",
+     "url": "https://www.jpost.com/international/article-918242"
     }
    ]
   }
@@ -1076,25 +1120,25 @@
   {
    "id": "d-xi",
    "layer": "diplo",
-   "place": "Miami, Florida",
-   "lat": 25.79,
-   "lon": -80.13,
-   "headline": "Trump scheduled to dine with Xi Tuesday after G20; he says they will discuss possible AI “guardrails”",
-   "src": {
-    "name": "CBS News live",
-    "url": "https://www.cbsnews.com/live-updates/trump-g20-press-conference-miami/"
-   }
-  },
-  {
-   "id": "d-g20",
-   "layer": "diplo",
    "place": "Doral, Florida",
    "lat": 25.81,
    "lon": -80.34,
-   "headline": "G20 summit ends; chair passes to UK's Andy Burnham, with 2027 summit set for Manchester Nov 27–28",
+   "headline": "US trade chief Greer says truce with China could be extended, ahead of Trump–Xi dinner scheduled Tuesday evening",
    "src": {
-    "name": "Yahoo News (USA TODAY)",
-    "url": "https://www.yahoo.com/news/politics/articles/trump-meet-xi-jinping-g20-135352557.html"
+    "name": "WHTC (Reuters)",
+    "url": "https://whtc.com/2026/12/15/us-trade-chief-eyes-short-term-china-truce-extension-ahead-of-trump-xi-dinner/"
+   }
+  },
+  {
+   "id": "d-pow",
+   "layer": "diplo",
+   "place": "Gomel region, Belarus",
+   "lat": 52.43,
+   "lon": 30.98,
+   "headline": "Russia–Ukraine prisoner exchange returns 500 Ukrainians in first stage; Trump says 1,702 per side will be freed",
+   "src": {
+    "name": "Kyiv Post",
+    "url": "https://www.kyivpost.com/post/93060"
    }
   },
   {
@@ -1103,10 +1147,10 @@
    "place": "Ankara",
    "lat": 39.93,
    "lon": 32.86,
-   "headline": "Trump says US will sell Turkey F-35 jets and that Turkey agreed to give up its Russian S-400 systems",
+   "headline": "Trump says F-35 agreement reached with Turkey, tied to S-400s; Ankara's readout says talks are progressing",
    "src": {
-    "name": "CBS News live",
-    "url": "https://www.cbsnews.com/live-updates/trump-g20-press-conference-miami/"
+    "name": "ShiftDelete",
+    "url": "https://shiftdelete.net/en/trump-turkiye-f-35-deal-s-400-erdogan"
    }
   },
   {
@@ -1115,10 +1159,10 @@
    "place": "Bogotá",
    "lat": 4.71,
    "lon": -74.07,
-   "headline": "Colombia breaks ties with Cuba and Nicaragua, gives their diplomats 24 hours to leave",
+   "headline": "Colombia breaks ties with Cuba and Nicaragua, gives their diplomats 24 hours from notification to leave",
    "src": {
-    "name": "Colombia Hoy",
-    "url": "https://colombiahoy.substack.com/p/colombia-hoy-martes-15-de-diciembre"
+    "name": "Noticaribe",
+    "url": "https://noticaribe.co/de-la-espriella-rompe-relaciones-de-colombia-con-cuba-y-nicaragua/"
    }
   }
  ],
@@ -1131,8 +1175,8 @@
    "lon": -70.67,
    "headline": "Central bank raises rate 25 bp to 4.75%, first increase in four years",
    "facts": [
-    "Vote 4–1; Vice-president Naudon favored 50 bp",
-    "November inflation 4.8% y/y, above bank's September forecast"
+    "Decision was not unanimous (EFE)",
+    "Bank targets projected inflation of 3% over two years"
    ],
    "sources": [
     {
@@ -1140,8 +1184,8 @@
      "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/15/banco-central-sube-la-tasa-de-interes-en-25-puntos-base-y-llega-a-475.shtml"
     },
     {
-     "name": "Puranoticia",
-     "url": "https://puranoticia.pnt.cl/negocios/en-decision-dividida-banco-central-acuerda-subir-la-tasa-de-interes-hasta"
+     "name": "Infobae (EFE)",
+     "url": "https://www.infobae.com/america/agencias/2026/12/15/chile-sube-el-tipo-de-interes-por-primera-vez-en-cuatro-anos-y-lo-situa-en-475/"
     }
    ]
   },
@@ -1151,20 +1195,15 @@
    "flag": "Argentina",
    "lat": -34.6,
    "lon": -58.38,
-   "headline": "November inflation slows to 1.5%, lowest monthly rate of 2026 (INDEC)",
+   "headline": "November inflation slows to 1.5% from 2.2% in October (INDEC)",
    "facts": [
     "31.9% y/y; 28.3% for January–November",
-    "Food +0.1%; housing and utilities +3.5%",
-    "Core 1.4% (Economy Minister Caputo)"
+    "Food +0.1%; housing and utilities +3.5%"
    ],
    "sources": [
     {
-     "name": "617 News",
-     "url": "https://617.news/inflacion-de-noviembre-2026/"
-    },
-    {
-     "name": "Sitio Andino",
-     "url": "https://www.sitioandino.com.ar/inflacion-noviembre-2026-argentina-indec-ipc"
+     "name": "Diario Río Negro",
+     "url": "https://www.rionegro.com.ar/economia/la-inflacion-bajo-al-15-en-noviembre-2026-segun-el-indec-cuales-fueron-los-principales-aumentos-4838001/"
     }
    ]
   },
@@ -1174,16 +1213,20 @@
    "flag": "Brazil",
    "lat": -15.79,
    "lon": -47.88,
-   "headline": "Work week cap drops from 44 to 42 hours Wed; Supreme Court stands 5–0 for the schedule",
+   "headline": "Supreme Court reaches 6–0 majority to keep 42-hour work week starting Wednesday",
    "facts": [
-    "Five justices had not voted at time of report; cutoff 11:59 p.m. Tue",
+    "Weekly cap drops from 44 hours; votes could change until 11:59 p.m. Tue",
     "No pay cut; two paid rest days",
-    "40-hour limit follows Dec 16, 2027"
+    "40-hour limit follows in December 2027"
    ],
    "sources": [
     {
-     "name": "Latin Times",
-     "url": "https://www.latintimes.com/brazil-supreme-court-6x1-workweek-transition-602805"
+     "name": "Exame",
+     "url": "https://exame.com/brasil/fim-da-escala-6x1-stf-forma-maioria-para-manter-reducao-da-jornada-nesta-quarta/"
+    },
+    {
+     "name": "Mix Vale",
+     "url": "https://www.mixvale.com.br/2026/12/15/placar-parcial-de-6-a-0-mantem-inicio-da-escala-5x2-no-stf/"
     }
    ]
   },
@@ -1193,15 +1236,20 @@
    "flag": "Colombia",
    "lat": 3.23,
    "lon": -76.31,
-   "headline": "Fifteen civilians killed in armed attack in Padilla, Cauca",
+   "headline": "At least 14 killed in armed attack in Padilla, Cauca",
    "facts": [
-    "El Tiempo links it to a clash between a gang and a dissident front (Colombia Hoy)",
-    "Minimum-wage talks: employers above 6.77%, unions below 16%; no deal yet"
+    "Toll and seven wounded as of Mon evening (El Tiempo)",
+    "Defense Minister Mora: first findings point to the dissident Dagoberto Ramos front",
+    "2027 minimum-wage talks deadline is Wed (EFE)"
    ],
    "sources": [
     {
-     "name": "Colombia Hoy",
-     "url": "https://colombiahoy.substack.com/p/colombia-hoy-martes-15-de-diciembre"
+     "name": "El Tiempo live",
+     "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/en-vivo-masacre-en-padilla-cauca-y-escalada-de-atentados-con-drones-en-colombia-reacciones-y-ultimas-noticias-3609137"
+    },
+    {
+     "name": "Infobae (EFE)",
+     "url": "https://www.infobae.com/america/agencias/2026/12/15/temas-del-dia-de-efe-internacional-del-martes-15-de-diciembre-de-2026-1200-gmt/"
     }
    ]
   }
@@ -1209,39 +1257,39 @@
  "crowd": [
   {
    "label": "Instagram (Mon 14, reports)",
-   "v": 14000
+   "v": 30000
   },
   {
    "label": "Facebook (Mon 14, reports)",
-   "v": 7500
+   "v": 8000
   },
   {
    "label": "WhatsApp (Mon 14, reports)",
-   "v": 1600
+   "v": 3100
   }
  ],
  "rumors": [
   {
-   "text": "A viral post on Dec 13 said the internet would shut down in 42 hours. Fact-checks by LADbible and UkrMedia found no evidence; no provider or authority had warned of a shutdown.",
+   "text": "A viral Dec 13 post said the internet would shut down in 42 hours. ShiftDelete found no source or technical basis; the internet has no central off switch.",
    "src": {
-    "name": "Nacionale",
-    "url": "https://www.nacionale.com/en/articles/why-did-internet-shutdown-42-hours-post-go-viral-outages-black-sky-blackout-rumors"
+    "name": "ShiftDelete",
+    "url": "https://shiftdelete.net/en/internet-shut-down-42-hours-viral-x-post-false"
    }
   },
   {
-   "text": "Pictures said to show Trump furious leaving the White House with Natalie Harp spread online. Lead Stories rated them false: AI-generated.",
+   "text": "A video appears to show Trump saying at the G20 he has “zero respect” for Macron. Lead Stories found it altered; in the original toast he named no one.",
    "src": {
-    "name": "Media Bias/Fact Check",
-    "url": "https://mediabiasfactcheck.com/2026/12/15/mbfcs-daily-vetted-fact-checks-for-12-15-2026/"
+    "name": "Lead Stories",
+    "url": "https://hoax-alert.leadstories.com/2026/12/fact-check-fake-video-of-trump-blasting-macron-in-g20-speech-saying-he-has-zero-respect-for-him-is-altered-he-did-not-name-names.html"
    }
   }
  ],
  "ripple": {
   "origin": [
-   86.87,
-   23.68
+   30.5,
+   50.5
   ],
   "to": [],
-  "label": "Chinakuri coal mine explosion, West Bengal (PTI)"
+  "label": "Ballistic missile strike, Kyiv (Meduza)"
  }
 }
