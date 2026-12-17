@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "Wed 16 Dec 2026 · 15:58 CT",
-  "updated": "2026-12-16T21:58:32Z",
+  "edition": "Wed 16 Dec 2026 · 17:59 CT",
+  "updated": "2026-12-16T23:59:54Z",
   "sweep_hours_ct": [
    5,
    11,
@@ -12,59 +12,112 @@
  },
  "stories": [
   {
+   "id": "ng-grid",
+   "layer": "news",
+   "place": "Delta and Okpai power complexes · Nigeria",
+   "lat": 5.5,
+   "lon": 6.0,
+   "when": "Wed 16 Dec, 13:05 local",
+   "headline": "Nigeria's national grid collapses; generation falls from 2,831 MW to 0.5 MW within an hour",
+   "facts": [
+    "Two 330kV lines from Ughelli and two from Okpai tripped, removing over 838.8 MW (NISO)",
+    "One plant of 14 was still connected at 2 p.m. (NISO data via Opinion Nigeria)",
+    "Distributors were allocated 520 MW by 8:48 p.m. (NISO portal via Channels TV)",
+    "Restoration under way; cause under investigation (NISO)"
+   ],
+   "sources": [
+    {
+     "name": "Channels TV",
+     "url": "https://www.channelstv.com/2026/12/16/national-grid-collapses-again-as-power-generation-drops/"
+    },
+    {
+     "name": "Opinion Nigeria",
+     "url": "https://www.opinionnigeria.com/nigeria-plunged-into-darkness-as-national-grid-collapses-generation-falls-to-0-5mw/"
+    },
+    {
+     "name": "Okay News",
+     "url": "https://www.okaynews.com/nigeria-national-grid-power-disruption-35mw-december-16-2026/"
+    }
+   ]
+  },
+  {
    "id": "dj-tanker",
    "layer": "news",
    "place": "Gulf of Aden · 33 nm northeast of Djibouti",
    "lat": 11.95,
    "lon": 43.6,
-   "when": "Wed 16 Dec, 13:37 UTC",
-   "headline": "Tanker hit by projectile sinks off Djibouti; 19 crew rescued, four missing, security firm says",
+   "when": "Wed 16 Dec",
+   "headline": "Tanker hit by projectile sinks off Djibouti; 19 rescued, counts of the missing differ",
    "facts": [
-    "UKMTO reported “multiple casualties” and gave no count (gCaptain)",
-    "Ship is the Dominica-flagged oil/chemical tanker Lilac; 23 aboard (Vanguard Tech via Arab News)",
-    "A sailing yacht picked up the 19; Djibouti Coast Guard is coordinating the search",
-    "Houthi involvement not confirmed (gCaptain)"
+    "Vanguard Tech: 23 crew aboard, four missing",
+    "Djibouti state news agency: 26 aboard including three security staff, seven missing",
+    "Ship identified as the Dominica-flagged Lilac; a sailing yacht picked up survivors",
+    "Vanguard calls Houthis “likely” behind it; no responsibility established"
    ],
    "sources": [
     {
-     "name": "gCaptain",
-     "url": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/"
+     "name": "House of Saud",
+     "url": "https://houseofsaud.com/lilac-tanker-djibouti-rescue-missing-crew/"
     },
     {
-     "name": "Arab News",
-     "url": "https://www.arabnews.pk/world/tanker-sinks-off-djibouti-allegedly-in-houthi-attack-3010209"
+     "name": "Gulf News (AFP)",
+     "url": "https://gulfnews.com/world/mena/four-crew-missing-after-tanker-sinks-off-djibouti-in-likely-houthi-attack-1.500786608"
     },
     {
-     "name": "Al Jazeera live",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out"
+     "name": "Maritime Executive",
+     "url": "https://maritime-executive.com/article/tanker-sinks-after-attack-in-the-red-sea"
     }
    ]
   },
   {
    "id": "sy-undof",
    "layer": "news",
-   "place": "UN observer force post · Golan buffer zone, Syria",
+   "place": "UN observer force post · Golan, southern Syria",
    "lat": 33.28,
    "lon": 35.83,
    "when": "Wed 16 Dec",
-   "headline": "Israeli shell hits UN post in southern Syria; four peacekeepers killed, Israeli military official tells CNN",
+   "headline": "Israeli shell hits UN post in southern Syria; Israel's military and UN peace operations chief put deaths at four",
    "facts": [
     "Guterres earlier gave two Nepalese killed and 12 wounded",
-    "Israeli military: a reserve battalion's shell “deviated” from its target; it expressed regret",
+    "Israeli military: the shell struck “inadvertently”; investigation ordered",
     "Syria's Foreign Ministry called it a “blatant violation of international law”"
    ],
    "sources": [
     {
-     "name": "Yahoo (CNN)",
-     "url": "https://sg.news.yahoo.com/israeli-artillery-fire-kills-2-154353377.html"
+     "name": "HeyDay News",
+     "url": "https://heyday.news/articles/israeli-shell-kills-four-nepalese-un-peacekeepers-mount-hermon-290bb347"
     },
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria"
+     "name": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1169017"
     },
     {
-     "name": "The New Arab",
-     "url": "https://www.newarab.com/news/tankers-attacked-gulf-israeli-forces-kill-un-staff-syria"
+     "name": "Daily News Egypt",
+     "url": "https://africa.dailynewsegypt.com/world-news-today-hormuz-un/"
+    }
+   ]
+  },
+  {
+   "id": "ua-kharkiv",
+   "layer": "news",
+   "place": "Kharkiv, Ukraine",
+   "lat": 49.99,
+   "lon": 36.23,
+   "when": "Wed 16 Dec, morning to evening",
+   "headline": "Strikes on Kharkiv kill four, mayor says; search under rubble continued at 10:20 p.m.",
+   "facts": [
+    "At least 34 injured as of 6 p.m. (regional administration)",
+    "Two people were still being searched for at 10:20 p.m. local",
+    "Four districts hit, including homes and a market"
+   ],
+   "sources": [
+    {
+     "name": "Shelter",
+     "url": "https://shelter.in.ua/en/war-in-ukraine/russian-forces-attack-apartment-buildings-and-a-market-in-kharkiv-with-missiles-and-drones-killing-four-and-injuring-more-than-30-people"
+    },
+    {
+     "name": "Ukrainian Women's Guard",
+     "url": "https://uavarta.org/en/war-in-ukraine-today-latest-news-16-december-2026-photo/"
     }
    ]
   },
@@ -75,52 +128,20 @@
    "lat": 29.83,
    "lon": -95.12,
    "when": "Wed 16 Dec, from about 10:45 a.m. CT",
-   "headline": "Fire at LyondellBasell's Channelview plant near Houston triggers shelter-in-place; no injuries reported",
+   "headline": "Fire at LyondellBasell's Channelview plant could burn into the night, county judge says; shelter order lifted at 3 p.m.",
    "facts": [
-    "Fire contained to the North Plant as of 1:30 p.m.; all workers accounted for (company)",
-    "Company: air monitoring found no off-site impact; cause not disclosed",
-    "Shelter order later listed as lifted (Citizen)",
-    "Channelview ISD sheltered nearly all its schools (Fox 26)"
+    "No injuries reported; all workers accounted for (company)",
+    "Quenching oil is believed to be burning (Judge Hidalgo)",
+    "OP-1 ethylene unit shut at about 12:30 p.m. CT (Wood Mackenzie)"
    ],
    "sources": [
     {
-     "name": "Fox 26 Houston",
-     "url": "https://www.fox26houston.com/news/lyondellbasell-channelview-complex-houston-fire-live-updates"
+     "name": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/what-caused-lyondellbasell-channelview-fire-investigation-houston-ship-channel"
     },
     {
-     "name": "US Times Mirror",
-     "url": "https://ustimesmirror.com/massive-fire-erupts-at-texas-chemical-plant-prompting-shelter-in-place-advisory/"
-    },
-    {
-     "name": "ABC13 Houston",
-     "url": "https://abc13.com/post/lyondellbasell-fire-heavy-smoke-seen-coming-channelview-facility-pasadena-officials-say-theres-no-immediate-threat/20169014/"
-    },
-    {
-     "name": "Citizen",
-     "url": "https://citizen.com/incident/2026/12/16/channelview-chemical-plant-fire-explosions-shelter-in-place"
-    }
-   ]
-  },
-  {
-   "id": "ua-kharkiv",
-   "layer": "news",
-   "place": "Kharkiv, Ukraine",
-   "lat": 49.99,
-   "lon": 36.23,
-   "when": "Wed 16 Dec, from about 9 a.m. local",
-   "headline": "Daytime strikes on Kharkiv kill at least 3 and injure at least 28, governor says",
-   "facts": [
-    "Five districts hit; 12 air raid alerts by 5 p.m. (Kyiv Independent)",
-    "Eight of the injured were at a market area in Saltivskyi district, including an infant (Syniehubov)"
-   ],
-   "sources": [
-    {
-     "name": "Yahoo (Kyiv Independent)",
-     "url": "https://www.yahoo.com/news/world/articles/ukraine-war-latest-ukraine-returns-185350519.html"
-    },
-    {
-     "name": "Interfax-Ukraine",
-     "url": "https://en.interfax.com.ua/news/general/1253398.html"
+     "name": "News Beep",
+     "url": "https://www.newsbeep.com/849806/"
     }
    ]
   },
@@ -131,44 +152,20 @@
    "lat": 23.68,
    "lon": 86.87,
    "when": "Sun 13 Dec blast · rescue continues",
-   "headline": "West Bengal coal mine toll at 18; about 40 miners still trapped after more than 71 hours",
+   "headline": "West Bengal coal mine toll at 18; about 40 workers trapped",
    "facts": [
-    "Trapped men are about 340 m underground (Daily Pioneer)",
-    "57–58 men were in the mine at the time of the methane explosion",
-    "Coal minister Reddy: Army presence has helped clear routes"
+    "Toll and trapped count from an Eastern Coalfields bulletin Wednesday",
+    "Army has joined disaster response and mine rescue teams",
+    "Residents and activists claim more than 80 were trapped (Down To Earth)"
    ],
    "sources": [
     {
-     "name": "Daily Pioneer",
-     "url": "https://dailypioneer.com/page1/chinakuri-toll-hits-18-rescue-intensifies"
-    }
-   ]
-  },
-  {
-   "id": "mkt-1216",
-   "layer": "news",
-   "place": "New York Stock Exchange",
-   "lat": 40.71,
-   "lon": -74.01,
-   "when": "Wed 16 Dec close",
-   "headline": "S&P 500 gains 1.2%, its biggest rise since the day after Thanksgiving; AMD up 9.2%, Micron 7.9%",
-   "facts": [
-    "Nasdaq +1.5%, Dow +0.4%, Russell 2000 +0.8% (AP)",
-    "Nvidia +3.4%, Broadcom +3.1%",
-    "American Airlines −3.8%, United −3% after oil rose"
-   ],
-   "sources": [
-    {
-     "name": "BNN Bloomberg (AP)",
-     "url": "https://bnnbloomberg.ca/markets/2026/12/16/world-stocks-fall-after-losses-in-major-technology-stocks-deepen-on-wall-street"
+     "name": "Deccan Chronicle (PTI)",
+     "url": "https://www.deccanchronicle.com/nation/rs-500-a-day-deadly-risks-chinakuri-mine-tragedy-toll-rises-to-18-40-trapped-2014451"
     },
     {
-     "name": "Yahoo Finance (AP)",
-     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html"
-    },
-    {
-     "name": "Investrade",
-     "url": "https://investrade.com/market-review-december-16-2026/"
+     "name": "Down To Earth",
+     "url": "https://www.downtoearth.org.in/mining/bengal-coal-mine-explosion-death-toll-reported-to-have-risen-to-18-around-40-workers-still-trapped"
     }
    ]
   },
@@ -179,57 +176,56 @@
    "lat": 40.72,
    "lon": -74.02,
    "when": "Wed 16 Dec",
-   "headline": "Bitcoin back at $44,062 by 4:38 p.m. ET after falling below $43,000 earlier Wednesday",
+   "headline": "Bitcoin at $43,834 in evening trading after an intraday low of $42,491",
    "facts": [
-    "Up 2.76% in four hours, down 2.51% over 24 hours (TokenPost, Binance spot)",
-    "Intraday low $42,501 (Investrade)",
-    "Coinbase shares −4.1%, Strategy −5.5% (AP)"
+    "US spot bitcoin ETFs: $777.8M net outflow over four sessions to Dec 15 (Farside)",
+    "Over $485M in crypto positions liquidated in 24 hours (Coinglass)"
    ],
    "sources": [
     {
-     "name": "TokenPost",
-     "url": "https://www.tokenpost.com/news/investing/76887"
+     "name": "Business Upturn",
+     "url": "https://businessupturn.com/usa/money/cryptocurrency/crypto-markets-retreat-in-wednesday-evening-session-as-bitcoin-and-ethereum-lead-losses/"
     },
     {
-     "name": "Investrade",
-     "url": "https://investrade.com/market-review-december-16-2026/"
+     "name": "The Defiant",
+     "url": "https://thedefiant.io/news/markets/bitcoin-falls-below-44-000-after-778-million-in-us-spot-bitcoin-etf-outflows"
     },
     {
-     "name": "BNN Bloomberg (AP)",
-     "url": "https://bnnbloomberg.ca/markets/2026/12/16/world-stocks-fall-after-losses-in-major-technology-stocks-deepen-on-wall-street"
+     "name": "Bitcoin.com News",
+     "url": "https://news.bitcoin.com/market-updates/bitcoin-price-slides-toward-42k-485-million-crypto-bets-wiped-out"
     }
    ]
   }
  ],
  "status": [
   {
+   "name": "National grid · Nigeria",
+   "state": "Restoring",
+   "s": "var(--down)",
+   "note": "520 MW allocated by 8:48 p.m. local Wed.",
+   "src": {
+    "name": "Channels TV",
+    "url": "https://www.channelstv.com/2026/12/16/national-grid-collapses-again-as-power-generation-drops/"
+   }
+  },
+  {
    "name": "Shipping · Gulf of Aden",
    "state": "Tanker sunk",
    "s": "var(--down)",
-   "note": "Hit 33 nm off Djibouti; search under way.",
+   "note": "Hit 33 nm off Djibouti; crew missing.",
    "src": {
-    "name": "gCaptain",
-    "url": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/"
+    "name": "Maritime Executive",
+    "url": "https://maritime-executive.com/article/tanker-sinks-after-attack-in-the-red-sea"
    }
   },
   {
    "name": "Shipping · Gulf",
    "state": "Ships struck",
    "s": "var(--down)",
-   "note": "One off Saudi Arabia, two off Basra Wed.",
+   "note": "One 96 nm off Saudi coast, two near Basra Wed.",
    "src": {
-    "name": "The New Arab",
-    "url": "https://www.newarab.com/news/tankers-attacked-gulf-israeli-forces-kill-un-staff-syria"
-   }
-  },
-  {
-   "name": "Power plant · Jazan",
-   "state": "Struck",
-   "s": "var(--down)",
-   "note": "Saudi-led coalition blames Houthis; damage not given.",
-   "src": {
-    "name": "SEE News",
-    "url": "https://see.news/houthi-projectile-strikes-power-plant-in-southwestern-saudi-arabia-saudi-led-coalition-says"
+    "name": "Gulf News",
+    "url": "https://gulfnews.com/uae/middle-east-conflict-key-updates-for-uae-residents-this-evening-december-16-1.500786384"
    }
   },
   {
@@ -238,80 +234,80 @@
    "s": "var(--down)",
    "note": "18 dead; about 40 trapped.",
    "src": {
-    "name": "Daily Pioneer",
-    "url": "https://dailypioneer.com/page1/chinakuri-toll-hits-18-rescue-intensifies"
+    "name": "Deccan Chronicle (PTI)",
+    "url": "https://www.deccanchronicle.com/nation/rs-500-a-day-deadly-risks-chinakuri-mine-tragedy-toll-rises-to-18-40-trapped-2014451"
    }
   },
   {
    "name": "St. Johns River · Florida",
    "state": "Major flood",
    "s": "var(--down)",
-   "note": "Sanford 8.7 ft Wed; 8.9 ft forecast (NWS).",
+   "note": "Sanford 8.7 ft Wed 5:30 a.m.; major stage 8 ft.",
    "src": {
-    "name": "Defcon Level (NWS)",
-    "url": "https://www.defconlevel.com/alert/2026-12-16-nws-noaa-weather-flood-warning-st-johns-river-near-sanford-seminole-1"
+    "name": "Atmostorm (NWS, USGS)",
+    "url": "https://atmostorm.com/rivers/fl/st-johns-river-near-sanford"
    }
   },
   {
    "name": "LyondellBasell · Texas",
-   "state": "Fire contained",
+   "state": "Burning",
    "s": "var(--warn)",
-   "note": "As of 1:30 p.m. CT, per the company.",
+   "note": "Shelter order lifted 3 p.m. CT; no injuries.",
    "src": {
-    "name": "US Times Mirror",
-    "url": "https://ustimesmirror.com/massive-fire-erupts-at-texas-chemical-plant-prompting-shelter-in-place-advisory/"
+    "name": "News Beep",
+    "url": "https://www.newsbeep.com/849806/"
    }
   },
   {
-   "name": "US airports",
-   "state": "Delays",
+   "name": "Power plant · Jazan",
+   "state": "Mostly restored",
    "s": "var(--warn)",
-   "note": "954 delays, 86 cancellations by 9:58 a.m. ET.",
+   "note": "No injuries; most customers reconnected (SPA).",
    "src": {
-    "name": "Yahoo (MassLive)",
-    "url": "https://www.yahoo.com/news/articles/over-954-flights-delayed-86-152835727.html"
+    "name": "Arab News",
+    "url": "https://www.arabnews.com/saudi-arabia/no-injuries-after-houthis-fire-projectile-at-jazan-power-plant-3016765"
    }
   },
   {
-   "name": "AWS · Azure · Google Cloud",
+   "name": "Microsoft Azure",
    "state": "Operational",
    "s": "var(--up)",
-   "note": "Status check at 07:00 UTC Wed.",
+   "note": "Status check at 6:54 p.m. ET Wed.",
    "src": {
-    "name": "Is Internet Up?",
-    "url": "https://www.isinternetup.com/outages"
+    "name": "IsDown",
+    "url": "https://isdown.app/status/azure"
    }
   }
  ],
  "kpis": [
   {
-   "v": 4,
+   "v": 0.5,
    "fmt": "n",
-   "what": "crew missing after tanker sank off Djibouti; 19 rescued (Vanguard Tech)",
-   "c": "var(--c-war)",
-   "src": {
-    "name": "Arab News",
-    "url": "https://www.arabnews.pk/world/tanker-sinks-off-djibouti-allegedly-in-houthi-attack-3010209"
-   }
-  },
-  {
-   "v": 4,
-   "fmt": "n",
-   "what": "UN peacekeepers killed by Israeli shell in Syria (Israeli military official to CNN); Guterres earlier said 2",
-   "c": "var(--c-war)",
-   "src": {
-    "name": "Yahoo (CNN)",
-    "url": "https://sg.news.yahoo.com/israeli-artillery-fire-kills-2-154353377.html"
-   }
-  },
-  {
-   "v": 18,
-   "fmt": "n",
-   "what": "dead in Chinakuri mine blast, India; about 40 trapped",
+   "what": "MW generated on Nigeria's grid at 2 p.m. Wed, from 2,830.75 an hour earlier (NISO data)",
    "c": "var(--c-news)",
    "src": {
-    "name": "Daily Pioneer",
-    "url": "https://dailypioneer.com/page1/chinakuri-toll-hits-18-rescue-intensifies"
+    "name": "Opinion Nigeria",
+    "url": "https://www.opinionnigeria.com/nigeria-plunged-into-darkness-as-national-grid-collapses-generation-falls-to-0-5mw/"
+   }
+  },
+  {
+   "v": 4,
+   "fmt": "n",
+   "what": "UN peacekeepers killed by Israeli shell in Syria (Israeli military, UN peace operations chief); Guterres earlier said 2",
+   "c": "var(--c-war)",
+   "src": {
+    "name": "HeyDay News",
+    "url": "https://heyday.news/articles/israeli-shell-kills-four-nepalese-un-peacekeepers-mount-hermon-290bb347"
+   }
+  },
+  {
+   "v": 19,
+   "fmt": "n",
+   "what": "rescued from tanker sunk off Djibouti; 4 missing (Vanguard Tech) or 7 (Djibouti state agency)",
+   "c": "var(--c-war)",
+   "src": {
+    "name": "House of Saud",
+    "url": "https://houseofsaud.com/lilac-tanker-djibouti-rescue-missing-crew/"
    }
   },
   {
@@ -320,8 +316,8 @@
    "what": "% gain in the S&P 500 Wed, to 6,974.08",
    "c": "var(--c-markets)",
    "src": {
-    "name": "Yahoo Finance (AP)",
-    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html"
+    "name": "The Company Chronicle",
+    "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
    }
   },
   {
@@ -330,18 +326,18 @@
    "what": "Crypto Fear & Greed, extreme fear; 5 on Tuesday (alternative.me)",
    "c": "var(--c-crypto)",
    "src": {
-    "name": "CryptoTicker",
-    "url": "https://cryptoticker.io/en/crypto-market-december-16-2026/"
+    "name": "CoinLab",
+    "url": "https://coinlab.info/en/"
    }
   },
   {
    "v": 8.7,
    "fmt": "n",
-   "what": "ft, St. Johns River at Sanford Wed 9:30 a.m. ET; flood stage 5.5 ft (NWS)",
+   "what": "ft, St. Johns River at Sanford Wed 5:30 a.m.; flood stage 5.5 ft (NWS)",
    "c": "var(--c-weather)",
    "src": {
-    "name": "Defcon Level (NWS)",
-    "url": "https://www.defconlevel.com/alert/2026-12-16-nws-noaa-weather-flood-warning-st-johns-river-near-sanford-seminole-1"
+    "name": "Atmostorm (NWS, USGS)",
+    "url": "https://atmostorm.com/rivers/fl/st-johns-river-near-sanford"
    }
   }
  ],
@@ -352,21 +348,17 @@
    "chg": [
     [
      "Wed close",
-     1.2
+     1.17
     ],
     [
      "Week",
      -1.3
-    ],
-    [
-     "YTD",
-     1.9
     ]
    ],
-   "ctx": "+80.62 pts",
+   "ctx": "+80.62 pts; week % from AP, 15:58 CT edition",
    "src": {
-    "name": "Yahoo Finance (AP)",
-    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html"
+    "name": "The Company Chronicle",
+    "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
    }
   },
   {
@@ -375,21 +367,17 @@
    "chg": [
     [
      "Wed close",
-     1.5
+     1.48
     ],
     [
      "Week",
      -0.6
-    ],
-    [
-     "YTD",
-     0.9
     ]
    ],
-   "ctx": "+342.07 pts",
+   "ctx": "+342.07 pts; week % from AP, 15:58 CT edition",
    "src": {
-    "name": "Yahoo Finance (AP)",
-    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html"
+    "name": "The Company Chronicle",
+    "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
    }
   },
   {
@@ -398,21 +386,17 @@
    "chg": [
     [
      "Wed close",
-     0.4
+     0.43
     ],
     [
      "Week",
      -2.2
-    ],
-    [
-     "YTD",
-     -0.3
     ]
    ],
-   "ctx": "+202.91 pts",
+   "ctx": "+202.91 pts; week % from AP, 15:58 CT edition",
    "src": {
-    "name": "Yahoo Finance (AP)",
-    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html"
+    "name": "The Company Chronicle",
+    "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
    }
   },
   {
@@ -421,21 +405,17 @@
    "chg": [
     [
      "Wed close",
-     0.8
+     0.82
     ],
     [
      "Week",
      -1.5
-    ],
-    [
-     "YTD",
-     5.0
     ]
    ],
-   "ctx": "+21.22 pts",
+   "ctx": "+21.22 pts; week % from AP, 15:58 CT edition",
    "src": {
-    "name": "Yahoo Finance (AP)",
-    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html"
+    "name": "The Company Chronicle",
+    "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
    }
   },
   {
@@ -448,10 +428,10 @@
      6
     ]
    ],
-   "ctx": "From 4.84% late Tue",
+   "ctx": "2-yr 4.71%, 30-yr 5.30%",
    "src": {
-    "name": "BNN Bloomberg (AP)",
-    "url": "https://bnnbloomberg.ca/markets/2026/12/16/world-stocks-fall-after-losses-in-major-technology-stocks-deepen-on-wall-street"
+    "name": "The Company Chronicle",
+    "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
    }
   },
   {
@@ -463,10 +443,10 @@
      3.62
     ]
    ],
-   "ctx": "Settle, +$3.01",
+   "ctx": "Settle, +$3.01; biggest one-day gain since Nov 5",
    "src": {
-    "name": "Investrade",
-    "url": "https://investrade.com/market-review-december-16-2026/"
+    "name": "AOL (Reuters)",
+    "url": "https://www.aol.com/articles/oil-prices-edge-higher-us-015956000.html"
    }
   },
   {
@@ -478,55 +458,50 @@
      2.97
     ]
    ],
-   "ctx": "Settle, +$2.26",
+   "ctx": "Settle, +$2.26; largest daily rise since Dec 1",
    "src": {
-    "name": "Investrade",
-    "url": "https://investrade.com/market-review-december-16-2026/"
+    "name": "AOL (Reuters)",
+    "url": "https://www.aol.com/articles/oil-prices-edge-higher-us-015956000.html"
    }
   },
   {
    "name": "Gold",
-   "val": "$3,638.80",
+   "val": "$3,673.50",
    "chg": [
     [
      "Wed",
-     -2.66
+     -1.67
     ]
    ],
-   "ctx": "February futures settle, −$99.30",
+   "ctx": "At the close",
    "src": {
-    "name": "Investrade",
-    "url": "https://investrade.com/market-review-december-16-2026/"
+    "name": "Motley Fool",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
    }
   },
   {
    "name": "Silver",
-   "val": "$41.77",
+   "val": "$42.03",
    "chg": [
     [
      "Wed",
-     -3.61
+     -1.77
     ]
    ],
-   "ctx": "March futures settle, −$1.57",
+   "ctx": "Spot, Wed 9:39 a.m. ET",
    "src": {
-    "name": "Investrade",
-    "url": "https://investrade.com/market-review-december-16-2026/"
+    "name": "USAGOLD",
+    "url": "https://www.usagold.com/daily-precious-metals-market-report-december-16-2026/"
    }
   },
   {
    "name": "Dollar index",
-   "val": "106.35",
-   "chg": [
-    [
-     "Wed",
-     0.49
-    ]
-   ],
-   "ctx": "21-month high",
+   "val": "106.2",
+   "chg": [],
+   "ctx": "Wed morning ET; close to a 21-month high",
    "src": {
-    "name": "Investrade",
-    "url": "https://investrade.com/market-review-december-16-2026/"
+    "name": "Eastern Herald",
+    "url": "https://easternherald.com/market/silver-price-today-december-16-2026/"
    }
   },
   {
@@ -535,42 +510,42 @@
    "chg": [],
    "ctx": "−2.1M bbl in week to Dec 11; a rise of 860,000 was expected (EIA)",
    "src": {
-    "name": "Investrade",
-    "url": "https://investrade.com/market-review-december-16-2026/"
-   }
-  },
-  {
-   "name": "AMD",
-   "val": "+9.2%",
-   "chg": [
-    [
-     "Wed close",
-     9.2
-    ]
-   ],
-   "ctx": "Micron, Nvidia and Broadcom also rose",
-   "src": {
-    "name": "BNN Bloomberg (AP)",
-    "url": "https://bnnbloomberg.ca/markets/2026/12/16/world-stocks-fall-after-losses-in-major-technology-stocks-deepen-on-wall-street"
+    "name": "AOL (Reuters)",
+    "url": "https://www.aol.com/articles/oil-prices-edge-higher-us-015956000.html"
    }
   },
   {
    "name": "Movers Wed",
-   "val": "Micron +7.9%",
+   "val": "AMD +9.3%",
    "chg": [
     [
-     "Nvidia",
-     3.4
+     "Micron",
+     7.88
     ],
     [
-     "American Airlines",
-     -3.8
+     "Stellantis",
+     -9.6
     ]
    ],
-   "ctx": "Micron on Apple memory deal (Investrade)",
+   "ctx": "Micron reports after the close Thu 17 Dec",
    "src": {
-    "name": "BNN Bloomberg (AP)",
-    "url": "https://bnnbloomberg.ca/markets/2026/12/16/world-stocks-fall-after-losses-in-major-technology-stocks-deepen-on-wall-street"
+    "name": "Motley Fool",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
+   }
+  },
+  {
+   "name": "Chip index",
+   "val": "9,369.93",
+   "chg": [
+    [
+     "Wed close",
+     5.99
+    ]
+   ],
+   "ctx": "PHLX Semiconductor, +529.74 pts",
+   "src": {
+    "name": "The Company Chronicle",
+    "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
    }
   }
  ],
@@ -598,39 +573,39 @@
  ],
  "infl": [
   {
-   "k": "US retail sales · Nov",
-   "v": "0.0% m/m",
-   "sub": "Reported Wed 16 Dec",
+   "k": "US CPI · Nov",
+   "v": "3.7% y/y",
+   "sub": "−0.1% m/m; core 2.9% y/y (BLS, Dec 10)",
    "src": {
-    "name": "Investrade",
-    "url": "https://investrade.com/market-review-december-16-2026/"
+    "name": "US Inflation Calculator",
+    "url": "https://www.usinflationcalculator.com/inflation/us-cpi-nov-2026-prices-fall-as-inflation-holds-at-3-7/100073434/"
    }
   },
   {
-   "k": "US flash PMI · Dec",
-   "v": "51.3",
-   "sub": "Composite index",
+   "k": "US PPI · Nov",
+   "v": "5.7% y/y",
+   "sub": "−0.1% m/m; core 4.9% y/y (BLS, Dec 15)",
    "src": {
-    "name": "Investrade",
-    "url": "https://investrade.com/market-review-december-16-2026/"
+    "name": "EconomyFacts",
+    "url": "https://economyfacts.us/releases/ppi/2026-11"
    }
   },
   {
    "k": "Fed · Dec 9",
    "v": "4.00–4.25%",
-   "sub": "Raised by 0.25 points",
+   "sub": "Raised by 0.25 points, 12–0 vote",
    "src": {
     "name": "Rio Times guide",
     "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-wednesday-december-16-2026"
    }
   },
   {
-   "k": "January hike odds",
-   "v": "81%",
-   "sub": "About 53% for a further one in March (CME FedWatch)",
+   "k": "UK CPI · Nov",
+   "v": "3.6% y/y",
+   "sub": "−0.3% m/m (ONS)",
    "src": {
-    "name": "Nexo",
-    "url": "https://nexo.com/blog/markets-today-december-16"
+    "name": "CrispNG",
+    "url": "https://crispng.com/global-evening-wrap-december-16-2026/"
    }
   },
   {
@@ -655,154 +630,165 @@
  "chain": [
   [
    "Wed 16 Dec",
-   "Tankers attacked off Saudi Arabia, Iraq and Djibouti (UKMTO, Iraqi officials)"
+   "Drones hit two tankers near Basra; another struck off Saudi Arabia (UKMTO, Reuters)"
   ],
   [
    "Wed 16 Dec",
-   "US crude stocks fall 2.1M barrels; a rise was expected (EIA)"
+   "US crude stocks fall 2.1M barrels; a rise of 860,000 was expected (EIA)"
   ],
   [
    "Wed 16 Dec",
-   "Energy prices rise on tanker attacks and the stock draw; Brent +3.6% (Finexus, AP)"
-  ],
-  [
-   "Wed 16 Dec",
-   "Airline shares fall after oil rises; American −3.8% (AP)"
+   "Oil settles about 3% higher on the stock draw and tanker attacks; Brent $86.18 (Reuters)"
   ]
  ],
  "coins": [
   {
    "sym": "BTC",
    "name": "Bitcoin",
-   "px": "$44,062",
-   "ch": -2.51,
+   "px": "$43,834",
+   "ch": -0.91,
    "cc": "#f7931a",
    "src": {
-    "name": "TokenPost",
-    "url": "https://www.tokenpost.com/news/investing/76887"
+    "name": "Business Upturn",
+    "url": "https://businessupturn.com/usa/money/cryptocurrency/crypto-markets-retreat-in-wednesday-evening-session-as-bitcoin-and-ethereum-lead-losses/"
    },
-   "note": "Binance spot, Wed 4:38 p.m. ET"
+   "note": "Business Upturn, Wed 5:55 p.m. ET; change as listed there"
   },
   {
    "sym": "ETH",
    "name": "Ethereum",
-   "px": "$1,333",
-   "ch": -4.15,
+   "px": "$1,352",
+   "ch": -1.98,
    "cc": "#8c9eff",
    "src": {
-    "name": "Nexo",
-    "url": "https://nexo.com/blog/markets-today-december-16"
+    "name": "Business Upturn",
+    "url": "https://businessupturn.com/usa/money/cryptocurrency/crypto-markets-retreat-in-wednesday-evening-session-as-bitcoin-and-ethereum-lead-losses/"
    },
-   "note": "Nexo page ticker, Wed morning ET; $1,350 at 4:18 p.m. ET (TokenPost)"
+   "note": "Business Upturn, Wed 5:55 p.m. ET; change as listed there"
   },
   {
    "sym": "XRP",
    "name": "XRP",
-   "px": "$0.734",
-   "ch": -2.74,
+   "px": "$0.73",
+   "ch": -1.17,
    "cc": "#9fb6c8",
    "src": {
-    "name": "TokenPost",
-    "url": "https://www.tokenpost.com/news/investing/76722"
+    "name": "Business Upturn",
+    "url": "https://businessupturn.com/usa/money/cryptocurrency/crypto-markets-retreat-in-wednesday-evening-session-as-bitcoin-and-ethereum-lead-losses/"
    },
-   "note": "TokenPost, Wed 8:09 a.m. ET"
+   "note": "Business Upturn, Wed 5:55 p.m. ET; change as listed there"
   },
   {
    "sym": "BNB",
    "name": "BNB",
-   "px": "$427.32",
-   "ch": -1.49,
+   "px": "$428.40",
+   "ch": -0.52,
    "cc": "#f3ba2f",
    "src": {
-    "name": "TokenPost",
-    "url": "https://www.tokenpost.com/news/investing/76722"
+    "name": "Business Upturn",
+    "url": "https://businessupturn.com/usa/money/cryptocurrency/crypto-markets-retreat-in-wednesday-evening-session-as-bitcoin-and-ethereum-lead-losses/"
    },
-   "note": "TokenPost, Wed 8:09 a.m. ET"
+   "note": "Business Upturn, Wed 5:55 p.m. ET; change as listed there"
   },
   {
    "sym": "SOL",
    "name": "Solana",
-   "px": "$55.22",
-   "ch": -1.85,
+   "px": "$54.29",
+   "ch": -1.06,
    "cc": "#14f195",
    "src": {
-    "name": "TokenPost",
-    "url": "https://www.tokenpost.com/news/investing/76722"
+    "name": "Business Upturn",
+    "url": "https://businessupturn.com/usa/money/cryptocurrency/crypto-markets-retreat-in-wednesday-evening-session-as-bitcoin-and-ethereum-lead-losses/"
    },
-   "note": "TokenPost, Wed 8:09 a.m. ET"
+   "note": "Business Upturn, Wed 5:55 p.m. ET; change as listed there"
   },
   {
    "sym": "DOGE",
    "name": "Dogecoin",
-   "px": "$0.0436",
-   "ch": -4.49,
+   "px": "$0.04",
+   "ch": -0.6,
    "cc": "#c2a633",
    "src": {
-    "name": "TokenPost",
-    "url": "https://www.tokenpost.com/news/investing/76722"
+    "name": "Business Upturn",
+    "url": "https://businessupturn.com/usa/money/cryptocurrency/crypto-markets-retreat-in-wednesday-evening-session-as-bitcoin-and-ethereum-lead-losses/"
    },
-   "note": "TokenPost, Wed 8:09 a.m. ET"
+   "note": "Business Upturn, Wed 5:55 p.m. ET; change as listed there"
   }
  ],
  "cstats": [
   [
-   "$350.2M",
-   "24h liquidations in BTC, ETH, XRP and SOL, midday Wed (CoinGlass)",
+   "$485M+",
+   "24h crypto liquidations, about $380M of them longs (Coinglass, Wed)",
    {
-    "name": "The Crypto Basic",
-    "url": "https://thecryptobasic.com/2026/12/16/bitcoin-crashes-below-43000-as-ethereum-loses-1320-xrp-falls-toward-0-72-and-solana-drops-below-54/"
+    "name": "Bitcoin.com News",
+    "url": "https://news.bitcoin.com/market-updates/bitcoin-price-slides-toward-42k-485-million-crypto-bets-wiped-out"
    }
   ],
   [
-   "79%",
-   "Share of BTC liquidations that were longs",
+   "$223M",
+   "24h bitcoin liquidations, Wed (Coinglass)",
    {
-    "name": "The Crypto Basic",
-    "url": "https://thecryptobasic.com/2026/12/16/bitcoin-crashes-below-43000-as-ethereum-loses-1320-xrp-falls-toward-0-72-and-solana-drops-below-54/"
+    "name": "Bitcoin.com News",
+    "url": "https://news.bitcoin.com/market-updates/bitcoin-price-slides-toward-42k-485-million-crypto-bets-wiped-out"
    }
   ],
   [
-   "$1.66T",
-   "Total crypto market cap, Wed 8:09 a.m. ET",
+   "$1.63T",
+   "Total crypto market cap, Wed 10:30 a.m. ET",
    {
-    "name": "TokenPost",
-    "url": "https://www.tokenpost.com/news/investing/76722"
+    "name": "CoinLab",
+    "url": "https://coinlab.info/en/"
    }
   ],
   [
-   "53.1%",
+   "52.9%",
    "Bitcoin share of crypto market cap",
    {
-    "name": "TokenPost",
-    "url": "https://www.tokenpost.com/news/investing/76722"
+    "name": "CoinLab",
+    "url": "https://coinlab.info/en/"
    }
   ],
   [
-   "$172B",
-   "Tether market value, above ether's $167B",
+   "$282.3B",
+   "Stablecoin supply; −1.95% this month",
    {
-    "name": "Nexo",
-    "url": "https://nexo.com/blog/markets-today-december-16"
+    "name": "CoinLab",
+    "url": "https://coinlab.info/en/"
    }
   ],
   [
-   "−$289M",
-   "US spot bitcoin ETF net flow Mon 14 Dec (The Block)",
+   "−$777.8M",
+   "US spot bitcoin ETF net flow, Dec 10–15 (Farside)",
    {
-    "name": "CryptoTicker",
-    "url": "https://cryptoticker.io/en/crypto-market-december-16-2026/"
+    "name": "The Defiant",
+    "url": "https://thedefiant.io/news/markets/bitcoin-falls-below-44-000-after-778-million-in-us-spot-bitcoin-etf-outflows"
    }
   ]
  ],
  "fear_greed": 6,
  "platforms": [
   {
+   "name": "Robinhood",
+   "badge": "Chain · Bitstamp",
+   "facts": [
+    "Filed this month with the OCC for a national trust bank charter",
+    "Would cover crypto custody and related services for its customers",
+    "Withdrew an earlier bank charter bid filed in 2019"
+   ],
+   "sources": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856"
+    }
+   ]
+  },
+  {
    "name": "Coinbase",
    "badge": "Base · USDC",
    "facts": [
     "11 Base tokens track BlackRock iShares ETFs, including IBIT and IVV; US persons excluded",
     "Says its tokenized stocks passed $11B in cumulative DEX volume since August",
-    "Launches stock perpetuals for US traders, 57 contracts (Yahoo Finance video)"
+    "Launching stock futures for US traders, 57 contracts (Yahoo Finance video)"
    ],
    "sources": [
     {
@@ -820,7 +806,7 @@
    "badge": "Banks · ETFs · custody",
    "facts": [
     "SEC staff issued WisdomTree a no-action letter on tokenized ETF shares",
-    "Bank of England set a 40 billion issuance ceiling per systemic stablecoin",
+    "Bank of England set a temporary 40 billion issuance ceiling per systemic stablecoin",
     "At least 30% of backing must sit in non-interest central bank deposits"
    ],
    "sources": [
@@ -839,11 +825,11 @@
    "lat": 28.8,
    "lon": -81.27,
    "place": "US · St. Johns River, Florida",
-   "title": "Major flooding at Sanford: 8.7 ft Wednesday, forecast 8.9 ft this weekend",
-   "text": "Forecast to hold at 8.9 ft into early next week; flood stage is 5.5 ft (NWS).",
+   "title": "Major flooding at Sanford: 8.7 ft early Wednesday; flood stage is 5.5 ft",
+   "text": "Overnight NWS forecast: 9.0 ft late this week or early next. Record is 9.24 ft, Dec 1 (Atmostorm).",
    "src": {
     "name": "Defcon Level (NWS)",
-    "url": "https://www.defconlevel.com/alert/2026-12-16-nws-noaa-weather-flood-warning-st-johns-river-near-sanford-seminole-1"
+    "url": "https://www.defconlevel.com/alert/2026-12-16-nws-noaa-weather-flood-warning-st-johns-river-near-sanford-seminole"
    }
   },
   {
@@ -861,31 +847,31 @@
    }
   },
   {
-   "id": "wx-lab",
-   "icon": "snow",
-   "sev": "md",
-   "lat": 52.3,
-   "lon": -55.8,
-   "place": "Canada · Southeastern Labrador",
-   "title": "Winter storm warnings: 25–35 cm of snow from Norman Bay to Lodge Bay",
-   "text": "Red Bay to L'Anse-au-Clair: 10–20 mm of freezing rain, then snow.",
-   "src": {
-    "name": "Sheerr Weather",
-    "url": "https://sheerrweather.ca/wednesday-mornings-weather-briefing-december-16-2026"
-   }
-  },
-  {
    "id": "wx-me",
    "icon": "snow",
    "sev": "md",
    "lat": 46.7,
-   "lon": -68.1,
+   "lon": -68.8,
    "place": "US · Northern Maine",
-   "title": "Winter storm warning until 7 a.m. ET Thursday: 4–8 inches of snow, gusts to 40 mph",
-   "text": "Flash freeze forecast Wednesday evening (NWS Caribou).",
+   "title": "Winter storm warning until 7 a.m. ET Thursday: 5–9 inches of snow",
+   "text": "Northwest Aroostook, northern Somerset and northern Piscataquis (NWS).",
+   "src": {
+    "name": "Central Maine",
+    "url": "https://www.centralmaine.com/2026/12/16/winter-storm-warning-issued-for-northern-maine-snow-could-reach-coast/"
+   }
+  },
+  {
+   "id": "wx-skok",
+   "icon": "flood",
+   "sev": "md",
+   "lat": 47.31,
+   "lon": -123.18,
+   "place": "US · Mason County, Washington",
+   "title": "Flood watch from late Thursday through Sunday afternoon: 2–4 inches of rain",
+   "text": "Skokomish River could reach flood stage over the weekend (NWS Seattle).",
    "src": {
     "name": "GovOneStop (NWS)",
-    "url": "https://govonestop.com/nws/maine-severe-winter-storm-warning-effective-12162026-1035"
+    "url": "https://govonestop.com/nws/washington-severe-flood-watch-effective-12162026-1502"
    }
   },
   {
@@ -928,12 +914,12 @@
    }
   },
   {
-   "k": "Ex-Cyclone Yani",
-   "v": "65 km/h",
-   "sub": "Final JTWC warning Wed; dissipating northeast of Pago Pago; peak 155",
+   "k": "Active named storms",
+   "v": "2",
+   "sub": "Bertrand (South Indian) and Yani (SW Pacific), 12:20 GMT Wed",
    "src": {
-    "name": "Zoom Earth (JTWC)",
-    "url": "https://zoom.earth/storms/yani-2027/"
+    "name": "Tropical Storm Risk",
+    "url": "https://www.tropicalstormrisk.com/tracker/dynamic/main.html"
    }
   },
   {
@@ -952,38 +938,38 @@
    "name": "Middle East",
    "lat": 28.4,
    "lon": 50.2,
-   "place": "Gulf of Aden · Gulf · Golan",
+   "place": "Hormuz · Gulf · Gulf of Aden · Golan",
    "stats": [
     [
-     "19 · 4",
-     "crew rescued · missing from tanker sunk off Djibouti (Vanguard Tech)"
+     "4",
+     "UN personnel killed by Israeli shell in Syria (Israeli military)"
     ],
     [
-     "25",
-     "US military deaths in the war as of Dec 15 (Pentagon)"
+     "170",
+     "commercial vessels redirected in US blockade since July (CENTCOM, Dec 14)"
     ]
    ],
    "facts": [
-    "Saudi-led coalition says a Houthi projectile hit a power plant in Jazan",
-    "Iran's military has orders to break the US blockade on a “predetermined timetable” (Rezaei)",
-    "Tanker on fire 96 nm east of Ras al-Khafji (UKMTO)"
+    "IRGC navy claims four tankers exploded around Hormuz; not independently verified",
+    "UKMTO: tanker hit 96 nm east of Ras al-Khafji, engine-room fire",
+    "Saudi-led coalition says a Houthi projectile hit a Jazan power plant; no injuries (SPA)"
    ],
    "sources": [
     {
+     "name": "Daily News Egypt",
+     "url": "https://africa.dailynewsegypt.com/world-news-today-hormuz-un/"
+    },
+    {
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/uae/middle-east-conflict-key-updates-for-uae-residents-this-evening-december-16-1.500786384"
+    },
+    {
      "name": "Arab News",
-     "url": "https://www.arabnews.pk/world/tanker-sinks-off-djibouti-allegedly-in-houthi-attack-3010209"
+     "url": "https://www.arabnews.com/saudi-arabia/no-injuries-after-houthis-fire-projectile-at-jazan-power-plant-3016765"
     },
     {
-     "name": "SEE News",
-     "url": "https://see.news/houthi-projectile-strikes-power-plant-in-southwestern-saudi-arabia-saudi-led-coalition-says"
-    },
-    {
-     "name": "The New Arab",
-     "url": "https://www.newarab.com/news/tankers-attacked-gulf-israeli-forces-kill-un-staff-syria"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
+     "name": "Bay Area Brief",
+     "url": "https://thebayareabrief.com/articles/iran-says-begun-break-us-naval-blockade-ports-options-strait-of-hormuz-rezaei-centcom-dec-16-2026"
     }
    ]
   },
@@ -995,26 +981,30 @@
    "place": "Kharkiv · Perm",
    "stats": [
     [
-     "3 · 28",
-     "at least, killed · injured in Kharkiv Wed (Governor Syniehubov)"
+     "4",
+     "killed in Kharkiv Wed (Mayor Terekhov)"
     ],
     [
-     "1,002",
-     "Ukrainian POWs returned over two days (Zelensky)"
+     "502",
+     "Ukrainian POWs returned Wed (Mykolaiv regional administration)"
     ]
    ],
    "facts": [
-    "Russia's Defense Ministry confirms 502 returned to its side Wed",
-    "Ukraine's General Staff confirms strike on a gunpowder plant in Perm Krai"
+    "Ukraine's General Staff confirms strike on a gunpowder plant in Perm Krai",
+    "Perm governor: one killed, seven injured"
    ],
    "sources": [
     {
-     "name": "Yahoo (Kyiv Independent)",
-     "url": "https://www.yahoo.com/news/world/articles/ukraine-war-latest-ukraine-returns-185350519.html"
+     "name": "Shelter",
+     "url": "https://shelter.in.ua/en/war-in-ukraine/russian-forces-attack-apartment-buildings-and-a-market-in-kharkiv-with-missiles-and-drones-killing-four-and-injuring-more-than-30-people"
     },
     {
-     "name": "Interfax-Ukraine",
-     "url": "https://en.interfax.com.ua/news/general/1253398.html"
+     "name": "Ukrainian Women's Guard",
+     "url": "https://uavarta.org/en/war-in-ukraine-today-latest-news-16-december-2026-photo/"
+    },
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-688-177-troops-in-ukraine-since-feb-24-2022/"
     }
    ]
   },
@@ -1023,26 +1013,34 @@
    "name": "Africa · Sudan",
    "lat": 14.03,
    "lon": 35.38,
-   "place": "Gedaref",
+   "place": "Gedaref · Nyala",
    "stats": [
     [
-     "0",
-     "deaths reported in Wednesday's Gedaref drone attack (Governor Hassan)"
+     "6",
+     "drones shot down over Gedaref (military sources to Sudan Tribune)"
     ],
     [
-     "200,000+",
-     "killed since April 2023 (aid-worker estimates)"
+     "160+",
+     "RSF fighters killed in army strike near Nyala (officials to AP)"
     ]
    ],
    "facts": [
-    "RSF drones targeted Gedaref; air defenses intercepted a number (governor)",
-    "US, UK and EU jointly urge “maximum restraint”",
-    "Sudan accuses Ethiopia of helping the RSF; Addis Ababa denies it"
+    "Neither the army nor the RSF has confirmed the Nyala strike",
+    "G7 voices “deep concern” at reported build-up on the Ethiopia–Sudan border",
+    "Sudan accuses Ethiopia of backing the RSF; Addis Ababa denies it"
    ],
    "sources": [
     {
-     "name": "Asharq Al-Awsat",
-     "url": "https://english.aawsat.com/arab-world/5353496-rsf-drones-target-sudan-city-near-ethiopia"
+     "name": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322451"
+    },
+    {
+     "name": "3News",
+     "url": "https://3news.com/news/world/sudan-army-drone-strikes-darfur-camp"
+    },
+    {
+     "name": "WMBD (Reuters)",
+     "url": "https://wmbdradio.com/2026/12/16/g7-countries-concerned-by-reported-military-build-up-along-sudan-ethiopia-border/"
     }
    ]
   },
@@ -1058,14 +1056,13 @@
      "PLA sorties · PLAN vessels to 6 a.m. Dec 16, Taiwan time (MND)"
     ],
     [
-     "2",
-     "sorties entered Taiwan’s southwestern ADIZ (MND)"
+     "69 · 111",
+     "aircraft · ship sightings in December to Dec 14 (MND)"
     ]
    ],
    "facts": [
-    "Xinhua: Trump told Xi US Taiwan policy is unchanged",
-    "US arms package of about $14B for Taiwan on hold since May (Latin Times)",
-    "Carried over from the 11:58 a.m. CT edition; not re-checked in this sweep"
+    "Both sorties entered Taiwan's southwestern ADIZ (MND)",
+    "Taiwan and Japan signed an economic framework agreement (Reuters via CrispNG)"
    ],
    "sources": [
     {
@@ -1073,24 +1070,36 @@
      "url": "https://www.defconlevel.com/alert/2026-12-16-2-sorties-of-pla-aircraft-7-plan-vessels-and-1-official-ship-operating-around-taiwan-detected-up-until-6-a-m-utc-8-today"
     },
     {
-     "name": "Latin Times",
-     "url": "https://www.latintimes.com/g20-summit-brazil-rejects-doral-declaration-trump-xi-truce-602874"
+     "name": "Taiwan News",
+     "url": "https://www.taiwannews.com.tw/news/6488294"
     },
     {
-     "name": "CP24 (Reuters)",
-     "url": "https://www.cp24.com/news/world/2026/12/16/g20-leaders-diverge-from-trump-as-us-and-china-discuss-trade/"
+     "name": "CrispNG",
+     "url": "https://crispng.com/global-evening-wrap-december-16-2026/"
     }
    ]
   }
  ],
  "diplo": [
   {
-   "id": "d-euin",
+   "id": "d-euua",
    "layer": "diplo",
    "place": "Brussels",
    "lat": 50.85,
    "lon": 4.35,
-   "headline": "EU and India sign free trade deal as Modi meets leaders; ratification expected in first half of 2027",
+   "headline": "Hungary's Magyar backs EU leaders' call to open Ukraine's last two accession clusters by year-end; written approval pending",
+   "src": {
+    "name": "Yahoo (Euronews)",
+    "url": "https://au.news.yahoo.com/ukraine-moldova-inch-toward-opening-231201737.html"
+   }
+  },
+  {
+   "id": "d-euin",
+   "layer": "diplo",
+   "place": "Brussels · EU–India",
+   "lat": 50.84,
+   "lon": 4.38,
+   "headline": "Modi in Brussels to sign EU–India free trade deal; MEPs expect ratification in first half of 2027",
    "src": {
     "name": "Euronews",
     "url": "https://www.euronews.com/2026/12/16/eu-summit-leaders-to-meet-modi-after-free-trade-deal-signature"
@@ -1102,34 +1111,34 @@
    "place": "Kyiv",
    "lat": 50.45,
    "lon": 30.52,
-   "headline": "Ukraine and Russia each get 502 prisoners back on day two; Zelensky says more phases will follow",
+   "headline": "Ukraine and Russia each get 502 prisoners back, the same day Macron hosts Zelensky in Paris",
    "src": {
-    "name": "Yahoo (Kyiv Independent)",
-    "url": "https://www.yahoo.com/news/world/articles/ukraine-war-latest-ukraine-returns-185350519.html"
+    "name": "CrispNG",
+    "url": "https://crispng.com/global-evening-wrap-december-16-2026/"
    }
   },
   {
-   "id": "d-paris",
+   "id": "d-xmas",
    "layer": "diplo",
-   "place": "Paris",
-   "lat": 48.86,
-   "lon": 2.35,
-   "headline": "Zelensky says Ukrainian-European air defense initiative Freyja will launch in 2027, after coalition meeting with Macron",
+   "place": "Moscow · Kyiv",
+   "lat": 55.75,
+   "lon": 37.62,
+   "headline": "Russia–Ukraine ceasefire set for Dec 24–26; announced by Trump on Dec 14, confirmed by Zelensky and Russia's Defense Ministry",
    "src": {
-    "name": "Yahoo (Kyiv Independent)",
-    "url": "https://www.yahoo.com/news/world/articles/ukraine-war-latest-ukraine-returns-185350519.html"
+    "name": "ABC News",
+    "url": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178"
    }
   },
   {
-   "id": "d-euve",
+   "id": "d-g7",
    "layer": "diplo",
-   "place": "Brussels · Venezuela sanctions",
-   "lat": 50.84,
-   "lon": 4.38,
-   "headline": "EU ambassadors agree in principle to extend Venezuela sanctions to Jan 31; formal approval pending",
+   "place": "Ethiopia–Sudan border",
+   "lat": 12.9,
+   "lon": 36.1,
+   "headline": "G7, EU and Sweden urge “maximum restraint” over reported military build-up on the Ethiopia–Sudan border",
    "src": {
-    "name": "WIMZ (Reuters)",
-    "url": "https://wimz.com/2026/12/16/eu-ambassadors-agree-to-temporarily-extend-venezuela-sanctions/"
+    "name": "WMBD (Reuters)",
+    "url": "https://wmbdradio.com/2026/12/16/g7-countries-concerned-by-reported-military-build-up-along-sudan-ethiopia-border/"
    }
   }
  ],
@@ -1142,13 +1151,13 @@
    "lon": -66.9,
    "headline": "EU envoys back a short extension of sanctions, to Jan 31",
    "facts": [
-    "Current measures lapse Jan 10 without a decision (Reuters)",
+    "Formal approval pending; current measures lapse Jan 10 without a decision (Reuters)",
     "Foro Penal counts 202 prisoners released under pardon by Tuesday evening"
    ],
    "sources": [
     {
-     "name": "WIMZ (Reuters)",
-     "url": "https://wimz.com/2026/12/16/eu-ambassadors-agree-to-temporarily-extend-venezuela-sanctions/"
+     "name": "TimesLIVE (Reuters)",
+     "url": "https://www.timeslive.co.za/news/2026-12-16-eu-ambassadors-agree-to-temporarily-extend-venezuela-sanctions/"
     },
     {
      "name": "Rio Times Pulse",
@@ -1202,11 +1211,16 @@
    "flag": "Colombia",
    "lat": 4.71,
    "lon": -74.07,
-   "headline": "Government, employers and unions agree 10.1% minimum wage rise for 2027",
+   "headline": "President de la Espriella cuts ties with Cuba and Nicaragua, gives diplomats 24 hours to leave",
    "facts": [
-    "Applies from 1 Jan 2027"
+    "Announced in a televised speech; reported Dec 15",
+    "Government, employers and unions agreed a 10.1% minimum wage rise for 2027"
    ],
    "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave"
+    },
     {
      "name": "Rio Times Pulse",
      "url": "https://www.riotimesonline.com/latin-american-pulse-for-wednesday-december-16-2026/"
@@ -1224,13 +1238,28 @@
    "v": 8000
   }
  ],
- "rumors": [],
+ "rumors": [
+  {
+   "text": "Rubio said on Dec 9 that 80% of Cuba's energy comes from the US. PolitiFact rated it Mostly False; an economist it consulted estimated 13–14% for August–October.",
+   "src": {
+    "name": "PolitiFact",
+    "url": "https://politifact.com/factchecks/2026/dec/16/marco-rubio/available-data-doesnt-support-marco-rubios-claim-that-80-of-cubas-energy-comes-from-us/"
+   }
+  },
+  {
+   "text": "A video shared Dec 15 appears to show Trump saying he has “zero respect” for Macron in a G20 toast. Lead Stories found it altered; in the original he named no one.",
+   "src": {
+    "name": "Yahoo (Lead Stories)",
+    "url": "https://www.yahoo.com/news/articles/fact-check-fake-video-trump-052051714.html"
+   }
+  }
+ ],
  "ripple": {
   "origin": [
-   43.6,
-   11.95
+   6.0,
+   5.5
   ],
   "to": [],
-  "label": "Tanker sunk off Djibouti (UKMTO)"
+  "label": "Nigeria grid collapse (NISO)"
  }
 }
