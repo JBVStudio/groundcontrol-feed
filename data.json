@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "Sat 19 Dec 2026 · 11:57 CT",
-  "updated": "2026-12-19T17:57:12Z",
+  "edition": "Sat 19 Dec 2026 · 15:59 CT",
+  "updated": "2026-12-19T21:59:10Z",
   "sweep_hours_ct": [
    5,
    11,
@@ -12,60 +12,79 @@
  },
  "stories": [
   {
+   "id": "hz-four",
+   "layer": "news",
+   "place": "Strait of Hormuz",
+   "lat": 26.5,
+   "lon": 56.3,
+   "when": "Sat 19 Dec",
+   "headline": "Iran says four tankers are on fire in the Strait of Hormuz after explosions",
+   "facts": [
+    "The Revolutionary Guards navy said they were transferring oil with other ships",
+    "Iranian state media carried the report on Saturday",
+    "Reuters could not immediately verify it"
+   ],
+   "sources": [
+    {
+     "name": "Al Arabiya (Reuters)",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/19/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says"
+    },
+    {
+     "name": "Irish Times (Reuters)",
+     "url": "https://www.irishtimes.com/world/middle-east/2026/12/19/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says/"
+    }
+   ]
+  },
+  {
+   "id": "ye-rasisa",
+   "layer": "news",
+   "place": "Ras Isa port · Yemen",
+   "lat": 15.12,
+   "lon": 42.6,
+   "when": "Sat 19 Dec",
+   "headline": "Houthis threaten all Saudi Red Sea ports after coalition hits Ras Isa",
+   "facts": [
+    "Saudi-led coalition says it targeted three vessels, storage tanks and floating structures",
+    "It accuses the vessels of smuggling and avoiding UN inspection",
+    "A Houthi spokesman told workers and ships to leave Saudi Red Sea ports",
+    "Houthis also claim hits on three Jazan power stations"
+   ],
+   "sources": [
+    {
+     "name": "Al-Monitor (Reuters)",
+     "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation"
+    },
+    {
+     "name": "Aaj English (Reuters)",
+     "url": "https://english.aaj.tv/news/330485648/saudi-led-coalition-targets-vessels-houthi-assets-at-yemens-ras-issa-port"
+    },
+    {
+     "name": "Al Jazeera live",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons"
+    }
+   ]
+  },
+  {
    "id": "in-mine",
    "layer": "news",
    "place": "Chinakuri No. 3 mine · Asansol, West Bengal",
    "lat": 23.68,
    "lon": 86.87,
    "when": "Sun 13 Dec blast · updated Sat 19 Dec",
-   "headline": "India coal mine blast: death toll rises to 50, about eight missing",
+   "headline": "India coal mine blast: death toll at 50, eight still missing",
    "facts": [
-    "Rescuers said 50 bodies had been located (Reuters)",
+    "Toll given by the chairman of Eastern Coalfields, which is part of Coal India",
     "About 60 workers were first reported missing",
-    "Methane build-up is a possible cause",
-    "Many bodies need DNA testing for identification"
+    "Rescuers had not reached the sections where the missing were working"
    ],
    "sources": [
     {
-     "name": "ARY News (Reuters)",
-     "url": "https://arynews.tv/grief-and-anger-mount-as-death-toll-rises-to-50-in-india-mine-blast"
+     "name": "Yahoo (Reuters)",
+     "url": "https://www.yahoo.com/news/world/articles/india-coal-mine-death-toll-130545480.html"
     },
     {
-     "name": "Express Tribune (Reuters)",
-     "url": "https://tribune.com.pk/story/2646348/hopes-fade-for-survivors-of-india-coal-mine-blast-with-42-dead"
-    }
-   ]
-  },
-  {
-   "id": "sa-jazan",
-   "layer": "news",
-   "place": "Al Madaya · Jazan, Saudi Arabia",
-   "lat": 16.89,
-   "lon": 42.55,
-   "when": "Fri 18 – Sat 19 Dec",
-   "headline": "Projectile sets fire to Saudi power station; Houthis claim more strikes",
-   "facts": [
-    "Saudi Arabia: transformer fire Friday briefly cut power to a limited number of customers",
-    "Saudi-led coalition blamed the Houthis; no casualties reported",
-    "Houthis said Saturday they hit three Jazan power stations; no immediate Saudi confirmation",
-    "Houthis also claim refinery, gas and power sites in Riyadh and the Eastern Province"
-   ],
-   "sources": [
-    {
-     "name": "Jerusalem Post (Reuters)",
-     "url": "https://www.jpost.com/middle-east/article-918696"
-    },
-    {
-     "name": "Bastille Post (CCTV+)",
-     "url": "https://www.bastillepost.com/global/article/6473101-yemens-houthis-claim-strikes-on-saudi-oil-gas-and-power-facilities"
-    },
-    {
-     "name": "Gulf News",
-     "url": "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300"
-    },
-    {
-     "name": "Khaleej Times",
-     "url": "https://www.khaleejtimes.com/world/mena/worldmenaus-israel-iran-saudi-arabia-yemen-war-live-updates-december-19-2026"
+     "name": "ThePrint (Reuters)",
+     "url": "https://theprint.in/world/grief-and-anger-mount-as-death-toll-rises-to-50-in-india-mine-blast/3131384/"
     }
    ]
   },
@@ -76,85 +95,21 @@
    "lat": 35.5,
    "lon": 12.61,
    "when": "Fri 18 Dec · updated Sat",
-   "headline": "Lampedusa shipwreck toll rises to 19, three still missing",
+   "headline": "Lampedusa shipwreck: 19 dead, three still missing",
    "facts": [
     "Four more bodies recovered Saturday morning",
-    "32 survivors are at the island's migrant centre (Euronews)",
-    "The dinghy left Zuara, Libya, on Wednesday with about 50 people (Il Post)",
-    "Agrigento prosecutors opened an investigation"
+    "32 people survived",
+    "Coast guard, finance police and fire service divers are searching",
+    "The mayor declared a day of mourning"
    ],
    "sources": [
     {
-     "name": "Il Post",
-     "url": "https://www.ilpost.it/2026/12/19/lampedusa-naufragio-ricostruzioni/?homepagePosition=0.1"
+     "name": "ANSA",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/notte-di-sbarchi-a-lampedusa-arrivati-sullisola-133-migranti_2cc5aef9-708c-4b5d-84ef-2ec78846f88c.html"
     },
     {
      "name": "Euronews Italia",
      "url": "https://it.euronews.com/2026/12/19/tragedia-a-lampedusa-numero-dei-migranti-morti-sale-a-19-ancora-tre-dispersi"
-    }
-   ]
-  },
-  {
-   "id": "us-lax",
-   "layer": "news",
-   "place": "Los Angeles airport (LAX) · California",
-   "lat": 33.94,
-   "lon": -118.41,
-   "when": "Fri 18 Dec, from about 6:11 p.m. PT",
-   "headline": "Radar outage prompted FAA ground stop at LAX on Friday evening",
-   "facts": [
-    "Partial radar outage at the Southern California TRACON (FAA advisory)",
-    "Stop was set to expire at 7:30 p.m. and then left the FAA site",
-    "The FAA advisory gave no cause"
-   ],
-   "sources": [
-    {
-     "name": "LA Times Now",
-     "url": "https://latimesnow.com/2026/12/19/faa-lifts-partial-ground-stop-for-lax-after-equipment-outage/"
-    },
-    {
-     "name": "ABC7 Los Angeles",
-     "url": "https://abc7.com/post/lax-ground-stop-partial-radar-outage-prompts-faa-issue-los-angeles-international-airport/20177229/"
-    }
-   ]
-  },
-  {
-   "id": "uk-derry",
-   "layer": "news",
-   "place": "Marlborough Avenue · Derry, Northern Ireland",
-   "lat": 54.997,
-   "lon": -7.33,
-   "when": "Sat 19 Dec, early hours",
-   "headline": "Three people die in house fire in Derry",
-   "facts": [
-    "Two more adults taken to hospital with smoke inhalation",
-    "Police were alerted just after 1:55 a.m.",
-    "Police and fire service are working to find the cause"
-   ],
-   "sources": [
-    {
-     "name": "TheJournal.ie",
-     "url": "https://www.thejournal.ie/three-deaths-house-fire-derry-7264417-Dec2026/"
-    }
-   ]
-  },
-  {
-   "id": "fr-safran",
-   "layer": "news",
-   "place": "Molsheim · near Strasbourg, France",
-   "lat": 48.54,
-   "lon": 7.49,
-   "when": "Sat 19 Dec, from 7:48 a.m.",
-   "headline": "Fire at Safran site in eastern France under control; at least four injured",
-   "facts": [
-    "Main fire was out by late morning (prefecture)",
-    "It started in a storage building holding oils and paints",
-    "The site is in France's upper Seveso tier for industrial hazards"
-   ],
-   "sources": [
-    {
-     "name": "Ouest-France",
-     "url": "https://www.ouest-france.fr/faits-divers/incendie/feu-maitrise-au-moins-quatre-blesses-produits-chimiques-ce-que-lon-sait-de-lincendie-sur-un-site-seveso-de-safran-en-alsace-47359072-fb9b-11f1-ac39-07ca3283b1bc"
     }
    ]
   },
@@ -165,17 +120,58 @@
    "lat": 43.7,
    "lon": 147.0,
    "when": "Fri 18 Dec · updated Sat",
-   "headline": "Japan raises Hokkaido quake to magnitude 7.4; week-long advisory in force",
+   "headline": "Week-long advisory in force in Japan after magnitude 7.4 quake off Hokkaido",
    "facts": [
     "First put at 7.2; depth 40 km (Japan Meteorological Agency)",
     "Advisory covers 182 municipalities in Hokkaido and six other prefectures",
-    "Officials put the chance of a magnitude 8 quake within a week at 1%, up from 0.1%",
+    "Agency puts the chance of a magnitude 8 quake within a week at 1%, up from 0.1%",
     "No major damage or injuries (AP)"
    ],
    "sources": [
     {
      "name": "CP24 (AP)",
      "url": "https://www.cp24.com/news/world/2026/12/19/japan-warns-of-possible-major-earthquake-after-magnitude-74-quake-off-hokkaido/"
+    }
+   ]
+  },
+  {
+   "id": "uk-derry",
+   "layer": "news",
+   "place": "Marlborough Avenue · Derry, Northern Ireland",
+   "lat": 54.997,
+   "lon": -7.33,
+   "when": "Sat 19 Dec, early hours",
+   "headline": "Three adults die in house fire in Derry",
+   "facts": [
+    "Two more adults taken to hospital with smoke inhalation",
+    "Firefighters were called at 1:48 a.m.; 37 attended",
+    "The cause is under investigation"
+   ],
+   "sources": [
+    {
+     "name": "Irish Times (PA)",
+     "url": "https://www.irishtimes.com/ireland/2026/12/19/three-people-dead-following-house-fire-in-derry-city/"
+    }
+   ]
+  },
+  {
+   "id": "us-bklyn",
+   "layer": "news",
+   "place": "Sunset Park · Brooklyn, New York",
+   "lat": 40.648,
+   "lon": -74.01,
+   "when": "Fri 18 Dec, about 3 a.m. · updated Sat",
+   "headline": "Water main break opens sinkhole in Brooklyn; four buildings evacuated",
+   "facts": [
+    "The 20-inch main at 49th Street and Fourth Avenue dates to 1890",
+    "Inspectors found no structural issues; residents were allowed back",
+    "Subway lines were running again Saturday morning",
+    "Water service was still affected for many residents"
+   ],
+   "sources": [
+    {
+     "name": "ABC7 New York",
+     "url": "https://abc7ny.com/post/massive-sinkhole-forms-water-main-break-brooklyn/20178343/"
     }
    ]
   }
@@ -202,23 +198,33 @@
    }
   },
   {
-   "name": "Power · Jazan, Saudi Arabia",
-   "state": "Station hit",
+   "name": "Saudi Red Sea ports",
+   "state": "Threatened",
    "s": "var(--warn)",
-   "note": "Fire out; limited, brief outage Friday.",
+   "note": "Houthis told workers and ships to leave.",
    "src": {
-    "name": "Jerusalem Post (Reuters)",
-    "url": "https://www.jpost.com/middle-east/article-918696"
+    "name": "Al-Monitor (Reuters)",
+    "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation"
    }
   },
   {
    "name": "Chinakuri mine · India",
    "state": "Search continues",
    "s": "var(--down)",
-   "note": "About eight workers missing (Reuters).",
+   "note": "Eight workers missing (Eastern Coalfields).",
    "src": {
-    "name": "ARY News (Reuters)",
-    "url": "https://arynews.tv/grief-and-anger-mount-as-death-toll-rises-to-50-in-india-mine-blast"
+    "name": "Yahoo (Reuters)",
+    "url": "https://www.yahoo.com/news/world/articles/india-coal-mine-death-toll-130545480.html"
+   }
+  },
+  {
+   "name": "Power · Aklavik, Canada",
+   "state": "Out since Thu",
+   "s": "var(--down)",
+   "note": "About 90 customers; parts flight due Saturday.",
+   "src": {
+    "name": "Cabin Radio",
+    "url": "https://cabinradio.ca/328062/news/beaufort-delta/aklavik/power-corp-flight-to-outage-hit-aklavik-expected-early-saturday-afternoon/"
    }
   },
   {
@@ -237,40 +243,40 @@
    "s": "var(--down)",
    "note": "4.2 ft; major stage is 4.0 ft (NWS).",
    "src": {
-    "name": "GovOneStop (NWS Melbourne)",
-    "url": "https://govonestop.com/nws/florida-severe-flood-warning-effective-12192026-0711"
+    "name": "Defcon Level (NWS)",
+    "url": "https://www.defconlevel.com/alert/2026-12-19-nws-noaa-weather-flood-warning-st-johns-river-near-astor-lake-volusia-1"
    }
   },
   {
-   "name": "FAA radar · S. California",
-   "state": "Stop ended",
+   "name": "Steam",
+   "state": "Restored",
    "s": "var(--up)",
-   "note": "LAX stop no longer listed after 7:30 p.m. PT Fri.",
+   "note": "Friday outage from about 5:25 p.m. ET; no cause given.",
    "src": {
-    "name": "LA Times Now",
-    "url": "https://latimesnow.com/2026/12/19/faa-lifts-partial-ground-stop-for-lax-after-equipment-outage/"
-   }
-  },
-  {
-   "name": "Safran site · Molsheim",
-   "state": "Fire controlled",
-   "s": "var(--up)",
-   "note": "Main fire out by late morning Sat.",
-   "src": {
-    "name": "Ouest-France",
-    "url": "https://www.ouest-france.fr/faits-divers/incendie/feu-maitrise-au-moins-quatre-blesses-produits-chimiques-ce-que-lon-sait-de-lincendie-sur-un-site-seveso-de-safran-en-alsace-47359072-fb9b-11f1-ac39-07ca3283b1bc"
+    "name": "Nacionale",
+    "url": "https://www.nacionale.com/en/articles/is-steam-down-right-now-friday-outage-december-18-winter-sale-login-errors"
    }
   }
  ],
  "kpis": [
   {
+   "v": 4,
+   "fmt": "n",
+   "what": "tankers on fire in Hormuz on Saturday, Iran says; not verified by Reuters",
+   "c": "var(--c-war)",
+   "src": {
+    "name": "Al Arabiya (Reuters)",
+    "url": "https://english.alarabiya.net/News/middle-east/2026/12/19/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says"
+   }
+  },
+  {
    "v": 50,
    "fmt": "n",
-   "what": "killed in the Chinakuri coal mine blast in India; about eight missing",
+   "what": "killed in the Chinakuri coal mine blast in India; eight missing",
    "c": "var(--c-news)",
    "src": {
-    "name": "ARY News (Reuters)",
-    "url": "https://arynews.tv/grief-and-anger-mount-as-death-toll-rises-to-50-in-india-mine-blast"
+    "name": "Yahoo (Reuters)",
+    "url": "https://www.yahoo.com/news/world/articles/india-coal-mine-death-toll-130545480.html"
    }
   },
   {
@@ -279,18 +285,8 @@
    "what": "percent gain for the S&P 500 last week, to 7,301.33",
    "c": "var(--c-markets)",
    "src": {
-    "name": "Yahoo Finance (AP)",
-    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212032624.html"
-   }
-  },
-  {
-   "v": 174,
-   "fmt": "n",
-   "what": "ship transits of Hormuz in the seven days to Dec 16 (UKMTO)",
-   "c": "var(--c-war)",
-   "src": {
-    "name": "Gulf News",
-    "url": "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300"
+    "name": "CEO Economy",
+    "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"
    }
   },
   {
@@ -299,28 +295,28 @@
    "what": "drones launched at Ukraine overnight into Saturday (Ukraine's air force)",
    "c": "var(--c-war)",
    "src": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/russian-attacks-kill-8-injure-at-least-39-across-ukraine-over-past-day-as-russia-deploys-attack-helicopter-against-civilians/"
+    "name": "LB.ua",
+    "url": "https://en.lb.ua/news/2026/12/19/55260_russia_attacks_ukraine_overnight.html"
    }
   },
   {
    "v": 12,
    "fmt": "n",
-   "what": "Crypto Fear & Greed reading for Saturday, extreme fear (Alternative.me)",
+   "what": "Crypto Fear & Greed reading for Saturday, extreme fear",
    "c": "var(--c-crypto)",
    "src": {
-    "name": "Bitcoin.com News",
-    "url": "https://news.bitcoin.com/market-updates/bitcoins-weekend-price-rally-above-47k-masks-mounting-christmas-selling-pressure/"
+    "name": "The Crypto Desk",
+    "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-19-december"
    }
   },
   {
-   "v": 32830,
+   "v": 1.2,
    "fmt": "n",
-   "what": "families displaced by flooding in Paraguay (government)",
+   "what": "million people under US winter storm warnings on Saturday",
    "c": "var(--c-weather)",
    "src": {
-    "name": "Latin Times",
-    "url": "https://www.latintimes.com/paraguay-el-nino-flooding-displaces-families-603121"
+    "name": "PBS NewsHour (AP)",
+    "url": "https://www.pbs.org/newshour/nation/massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-u-s"
    }
   }
  ],
@@ -336,16 +332,12 @@
     [
      "Week",
      3.33
-    ],
-    [
-     "Year",
-     6.7
     ]
    ],
-   "ctx": "Friday close; 6.62% below its Oct 6 high (CEO Economy)",
+   "ctx": "Friday close; 6.62% below its Oct 6 high",
    "src": {
-    "name": "Yahoo Finance (AP)",
-    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212032624.html"
+    "name": "CEO Economy",
+    "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"
    }
   },
   {
@@ -359,16 +351,12 @@
     [
      "Week",
      5.51
-    ],
-    [
-     "Year",
-     7.1
     ]
    ],
-   "ctx": "Friday close",
+   "ctx": "Friday close; 9.82% below its Oct 6 high",
    "src": {
-    "name": "Yahoo Finance (AP)",
-    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212032624.html"
+    "name": "CEO Economy",
+    "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"
    }
   },
   {
@@ -382,16 +370,12 @@
     [
      "Week",
      1.19
-    ],
-    [
-     "Year",
-     3.1
     ]
    ],
    "ctx": "Friday close",
    "src": {
-    "name": "Yahoo Finance (AP)",
-    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212032624.html"
+    "name": "CEO Economy",
+    "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"
    }
   },
   {
@@ -405,16 +389,12 @@
     [
      "Week",
      1.55
-    ],
-    [
-     "Year",
-     8.3
     ]
    ],
    "ctx": "Friday close",
    "src": {
-    "name": "Yahoo Finance (AP)",
-    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212032624.html"
+    "name": "CEO Economy",
+    "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"
    }
   },
   {
@@ -443,91 +423,89 @@
    "bp": [
     [
      "Fri",
-     0.8
+     -1
     ]
    ],
-   "ctx": "CEO Economy has it 1 bp lower; 4.88% a week earlier (Company Chronicle)",
+   "ctx": "2-yr 4.81%, 30-yr 5.37%",
    "src": {
-    "name": "Investrade",
-    "url": "https://investrade.com/market-review-december-18-2026/"
+    "name": "CEO Economy",
+    "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"
    }
   },
   {
    "name": "Brent crude",
-   "val": "$90.02",
+   "val": "$88.29",
    "chg": [
     [
      "Fri",
-     0.4
+     -1.53
     ],
     [
-     "Week",
-     6
+     "Month to date",
+     -7.7
     ]
    ],
-   "ctx": "Last trade Friday; weekly gain rounded",
+   "ctx": "Sources differ; $89.85 early Friday (ValuePlays)",
    "src": {
-    "name": "Investrade",
-    "url": "https://investrade.com/market-review-december-18-2026/"
+    "name": "CEO Economy",
+    "url": "https://ceoeconomy.com/article/markets-wrap-2026-12-18"
    }
   },
   {
    "name": "WTI crude",
-   "val": "$81.25",
+   "val": "$81.08",
    "chg": [
     [
      "Fri",
-     -0.32
+     -0.53
     ],
     [
-     "Week",
-     5
+     "Month to date",
+     -1.6
     ]
    ],
-   "ctx": "Friday settlement; weekly gain rounded",
+   "ctx": "Friday",
    "src": {
-    "name": "Investrade",
-    "url": "https://investrade.com/market-review-december-18-2026/"
+    "name": "CEO Economy",
+    "url": "https://ceoeconomy.com/article/markets-wrap-2026-12-18"
    }
   },
   {
    "name": "Gold",
-   "val": "$3,677.90",
+   "val": "$3,673.60",
    "chg": [
     [
      "Fri",
-     -1.52
-    ]
-   ],
-   "ctx": "Feb futures, Friday settlement",
-   "src": {
-    "name": "Investrade",
-    "url": "https://investrade.com/market-review-december-18-2026/"
-   }
-  },
-  {
-   "name": "Silver",
-   "val": "$43.14",
-   "chg": [
+     -1.63
+    ],
     [
-     "Fri",
-     -1.33
+     "Month to date",
+     0.21
     ]
    ],
-   "ctx": "March futures, Friday settlement",
+   "ctx": "Futures, Friday",
    "src": {
-    "name": "Investrade",
-    "url": "https://investrade.com/market-review-december-18-2026/"
+    "name": "CEO Economy",
+    "url": "https://ceoeconomy.com/article/markets-wrap-2026-12-18"
    }
   },
   {
    "name": "Dollar index",
-   "val": "106.1",
-   "chg": [],
-   "ctx": "Approximate, Friday",
+   "val": "106.45",
+   "chg": [
+    [
+     "Fri",
+     0.38
+    ],
+    [
+     "Month to date",
+     1.97
+    ]
+   ],
+   "ctx": "Friday",
    "src": {
-    "name": "The Company Chronicle",
-    "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+    "name": "CEO Economy",
+    "url": "https://ceoeconomy.com/article/markets-wrap-2026-12-18"
    }
   },
   {
@@ -573,18 +551,18 @@
    "val": "Micron −6.22%",
    "chg": [
     [
-     "Sandisk",
-     -4.38
+     "Nike",
+     -6.65
     ],
     [
-     "Western Digital",
-     -3.93
+     "Sandisk",
+     -4.38
     ]
    ],
-   "ctx": "7 of 44 tracked large caps fell",
+   "ctx": "Nike reported revenue down 11%",
    "src": {
-    "name": "CEO Economy",
-    "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"
+    "name": "Meta Trading Club",
+    "url": "https://www.metatradingclub.com/close-recap-dec-18-2026-stock-market-rally-micron-carnival/"
    }
   }
  ],
@@ -617,39 +595,48 @@
  ],
  "infl": [
   {
+   "k": "US CPI · Nov",
+   "v": "3.7% y/y",
+   "sub": "−0.1% on the month; core 2.9%",
+   "src": {
+    "name": "ValuePlays",
+    "url": "https://www.valueplays.net/2026/12/18/weekly-market-brief-dec-18-2026/"
+   }
+  },
+  {
+   "k": "US PPI · Nov",
+   "v": "5.7% y/y",
+   "sub": "−0.1% on the month; core +0.4%",
+   "src": {
+    "name": "ValuePlays",
+    "url": "https://www.valueplays.net/2026/12/18/weekly-market-brief-dec-18-2026/"
+   }
+  },
+  {
    "k": "Fed · Dec 9",
    "v": "4.00–4.25%",
-   "sub": "After a rate rise",
+   "sub": "After a quarter-point rise, 12–0 vote",
    "src": {
-    "name": "The Company Chronicle",
-    "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+    "name": "ValuePlays",
+    "url": "https://www.valueplays.net/2026/12/18/weekly-market-brief-dec-18-2026/"
    }
   },
   {
-   "k": "2-yr Treasury",
-   "v": "4.81%",
-   "sub": "Up from 4.74% a week earlier",
+   "k": "Jan 27 Fed rise",
+   "v": "86% priced",
+   "sub": "Market odds Friday morning, up from 78% a week earlier",
    "src": {
-    "name": "The Company Chronicle",
-    "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+    "name": "ValuePlays",
+    "url": "https://www.valueplays.net/2026/12/18/weekly-market-brief-dec-18-2026/"
    }
   },
   {
-   "k": "US GDP · Q3 final",
+   "k": "US PCE · Nov",
    "v": "Due Wed 23 Dec",
-   "sub": "Jobless claims the same day",
+   "sub": "October was 3.8%, core 3.3%",
    "src": {
-    "name": "The Company Chronicle",
-    "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
-   }
-  },
-  {
-   "k": "Lima inflation",
-   "v": "6.27% y/y",
-   "sub": "Highest since June 2023 (INEI)",
-   "src": {
-    "name": "Rio Times",
-    "url": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-december-19-2026/"
+    "name": "ValuePlays",
+    "url": "https://www.valueplays.net/2026/12/18/weekly-market-brief-dec-18-2026/"
    }
   }
  ],
@@ -676,7 +663,7 @@
    "cc": "#f7931a",
    "src": {
     "name": "Crypto Times (CoinGecko)",
-    "url": "https://cryptotimes.io/2026/12/19/crypto-market-surges-5-3-as-btc-eth-bnb-xrp-sol-lead-gains"
+    "url": "https://www.cryptotimes.io/2026/12/19/crypto-market-surges-5-3-as-btc-eth-bnb-xrp-sol-lead-gains/"
    },
    "note": "CoinGecko, 13:45 UTC Sat"
   },
@@ -688,7 +675,7 @@
    "cc": "#8c9eff",
    "src": {
     "name": "Crypto Times (CoinGecko)",
-    "url": "https://cryptotimes.io/2026/12/19/crypto-market-surges-5-3-as-btc-eth-bnb-xrp-sol-lead-gains"
+    "url": "https://www.cryptotimes.io/2026/12/19/crypto-market-surges-5-3-as-btc-eth-bnb-xrp-sol-lead-gains/"
    },
    "note": "CoinGecko, 13:45 UTC Sat"
   },
@@ -700,7 +687,7 @@
    "cc": "#9fb6c8",
    "src": {
     "name": "Crypto Times (CoinGecko)",
-    "url": "https://cryptotimes.io/2026/12/19/crypto-market-surges-5-3-as-btc-eth-bnb-xrp-sol-lead-gains"
+    "url": "https://www.cryptotimes.io/2026/12/19/crypto-market-surges-5-3-as-btc-eth-bnb-xrp-sol-lead-gains/"
    },
    "note": "CoinGecko, 13:45 UTC Sat"
   },
@@ -712,7 +699,7 @@
    "cc": "#f3ba2f",
    "src": {
     "name": "Crypto Times (CoinGecko)",
-    "url": "https://cryptotimes.io/2026/12/19/crypto-market-surges-5-3-as-btc-eth-bnb-xrp-sol-lead-gains"
+    "url": "https://www.cryptotimes.io/2026/12/19/crypto-market-surges-5-3-as-btc-eth-bnb-xrp-sol-lead-gains/"
    },
    "note": "CoinGecko, 13:45 UTC Sat"
   },
@@ -724,21 +711,21 @@
    "cc": "#14f195",
    "src": {
     "name": "Crypto Times (CoinGecko)",
-    "url": "https://cryptotimes.io/2026/12/19/crypto-market-surges-5-3-as-btc-eth-bnb-xrp-sol-lead-gains"
+    "url": "https://www.cryptotimes.io/2026/12/19/crypto-market-surges-5-3-as-btc-eth-bnb-xrp-sol-lead-gains/"
    },
    "note": "CoinGecko, 13:45 UTC Sat"
   },
   {
    "sym": "DOGE",
    "name": "Dogecoin",
-   "px": "$0.050",
-   "ch": 5.13,
+   "px": "$0.04919",
+   "ch": 8.19,
    "cc": "#c2a633",
    "src": {
-    "name": "Bitcoin.com News",
-    "url": "https://news.bitcoin.com/market-updates/bitcoins-weekend-price-rally-above-47k-masks-mounting-christmas-selling-pressure/"
+    "name": "Trend and Ticker",
+    "url": "https://trendandticker.com/news/technology/2026-12-19/dogecoin-doge-rises-7-percent-just-under-five-cents"
    },
-   "note": "Page price ticker, time not shown"
+   "note": "05:15 UTC Sat"
   }
  ],
  "cstats": [
@@ -747,7 +734,7 @@
    "Crypto liquidations in 24 hours; 85.5% were short positions (CoinGlass, 13:45 UTC Sat)",
    {
     "name": "Crypto Times (CoinGecko)",
-    "url": "https://cryptotimes.io/2026/12/19/crypto-market-surges-5-3-as-btc-eth-bnb-xrp-sol-lead-gains"
+    "url": "https://www.cryptotimes.io/2026/12/19/crypto-market-surges-5-3-as-btc-eth-bnb-xrp-sol-lead-gains/"
    }
   ],
   [
@@ -755,7 +742,7 @@
    "Total crypto market value (CoinGecko, 13:45 UTC Sat)",
    {
     "name": "Crypto Times (CoinGecko)",
-    "url": "https://cryptotimes.io/2026/12/19/crypto-market-surges-5-3-as-btc-eth-bnb-xrp-sol-lead-gains"
+    "url": "https://www.cryptotimes.io/2026/12/19/crypto-market-surges-5-3-as-btc-eth-bnb-xrp-sol-lead-gains/"
    }
   ],
   [
@@ -763,23 +750,23 @@
    "Stablecoin supply, 15.5% of the market",
    {
     "name": "Crypto Times (CoinGecko)",
-    "url": "https://cryptotimes.io/2026/12/19/crypto-market-surges-5-3-as-btc-eth-bnb-xrp-sol-lead-gains"
+    "url": "https://www.cryptotimes.io/2026/12/19/crypto-market-surges-5-3-as-btc-eth-bnb-xrp-sol-lead-gains/"
    }
   ],
   [
-   "+$12.55M",
-   "US bitcoin ETF net flow Friday, ending six sessions of outflows (SoSoValue)",
+   "+$12.6M",
+   "US bitcoin ETF net flow Friday, the first inflow after six days of outflows (SoSoValue)",
    {
-    "name": "Bitcoin.com News",
-    "url": "https://news.bitcoin.com/market-updates/bitcoins-weekend-price-rally-above-47k-masks-mounting-christmas-selling-pressure/"
+    "name": "The Crypto Desk",
+    "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-19-december"
    }
   ],
   [
-   "53.5%",
-   "Bitcoin's share of the crypto market",
+   "51.96%",
+   "Bitcoin's share of the crypto market (CoinGecko)",
    {
-    "name": "News Today World",
-    "url": "https://newstodayworld.org/entertainment-news/2026/12/19/daily-crypto-news-december-19-2026/"
+    "name": "Crypto Times (CoinGecko)",
+    "url": "https://www.cryptotimes.io/2026/12/19/crypto-market-surges-5-3-as-btc-eth-bnb-xrp-sol-lead-gains/"
    }
   ]
  ],
@@ -791,16 +778,16 @@
    "facts": [
     "Robinhood Chain holds $946M in deposits, the most of any 2026 launch (Thursday)",
     "That is about 18% below its Oct 22 peak",
-    "Bid for a national trust bank charter is open for comment to Jan 7, 2027"
+    "It has applied for a national trust bank to hold customers' crypto; the OCC received the bid Dec 9"
    ],
    "sources": [
     {
      "name": "Crypto Briefing",
-     "url": "https://cryptobriefing.com/robinhood-chain-leads-2026-launches-tvl"
+     "url": "https://cryptobriefing.com/robinhood-chain-leads-2026-launches-tvl/"
     },
     {
-     "name": "Zypto",
-     "url": "https://zypto.com/blog/today-in-crypto/today-in-crypto-2026-12-18/"
+     "name": "Blockhead",
+     "url": "https://www.blockhead.co/2026/12/17/robinhood-applies-for-national-trust-bank-charter-for-crypto-custody/"
     }
    ]
   },
@@ -808,14 +795,14 @@
    "name": "Coinbase",
    "badge": "Base · USDC",
    "facts": [
-    "Shares are down 59% this year (Bloomberg)",
+    "Dropped identity vendor AU10TIX after a breach there; says no funds or passwords were accessed",
     "USDC market value is $69.39B",
     "CEO Brian Armstrong calls Coinbase an “agentic finance company”"
    ],
    "sources": [
     {
-     "name": "Yahoo Finance UK (Bloomberg)",
-     "url": "https://uk.finance.yahoo.com/news/crypto-stocks-cap-brutal-hacks-150000543.html"
+     "name": "The Crypto Desk",
+     "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-19-december"
     },
     {
      "name": "News Today World",
@@ -831,18 +818,14 @@
    "name": "Wall Street rails",
    "badge": "Banks · ETFs · custody",
    "facts": [
-    "US bitcoin ETFs: $12.55M net inflow Friday; BlackRock's IBIT +$18.57M",
-    "Ether ETFs: +$43.0M Friday (SoSoValue)",
-    "UBS launched a fund for stablecoin reserves"
+    "BlackRock's bitcoin ETF took in $18.6M Friday; ether ETFs took in $43.0M (SoSoValue)",
+    "UBS launched a fund for stablecoin reserves",
+    "SEC staff gave no-action relief to a share-token link from Bullish and Equiniti"
    ],
    "sources": [
     {
-     "name": "Bitcoin.com News",
-     "url": "https://news.bitcoin.com/market-updates/bitcoins-weekend-price-rally-above-47k-masks-mounting-christmas-selling-pressure/"
-    },
-    {
-     "name": "Crypto Times (CoinGecko)",
-     "url": "https://cryptotimes.io/2026/12/19/crypto-market-surges-5-3-as-btc-eth-bnb-xrp-sol-lead-gains"
+     "name": "The Crypto Desk",
+     "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-19-december"
     },
     {
      "name": "Zypto",
@@ -858,12 +841,26 @@
    "sev": "hi",
    "lat": -25.27,
    "lon": -57.6,
-   "place": "Paraguay · Nanawa, Asunción",
-   "title": "Floods: 21 dead, 32,830 families displaced",
-   "text": "River at 8.07 m in Asunción on Saturday, above the 8 m disaster mark; 8.75 m projected by Dec 24 (official forecast of Dec 17).",
+   "place": "Paraguay · Asunción and river towns",
+   "title": "Paraguay River at 8.07 m in Asunción, up 37 cm in a day",
+   "text": "21 deaths reported since the storms began (AP). Forecasters project 8.75 m for Dec 24–25.",
    "src": {
-    "name": "Latin Times",
-    "url": "https://www.latintimes.com/paraguay-el-nino-flooding-displaces-families-603121"
+    "name": "Yahoo Noticias (AP)",
+    "url": "https://es-us.noticias.yahoo.com/crecida-r%C3%ADo-paraguay-agrava-crisis-172546886.html"
+   }
+  },
+  {
+   "id": "wx-useast",
+   "icon": "snow",
+   "sev": "hi",
+   "lat": 41.5,
+   "lon": -86.0,
+   "place": "US · Plains to the East Coast",
+   "title": "Storm forecast ahead of Christmas across the eastern half of the US",
+   "text": "Snow possible from the northern Plains to the Great Lakes; heavy rain and wind in the Southeast, mid-Atlantic and Northeast (NWS).",
+   "src": {
+    "name": "PBS NewsHour (AP)",
+    "url": "https://www.pbs.org/newshour/nation/massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-u-s"
    }
   },
   {
@@ -873,11 +870,11 @@
    "lat": 28.5,
    "lon": 116.5,
    "place": "China · Anhui, Hubei, Hunan, Jiangxi, Zhejiang",
-   "title": "Orange snowstorm warning issued 6 a.m. Saturday: 5–12 cm of new snow",
-   "text": "Over 20 cm in places, 8 a.m. Saturday to 8 a.m. Sunday local time (National Meteorological Center).",
+   "title": "Orange snowstorm warning to 8 a.m. Sunday local time",
+   "text": "Issued 6 a.m. Saturday by the National Meteorological Center.",
    "src": {
-    "name": "Zhejiang Online (CCTV)",
-    "url": "https://china.zjol.com.cn/gnxw/202612/t20261219_32098288.shtml"
+    "name": "Guangming Online (CMA)",
+    "url": "https://m.gmw.cn/2026-12/19/content_1304596591.htm"
    }
   },
   {
@@ -886,12 +883,12 @@
    "sev": "md",
    "lat": 25.8,
    "lon": 113.5,
-   "place": "China · Guizhou, Hunan, Jiangxi, Zhejiang, Fujian",
-   "title": "Yellow freezing warning issued 6 a.m. Saturday: freezing rain, 2–5 mm",
-   "text": "Over 8 mm in places, to 8 a.m. Sunday local time (National Meteorological Center).",
+   "place": "China · southern provinces",
+   "title": "Yellow warnings for freezing rain and low temperatures",
+   "text": "Freezing rain warning to 8 a.m. Sunday; low temperature warning to 8 a.m. Tuesday, local time (National Meteorological Center).",
    "src": {
-    "name": "Zhejiang Online (CCTV)",
-    "url": "https://china.zjol.com.cn/gnxw/202612/t20261219_32098288.shtml"
+    "name": "Guangming Online (CMA)",
+    "url": "https://m.gmw.cn/2026-12/19/content_1304596591.htm"
    }
   },
   {
@@ -900,40 +897,26 @@
    "sev": "hi",
    "lat": 42.9,
    "lon": -122.1,
-   "place": "US · Southern Oregon Cascades",
-   "title": "Winter storm warning: 8–24 in. of snow",
-   "text": "10 a.m. Sunday to 4 a.m. Tuesday; gusts to 55 mph (NWS Medford).",
+   "place": "US · Cascades, Oregon and Washington",
+   "title": "Winter storm warnings: 8–24 in. in southern Oregon, 1–3 ft in Washington",
+   "text": "Southern Oregon: 10 a.m. Sunday to 4 a.m. Tuesday. Washington above 3,500 ft: to 4 p.m. Sunday (NWS).",
    "src": {
-    "name": "GovOneStop (NWS Medford)",
-    "url": "https://govonestop.com/nws/oregon-severe-winter-storm-warning-effective-12192026-0142"
+    "name": "Nacionale (NWS)",
+    "url": "https://www.nacionale.com/en/articles/where-are-winter-storm-warnings-today-west-december-19-california-oregon-montana-wyoming"
    }
   },
   {
-   "id": "wx-pnw",
-   "icon": "snow",
+   "id": "wx-brheat",
+   "icon": "heat",
    "sev": "md",
-   "lat": 45.75,
-   "lon": -123.5,
-   "place": "US · Northern Oregon Coast Range",
-   "title": "Winter storm warning: 4–8 in. of snow, up to 14 in. above 2,000 ft",
-   "text": "4 a.m. Sunday to 4 a.m. Tuesday; flood and landslide risk also flagged (NWS Portland).",
+   "lat": -12.5,
+   "lon": -45.0,
+   "place": "Brazil · Bahia, Tocantins, Piauí, Minas Gerais, Goiás",
+   "title": "Red heat-wave alert, the highest level, through Saturday evening",
+   "text": "5 °C above average for more than five days; separate orange storm alert in the south (INMET).",
    "src": {
-    "name": "Chinook Observer (NWS)",
-    "url": "https://chinookobserver.com/2026/12/19/heavy-snow-threatens-coast-range-travel-flooding-possible-in-pacific-county/"
-   }
-  },
-  {
-   "id": "wx-mt",
-   "icon": "snow",
-   "sev": "md",
-   "lat": 47.5,
-   "lon": -112.7,
-   "place": "US · Montana, Rocky Mountain Front",
-   "title": "Winter storm warning: 7–13 in. of snow",
-   "text": "11 p.m. Saturday to 11 a.m. Monday; gusts to 65 mph (NWS Great Falls).",
-   "src": {
-    "name": "GovOneStop (NWS Great Falls)",
-    "url": "https://govonestop.com/nws/montana-severe-winter-storm-warning-effective-12192026-0350"
+    "name": "Rio Times expat guide",
+    "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-saturday-december-19-2026/"
    }
   },
   {
@@ -944,10 +927,10 @@
    "lon": -81.52,
    "place": "US · St. Johns River near Astor, Florida",
    "title": "River flood warning: at major flood stage",
-   "text": "4.2 ft Saturday morning; very slow decline into early next week (NWS Melbourne).",
+   "text": "4.2 ft Saturday morning and forecast to hold there (NWS).",
    "src": {
-    "name": "GovOneStop (NWS Melbourne)",
-    "url": "https://govonestop.com/nws/florida-severe-flood-warning-effective-12192026-0711"
+    "name": "Defcon Level (NWS)",
+    "url": "https://www.defconlevel.com/alert/2026-12-19-nws-noaa-weather-flood-warning-st-johns-river-near-astor-lake-volusia-1"
    }
   }
  ],
@@ -971,12 +954,12 @@
    }
   },
   {
-   "k": "Ecuador rainy season",
-   "v": "63 dead",
-   "sub": "245,481 people affected, to Dec 15 (SNGR)",
+   "k": "US hurricane center",
+   "v": "0 active",
+   "sub": "No active storm as of 12:30 a.m. ET Saturday",
    "src": {
-    "name": "Rio Times (INAMHI)",
-    "url": "https://www.riotimesonline.com/ecuador-inamhi-warning-93-heavy-rain-coast-galapagos-19-december"
+    "name": "Rio Times expat guide",
+    "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-saturday-december-19-2026/"
    }
   }
  ],
@@ -990,7 +973,7 @@
    "stats": [
     [
      "174",
-     "Hormuz transits in the seven days to Dec 16; 12 security incidents (UKMTO)"
+     "Hormuz transits in the seven days to Dec 16; 12 incidents (UKMTO)"
     ],
     [
      "1,788",
@@ -998,54 +981,58 @@
     ]
    ],
    "facts": [
-    "Two strikes killed three in central Gaza; Israel says one targeted a Hamas militant",
-    "Israeli drone strike killed two in southern Lebanon; Israel calls them Hezbollah members",
-    "Strikes on gas tankers in Sanaa killed seven (Houthi Health Ministry, which blames Saudi Arabia)"
+    "Iran says four tankers caught fire in Hormuz on Saturday; not independently verified",
+    "Two Israeli strikes killed three in central Gaza; Israel says it targeted a Hamas militant",
+    "Israeli drone strike killed two in southern Lebanon; Israel calls them Hezbollah members"
    ],
    "sources": [
+    {
+     "name": "Al Arabiya (Reuters)",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/19/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says"
+    },
     {
      "name": "Gulf News",
      "url": "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300"
     },
     {
-     "name": "CKOM (AP)",
-     "url": "https://www.ckom.com/2026/12/19/israeli-strikes-kill-three-in-gaza-ahead-of-eisenkot-trump-meeting/"
-    },
-    {
-     "name": "Times of Israel",
-     "url": "https://www.timesofisrael.com/liveblog-december-19-2026/"
+     "name": "CJME (AP)",
+     "url": "https://www.cjme.com/2026/12/19/israeli-strikes-kill-three-in-gaza-ahead-of-eisenkot-trump-meeting/"
     }
    ]
   },
   {
    "id": "w-ua",
    "name": "Russia · Ukraine",
-   "lat": 49.44,
-   "lon": 32.06,
-   "place": "Donetsk · Sumy · Cherkasy · Kyiv",
+   "lat": 48.74,
+   "lon": 37.6,
+   "place": "Donetsk · Sumy · Cherkasy · Crimea",
    "stats": [
     [
-     "155",
-     "drones launched overnight into Saturday; 126 downed (Ukraine's air force)"
+     "155 · 126",
+     "drones launched · downed or suppressed overnight into Saturday (Ukraine's air force)"
     ],
     [
      "8 · 39",
-     "killed · injured over the past day, at least (regional governors)"
+     "killed · injured over the past day, at least (regional authorities)"
     ]
    ],
    "facts": [
     "Donetsk region: four killed, 15 injured (governor)",
-    "Sumy region: two killed by a Russian Ka-52 helicopter (regional administration)",
-    "Ukraine's SBU says it has identified a suspect in the Dec 11 Kyiv car bomb that killed Brig. Gen. Serhiy Sirchenko"
+    "Ukrainian attack on the Kerch Bridge halted trains for hours; Russia says no critical damage",
+    "Zelenskyy says he urged Trump to seek a ceasefire extension beyond Jan 8"
    ],
    "sources": [
+    {
+     "name": "LB.ua",
+     "url": "https://en.lb.ua/news/2026/12/19/55260_russia_attacks_ukraine_overnight.html"
+    },
     {
      "name": "Kyiv Independent",
      "url": "https://kyivindependent.com/russian-attacks-kill-8-injure-at-least-39-across-ukraine-over-past-day-as-russia-deploys-attack-helicopter-against-civilians/"
     },
     {
-     "name": "The Star Kenya (BBC)",
-     "url": "https://www.the-star.co.ke/news/world/2026-12-19-ukraine-says-it-has-identified-suspect-in-kyiv-car-bomb-that-killed-senior-general"
+     "name": "Breitbart (AP)",
+     "url": "https://www.breitbart.com/europe/2026/12/19/ukraine-strikes-crimeas-kerch-bridge-again-as-zelensky-urges-for-extended-ceasefire/"
     }
    ]
   },
@@ -1054,7 +1041,7 @@
    "name": "Africa · Sudan",
    "lat": 11.77,
    "lon": 34.36,
-   "place": "Blue Nile · Kordofan",
+   "place": "Blue Nile · Kordofan · Gedaref",
    "stats": [
     [
      "439,791",
@@ -1066,9 +1053,9 @@
     ]
    ],
    "facts": [
-    "Army says it repelled an RSF and SPLM-N attack at Yarda, Blue Nile",
-    "The alliance has taken the border towns of Kurmuk and Gissan since January",
-    "Army retook Abu Zaeima, North Kordofan, on Dec 8 (military sources)"
+    "Army says it repelled an RSF and SPLM-N attack and regained Yarda, Blue Nile",
+    "Drones hit an army base in Gedaref on Wednesday; an officer was killed (RFI)",
+    "Gedaref's governor says there were no casualties"
    ],
    "sources": [
     {
@@ -1078,6 +1065,10 @@
     {
      "name": "Anadolu Agency",
      "url": "https://www.aa.com.tr/en/africa/sudan-s-army-reports-advances-in-kordofan-blue-nile-as-defections-hit-rsf/4163991"
+    },
+    {
+     "name": "Afreeque (RFI)",
+     "url": "https://afreeque.com/en/news/rsf-drones-target-gedaref-near-ethiopia"
     }
    ]
   },
@@ -1099,7 +1090,8 @@
    ],
    "facts": [
     "One Chinese official ship also detected (MND)",
-    "China's coast guard announced patrols east of Taiwan on Nov 30"
+    "Taiwan condemned a Chinese coast guard patrol east of the island on Nov 30",
+    "Taiwan's defence ministry said Dec 1 it saw no unusual PLA signs"
    ],
    "sources": [
     {
@@ -1107,8 +1099,12 @@
      "url": "https://www.defconlevel.com/alert/2026-12-19-2-sorties-of-pla-aircraft-5-plan-vessels-and-1-official-ship-operating-around-taiwan-detected-up-until-6-a-m-utc-8-today"
     },
     {
-     "name": "Taipei Times",
-     "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/02/2003868736"
+     "name": "Geopolitiki",
+     "url": "https://geopolitiki.com/politics-diplomacy/taiwan-condemns-chinese-coast-guard-patrol-east-of-island-after-elections/"
+    },
+    {
+     "name": "Focus Taiwan (CNA)",
+     "url": "https://focustaiwan.tw/politics/202612010012"
     }
    ]
   }
@@ -1122,8 +1118,8 @@
    "lon": -81.7,
    "headline": "Israeli PM Gadi Eisenkot is expected to meet Trump in Florida on Tuesday",
    "src": {
-    "name": "CKOM (AP)",
-    "url": "https://www.ckom.com/2026/12/19/israeli-strikes-kill-three-in-gaza-ahead-of-eisenkot-trump-meeting/"
+    "name": "CJME (AP)",
+    "url": "https://www.cjme.com/2026/12/19/israeli-strikes-kill-three-in-gaza-ahead-of-eisenkot-trump-meeting/"
    }
   },
   {
@@ -1132,10 +1128,10 @@
    "place": "Damascus",
    "lat": 33.51,
    "lon": 36.29,
-   "headline": "Syria and Nepal call for an independent UN-led probe after Israeli artillery fire killed four Nepalese peacekeepers on Wednesday",
+   "headline": "Syria and Nepal call for a UN-led probe after Israeli artillery fire killed four Nepalese peacekeepers; Israel says the shell hit inadvertently",
    "src": {
-    "name": "The New Arab",
-    "url": "https://www.newarab.com/news/syria-nepal-push-ind-un-probe-after-4-peacekeepers-killed"
+    "name": "Al-Monitor (Reuters)",
+    "url": "https://www.al-monitor.com/originals/2026/12/syria-nepal-push-independent-un-probe-israeli-fire-killed-four-peacekeepers"
    }
   },
   {
@@ -1151,15 +1147,15 @@
    }
   },
   {
-   "id": "d-jaipur",
+   "id": "d-zel",
    "layer": "diplo",
-   "place": "Jaipur, India",
-   "lat": 26.91,
-   "lon": 75.79,
-   "headline": "Iranian and Russian deputy foreign ministers discuss US sanctions and the naval blockade of Iran",
+   "place": "Kyiv",
+   "lat": 50.45,
+   "lon": 30.52,
+   "headline": "Zelenskyy says he will keep pressing the US for air defence, after a report that Rubio stopped taking his calls",
    "src": {
-    "name": "APA (IRNA)",
-    "url": "https://en.apa.az/asia/iranian-and-russian-deputy-foreign-ministers-discuss-us-sanctions-543247"
+    "name": "CP24 (Reuters)",
+    "url": "https://www.cp24.com/news/world/2026/12/19/zelenskyy-denies-that-us-is-ignoring-his-calls-says-hell-keep-asking-for-support/"
    }
   },
   {
@@ -1168,84 +1164,102 @@
    "place": "Palm Beach, Florida",
    "lat": 26.68,
    "lon": -80.04,
-   "headline": "Trump says he expects to meet Kim Jong Un “sometime next year,” as he hosts South Korea's president",
+   "headline": "Trump says a meeting with Kim Jong Un would be arranged for “sometime next year”",
    "src": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog-december-19-2026/"
+    "name": "Modern Diplomacy (Reuters)",
+    "url": "https://moderndiplomacy.eu/2026/12/19/trump-signals-possible-summit-with-kim-jong-un-next-year/"
    }
   }
  ],
  "latam": [
   {
    "id": "l-py",
-   "place": "Nanawa",
+   "place": "Asunción",
    "flag": "Paraguay",
-   "lat": -25.23,
-   "lon": -57.65,
-   "headline": "Paraguay floods leave border town of Nanawa almost entirely underwater",
+   "lat": -25.28,
+   "lon": -57.64,
+   "headline": "Paraguay River passes 8 m in Asunción; mayor declares the situation catastrophic",
    "facts": [
-    "21 deaths confirmed (EFE)",
-    "Nearly all of Nanawa's 6,000 or so residents evacuated",
-    "A 30-day national emergency is in force"
+    "8.07 m on Saturday, about 1 m below the record",
+    "21 deaths since the storms began (AP)",
+    "Army trucks and navy boats are moving people out of Bajo Chaco"
    ],
    "sources": [
     {
-     "name": "Latin Times",
-     "url": "https://www.latintimes.com/paraguay-el-nino-flooding-displaces-families-603121"
+     "name": "Yahoo Noticias (AP)",
+     "url": "https://es-us.noticias.yahoo.com/crecida-r%C3%ADo-paraguay-agrava-crisis-172546886.html"
+    },
+    {
+     "name": "La Nación Paraguay",
+     "url": "https://www.lanacion.com.py/pais/2026/12/19/tras-el-temporal-el-rio-paraguay-llega-a-807-metros-y-mantiene-en-alerta-a-zonas-riberenas/"
     }
    ]
   },
   {
-   "id": "l-br",
-   "place": "São Paulo · Brasília",
-   "flag": "Brazil",
-   "lat": -23.55,
-   "lon": -46.63,
-   "headline": "Bradesco's Trabuco leaves board to become Brazil's finance minister in January",
+   "id": "l-pe",
+   "place": "Ascensión · Huancavelica",
+   "flag": "Peru",
+   "lat": -12.78,
+   "lon": -74.99,
+   "headline": "Peru landslide: 21 dead, 13 missing",
    "facts": [
-    "Luiz Carlos Trabuco resigned on Friday; Alexandre Glüher takes over",
-    "Congress's budget committee backed a 2027 surplus target of R$73.22 billion"
+    "The slide hit on Wednesday at about 6:30 p.m.",
+    "23 homes were buried (deputy minister)",
+    "A 60-day state of emergency is in force in the district"
    ],
    "sources": [
     {
-     "name": "Rio Times",
+     "name": "La República",
+     "url": "https://larepublica.pe/sociedad/2026/12/18/huancavelica-gobierno-declara-en-emergencia-ascension-tras-deslizamiento-que-deja-19-muertos-1573128"
+    },
+    {
+     "name": "Rio Times Pulse",
      "url": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-december-19-2026/"
     }
    ]
   },
   {
-   "id": "l-cl",
-   "place": "Valparaíso",
-   "flag": "Chile",
-   "lat": -33.05,
-   "lon": -71.62,
-   "headline": "Chilean court jails seven men over 2024 fires that killed 138",
+   "id": "l-ar",
+   "place": "Buenos Aires",
+   "flag": "Argentina",
+   "lat": -34.6,
+   "lon": -58.38,
+   "headline": "Argentina's CGT unions call four-hour stoppage for Monday",
    "facts": [
-    "Sentences run from 20 to 38 years",
-    "The court ruled on Friday; the fires were in February 2024"
+    "It runs 10 a.m. to 2 p.m. local time",
+    "Pilot and cabin crew unions say no flights will operate in that window",
+    "Unemployment rose to 8.3% in the third quarter"
    ],
    "sources": [
     {
-     "name": "Rio Times",
+     "name": "Rio Times expat guide",
+     "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-saturday-december-19-2026/"
+    },
+    {
+     "name": "Rio Times Pulse",
      "url": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-december-19-2026/"
     }
    ]
   },
   {
-   "id": "l-cobog",
-   "place": "Bogotá",
-   "flag": "Colombia",
+   "id": "l-reg",
+   "place": "Bogotá · Valparaíso · São Paulo",
+   "flag": "Region",
    "lat": 4.6,
    "lon": -74.08,
-   "headline": "Explosive attack in central Bogotá kills one, injures four",
+   "headline": "Colombia raises its policy rate to 12.50%",
    "facts": [
-    "Two men on a motorcycle threw the device Thursday night",
-    "A police commander called it a “terrorist attack”",
-    "It was a few blocks from the presidential palace"
+    "Bogotá: grenade attack Thursday night killed one and injured four",
+    "Chile: seven men jailed for 20 to 38 years over 2024 fires that killed 138",
+    "Brazil: ex-Bradesco chairman Trabuco is to become finance minister in January"
    ],
    "sources": [
     {
-     "name": "Rio Times",
+     "name": "Rio Times expat guide",
+     "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-saturday-december-19-2026/"
+    },
+    {
+     "name": "Rio Times Pulse",
      "url": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-december-19-2026/"
     }
    ]
@@ -1267,26 +1281,26 @@
  ],
  "rumors": [
   {
-   "text": "A viral image is said to show the White House ringed by a security fence this month. Lead Stories found it is AI-generated; real fencing restricts parts of President's Park until Dec 31.",
+   "text": "A viral video is said to show downtown San Francisco flooded. Lead Stories found it is AI-generated and found no news reports of such flooding.",
    "src": {
     "name": "Lead Stories",
-    "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-image-of-white-house-surrounded-by-security-fence-in-december-2026-is-ai-generated.html"
+    "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-showing-downtown-san-francisco-flooding-ai-generated.html"
    }
   },
   {
-   "text": "A viral video is said to show panic after an Iranian attack on the US in December 2026. Lead Stories found the clip has been online since at least August; AFP traced it to Indonesia.",
+   "text": "A viral video is said to show Melania and Barron Trump being rushed to safety. Lead Stories found it is AI-generated and found no news reports of such an event.",
    "src": {
     "name": "Lead Stories",
-    "url": "https://hoax-alert.leadstories.com/2026/12/fact-check-video-does-not-show-iranian-attack-in-us-in-december-2026.html"
+    "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-of-melania-barron-trump-being-rushed-to-safety-ai.html"
    }
   }
  ],
  "ripple": {
   "origin": [
-   86.87,
-   23.68
+   56.3,
+   26.5
   ],
   "to": [],
-  "label": "India coal mine blast; death toll rises to 50"
+  "label": "Iran says four tankers are on fire in Hormuz; not verified"
  }
 }
