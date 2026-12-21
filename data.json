@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "Mon 21 Dec 2026 · 15:52 CT",
-  "updated": "2026-12-21T21:52:42Z",
+  "edition": "Mon 21 Dec 2026 · 17:47 CT",
+  "updated": "2026-12-21T23:50:43Z",
   "sweep_hours_ct": [
    5,
    11,
@@ -18,21 +18,29 @@
    "lat": 47.45,
    "lon": -122.31,
    "when": "Sun 20 – Mon 21 Dec",
-   "headline": "Western Washington storm: about 397,000 customers still without power Monday; Sea-Tac cancellations ease",
+   "headline": "Western Washington storm: PSE says 250,000+ customers still out at midday Monday; restoration could take several days",
    "facts": [
-    "538 Sea-Tac cancellations by 10 p.m. Sun; 219 at 5:45 a.m. Mon (Beinsure)",
-    "Peak outages topped 500,000 across western Washington (KOMO)",
-    "PSE: extensive damage, some customers face extended outages (KOMO)",
-    "Some passengers stranded on tarmac more than six hours (KOMO)"
+    "PSE: 250,000+ out around noon Mon; nearly 300,000 at overnight peak (SeaTac Blog)",
+    "Statewide 427,793 out at 9:49 p.m. Sun, per PowerOutage.com (Watchers)",
+    "Sea-Tac: 548 cancellations Sun, 253 Mon as of 1:15 p.m. PT (FlightAware via Contrail)",
+    "Some taxiway waits reached 11 h 12 min (View from the Wing via Contrail)"
    ],
    "sources": [
     {
-     "name": "KOMO News",
-     "url": "https://komonews.com/news/local/winter-snow-snowstorm-western-washington-seattle-forecast-cuts-power-slick-roads-traffic-sea-tac-flight-cancellations-passengers-stranded-trees-down-holiday-travel-outages-stormy-weather"
+     "name": "SeaTac Blog",
+     "url": "https://seatacblog.com/2026/12/21/puget-sound-energy-warns-outages-could-last-days-after-winter-storm-hits-region/"
     },
     {
-     "name": "Beinsure",
-     "url": "https://beinsure.com/news/seattle-weather-seatac-airport-delays-power-outages/"
+     "name": "The Contrail",
+     "url": "https://www.thecontrail.org/seattle-airport-faa-ground-stop-snow-ice-dec-2026/"
+    },
+    {
+     "name": "KOMO News",
+     "url": "https://komonews.com/news/local/puget-sound-energy-extensive-damage-to-electrical-system-hundreds-of-thousands-outages-extended-restoration-repairs-thurston-kitsap-king-counties-whidbey-island"
+    },
+    {
+     "name": "The Watchers",
+     "url": "https://watchers.news/2026/12/21/over-427-000-customers-without-power-in-washington-as-winter-storm-hits-puget-sound-usa/"
     }
    ]
   },
@@ -46,9 +54,9 @@
    "headline": "UKMTO: three vessels struck by unknown projectiles in or near the Strait of Hormuz Monday; fires on two",
    "facts": [
     "Tanker and bulk carrier hit; another tanker struck 8 nm off Sohar (UKMTO via AFP)",
-    "IRGC navy claimed two tankers struck mines (Boston Report)",
-    "Iranian officials said Iran will soon break the US blockade (Bloomberg)",
-    "Tehran ordered government offices closed Tue to conserve fuel (Bloomberg)"
+    "IRGC navy claimed two tankers struck mines; JMIC says mine claims unconfirmed (gCaptain)",
+    "JMIC: 14 vessels confirmed struck in the strait since Dec 1; threat level severe (gCaptain)",
+    "Iranian officials said Iran will soon break the US blockade (Bloomberg)"
    ],
    "sources": [
     {
@@ -62,6 +70,39 @@
     {
      "name": "Rigzone (Bloomberg)",
      "url": "https://www.rigzone.com/news/oil_extends_gains_as_supply_risks_mount-21-dec-2026-185368-article"
+    },
+    {
+     "name": "gCaptain",
+     "url": "https://gcaptain.com/three-more-ships-attacked-as-gulf-shipping-security-crisis-deepens"
+    }
+   ]
+  },
+  {
+   "id": "us-orl",
+   "layer": "news",
+   "place": "Orlando, Florida",
+   "lat": 28.54,
+   "lon": -81.38,
+   "when": "Sun 20 – Mon 21 Dec",
+   "headline": "Orlando Health reports 'cyber event' disrupting electronic systems, patient portals and phone lines",
+   "facts": [
+    "Orlando Health: working to restore affected systems; no timeline given (FOX 35)",
+    "Orange County Fire Rescue: EMS patient care not affected (Central Florida Public Media)",
+    "WVTM 13, WBRC: Alabama affiliate Baptist Health also disrupted (via CEO Economy)",
+    "Cause not stated; ransomware not confirmed (CEO Economy)"
+   ],
+   "sources": [
+    {
+     "name": "FOX 35 Orlando",
+     "url": "https://www.fox35orlando.com/news/cyber-event-disrupts-orlando-health-electronic-systems-phone-lines"
+    },
+    {
+     "name": "Central Florida Public Media",
+     "url": "https://www.cfpublic.org/health/2026-12-21/orlando-health-hit-with-system-outage-in-cyber-event"
+    },
+    {
+     "name": "CEO Economy",
+     "url": "https://ceoeconomy.com/article/cyberattack-disrupts-orlando-healths-24-hospital-network-and-alabama-a"
     }
    ]
   },
@@ -173,22 +214,32 @@
  "status": [
   {
    "name": "Power · Pacific NW",
-   "state": "~397,000 out (WA)",
+   "state": "250,000+ out (PSE)",
    "s": "var(--down)",
-   "note": "396,559 WA customers Mon a.m.; PSE 270,000+.",
+   "note": "PSE midday Mon; restoration could take several days.",
    "src": {
-    "name": "Beinsure",
-    "url": "https://beinsure.com/news/seattle-weather-seatac-airport-delays-power-outages/"
+    "name": "SeaTac Blog",
+    "url": "https://seatacblog.com/2026/12/21/puget-sound-energy-warns-outages-could-last-days-after-winter-storm-hits-region/"
    }
   },
   {
    "name": "Airport · Seattle SEA",
    "state": "Recovering",
    "s": "var(--warn)",
-   "note": "219 cxl at 5:45 a.m. Mon vs 538 Sun night.",
+   "note": "253 cxl Mon by 1:15 p.m. PT; all runways open (Contrail).",
    "src": {
-    "name": "Beinsure",
-    "url": "https://beinsure.com/news/seattle-weather-seatac-airport-delays-power-outages/"
+    "name": "The Contrail",
+    "url": "https://www.thecontrail.org/seattle-airport-faa-ground-stop-snow-ice-dec-2026/"
+   }
+  },
+  {
+   "name": "Orlando Health systems",
+   "state": "Disrupted",
+   "s": "var(--down)",
+   "note": "Electronic systems, portals, phones; restoring.",
+   "src": {
+    "name": "Central Florida Public Media",
+    "url": "https://www.cfpublic.org/health/2026-12-21/orlando-health-hit-with-system-outage-in-cyber-event"
    }
   },
   {
@@ -209,16 +260,6 @@
    "src": {
     "name": "Meduza",
     "url": "https://meduza.io/en/feature/2026/12/21/ukrainian-strikes-bring-traffic-across-the-crimean-bridge-to-a-complete-halt-with-both-road-and-rail-links-now-out-of-service"
-   }
-  },
-  {
-   "name": "Iran · gov offices",
-   "state": "Closed Tue",
-   "s": "var(--warn)",
-   "note": "Ordered closed to conserve fuel (Bloomberg).",
-   "src": {
-    "name": "Rigzone (Bloomberg)",
-    "url": "https://www.rigzone.com/news/oil_extends_gains_as_supply_risks_mount-21-dec-2026-185368-article"
    }
   },
   {
@@ -254,23 +295,23 @@
  ],
  "kpis": [
   {
-   "v": 396559,
+   "v": 250000,
    "fmt": "n",
-   "what": "Washington customers without power Monday morning",
+   "what": "+ PSE customers still without power around noon Monday",
    "c": "var(--c-weather)",
    "src": {
-    "name": "Beinsure",
-    "url": "https://beinsure.com/news/seattle-weather-seatac-airport-delays-power-outages/"
+    "name": "SeaTac Blog",
+    "url": "https://seatacblog.com/2026/12/21/puget-sound-energy-warns-outages-could-last-days-after-winter-storm-hits-region/"
    }
   },
   {
-   "v": 538,
+   "v": 253,
    "fmt": "n",
-   "what": "Sea-Tac flight cancellations by 10 p.m. Sunday",
+   "what": "Sea-Tac cancellations Monday as of 1:15 p.m. PT (FlightAware)",
    "c": "var(--c-news)",
    "src": {
-    "name": "KOMO News",
-    "url": "https://komonews.com/news/local/winter-snow-snowstorm-western-washington-seattle-forecast-cuts-power-slick-roads-traffic-sea-tac-flight-cancellations-passengers-stranded-trees-down-holiday-travel-outages-stormy-weather"
+    "name": "The Contrail",
+    "url": "https://www.thecontrail.org/seattle-airport-faa-ground-stop-snow-ice-dec-2026/"
    }
   },
   {
@@ -309,8 +350,8 @@
    "what": "Crypto Fear & Greed, extreme fear (Alternative.me, Mon)",
    "c": "var(--c-crypto)",
    "src": {
-    "name": "TokenPost",
-    "url": "https://www.tokenpost.com/news/investing/79600"
+    "name": "FinanceFeeds",
+    "url": "https://financefeeds.com/bitcoin-price-45900-monday-worst-year-since-2022-etf-outflows-902-million-bull-51000-bear-42500/"
    }
   }
  ],
@@ -408,18 +449,18 @@
   },
   {
    "name": "10-yr Treasury",
-   "val": "5.01",
+   "val": "5.02",
    "unit": "%",
    "bp": [
     [
      "Mon",
-     3
+     4
     ]
    ],
-   "ctx": "Yahoo quote; AP: yields ticked higher",
+   "ctx": "5.018%, +3.9 bp; back above 5% (Babypips)",
    "src": {
-    "name": "Yahoo Finance (AP)",
-    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html"
+    "name": "Babypips",
+    "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-21"
    }
   },
   {
@@ -454,32 +495,47 @@
   },
   {
    "name": "Gold",
-   "val": "$3,635.23",
+   "val": "$3,635.90",
    "chg": [
     [
-     "Mon 7:56 a.m. ET",
-     -0.6
+     "Mon settle",
+     -1.14
     ]
    ],
-   "ctx": "Spot (Reuters); Feb futures $3,652.40, −0.7%",
+   "ctx": "Front-month futures, −$42.00; spot ~$3,619 (Babypips)",
    "src": {
-    "name": "Profile News",
-    "url": "https://www.profilenews.com/en/gold-and-oil-prices-december-21-2026/"
+    "name": "Investrade",
+    "url": "https://investrade.com/market-review-december-21-2026/"
    }
   },
   {
    "name": "Silver",
-   "val": "$42.64",
+   "val": "$42.31",
    "chg": [
     [
-     "Mon 7:56 a.m. ET",
-     -0.6
+     "Mon settle",
+     -2.93
     ]
    ],
-   "ctx": "Platinum $1,323.54; USD/JPY 161.52 in Asia (Reuters)",
+   "ctx": "March futures, −$0.83 (Investrade)",
    "src": {
-    "name": "Profile News",
-    "url": "https://www.profilenews.com/en/gold-and-oil-prices-december-21-2026/"
+    "name": "Investrade",
+    "url": "https://investrade.com/market-review-december-21-2026/"
+   }
+  },
+  {
+   "name": "Dollar index",
+   "val": "106.21",
+   "chg": [
+    [
+     "Mon",
+     -0.22
+    ]
+   ],
+   "ctx": "Approximate, 4 p.m. ET; near 21-month highs (Babypips, Investrade)",
+   "src": {
+    "name": "Babypips",
+    "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-21"
    }
   },
   {
@@ -631,115 +687,123 @@
   {
    "sym": "BTC",
    "name": "Bitcoin",
-   "px": "$45,080",
-   "ch": -4.2,
+   "px": "$44,998",
+   "ch": -2.97,
    "cc": "#f7931a",
    "src": {
-    "name": "The Company Chronicle",
-    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-21-2026"
+    "name": "Crypto Economy (BlockBoard)",
+    "url": "https://crypto-economy.com/xrp-etfs-hit-record-solana-funds-edge-higher/"
    },
-   "note": "Coinbase Exchange, ~8:10 a.m. ET Mon"
+   "note": "Crypto Economy BlockBoard, ~14:40 UTC Mon"
   },
   {
    "sym": "ETH",
    "name": "Ethereum",
-   "px": "$1,488",
-   "ch": -4.8,
+   "px": "$1,481",
+   "ch": -3.42,
    "cc": "#8c9eff",
    "src": {
-    "name": "The Company Chronicle",
-    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-21-2026"
+    "name": "Crypto Economy (BlockBoard)",
+    "url": "https://crypto-economy.com/xrp-etfs-hit-record-solana-funds-edge-higher/"
    },
-   "note": "Coinbase Exchange, ~8:10 a.m. ET Mon"
+   "note": "Crypto Economy BlockBoard, ~14:40 UTC Mon"
   },
   {
    "sym": "XRP",
    "name": "XRP",
-   "px": "$0.7551",
-   "ch": -5.0,
+   "px": "$0.7498",
+   "ch": -4.25,
    "cc": "#9fb6c8",
    "src": {
-    "name": "The Company Chronicle",
-    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-21-2026"
+    "name": "Crypto Economy (BlockBoard)",
+    "url": "https://crypto-economy.com/xrp-etfs-hit-record-solana-funds-edge-higher/"
    },
-   "note": "Coinbase Exchange, ~8:10 a.m. ET Mon"
+   "note": "Crypto Economy BlockBoard, ~14:40 UTC Mon"
   },
   {
    "sym": "BNB",
    "name": "BNB",
-   "px": "$445",
-   "ch": -1.13,
+   "px": "$438.36",
+   "ch": -2.59,
    "cc": "#f3ba2f",
    "src": {
-    "name": "TokenPost",
-    "url": "https://www.tokenpost.com/news/investing/79333"
+    "name": "Crypto Economy (BlockBoard)",
+    "url": "https://crypto-economy.com/xrp-etfs-hit-record-solana-funds-edge-higher/"
    },
-   "note": "TokenPost, 12:08 a.m. ET Mon (no newer source found)"
+   "note": "Crypto Economy BlockBoard, ~14:40 UTC Mon"
   },
   {
    "sym": "SOL",
    "name": "Solana",
-   "px": "$57.69",
-   "ch": -5.8,
+   "px": "$57.55",
+   "ch": -4.43,
    "cc": "#14f195",
    "src": {
-    "name": "The Company Chronicle",
-    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-21-2026"
+    "name": "Crypto Economy (BlockBoard)",
+    "url": "https://crypto-economy.com/xrp-etfs-hit-record-solana-funds-edge-higher/"
    },
-   "note": "Coinbase Exchange, ~8:10 a.m. ET Mon"
+   "note": "Crypto Economy BlockBoard, ~14:40 UTC Mon"
   },
   {
    "sym": "DOGE",
    "name": "Dogecoin",
-   "px": "$0.0479",
-   "ch": -5.6,
+   "px": "$0.0477",
+   "ch": -4.15,
    "cc": "#c2a633",
    "src": {
-    "name": "The Company Chronicle",
-    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-21-2026"
+    "name": "Crypto Economy (BlockBoard)",
+    "url": "https://crypto-economy.com/xrp-etfs-hit-record-solana-funds-edge-higher/"
    },
-   "note": "Coinbase Exchange, ~8:10 a.m. ET Mon"
+   "note": "Crypto Economy BlockBoard, ~14:40 UTC Mon"
   }
  ],
  "cstats": [
   [
-   "54.03%",
-   "BTC dominance, −0.30 (TokenPost, 12:40 UTC)",
+   "$1.69T",
+   "Total crypto market cap, −2.60% (BlockBoard, ~14:40 UTC)",
    {
-    "name": "TokenPost",
-    "url": "https://www.tokenpost.com/news/investing/79600"
+    "name": "Crypto Economy (BlockBoard)",
+    "url": "https://crypto-economy.com/xrp-etfs-hit-record-solana-funds-edge-higher/"
    }
   ],
   [
-   "~$278B",
-   "Total stablecoin supply, per LVRG Research's Dan Khus",
+   "54.0%",
+   "BTC dominance; ETH 10.8% (BlockBoard)",
    {
-    "name": "CoinDesk",
-    "url": "https://coindesk.com/markets/2026/12/21/coinbase-ceo-says-crypto-s-speculative-token-era-is-over-industry-leaders-largely-agree"
+    "name": "Crypto Economy (BlockBoard)",
+    "url": "https://crypto-economy.com/xrp-etfs-hit-record-solana-funds-edge-higher/"
+   }
+  ],
+  [
+   "$264.1B",
+   "Stablecoin supply; −$1.33B over 7 days (BlockBoard)",
+   {
+    "name": "Crypto Economy (BlockBoard)",
+    "url": "https://crypto-economy.com/xrp-etfs-hit-record-solana-funds-edge-higher/"
+   }
+  ],
+  [
+   "$25M · $5M",
+   "Longs · shorts liquidated Mon; 7-day total $503M (BlockBoard)",
+   {
+    "name": "Crypto Economy (BlockBoard)",
+    "url": "https://crypto-economy.com/xrp-etfs-hit-record-solana-funds-edge-higher/"
+   }
+  ],
+  [
+   "1,500 BTC",
+   "Strategy buy Dec 14–20 for $68.3M; holds 855,000 BTC (8-K via Invezz)",
+   {
+    "name": "Invezz",
+    "url": "https://invezz.com/news/2026/12/21/bitcoin-price-today-slips-from-weekend-high-strategy-triples-weekly-buy/"
    }
   ],
   [
    "−$902M",
-   "US spot BTC ETF net flow, week to Dec 18; ETH ETFs +$47.8M (SoSoValue)",
+   "US spot BTC ETF net flow, week to Dec 18; Dec to date −$1.71B (Farside)",
    {
-    "name": "The Company Chronicle",
-    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-21-2026"
-   }
-  ],
-  [
-   "35,451 BTC",
-   "Exchange net inflow; volume $19.88B (TokenPost, 12:40 UTC)",
-   {
-    "name": "TokenPost",
-    "url": "https://www.tokenpost.com/news/investing/79600"
-   }
-  ],
-  [
-   "14",
-   "Fear & Greed Mon, from 13 Sun and 6 a week earlier (TokenPost)",
-   {
-    "name": "TokenPost",
-    "url": "https://www.tokenpost.com/news/investing/79600"
+    "name": "FinanceFeeds",
+    "url": "https://financefeeds.com/bitcoin-price-45900-monday-worst-year-since-2022-etf-outflows-902-million-bull-51000-bear-42500/"
    }
   ]
  ],
@@ -788,13 +852,21 @@
    "badge": "Banks · ETFs · custody",
    "facts": [
     "Senate confirmed SEC's Johnson, Levine and CFTC's Rowland, Anonick 50–47 Sun (Cointelegraph)",
-    "Spot ETH ETFs ended 11-week outflow streak with +$47.8M (SoSoValue)",
-    "Hong Kong SFC told brokers to halt withdrawals lacking safeguards (Cointelegraph)"
+    "XRP ETFs: record December net outflows of $36.12M (SoSoValue via Crypto Economy)",
+    "Strategy funded 1,500 BTC buy by selling 10.9M MSTR shares (8-K via Invezz)"
    ],
    "sources": [
     {
      "name": "The Company Chronicle",
      "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-21-2026"
+    },
+    {
+     "name": "Crypto Economy (BlockBoard)",
+     "url": "https://crypto-economy.com/xrp-etfs-hit-record-solana-funds-edge-higher/"
+    },
+    {
+     "name": "Invezz",
+     "url": "https://invezz.com/news/2026/12/21/bitcoin-price-today-slips-from-weekend-high-strategy-triples-weekly-buy/"
     }
    ]
   }
@@ -807,11 +879,11 @@
    "lat": 47.3,
    "lon": -122.0,
    "place": "US · Washington & Oregon",
-   "title": "About 397,000 Washington customers without power Monday; PSE warns of extended outages",
-   "text": "Seattle ~5 in. Sunday, most in nearly six years; Somerset 12 in., Issaquah 11 in. (KOMO). More systems expected around Christmas (NWS via Beinsure).",
+   "title": "PSE: 250,000+ customers still out midday Monday; restoration could take several days",
+   "text": "Nearly 300,000 PSE customers lost power overnight; about 90 crews working (SeaTac Blog). Seattle ~5 in. Sunday (KOMO).",
    "src": {
-    "name": "Beinsure",
-    "url": "https://beinsure.com/news/seattle-weather-seatac-airport-delays-power-outages/"
+    "name": "SeaTac Blog",
+    "url": "https://seatacblog.com/2026/12/21/puget-sound-energy-warns-outages-could-last-days-after-winter-storm-hits-region/"
    }
   },
   {
@@ -947,7 +1019,7 @@
    ],
    "facts": [
     "Iran says it will soon break the US blockade; offices shut Tue (Bloomberg)",
-    "Saudi-led coalition: Houthis hit Jazan port pier early Mon",
+    "JMIC: 14 vessels confirmed struck in the strait since Dec 1 (gCaptain)",
     "Eisenkot meets Trump at Mar-a-Lago Tue, 5 p.m. EST (White House schedule)"
    ],
    "sources": [
@@ -970,6 +1042,10 @@
     {
      "name": "i24NEWS",
      "url": "https://www.i24news.tv/en/news/israel/diplomacy/artc-trump-eisenkot-meeting-set-for-5pm-pn-tuesday-in-mar-a-lago"
+    },
+    {
+     "name": "gCaptain",
+     "url": "https://gcaptain.com/three-more-ships-attacked-as-gulf-shipping-security-crisis-deepens"
     }
    ]
   },
@@ -985,13 +1061,13 @@
      "drones and missiles at Crimean Bridge (Russian-installed head Aksyonov)"
     ],
     [
-     "126 · 101",
-     "drones launched · downed overnight (Ukraine Air Force)"
+     "2 · 20+",
+     "killed · wounded in Zaporizhzhia Mon (regional authorities via Kyiv Post)"
     ]
    ],
    "facts": [
     "General Staff: more than 20 hits on the bridge (Meduza)",
-    "SES: 3 killed, 8 injured in Zaporizhzhia Sun; 1 killed Mon (Meduza)",
+    "Zelensky: intelligence indicates Russia preparing new missile strikes (Kyiv Post)",
     "AFP: three-day ceasefires agreed for Dec 24–26, New Year, Jan 6–8"
    ],
    "sources": [
@@ -1000,16 +1076,16 @@
      "url": "https://meduza.io/en/feature/2026/12/21/ukrainian-strikes-bring-traffic-across-the-crimean-bridge-to-a-complete-halt-with-both-road-and-rail-links-now-out-of-service"
     },
     {
-     "name": "Censor.NET (Air Force)",
-     "url": "https://censor.net/en/news/4039712/nighttime-attack-on-ukraine-on-december-21-air-defense-forces-shot-down-and-neutralized-101-enemy"
-    },
-    {
      "name": "ABC News Australia (AFP)",
      "url": "https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344"
     },
     {
      "name": "Kyiv Post",
      "url": "https://www.kyivpost.com/post/93505"
+    },
+    {
+     "name": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/93606"
     }
    ]
   },
@@ -1096,6 +1172,18 @@
    }
   },
   {
+   "id": "d-chips",
+   "layer": "diplo",
+   "place": "Washington, DC",
+   "lat": 38.89,
+   "lon": -77.01,
+   "headline": "House passes chips export-control package 331–0 after unanimous Senate vote; bill goes to Trump (Reuters)",
+   "src": {
+    "name": "CP24 (Reuters)",
+    "url": "https://www.cp24.com/news/world/2026/12/21/us-senate-house-approve-chips-export-control-legislation-send-bill-to-trump/"
+   }
+  },
+  {
    "id": "d-cease",
    "layer": "diplo",
    "place": "Kyiv",
@@ -1117,18 +1205,6 @@
    "src": {
     "name": "Rigzone (Bloomberg)",
     "url": "https://www.rigzone.com/news/oil_extends_gains_as_supply_risks_mount-21-dec-2026-185368-article"
-   }
-  },
-  {
-   "id": "d-sec",
-   "layer": "diplo",
-   "place": "Washington, DC",
-   "lat": 38.89,
-   "lon": -77.01,
-   "headline": "Senate confirms two SEC and two CFTC commissioners in 50–47 vote Sunday (Cointelegraph)",
-   "src": {
-    "name": "The Company Chronicle",
-    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-21-2026"
    }
   },
   {
@@ -1276,6 +1352,6 @@
    47.45
   ],
   "to": [],
-  "label": "Western Washington storm: ~397,000 customers without power Monday; Sea-Tac recovering"
+  "label": "Western Washington storm: PSE 250,000+ customers out midday Monday; Sea-Tac recovering"
  }
 }
