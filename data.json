@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "Wed 23 Dec 2026 · 11:47 CT",
-  "updated": "2026-12-23T17:56:39Z",
+  "edition": "Wed 23 Dec 2026 · 15:47 CT",
+  "updated": "2026-12-23T21:51:20Z",
   "sweep_hours_ct": [
    5,
    11,
@@ -18,12 +18,12 @@
    "lat": 26.3,
    "lon": 56.6,
    "when": "Tue 22 – Wed 23 Dec",
-   "headline": "IRGC says three tankers exploded after hitting mines early Wednesday; Brent falls to $90.66",
+   "headline": "IRGC says three tankers exploded after hitting mines early Wednesday; Brent settles at $90.65",
    "facts": [
     "IRGC: vessels used routes it calls illegal; names and flags not given (Euronews)",
     "CENTCOM and UKMTO had not commented on the claims (Euronews)",
     "CENTCOM said Tue it disabled Panama-flagged M/V Ken G after it left Bandar Abbas (Euronews)",
-    "Brent $90.66, −$3.24, at 10:41 a.m. ET (Reuters via BOE Report)"
+    "Brent settled $90.65, −$3.25 (−3.46%); WTI $81.29, −3.62% (Global Eye 24)"
    ],
    "sources": [
     {
@@ -37,6 +37,10 @@
     {
      "name": "Particle",
      "url": "https://particle.news/story/iran-says-third-tanker-ablaze-after-mine-strike-near-strait-of-hormuz"
+    },
+    {
+     "name": "Global Eye 24 (settlements)",
+     "url": "https://globaleye24.com/news/oil-falls-about-3-5-pct-on-wednesday-23-december-6746"
     },
     {
      "name": "BOE Report (Reuters)",
@@ -55,33 +59,33 @@
    "lat": 50.45,
    "lon": 30.52,
    "when": "Tue 22 – Wed 23 Dec",
-   "headline": "Ballistic missile barrage on Kyiv kills 2, injures 20 hours before holiday strike halt",
+   "headline": "Russian barrage kills 7 in Kyiv, 17 across Ukraine, before first holiday truce takes effect",
    "facts": [
-    "National Police: 2 killed, 20 injured in Kyiv, including an 8-year-old (AP)",
-    "Interior Ministry: 7 killed, 9 injured in Zaporizhzhia attack late Tue (AP)",
-    "SES: emergency power outages in several Kyiv districts (AP)",
-    "Russian MoD said it intercepted 852 Ukrainian drones overnight (AP)"
+    "Kyiv City Prosecutor's Office: 7 killed, 14 injured in Kyiv (Al Jazeera)",
+    "AP: 17 killed across Ukraine, incl. 7 in Zaporizhzhia, per officials",
+    "Zelensky: 36 ballistic, 40 cruise missiles and 240+ drones used (AP)",
+    "48-hour truce began 23:01 Kyiv time Dec 23 (Kyiv Independent)"
    ],
    "sources": [
     {
-     "name": "AP via News4JAX",
-     "url": "https://www.news4jax.com/news/world/2026/12/23/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/"
+     "name": "Al Jazeera (Kyiv City Prosecutor)",
+     "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire"
     },
     {
-     "name": "Ukraine Daily (official Telegram posts)",
-     "url": "https://thechrissampson.substack.com/p/ukraine-daily-december-23-2026-deadly"
+     "name": "AP via PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/world/an-hourslong-russian-barrage-ahead-of-a-christmas-ceasefire-kills-17-people-in-ukraine"
+    },
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/"
+    },
+    {
+     "name": "Censor.NET",
+     "url": "https://censor.net/en/news/4040291/holiday-ceasefire-between-ukraine-and-russia-takes-effect-first-phase-to-last-until-december-25"
     },
     {
      "name": "Meduza (SES)",
      "url": "https://meduza.io/en/news/2026/12/23/russian-missile-strike-kills-two-in-kyiv-a-day-before-christmas-ceasefire-leaving-parts-of-the-city-without-power-heating-and-water"
-    },
-    {
-     "name": "Kyiv Post",
-     "url": "https://www.kyivpost.com/post/93713"
-    },
-    {
-     "name": "Interfax-Ukraine",
-     "url": "https://en.interfax.com.ua/news/general/1256829.html"
     }
    ]
   },
@@ -92,12 +96,12 @@
    "lat": 30.35,
    "lon": -94.07,
    "when": "Wed 23 Dec",
-   "headline": "Christmas storm: tornado kills one in East Texas; blizzard closes I-80 and I-35 in Iowa",
+   "headline": "Christmas storm: NWS rates East Texas tornado EF3; Winterset, Iowa, reports 14.3 in. of snow",
    "facts": [
-    "Tornado hit Evadale/Buna area; 1 killed, 100+ homes damaged (weather.com)",
-    "200,000+ customers without power; 150M+ people under alerts (weather.com)",
-    "FAA: 305,000+ flights, busiest Christmas period in 20 years (Boston.com)",
-    "Logan at 11:30 a.m. ET: 72 delays, 4 cancellations (FlightAware via Boston.com)"
+    "NWS: EF3, ~140 mph, 17.36-mile path Evadale to near Buna; 1 killed, 7 injured (weather.com)",
+    "135,000+ homes and businesses without power at 4:38 p.m. ET (weather.com)",
+    "Des Moines 8.6 in., its snowiest Dec 23 on record (weather.com)",
+    "FlightAware: 4,700+ US delays by early afternoon (AP)"
    ],
    "sources": [
     {
@@ -105,8 +109,12 @@
      "url": "https://weather.com/2026/12/23/storms/winter/liveblogs/christmas-storm-spawns-deadly-tornado-while-blizzards-shut-interstates"
     },
     {
-     "name": "Boston.com (FAA, FlightAware)",
-     "url": "https://www.boston.com/travel/local-news/2026/12/23/amtrak-airlines-posting-alerts-ahead-of-christmas-eve-storm/"
+     "name": "AP via Sentinel Colorado (FlightAware)",
+     "url": "https://sentinelcolorado.com/nation-world/nation/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel/"
+    },
+    {
+     "name": "CBS Minnesota (MnDOT, State Patrol)",
+     "url": "https://cbsnews.com/minnesota/live-updates/minnesota-weather-winter-storm-dec-23-2026"
     }
    ]
   },
@@ -140,15 +148,19 @@
    "place": "Wall Street, New York",
    "lat": 40.71,
    "lon": -74.01,
-   "when": "Wed 23 Dec",
-   "headline": "Core PCE rises to 3.4% y/y, above forecast; stocks edge higher at midday",
+   "when": "Wed 23 Dec, close",
+   "headline": "Dow closes back above 50,000 as chip stocks recover; core PCE at 3.4% y/y",
    "facts": [
+    "Dow 50,106.46 +0.65%; S&P 500 7,378.44 +0.82%; Nasdaq 25,028.96 +1.14% (JBizNews)",
     "Core PCE Nov +3.4% y/y vs 3.3% forecast, highest since Nov 2023 (Yahoo Finance)",
-    "S&P 500 +0.26%, Nasdaq +0.43%; Q3 GDP third estimate 4.3% (Yahoo, Coinpaper)",
     "CME FedWatch: 82.7% chance of a January hike (Yahoo Finance)",
-    "Trump has not said whether he will sign chip export bill S. 6088 (StockTitan)"
+    "NYSE closes 1 p.m. ET Thu, closed Fri (JBizNews)"
    ],
    "sources": [
+    {
+     "name": "JBizNews (closing levels)",
+     "url": "https://jbiznews.com/dow-closes-above-50000-as-chip-stocks-rebound/"
+    },
     {
      "name": "Yahoo Finance",
      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
@@ -156,10 +168,6 @@
     {
      "name": "Coinpaper",
      "url": "https://coinpaper.com/41148/stock-market-today-s-and-p-500-nasdaq-rise-despite-core-inflation-hitting-3-4"
-    },
-    {
-     "name": "StockTitan",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
     }
    ]
   },
@@ -198,24 +206,29 @@
    "lat": 28.54,
    "lon": -81.38,
    "when": "Mon 21 – Wed 23 Dec",
-   "headline": "Orlando Health 'cyber event' continues; MyChart portal down, no restoration date",
+   "headline": "Orlando Health 'cyber event' in third day; some surgeries postponed, no restoration date",
    "facts": [
-    "Restoration continuing; Baptist Health in Alabama also affected (HIPAA Journal)",
-    "Ransomware involvement unknown; no word on patient data access (HIPAA Journal)",
-    "Patients told to keep appointments; payments could not be taken (WFTV via Yahoo)"
+    "Phones and several IT systems affected; not yet restored (Cybersecurity Dive)",
+    "Some appointments moved to January, surgeries postponed; ER open (WFTV via Healthcare IT News)",
+    "Spokesperson declined to say whether ransomware was involved (WESH via Medical Daily)",
+    "AdvancedMD cloud EHR, 65,000+ practices, still down Dec 22 (Healthcare IT News)"
    ],
    "sources": [
     {
+     "name": "Cybersecurity Dive",
+     "url": "https://www.cybersecuritydive.com/news/orlando-health-cyber-disrupting-phones-it/886731/"
+    },
+    {
+     "name": "Healthcare IT News",
+     "url": "https://www.healthcareitnews.com/news/cybersecurity-roundup-advancedmd-wellsky-and-orlando-health-deal-attacks"
+    },
+    {
+     "name": "Medical Daily",
+     "url": "https://www.medicaldaily.com/orlando-health-cyber-event-delays-surgeries-appointments-482729"
+    },
+    {
      "name": "HIPAA Journal",
      "url": "https://www.hipaajournal.com/orlando-health-cyber-incident/"
-    },
-    {
-     "name": "WFTV via Yahoo",
-     "url": "https://www.yahoo.com/news/us/articles/orlando-health-cyber-event-disrupts-033832385.html"
-    },
-    {
-     "name": "Becker's Hospital Review",
-     "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/orlando-healths-electronic-systems-disrupted-by-cyber-event/"
     }
    ]
   }
@@ -235,10 +248,10 @@
    "name": "Kyiv power · heat · water",
    "state": "Disrupted",
    "s": "var(--down)",
-   "note": "SES: emergency outages in several districts.",
+   "note": "Kyiv Independent: power, water and heating outages across Kyiv.",
    "src": {
-    "name": "AP via News4JAX",
-    "url": "https://www.news4jax.com/news/world/2026/12/23/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/"
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/"
    }
   },
   {
@@ -252,10 +265,20 @@
    }
   },
   {
+   "name": "Russia–Ukraine holiday truce",
+   "state": "In effect",
+   "s": "var(--warn)",
+   "note": "Phase 1 from 23:01 Kyiv time Dec 23, 48 hours (Kyiv Independent).",
+   "src": {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/"
+   }
+  },
+  {
    "name": "Iowa interstates",
    "state": "I-80, I-35 closed",
    "s": "var(--down)",
-   "note": "Blizzard warnings in Iowa and Minnesota (Iowa DOT).",
+   "note": "Iowa DOT: I-80 near Council Bluffs, West Des Moines; I-35 Ames north (weather.com).",
    "src": {
     "name": "weather.com",
     "url": "https://weather.com/2026/12/23/storms/winter/liveblogs/christmas-storm-spawns-deadly-tornado-while-blizzards-shut-interstates"
@@ -265,30 +288,20 @@
    "name": "Orlando Health systems",
    "state": "Disrupted",
    "s": "var(--down)",
-   "note": "MyChart down; Baptist Health (AL) also affected.",
+   "note": "Phones, IT down; no restoration date (Cybersecurity Dive).",
    "src": {
-    "name": "HIPAA Journal",
-    "url": "https://www.hipaajournal.com/orlando-health-cyber-incident/"
+    "name": "Cybersecurity Dive",
+    "url": "https://www.cybersecuritydive.com/news/orlando-health-cyber-disrupting-phones-it/886731/"
    }
   },
   {
    "name": "US holiday air travel",
    "state": "Delays",
    "s": "var(--warn)",
-   "note": "Logan 72 delays, 4 cancellations at 11:30 a.m. ET.",
+   "note": "FlightAware: 4,700+ delays by early afternoon (AP).",
    "src": {
-    "name": "Boston.com (FAA, FlightAware)",
-    "url": "https://www.boston.com/travel/local-news/2026/12/23/amtrak-airlines-posting-alerts-ahead-of-christmas-eve-storm/"
-   }
-  },
-  {
-   "name": "Port of Dover",
-   "state": "Busy",
-   "s": "var(--warn)",
-   "note": "French border fault fixed 10:30 local; wait eased to 75 min.",
-   "src": {
-    "name": "Deep Arrival (Port of Dover)",
-    "url": "https://deeparrival.com/news/port-of-dover-delays-french-border-outage-december-23-2026/"
+    "name": "AP via Sentinel Colorado (FlightAware)",
+    "url": "https://sentinelcolorado.com/nation-world/nation/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel/"
    }
   },
   {
@@ -304,23 +317,23 @@
  ],
  "kpis": [
   {
-   "v": 3.4,
+   "v": 50106.46,
    "fmt": "n",
-   "what": "% US core PCE y/y in November, forecast 3.3%",
+   "what": "Dow close, +0.65%, back above 50,000",
    "c": "var(--c-markets)",
    "src": {
-    "name": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+    "name": "JBizNews (closing levels)",
+    "url": "https://jbiznews.com/dow-closes-above-50000-as-chip-stocks-rebound/"
    }
   },
   {
-   "v": 90.66,
+   "v": 90.65,
    "fmt": "n",
-   "what": "$ Brent at 10:41 a.m. ET, −$3.24",
+   "what": "$ Brent settle, −$3.25 (−3.46%)",
    "c": "var(--c-markets)",
    "src": {
-    "name": "BOE Report (Reuters)",
-    "url": "https://boereport.com/2026/12/23/eia-says-us-crude-stocks-gasoline-and-distillate-inventories-rise/"
+    "name": "Global Eye 24 (settlements)",
+    "url": "https://globaleye24.com/news/oil-falls-about-3-5-pct-on-wednesday-23-december-6746"
    }
   },
   {
@@ -334,13 +347,13 @@
    }
   },
   {
-   "v": 20,
+   "v": 17,
    "fmt": "n",
-   "what": "injured in Kyiv barrage, 2 killed (National Police)",
+   "what": "killed across Ukraine before truce, per officials (AP)",
    "c": "var(--c-war)",
    "src": {
-    "name": "AP via News4JAX",
-    "url": "https://www.news4jax.com/news/world/2026/12/23/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/"
+    "name": "AP via PBS NewsHour",
+    "url": "https://www.pbs.org/newshour/world/an-hourslong-russian-barrage-ahead-of-a-christmas-ceasefire-kills-17-people-in-ukraine"
    }
   },
   {
@@ -367,59 +380,59 @@
  "econ": [
   {
    "name": "S&P 500",
-   "val": "7,337.07",
+   "val": "7,378.44",
    "chg": [
     [
-     "Wed midday",
-     0.26
+     "Wed close",
+     0.82
     ],
     [
      "Tue close",
      -0.42
     ]
    ],
-   "ctx": "+19.00 pts (Yahoo Finance ticker)",
+   "ctx": "+60.37 pts (JBizNews)",
    "src": {
-    "name": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+    "name": "JBizNews (closing levels)",
+    "url": "https://jbiznews.com/dow-closes-above-50000-as-chip-stocks-rebound/"
    }
   },
   {
    "name": "Nasdaq Composite",
-   "val": "24,851.70",
+   "val": "25,028.96",
    "chg": [
     [
-     "Wed midday",
-     0.43
+     "Wed close",
+     1.14
     ],
     [
      "Tue close",
      -1.08
     ]
    ],
-   "ctx": "+105.72 pts",
+   "ctx": "+282.98 pts; reversed opening loss (JBizNews)",
    "src": {
-    "name": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+    "name": "JBizNews (closing levels)",
+    "url": "https://jbiznews.com/dow-closes-above-50000-as-chip-stocks-rebound/"
    }
   },
   {
    "name": "Dow Jones",
-   "val": "49,882.12",
+   "val": "50,106.46",
    "chg": [
     [
-     "Wed 12:31 ET",
-     0.2
+     "Wed close",
+     0.65
     ],
     [
      "Tue close",
      -0.04
     ]
    ],
-   "ctx": "+100.89 pts",
+   "ctx": "+325.23 pts (JBizNews)",
    "src": {
-    "name": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+    "name": "JBizNews (closing levels)",
+    "url": "https://jbiznews.com/dow-closes-above-50000-as-chip-stocks-rebound/"
    }
   },
   {
@@ -459,32 +472,32 @@
   },
   {
    "name": "Brent crude",
-   "val": "$90.66",
+   "val": "$90.65",
    "chg": [
     [
-     "Wed 10:41 ET",
-     -3.45
+     "Wed settle",
+     -3.46
     ]
    ],
-   "ctx": "Session low $90.40 (Invezz); Tue settle $93.90",
+   "ctx": "−$3.25; Tue settle $93.90 (Global Eye 24)",
    "src": {
-    "name": "BOE Report (Reuters)",
-    "url": "https://boereport.com/2026/12/23/eia-says-us-crude-stocks-gasoline-and-distillate-inventories-rise/"
+    "name": "Global Eye 24 (settlements)",
+    "url": "https://globaleye24.com/news/oil-falls-about-3-5-pct-on-wednesday-23-december-6746"
    }
   },
   {
    "name": "WTI crude",
-   "val": "$81.12",
+   "val": "$81.29",
    "chg": [
     [
-     "Wed 10:41 ET",
-     -3.82
+     "Wed settle",
+     -3.62
     ]
    ],
-   "ctx": "EIA: crude +828,000 bbl vs draw expected",
+   "ctx": "−$3.05 from $84.34; EIA crude +828,000 bbl",
    "src": {
-    "name": "BOE Report (Reuters)",
-    "url": "https://boereport.com/2026/12/23/eia-says-us-crude-stocks-gasoline-and-distillate-inventories-rise/"
+    "name": "JBizNews (closing levels)",
+    "url": "https://jbiznews.com/dow-closes-above-50000-as-chip-stocks-rebound/"
    }
   },
   {
@@ -500,6 +513,21 @@
    "src": {
     "name": "Yahoo Finance",
     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+   }
+  },
+  {
+   "name": "Silver",
+   "val": "$41.64",
+   "chg": [
+    [
+     "Wed a.m.",
+     -0.81
+    ]
+   ],
+   "ctx": "−$0.34; gold/silver ratio ~86.5 (USAGOLD)",
+   "src": {
+    "name": "USAGOLD",
+    "url": "https://www.usagold.com/daily-precious-metals-market-report-december-23-2026/"
    }
   },
   {
@@ -566,18 +594,18 @@
  "mkt": [
   {
    "label": "S&P 500",
-   "day": 0.26,
-   "wk": 0.46
+   "day": 0.82,
+   "wk": 1.02
   },
   {
    "label": "Nasdaq",
-   "day": 0.43,
-   "wk": -0.17
+   "day": 1.14,
+   "wk": 0.54
   },
   {
    "label": "Dow",
-   "day": 0.2,
-   "wk": 0.6
+   "day": 0.65,
+   "wk": 1.05
   },
   {
    "label": "Russell 2000",
@@ -664,7 +692,7 @@
   ],
   [
    "Wed 23 Dec",
-   "Brent $90.66, −$3.24, at 10:41 a.m. ET (Reuters via BOE Report)"
+   "Brent settled $90.65, −$3.25 (Global Eye 24)"
   ]
  ],
  "coins": [
@@ -812,7 +840,9 @@
    "facts": [
     "92% of BTC it holds quantum-resistant; rest due by Jan 19, 2027 (Benzinga)",
     "Target: 85% of all assets quantum-resistant by Feb 28, 2027 (Benzinga)",
-    "Armstrong: no immediate quantum threat, but upgrading with urgency"
+    "Armstrong: no immediate quantum threat, but upgrading with urgency",
+    "KBW cut Coinbase to market perform, target $104 from $221 (Crypto Desk)",
+    "Circle committed $300M to Variational Research for Omni on its Arc chain (Crypto Desk)"
    ],
    "sources": [
     {
@@ -822,6 +852,10 @@
     {
      "name": "crypto.news",
      "url": "https://crypto.news/coinbase-quantum-computing-threat-security-upgrades/"
+    },
+    {
+     "name": "The Crypto Desk (SoSoValue, Binance)",
+     "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-wednesday-23-december"
     }
    ]
   },
@@ -831,7 +865,8 @@
    "facts": [
     "Spot BTC ETFs −$77.38M Dec 22; BITB −$45M, TBIT −$30.5M (SoSoValue via crypto.news)",
     "Spot ETH ETFs −$32.5M Dec 22, all from ETHA (Farside via Crypto Times)",
-    "Coinbase joined Bitmine's post-quantum alliance Dec 22 with BNY and Kraken (crypto.news)"
+    "Coinbase joined Bitmine's post-quantum alliance Dec 22 with BNY and Kraken (crypto.news)",
+    "VanEck launched tokenised money-market fund VLTXX for stablecoin reserves (Crypto Desk)"
    ],
    "sources": [
     {
@@ -845,6 +880,10 @@
     {
      "name": "crypto.news",
      "url": "https://crypto.news/coinbase-quantum-computing-threat-security-upgrades/"
+    },
+    {
+     "name": "The Crypto Desk (SoSoValue, Binance)",
+     "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-wednesday-23-december"
     }
    ]
   }
@@ -857,8 +896,8 @@
    "lat": 41.6,
    "lon": -93.6,
    "place": "US · Iowa · Minnesota",
-   "title": "Blizzard warnings; I-80 and I-35 closed in Iowa",
-   "text": "Winter alerts from Kansas to the Canadian border; 200,000+ without power nationally (weather.com).",
+   "title": "Blizzard warnings; Winterset 14.3 in., Des Moines record 8.6 in.",
+   "text": "I-80 and I-35 closed in Iowa; blizzard warning to 6 a.m. Thu in south-central Minnesota (weather.com, CBS).",
    "src": {
     "name": "weather.com",
     "url": "https://weather.com/2026/12/23/storms/winter/liveblogs/christmas-storm-spawns-deadly-tornado-while-blizzards-shut-interstates"
@@ -867,15 +906,15 @@
   {
    "id": "wx-se",
    "icon": "flood",
-   "sev": "md",
+   "sev": "hi",
    "lat": 31.2,
    "lon": -82.4,
    "place": "US · inland Southeast Georgia",
-   "title": "Flood watch; 1–3 in. of rain, isolated 4–6 in.",
-   "text": "Isolated tornadoes and gusts over 50 mph possible Wed evening (News4JAX).",
+   "title": "Tornado watches across Gulf Coast and Southeast",
+   "text": "Watches for E. Florida, SE Georgia, S. South Carolina to 7 p.m. ET; N. Alabama to SW Kentucky to 8 p.m. CT (weather.com).",
    "src": {
-    "name": "News4JAX",
-    "url": "https://www.news4jax.com/weather/2026/12/23/weather-authority-alert-day-as-strong-cold-front-approaches-northeast-florida-southeast-georgia/"
+    "name": "weather.com",
+    "url": "https://weather.com/2026/12/23/storms/winter/liveblogs/christmas-storm-spawns-deadly-tornado-while-blizzards-shut-interstates"
    }
   },
   {
@@ -1013,35 +1052,35 @@
    "place": "Kyiv · Zaporizhzhia · Kharkiv",
    "stats": [
     [
-     "2 · 20",
-     "killed · injured in Kyiv (National Police)"
+     "7 · 14",
+     "killed · injured in Kyiv (Kyiv City Prosecutor's Office)"
     ],
     [
-     "7 · 9",
-     "killed · injured in Zaporizhzhia late Tue (Interior Ministry via AP)"
+     "17",
+     "killed across Ukraine in barrage, per officials (AP)"
     ]
    ],
    "facts": [
-    "Russian MoD said it intercepted 852 Ukrainian drones overnight (AP)",
-    "Kharkiv governor: 1 killed in Izium, 19 affected (Ukraine Daily)",
-    "Russian MoD strike halts: Dec 24–26, Dec 31–Jan 2, Jan 6–8, Moscow time (Meduza)"
+    "Truce phase 1 from 23:01 Kyiv time Dec 23; next Dec 30–Jan 1, Jan 5–7 (Kyiv Independent)",
+    "Peskov: truce agreement 'still stands' (AP)",
+    "Russian MoD said it intercepted 852 Ukrainian drones overnight (AP)"
    ],
    "sources": [
     {
-     "name": "AP via News4JAX",
-     "url": "https://www.news4jax.com/news/world/2026/12/23/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/"
+     "name": "Al Jazeera (Kyiv City Prosecutor)",
+     "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire"
     },
     {
-     "name": "Ukraine Daily (official Telegram posts)",
-     "url": "https://thechrissampson.substack.com/p/ukraine-daily-december-23-2026-deadly"
+     "name": "AP via PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/world/an-hourslong-russian-barrage-ahead-of-a-christmas-ceasefire-kills-17-people-in-ukraine"
     },
     {
-     "name": "Meduza (SES)",
-     "url": "https://meduza.io/en/news/2026/12/23/russian-missile-strike-kills-two-in-kyiv-a-day-before-christmas-ceasefire-leaving-parts-of-the-city-without-power-heating-and-water"
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/"
     },
     {
-     "name": "Kyiv Post",
-     "url": "https://www.kyivpost.com/post/93713"
+     "name": "Censor.NET",
+     "url": "https://censor.net/en/news/4040291/holiday-ceasefire-between-ukraine-and-russia-takes-effect-first-phase-to-last-until-december-25"
     }
    ]
   },
@@ -1141,10 +1180,10 @@
    "place": "Moscow · Kyiv",
    "lat": 55.75,
    "lon": 37.62,
-   "headline": "Russian MoD sets three holiday strike halts starting 00:01 Moscow time Dec 24; Ukraine says it will respond in kind to violations (Meduza, Kyiv Post)",
+   "headline": "First 48-hour US-brokered holiday truce takes effect 23:01 Kyiv time; Zelensky says Ukraine will respond in kind to violations (Kyiv Independent, LBC)",
    "src": {
-    "name": "Meduza (SES)",
-    "url": "https://meduza.io/en/news/2026/12/23/russian-missile-strike-kills-two-in-kyiv-a-day-before-christmas-ceasefire-leaving-parts-of-the-city-without-power-heating-and-water"
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/"
    }
   },
   {
@@ -1172,15 +1211,15 @@
    }
   },
   {
-   "id": "d-unsd",
+   "id": "d-canru",
    "layer": "diplo",
-   "place": "UN, New York",
-   "lat": 40.75,
-   "lon": -73.97,
-   "headline": "Security Council members press for release of delayed Sudan Panel of Experts report (Sudan Tribune)",
+   "place": "Ottawa · Kyiv",
+   "lat": 45.42,
+   "lon": -75.69,
+   "headline": "Canada summons Russia's ambassador after a drone hit a Canadian diplomatic residential building in Kyiv (Al Jazeera)",
    "src": {
-    "name": "Sudan Tribune (UNSC)",
-    "url": "https://sudantribune.com/article/322623"
+    "name": "Al Jazeera (Kyiv City Prosecutor)",
+    "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire"
    }
   }
  ],
@@ -1217,8 +1256,8 @@
    "headline": "Brazil and US agree to end ambassador standoff after Vieira–Rubio call",
    "facts": [
     "Brazil grants agrément to Daniel Perez; US restores Maria Luiza Viotti's visa (Rio Times)",
-    "Ibovespa 165,944.87, −0.86%; PTAX 5.6635 (Dec 22)",
-    "INMET orange storm alert for three southern states"
+    "INMET orange storm alert for three southern states",
+    "Visa revoked Aug 4; deal agreed by phone Tue Dec 22 (Rio Times)"
    ],
    "sources": [
     {
@@ -1298,6 +1337,6 @@
    26.3
   ],
   "to": [],
-  "label": "IRGC says three tankers hit mines near Hormuz; Brent $90.66 (Euronews, Reuters)"
+  "label": "IRGC says three tankers hit mines near Hormuz; Brent settles $90.65 (Euronews, Global Eye 24)"
  }
 }
