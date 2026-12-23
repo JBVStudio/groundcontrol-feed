@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "Wed 23 Dec 2026 · 15:47 CT",
-  "updated": "2026-12-23T21:51:20Z",
+  "edition": "Wed 23 Dec 2026 · 17:47 CT",
+  "updated": "2026-12-23T23:49:41Z",
   "sweep_hours_ct": [
    5,
    11,
@@ -64,7 +64,7 @@
     "Kyiv City Prosecutor's Office: 7 killed, 14 injured in Kyiv (Al Jazeera)",
     "AP: 17 killed across Ukraine, incl. 7 in Zaporizhzhia, per officials",
     "Zelensky: 36 ballistic, 40 cruise missiles and 240+ drones used (AP)",
-    "48-hour truce began 23:01 Kyiv time Dec 23 (Kyiv Independent)"
+    "Truce began 21:01 GMT Dec 23 for 48 hours; Peskov: military will respond immediately to violations (Anews)"
    ],
    "sources": [
     {
@@ -80,12 +80,20 @@
      "url": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/"
     },
     {
+     "name": "Anews (Peskov)",
+     "url": "https://www.anews.com.tr/europe/2026/12/23/kremlin-vows-immediate-response-to-christmas-ceasefire-violations-in-ukraine"
+    },
+    {
      "name": "Censor.NET",
      "url": "https://censor.net/en/news/4040291/holiday-ceasefire-between-ukraine-and-russia-takes-effect-first-phase-to-last-until-december-25"
     },
     {
      "name": "Meduza (SES)",
      "url": "https://meduza.io/en/news/2026/12/23/russian-missile-strike-kills-two-in-kyiv-a-day-before-christmas-ceasefire-leaving-parts-of-the-city-without-power-heating-and-water"
+    },
+    {
+     "name": "Particle (DTEK)",
+     "url": "https://particle.news/story/48hour-christmas-truce-begins-between-russia-and-ukraine-after-intense-russian-strikes"
     }
    ]
   },
@@ -96,11 +104,11 @@
    "lat": 30.35,
    "lon": -94.07,
    "when": "Wed 23 Dec",
-   "headline": "Christmas storm: NWS rates East Texas tornado EF3; Winterset, Iowa, reports 14.3 in. of snow",
+   "headline": "Christmas storm: NWS rates East Texas tornado EF3; New Jersey declares statewide emergency",
    "facts": [
     "NWS: EF3, ~140 mph, 17.36-mile path Evadale to near Buna; 1 killed, 7 injured (weather.com)",
     "135,000+ homes and businesses without power at 4:38 p.m. ET (weather.com)",
-    "Des Moines 8.6 in., its snowiest Dec 23 on record (weather.com)",
+    "NJ Gov. Sherrill declared an emergency in all 21 counties; 2–4 in. of rain expected (HollywoodLife)",
     "FlightAware: 4,700+ US delays by early afternoon (AP)"
    ],
    "sources": [
@@ -115,30 +123,34 @@
     {
      "name": "CBS Minnesota (MnDOT, State Patrol)",
      "url": "https://cbsnews.com/minnesota/live-updates/minnesota-weather-winter-storm-dec-23-2026"
+    },
+    {
+     "name": "HollywoodLife (6ABC)",
+     "url": "https://hollywoodlife.com/2026/12/23/christmas-eve-2026-storm-new-jersey-state-of-emergency-updates/"
     }
    ]
   },
   {
-   "id": "fr-pass",
+   "id": "x-out",
    "layer": "news",
-   "place": "Paris · Dover",
-   "lat": 49.01,
-   "lon": 2.55,
-   "when": "Wed 23 Dec, ~06:30 local",
-   "headline": "French border police passport system fails nationwide; waits reach 90 minutes at Roissy and Dover",
+   "place": "X · LinkedIn (US)",
+   "lat": 37.77,
+   "lon": -122.42,
+   "when": "Wed 23 Dec, afternoon PT",
+   "headline": "X and LinkedIn draw thousands of Downdetector reports, mostly about mobile apps",
    "facts": [
-    "Groupe ADP: outage began ~6:30 a.m.; Orly waits 30 min; now resolved (Sortiraparis)",
-    "Air France told TF1info about ten flights left late; cause not stated (Sortiraparis)",
-    "Port of Dover: fault fixed by 10:30 a.m. local; no sailings cancelled (Deep Arrival)"
+    "LinkedIn: ~2,500 reports at 2:08 p.m. PT; status page showed all systems operational (GV Wire)",
+    "X: 2,000+ reports at 3:15 p.m. PT, most about the mobile app (GV Wire)",
+    "Neither company had commented in the reports (GV Wire)"
    ],
    "sources": [
     {
-     "name": "Sortiraparis (Groupe ADP)",
-     "url": "https://www.sortiraparis.com/en/news/in-paris/articles/362212-outage-affects-paris-s-roissy-and-orly-airports-ahead-of-christmas"
+     "name": "GV Wire (Downdetector)",
+     "url": "https://gvwire.com/2026/12/23/linkedin-down-thousands-report-problems-with-mobile-app/"
     },
     {
-     "name": "Deep Arrival (Port of Dover)",
-     "url": "https://deeparrival.com/news/port-of-dover-delays-french-border-outage-december-23-2026/"
+     "name": "GV Wire (Downdetector)",
+     "url": "https://gvwire.com/2026/12/23/x-down-for-thousands-of-users-wednesday-downdetector-shows/"
     }
    ]
   },
@@ -248,10 +260,10 @@
    "name": "Kyiv power · heat · water",
    "state": "Disrupted",
    "s": "var(--down)",
-   "note": "Kyiv Independent: power, water and heating outages across Kyiv.",
+   "note": "DTEK: 330,000+ Kyiv households lost power in the pre-truce attack.",
    "src": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/"
+    "name": "Particle (DTEK)",
+    "url": "https://particle.news/story/48hour-christmas-truce-begins-between-russia-and-ukraine-after-intense-russian-strikes"
    }
   },
   {
@@ -268,10 +280,10 @@
    "name": "Russia–Ukraine holiday truce",
    "state": "In effect",
    "s": "var(--warn)",
-   "note": "Phase 1 from 23:01 Kyiv time Dec 23, 48 hours (Kyiv Independent).",
+   "note": "48 hours from 21:01 GMT Dec 23; Kremlin says it will respond to violations (Anews).",
    "src": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/"
+    "name": "Anews (Peskov)",
+    "url": "https://www.anews.com.tr/europe/2026/12/23/kremlin-vows-immediate-response-to-christmas-ceasefire-violations-in-ukraine"
    }
   },
   {
@@ -282,6 +294,16 @@
    "src": {
     "name": "weather.com",
     "url": "https://weather.com/2026/12/23/storms/winter/liveblogs/christmas-storm-spawns-deadly-tornado-while-blizzards-shut-interstates"
+   }
+  },
+  {
+   "name": "X · LinkedIn apps",
+   "state": "Reports elevated",
+   "s": "var(--warn)",
+   "note": "Downdetector: 2,000+ (X) and ~2,500 (LinkedIn) reports Wed afternoon PT.",
+   "src": {
+    "name": "GV Wire (Downdetector)",
+    "url": "https://gvwire.com/2026/12/23/x-down-for-thousands-of-users-wednesday-downdetector-shows/"
    }
   },
   {
@@ -302,16 +324,6 @@
    "src": {
     "name": "AP via Sentinel Colorado (FlightAware)",
     "url": "https://sentinelcolorado.com/nation-world/nation/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel/"
-   }
-  },
-  {
-   "name": "France passport control",
-   "state": "Restored",
-   "s": "var(--up)",
-   "note": "PAF system back after ~6:30 a.m. outage (Groupe ADP).",
-   "src": {
-    "name": "Sortiraparis (Groupe ADP)",
-    "url": "https://www.sortiraparis.com/en/news/in-paris/articles/362212-outage-affects-paris-s-roissy-and-orly-airports-ahead-of-christmas"
    }
   }
  ],
@@ -938,11 +950,11 @@
    "lat": 40.71,
    "lon": -74.0,
    "place": "US · I-95, Washington to Boston",
-   "title": "Heavy rain and possible coastal flooding",
-   "text": "King tides Wed–Fri may add coastal flooding in California and western Oregon (IBTimes).",
+   "title": "New Jersey statewide emergency; 2–4 in. of rain, coastal gusts 40–50 mph",
+   "text": "Worst from late Wed to midday Thu; flooding concern on Delaware Bay and tidal Delaware River (HollywoodLife).",
    "src": {
-    "name": "IBTimes UK",
-    "url": "https://www.ibtimes.co.uk/us-christmas-travel-weather-disruptions-2026-1839880"
+    "name": "HollywoodLife (6ABC)",
+    "url": "https://hollywoodlife.com/2026/12/23/christmas-eve-2026-storm-new-jersey-state-of-emergency-updates/"
    }
   },
   {
@@ -1062,7 +1074,7 @@
    ],
    "facts": [
     "Truce phase 1 from 23:01 Kyiv time Dec 23; next Dec 30–Jan 1, Jan 5–7 (Kyiv Independent)",
-    "Peskov: truce agreement 'still stands' (AP)",
+    "Peskov: truce can succeed if Kyiv observes it as Moscow will (Anews)",
     "Russian MoD said it intercepted 852 Ukrainian drones overnight (AP)"
    ],
    "sources": [
@@ -1081,6 +1093,10 @@
     {
      "name": "Censor.NET",
      "url": "https://censor.net/en/news/4040291/holiday-ceasefire-between-ukraine-and-russia-takes-effect-first-phase-to-last-until-december-25"
+    },
+    {
+     "name": "Anews (Peskov)",
+     "url": "https://www.anews.com.tr/europe/2026/12/23/kremlin-vows-immediate-response-to-christmas-ceasefire-violations-in-ukraine"
     }
    ]
   },
@@ -1310,16 +1326,20 @@
  ],
  "crowd": [
   {
+   "label": "LinkedIn (Wed 23, 2:08 p.m. PT)",
+   "v": 2500
+  },
+  {
+   "label": "X (Wed 23, 3:15 p.m. PT)",
+   "v": 2000
+  },
+  {
    "label": "X (Tue 22, Downdetector peak)",
    "v": 9000
   },
   {
    "label": "Xbox (Tue 22, Downdetector peak)",
    "v": 3500
-  },
-  {
-   "label": "T-Mobile (Thu 17, overnight reports)",
-   "v": 7500
   }
  ],
  "rumors": [
