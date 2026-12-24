@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "Thu 24 Dec 2026 · 15:47 CT",
-  "updated": "2026-12-24T21:56:00Z",
+  "edition": "Thu 24 Dec 2026 · 17:47 CT",
+  "updated": "2026-12-24T23:50:01Z",
   "sweep_hours_ct": [
    5,
    11,
@@ -18,14 +18,18 @@
    "lat": 24.7,
    "lon": 56.6,
    "when": "Wed 23 – Thu 24 Dec",
-   "headline": "Tanker Al Tarf struck north of Sohar: two Indian crew missing, three injured; Iran says seven tankers on fire after hitting mines",
+   "headline": "UKMTO reports new tanker attack 19 nm NE of Khasab, crew safe; Al Tarf strike off Sohar left two Indian crew missing",
    "facts": [
-    "UKMTO: Al Tarf struck 22 nm north of Sohar; India MEA: 13 Indians aboard, 2 missing, 3 injured (Maritime Executive)",
-    "IRGC and Iranian army navy say 7 tankers caught fire after mine strikes since Wed night (NationPress)",
-    "JMIC: Iranian mine claims not confirmed by any official authority (Maritime Executive)",
-    "IRGC says it shot down a US MQ-9 over Jask; no US response reported (NationPress)"
+    "UKMTO: tanker exiting Hormuz attacked 19 nm NE of Khasab; all crew safe (APA, 18:44 UTC)",
+    "UKMTO: Al Tarf struck 22 nm north of Sohar; India MEA: 2 missing, 3 injured (Maritime Executive)",
+    "IRGC and Iranian army navy say 7 tankers caught fire after mine strikes (NationPress)",
+    "JMIC: Iranian mine claims not confirmed by any official authority (Maritime Executive)"
    ],
    "sources": [
+    {
+     "name": "APA (UKMTO)",
+     "url": "https://en.apa.az/asia/ukmto-reports-another-tanker-attack-in-strait-of-hormuz-544341"
+    },
     {
      "name": "Maritime Executive (India MEA, UKMTO)",
      "url": "https://maritime-executive.com/article/seafarers-missing-and-injured-as-iranian-attacks-continue-unabated"
@@ -47,17 +51,25 @@
    "lat": 48.74,
    "lon": 37.58,
    "when": "Wed 23 – Thu 24 Dec",
-   "headline": "Christmas truce day 1: both sides allege violations; Trump says ceasefire in effect through Dec 26",
+   "headline": "Christmas truce day 1: Ukraine's General Staff reports 99 Russian violations; Russia's MoD claims 346 by Ukraine",
    "facts": [
-    "Russian MoD claims 346 Ukrainian violations; Ukraine's military reports 100+ Russian violations (ZeroHedge, newswires)",
-    "Kramatorsk without power after strike on infrastructure; gas supply disrupted, per city head Honcharenko (Kyiv Independent)",
-    "Zelensky: no mass missile, aerial bomb or large-drone strikes on Dec 24 (Kyiv Independent)",
-    "US EUCOM-led monitoring includes HUR and GRU representatives (Kyiv Independent)"
+    "Ukrainian General Staff, to 10 p.m.: 99 violations, 502 shellings, 2,537 kamikaze drones (LIGA)",
+    "Russian MoD claims 346 Ukrainian violations (ZeroHedge, newswires)",
+    "Putin says ceasefire generally being observed; Zelensky says Ukraine will respond in kind (LIGA)",
+    "Kramatorsk without power and gas after strike on infrastructure, per mayor Honcharenko (Kyiv Post)"
    ],
    "sources": [
     {
+     "name": "LIGA.net (Ukrainian General Staff)",
+     "url": "https://news.liga.net/en/war/news/general-staff-russia-violated-the-truce-almost-100-times-launching-over-2500-kamikaze-drones"
+    },
+    {
      "name": "Kyiv Independent",
      "url": "https://kyivindependent.com/trumps-christmas-ceasefire-faces-1st-day-violations-as-ukraine-reports-russian-attacks/"
+    },
+    {
+     "name": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/93854"
     },
     {
      "name": "ZeroHedge (Reuters, Moscow Times)",
@@ -87,9 +99,9 @@
    "headline": "4,000+ US flight delays, ~500 cancellations Thursday; about 250,000 customers without power",
    "facts": [
     "AP: FlightAware recorded 4,000+ delays and ~500 cancellations Thu; NY and Boston among hardest hit (KCCR)",
+    "FAA ground stops at JFK, LaGuardia, Newark from ~10 a.m. for high winds (PinkNews)",
     "About 250,000 customers out Thu afternoon; CT, NY, MI, NJ, WA highest (KCCR)",
-    "Delta jet with 196 aboard went off runway surface at Minneapolis-St. Paul (KCCR)",
-    "Verrazzano upper level closed for wind; Staten Island Railway partly suspended for flooding (ABC7)"
+    "Delta jet with 196 aboard went off runway surface at Minneapolis-St. Paul (KCCR)"
    ],
    "sources": [
     {
@@ -99,6 +111,10 @@
     {
      "name": "ABC7 New York live",
      "url": "https://abc7ny.com/live-updates/christmas-eve-storm-flood-watch-heavy-rain-strong-winds/20187751/"
+    },
+    {
+     "name": "PinkNews (FAA, FlightAware)",
+     "url": "https://www.thepinknews.com/2026/12/24/new-york-airport-ground-stop-2026/"
     },
     {
      "name": "Latin Times (PowerOutage.us, NWS)",
@@ -187,10 +203,10 @@
    "name": "Shipping · Hormuz",
    "state": "Restricted",
    "s": "var(--down)",
-   "note": "Al Tarf struck off Sohar Thu; Kpler: 126 crossings last week, −41.4%.",
+   "note": "UKMTO: tanker attacked 19 nm NE of Khasab Thu evening, crew safe; Al Tarf struck off Sohar.",
    "src": {
-    "name": "Maritime Executive (India MEA, UKMTO)",
-    "url": "https://maritime-executive.com/article/seafarers-missing-and-injured-as-iranian-attacks-continue-unabated"
+    "name": "APA (UKMTO)",
+    "url": "https://en.apa.az/asia/ukmto-reports-another-tanker-attack-in-strait-of-hormuz-544341"
    }
   },
   {
@@ -207,17 +223,17 @@
    "name": "Russia–Ukraine holiday truce",
    "state": "Day 1, mutual accusations",
    "s": "var(--warn)",
-   "note": "First 48-h pause ends 11:01 p.m. Dec 25; next Dec 31–Jan 2, Jan 6–8.",
+   "note": "Ukraine: 99 Russian violations to 10 p.m.; first 48-h pause ends 11:01 p.m. Kyiv time Dec 25.",
    "src": {
-    "name": "CBS News (AP)",
-    "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+    "name": "LIGA.net (Ukrainian General Staff)",
+    "url": "https://news.liga.net/en/war/news/general-staff-russia-violated-the-truce-almost-100-times-launching-over-2500-kamikaze-drones"
    }
   },
   {
    "name": "US air travel",
    "state": "Delays",
    "s": "var(--warn)",
-   "note": "AP/FlightAware: 4,000+ delays, ~500 cancellations Thu.",
+   "note": "FAA ground stops JFK, LGA, EWR Thu a.m.; AP/FlightAware: 4,000+ delays, ~500 cancellations.",
    "src": {
     "name": "KCCR (AP, FlightAware)",
     "url": "https://www.kccrradio.com/2026/12/24/christmas-eve-storms-disrupt-thousands-of-flights-across-the-us/"
@@ -676,68 +692,72 @@
   [
    "Thu 24 Dec",
    "Brent Feb $90.61, −0.04% at 10:53 UTC (Reuters via EnergyNow)"
+  ],
+  [
+   "Thu 24 Dec",
+   "UKMTO: tanker attacked 19 nm NE of Khasab, crew safe (APA)"
   ]
  ],
  "coins": [
   {
    "sym": "BTC",
    "name": "Bitcoin",
-   "px": "$48,408",
-   "ch": 3.64,
+   "px": "$48,447",
+   "ch": 3.08,
    "cc": "#f7931a",
    "src": {
-    "name": "crypto.news",
-    "url": "https://crypto.news/solana-price-weekly-rebound-december-24-2026/"
+    "name": "Yahoo Finance (Motley Fool, CoinGecko)",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-24-224122172.html"
    },
-   "note": "Page ticker, ~14:30 UTC Thu (crypto.news)"
+   "note": "FMP, 22:41 UTC Thu article (Yahoo Finance/Motley Fool)"
   },
   {
    "sym": "ETH",
    "name": "Ethereum",
-   "px": "$1,565.74",
-   "ch": 4.33,
+   "px": "$1,544.71",
+   "ch": 1.35,
    "cc": "#8c9eff",
    "src": {
-    "name": "crypto.news",
-    "url": "https://crypto.news/solana-price-weekly-rebound-december-24-2026/"
+    "name": "Yahoo Finance (Motley Fool, CoinGecko)",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-24-224122172.html"
    },
-   "note": "Page ticker, ~14:30 UTC Thu (crypto.news)"
+   "note": "FMP, 22:41 UTC Thu article (Yahoo Finance/Motley Fool)"
   },
   {
    "sym": "XRP",
    "name": "XRP",
-   "px": "$0.7935",
-   "ch": 4.68,
+   "px": "$0.7984",
+   "ch": 3.7,
    "cc": "#9fb6c8",
    "src": {
-    "name": "crypto.news",
-    "url": "https://crypto.news/solana-price-weekly-rebound-december-24-2026/"
+    "name": "Yahoo Finance (Motley Fool, CoinGecko)",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-24-224122172.html"
    },
-   "note": "Page ticker, ~14:30 UTC Thu (crypto.news)"
+   "note": "CoinGecko, 21:17 UTC Thu (Yahoo Finance/Motley Fool)"
   },
   {
    "sym": "BNB",
    "name": "BNB",
-   "px": "$462.78",
-   "ch": 3.33,
+   "px": "$459.33",
+   "ch": 1.4,
    "cc": "#f3ba2f",
    "src": {
-    "name": "crypto.news",
-    "url": "https://crypto.news/solana-price-weekly-rebound-december-24-2026/"
+    "name": "Yahoo Finance (Motley Fool, CoinGecko)",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-24-224122172.html"
    },
-   "note": "Page ticker, ~14:30 UTC Thu (crypto.news)"
+   "note": "CoinGecko, 21:17 UTC Thu (Yahoo Finance/Motley Fool)"
   },
   {
    "sym": "SOL",
    "name": "Solana",
-   "px": "$60.46",
-   "ch": 3.19,
+   "px": "$60.14",
+   "ch": 1.68,
    "cc": "#14f195",
    "src": {
-    "name": "crypto.news",
-    "url": "https://crypto.news/solana-price-weekly-rebound-december-24-2026/"
+    "name": "Yahoo Finance (Motley Fool, CoinGecko)",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-24-224122172.html"
    },
-   "note": "Page ticker, ~14:30 UTC Thu (crypto.news)"
+   "note": "FMP, 22:41 UTC Thu article (Yahoo Finance/Motley Fool)"
   },
   {
    "sym": "DOGE",
@@ -799,6 +819,14 @@
    {
     "name": "The Crypto Basic",
     "url": "https://thecryptobasic.com/2026/12/24/tcb-daily-edition-what-happened-in-crypto-on-december-24-2026/"
+   }
+  ],
+  [
+   "$1.79T",
+   "Total crypto market cap, +5.3% 24h; CMC Fear & Greed 11 (CoinMarketCap, 16:09 UTC)",
+   {
+    "name": "CoinMarketCap Academy",
+    "url": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-24-2026"
    }
   ]
  ],
@@ -1005,11 +1033,15 @@
     ]
    ],
    "facts": [
-    "Al Tarf struck north of Sohar; India MEA: 2 crew missing, 3 injured (Maritime Executive)",
+    "UKMTO: tanker attacked 19 nm NE of Khasab Thu, crew safe; Al Tarf off Sohar, 2 crew missing (APA, Maritime Executive)",
     "Kpler/MarineTraffic: 126 Hormuz crossings last week, down 41.4% (The National)",
     "OCHA: 2,650+ settler attacks in West Bank this year, highest in 20 years of monitoring (Al Jazeera)"
    ],
    "sources": [
+    {
+     "name": "APA (UKMTO)",
+     "url": "https://en.apa.az/asia/ukmto-reports-another-tanker-attack-in-strait-of-hormuz-544341"
+    },
     {
      "name": "Maritime Executive (India MEA, UKMTO)",
      "url": "https://maritime-executive.com/article/seafarers-missing-and-injured-as-iranian-attacks-continue-unabated"
@@ -1040,16 +1072,24 @@
      "Ukrainian truce violations claimed (Russian Defense Ministry via ZeroHedge)"
     ],
     [
-     "100+",
-     "Russian truce violations reported (Ukrainian military via ZeroHedge)"
+     "99",
+     "Russian truce violations to 10 p.m. Dec 24 (Ukrainian General Staff via LIGA)"
     ]
    ],
    "facts": [
-    "Kyiv air force: 52 Russian drones 6–11 p.m. Wed, none reported after truce start (ZeroHedge)",
-    "Kramatorsk without power; gas supply disrupted (Kyiv Independent)",
+    "General Staff: 2,537 kamikaze drones and 502 shellings during day 1 (LIGA)",
+    "Peskov: Moscow follows three agreed holiday pauses; no talks on a continuous truce (Kyiv Post)",
     "First 48-h truce ends 11:01 p.m. Dec 25 (AP via PBS)"
    ],
    "sources": [
+    {
+     "name": "LIGA.net (Ukrainian General Staff)",
+     "url": "https://news.liga.net/en/war/news/general-staff-russia-violated-the-truce-almost-100-times-launching-over-2500-kamikaze-drones"
+    },
+    {
+     "name": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/93854"
+    },
     {
      "name": "Kyiv Independent",
      "url": "https://kyivindependent.com/trumps-christmas-ceasefire-faces-1st-day-violations-as-ukraine-reports-russian-attacks/"
@@ -1142,6 +1182,18 @@
   }
  ],
  "diplo": [
+  {
+   "id": "d-cuba",
+   "layer": "diplo",
+   "place": "Washington · Havana",
+   "lat": 23.11,
+   "lon": -82.37,
+   "headline": "Hegseth tells Fox News US is considering a number of possible steps against Cuba; Pentagon says it does not speculate on operations (APA, The Hill)",
+   "src": {
+    "name": "APA (Fox News interview)",
+    "url": "https://en.apa.az/america/pentagon-us-considering-various-steps-against-cuba-544335"
+   }
+  },
   {
    "id": "d-uscn",
    "layer": "diplo",
@@ -1330,6 +1382,6 @@
    24.7
   ],
   "to": [],
-  "label": "Tanker Al Tarf struck north of Sohar, two crew missing; Iran claims 7 tankers on fire (Maritime Executive, NationPress)"
+  "label": "UKMTO tanker attacks off Khasab and Sohar; Iran claims 7 tankers on fire (APA, Maritime Executive, NationPress)"
  }
 }
