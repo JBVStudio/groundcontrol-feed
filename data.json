@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "Wed 23 Dec 2026 · 17:47 CT",
-  "updated": "2026-12-23T23:49:41Z",
+  "edition": "Thu 24 Dec 2026 · 05:47 CT",
+  "updated": "2026-12-24T11:52:57Z",
   "sweep_hours_ct": [
    5,
    11,
@@ -14,233 +14,195 @@
   {
    "id": "hz-1222",
    "layer": "news",
-   "place": "Strait of Hormuz",
-   "lat": 26.3,
-   "lon": 56.6,
-   "when": "Tue 22 – Wed 23 Dec",
-   "headline": "IRGC says three tankers exploded after hitting mines early Wednesday; Brent settles at $90.65",
+   "place": "Strait of Hormuz · off Sohar, Oman",
+   "lat": 24.7,
+   "lon": 56.9,
+   "when": "Wed 23 – Thu 24 Dec",
+   "headline": "Tanker at anchor struck off Sohar, Oman, per maritime notice; IRGC says three more tankers hit mines",
    "facts": [
-    "IRGC: vessels used routes it calls illegal; names and flags not given (Euronews)",
-    "CENTCOM and UKMTO had not commented on the claims (Euronews)",
-    "CENTCOM said Tue it disabled Panama-flagged M/V Ken G after it left Bandar Abbas (Euronews)",
-    "Brent settled $90.65, −$3.25 (−3.46%); WTI $81.29, −3.62% (Global Eye 24)"
+    "Notice at 09:09 UTC Thu: tanker struck 22 nm north of Sohar; attacker, casualties not given (Hamer Intel)",
+    "IRGC says three tankers struck mines near Hormuz Thu; unconfirmed (Global Eye 24)",
+    "Iran says at least four tankers hit mines and caught fire (Al Jazeera)",
+    "Brent fell 0.7% to $88 Thu morning (FX Broker Trust)"
    ],
    "sources": [
     {
-     "name": "Euronews (IRGC, CENTCOM)",
-     "url": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz"
+     "name": "Hamer Intel (maritime notice)",
+     "url": "https://hamerintel.com/data/articles/27511"
     },
     {
-     "name": "OilPrice (IRNA)",
-     "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html"
+     "name": "Global Eye 24 (IRGC, UKMTO)",
+     "url": "https://globaleye24.com/news/three-tankers-hit-mines-near-strait-of-hormuz-6835"
     },
     {
-     "name": "Particle",
-     "url": "https://particle.news/story/iran-says-third-tanker-ablaze-after-mine-strike-near-strait-of-hormuz"
+     "name": "Al Jazeera live",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz"
     },
     {
-     "name": "Global Eye 24 (settlements)",
-     "url": "https://globaleye24.com/news/oil-falls-about-3-5-pct-on-wednesday-23-december-6746"
-    },
-    {
-     "name": "BOE Report (Reuters)",
-     "url": "https://boereport.com/2026/12/23/eia-says-us-crude-stocks-gasoline-and-distillate-inventories-rise/"
-    },
-    {
-     "name": "straits.live (UKMTO, PortWatch)",
-     "url": "https://straits.live/"
+     "name": "FX Broker Trust",
+     "url": "https://www.fxbrokertrust.com/insights/ai-rebound-lifts-us-futures-and-gold-before-christmas"
     }
    ]
   },
   {
    "id": "ua-kyiv",
    "layer": "news",
-   "place": "Kyiv, Ukraine",
-   "lat": 50.45,
-   "lon": 30.52,
-   "when": "Tue 22 – Wed 23 Dec",
-   "headline": "Russian barrage kills 7 in Kyiv, 17 across Ukraine, before first holiday truce takes effect",
+   "place": "Kramatorsk · front line, Ukraine",
+   "lat": 48.74,
+   "lon": 37.58,
+   "when": "Wed 23 – Thu 24 Dec",
+   "headline": "Truce day one: Russia claims 346 Ukrainian violations; Kramatorsk loses power, water and gas",
    "facts": [
-    "Kyiv City Prosecutor's Office: 7 killed, 14 injured in Kyiv (Al Jazeera)",
-    "AP: 17 killed across Ukraine, incl. 7 in Zaporizhzhia, per officials",
-    "Zelensky: 36 ballistic, 40 cruise missiles and 240+ drones used (AP)",
-    "Truce began 21:01 GMT Dec 23 for 48 hours; Peskov: military will respond immediately to violations (Anews)"
+    "Russian MoD: 346 violations, incl. 337 drones; says its troops observed truce (Euromaidan Press)",
+    "Kramatorsk head Honcharenko: strike left city entirely without power (Euromaidan Press)",
+    "US European Command runs monitoring with HUR and GRU representatives (Kyiv Independent)",
+    "Ukrainian authorities had not immediately commented on the claims (Anews)"
    ],
    "sources": [
     {
-     "name": "Al Jazeera (Kyiv City Prosecutor)",
-     "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire"
-    },
-    {
-     "name": "AP via PBS NewsHour",
-     "url": "https://www.pbs.org/newshour/world/an-hourslong-russian-barrage-ahead-of-a-christmas-ceasefire-kills-17-people-in-ukraine"
+     "name": "Euromaidan Press",
+     "url": "https://euromaidanpress.com/2026/12/24/christmas-truce-begins-after-russia-fires-at-least-76-missiles-at-ukraine-moscow-claims-346-ukrainian-violations-while-a-frontline-ukrainian-city-reports-a-first-day-blackout-after-a-russian-strike/"
     },
     {
      "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/"
+     "url": "https://kyivindependent.com/us-launches-christmas-ceasefire-monitoring-mechanism-as-ukraine-fears-russian-violations/"
     },
     {
-     "name": "Anews (Peskov)",
-     "url": "https://www.anews.com.tr/europe/2026/12/23/kremlin-vows-immediate-response-to-christmas-ceasefire-violations-in-ukraine"
-    },
-    {
-     "name": "Censor.NET",
-     "url": "https://censor.net/en/news/4040291/holiday-ceasefire-between-ukraine-and-russia-takes-effect-first-phase-to-last-until-december-25"
-    },
-    {
-     "name": "Meduza (SES)",
-     "url": "https://meduza.io/en/news/2026/12/23/russian-missile-strike-kills-two-in-kyiv-a-day-before-christmas-ceasefire-leaving-parts-of-the-city-without-power-heating-and-water"
-    },
-    {
-     "name": "Particle (DTEK)",
-     "url": "https://particle.news/story/48hour-christmas-truce-begins-between-russia-and-ukraine-after-intense-russian-strikes"
+     "name": "Anews (Russian MoD)",
+     "url": "https://www.anews.com.tr/world/2026/12/24/russia-claims-ukraine-violating-current-christmas-ceasefire"
     }
    ]
   },
   {
    "id": "us-storm",
    "layer": "news",
-   "place": "Jasper County, Texas · Iowa",
-   "lat": 30.35,
-   "lon": -94.07,
-   "when": "Wed 23 Dec",
-   "headline": "Christmas storm: NWS rates East Texas tornado EF3; New Jersey declares statewide emergency",
+   "place": "US · central and eastern states",
+   "lat": 41.6,
+   "lon": -93.6,
+   "when": "Wed 23 – Thu 24 Dec",
+   "headline": "Christmas storm: 8,600 US flight delays and 425 cancellations by Wednesday evening",
    "facts": [
-    "NWS: EF3, ~140 mph, 17.36-mile path Evadale to near Buna; 1 killed, 7 injured (weather.com)",
-    "135,000+ homes and businesses without power at 4:38 p.m. ET (weather.com)",
-    "NJ Gov. Sherrill declared an emergency in all 21 counties; 2–4 in. of rain expected (HollywoodLife)",
-    "FlightAware: 4,700+ US delays by early afternoon (AP)"
+    "FlightAware: 8,600 delays, 425 cancellations by 7 p.m. ET Wed (Channels TV)",
+    "Iowa State Patrol: nearly 200 miles of highway closed (Channels TV)",
+    "PowerOutage.us: nearly 65,000 lost power in Texas (Geo.tv)",
+    "NJ emergency runs Wed night to Fri morning, per Gov. Sherrill (Al Jazeera)"
    ],
    "sources": [
     {
-     "name": "weather.com",
-     "url": "https://weather.com/2026/12/23/storms/winter/liveblogs/christmas-storm-spawns-deadly-tornado-while-blizzards-shut-interstates"
+     "name": "Channels TV (FlightAware)",
+     "url": "https://www.channelstv.com/2026/12/24/bad-weather-disrupts-christmas-holiday-travel-in-us/"
     },
     {
-     "name": "AP via Sentinel Colorado (FlightAware)",
-     "url": "https://sentinelcolorado.com/nation-world/nation/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel/"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us"
     },
     {
-     "name": "CBS Minnesota (MnDOT, State Patrol)",
-     "url": "https://cbsnews.com/minnesota/live-updates/minnesota-weather-winter-storm-dec-23-2026"
-    },
-    {
-     "name": "HollywoodLife (6ABC)",
-     "url": "https://hollywoodlife.com/2026/12/23/christmas-eve-2026-storm-new-jersey-state-of-emergency-updates/"
+     "name": "Geo.tv (PowerOutage.us, NWS)",
+     "url": "https://www.geo.tv/latest/696290-christmas-travel-chaos-126-flights-cancelled-as-storm-sweeps-us"
     }
    ]
   },
   {
-   "id": "x-out",
+   "id": "yh-mail",
    "layer": "news",
-   "place": "X · LinkedIn (US)",
-   "lat": 37.77,
-   "lon": -122.42,
-   "when": "Wed 23 Dec, afternoon PT",
-   "headline": "X and LinkedIn draw thousands of Downdetector reports, mostly about mobile apps",
+   "place": "Yahoo Mail · UK and Europe",
+   "lat": 51.51,
+   "lon": -0.13,
+   "when": "Thu 24 Dec, morning UK",
+   "headline": "Yahoo Mail outage draws 7,000+ Downdetector reports; AOL Mail also affected",
    "facts": [
-    "LinkedIn: ~2,500 reports at 2:08 p.m. PT; status page showed all systems operational (GV Wire)",
-    "X: 2,000+ reports at 3:15 p.m. PT, most about the mobile app (GV Wire)",
-    "Neither company had commented in the reports (GV Wire)"
+    "Downdetector: problems from ~7:45 a.m.; 47% login, 25% not receiving mail (Bournemouth Echo)",
+    "Reports from UK and European users; AOL Mail also hit (The News)",
+    "Yahoo had not commented; cause and restoration time unclear (ProtoThema)"
    ],
    "sources": [
     {
-     "name": "GV Wire (Downdetector)",
-     "url": "https://gvwire.com/2026/12/23/linkedin-down-thousands-report-problems-with-mobile-app/"
+     "name": "Bournemouth Echo via Yahoo UK (Downdetector)",
+     "url": "https://uk.news.yahoo.com/yahoo-mail-down-thousands-users-103324656.html"
     },
     {
-     "name": "GV Wire (Downdetector)",
-     "url": "https://gvwire.com/2026/12/23/x-down-for-thousands-of-users-wednesday-downdetector-shows/"
+     "name": "The News (Downdetector)",
+     "url": "https://www.thenews.com.pk/latest/1428880-yahoo-mail-down-users-face-major-christmas-eve-outage"
+    },
+    {
+     "name": "ProtoThema English",
+     "url": "https://en.protothema.gr/2026/12/24/yahoo-mail-goes-down-leaving-thousands-of-users-unable-to-access-emails/"
     }
    ]
   },
   {
-   "id": "us-pce",
+   "id": "sa-houthi",
    "layer": "news",
-   "place": "Wall Street, New York",
-   "lat": 40.71,
-   "lon": -74.01,
-   "when": "Wed 23 Dec, close",
-   "headline": "Dow closes back above 50,000 as chip stocks recover; core PCE at 3.4% y/y",
+   "place": "Riyadh · Yanbu, Saudi Arabia",
+   "lat": 24.71,
+   "lon": 46.68,
+   "when": "Wed 23 – Thu 24 Dec",
+   "headline": "Houthis claim strikes on Riyadh refinery and power station and Yanbu refinery; coalition reports interceptions",
    "facts": [
-    "Dow 50,106.46 +0.65%; S&P 500 7,378.44 +0.82%; Nasdaq 25,028.96 +1.14% (JBizNews)",
-    "Core PCE Nov +3.4% y/y vs 3.3% forecast, highest since Nov 2023 (Yahoo Finance)",
-    "CME FedWatch: 82.7% chance of a January hike (Yahoo Finance)",
-    "NYSE closes 1 p.m. ET Thu, closed Fri (JBizNews)"
+    "Houthi spokesperson Saree named the three targets; AP could not verify (AP)",
+    "Saudi-led coalition: drones intercepted over Riyadh Wed evening, no casualties (AP)",
+    "Coalition: ballistic missile toward eastern Saudi Arabia destroyed (Times of Israel)"
    ],
    "sources": [
     {
-     "name": "JBizNews (closing levels)",
-     "url": "https://jbiznews.com/dow-closes-above-50000-as-chip-stocks-rebound/"
+     "name": "AP via News4JAX",
+     "url": "https://www.news4jax.com/news/world/2026/12/24/attacks-hit-gaza-and-saudi-arabia-as-christmas-celebrations-start-and-other-mideast-news/"
     },
     {
-     "name": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+     "name": "Times of Israel live",
+     "url": "https://www.timesofisrael.com/liveblog-december-24-2026/"
     },
     {
-     "name": "Coinpaper",
-     "url": "https://coinpaper.com/41148/stock-market-today-s-and-p-500-nasdaq-rise-despite-core-inflation-hitting-3-4"
+     "name": "Al Jazeera live",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz"
     }
    ]
   },
   {
-   "id": "cr-quant",
-   "layer": "crypto",
-   "place": "Crypto markets",
-   "lat": 37.78,
-   "lon": -122.4,
-   "when": "Tue 22 – Wed 23 Dec",
-   "headline": "Bitcoin holds near $47,000 after quantum-notes rally; 24h liquidations near $660M",
-   "facts": [
-    "BTC $47,266, +4.8% 24h, ~13:08 UTC on Coinbase Exchange (Company Chronicle)",
-    "Range $44,670–$49,270; liquidations $659.77M in 24h (CoinGlass via crypto.news)",
-    "Spot BTC ETFs −$77.38M Dec 22 (SoSoValue via crypto.news)"
-   ],
-   "sources": [
-    {
-     "name": "The Company Chronicle (Coinbase Exchange)",
-     "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-23-2026"
-    },
-    {
-     "name": "crypto.news (CoinGlass, SoSoValue)",
-     "url": "https://crypto.news/why-is-bitcoin-price-up-today-anthropic-quantum/"
-    },
-    {
-     "name": "The Crypto Times (CoinGecko, CoinGlass)",
-     "url": "https://www.cryptotimes.io/2026/12/23/bitcoin-price-hits-49k-after-claude-quantum-notes-10b-expiry-next/"
-    }
-   ]
-  },
-  {
-   "id": "us-orl",
+   "id": "us-cn",
    "layer": "news",
-   "place": "Orlando, Florida",
-   "lat": 28.54,
-   "lon": -81.38,
+   "place": "Washington · Beijing",
+   "lat": 38.9,
+   "lon": -77.04,
+   "when": "Wed 23 – Thu 24 Dec",
+   "headline": "US and China extend trade truce six months, to July 10, 2027",
+   "facts": [
+    "Announced by Trump administration Wed; China's Commerce Ministry confirmed Thu (AP)",
+    "Keeps tariffs low and eases export curbs incl. rare earths (AP)",
+    "Bessent, Greer: extension avoids unnecessary disruption to the economy (AP)"
+   ],
+   "sources": [
+    {
+     "name": "AP via KPBS",
+     "url": "https://www.kpbs.org/news/international/2026/12/23/u-s-and-china-agree-to-extend-their-trade-truce-for-6-months-until-july"
+    },
+    {
+     "name": "Rio Times Latin American Pulse",
+     "url": "https://www.riotimesonline.com/latin-american-pulse-for-thursday-december-24-2026/"
+    }
+   ]
+  },
+  {
+   "id": "pe-puno",
+   "layer": "news",
+   "place": "Puno, Peru",
+   "lat": -15.84,
+   "lon": -70.02,
    "when": "Mon 21 – Wed 23 Dec",
-   "headline": "Orlando Health 'cyber event' in third day; some surgeries postponed, no restoration date",
+   "headline": "Puno landslide toll rises to 54, with 60 missing; Paraguay declares climate catastrophe",
    "facts": [
-    "Phones and several IT systems affected; not yet restored (Cybersecurity Dive)",
-    "Some appointments moved to January, surgeries postponed; ER open (WFTV via Healthcare IT News)",
-    "Spokesperson declined to say whether ransomware was involved (WESH via Medical Daily)",
-    "AdvancedMD cloud EHR, 65,000+ practices, still down Dec 22 (Healthcare IT News)"
+    "Puno toll at least 54, up from 23; Huancavelica slide killed at least 25 (Reuters)",
+    "Paraguay: 120-day national catastrophe; 200,000+ displaced or at risk (Reuters)",
+    "Bolivia: 27 miners trapped at San Lorenzo gold mine (Reuters)"
    ],
    "sources": [
     {
-     "name": "Cybersecurity Dive",
-     "url": "https://www.cybersecuritydive.com/news/orlando-health-cyber-disrupting-phones-it/886731/"
+     "name": "Reuters via Aaj English",
+     "url": "https://english.aaj.tv/news/330486231/south-america-battles-deadly-floods-as-el-nino-threatens-more-heavy-rain"
     },
     {
-     "name": "Healthcare IT News",
-     "url": "https://www.healthcareitnews.com/news/cybersecurity-roundup-advancedmd-wellsky-and-orlando-health-deal-attacks"
-    },
-    {
-     "name": "Medical Daily",
-     "url": "https://www.medicaldaily.com/orlando-health-cyber-event-delays-surgeries-appointments-482729"
-    },
-    {
-     "name": "HIPAA Journal",
-     "url": "https://www.hipaajournal.com/orlando-health-cyber-incident/"
+     "name": "Rio Times Latin American Pulse",
+     "url": "https://www.riotimesonline.com/latin-american-pulse-for-thursday-december-24-2026/"
     }
    ]
   }
@@ -248,144 +210,144 @@
  "status": [
   {
    "name": "Shipping · Hormuz",
-   "state": "Restricted, day 297",
+   "state": "Restricted, day 298",
    "s": "var(--down)",
-   "note": "IRGC says 3 tankers hit mines Wed; CENTCOM: 175 ships turned back since July.",
+   "note": "UKMTO incident 22 nm N of Sohar Thu; IRGC claims 3 tankers hit mines.",
    "src": {
-    "name": "Euronews (IRGC, CENTCOM)",
-    "url": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz"
+    "name": "Global Eye 24 (IRGC, UKMTO)",
+    "url": "https://globaleye24.com/news/three-tankers-hit-mines-near-strait-of-hormuz-6835"
    }
   },
   {
-   "name": "Kyiv power · heat · water",
-   "state": "Disrupted",
+   "name": "Kramatorsk power · water · gas",
+   "state": "Out",
    "s": "var(--down)",
-   "note": "DTEK: 330,000+ Kyiv households lost power in the pre-truce attack.",
+   "note": "City head: strike left city without power on truce day one.",
    "src": {
-    "name": "Particle (DTEK)",
-    "url": "https://particle.news/story/48hour-christmas-truce-begins-between-russia-and-ukraine-after-intense-russian-strikes"
-   }
-  },
-  {
-   "name": "Ukraine power grid",
-   "state": "Cuts in 6 regions",
-   "s": "var(--down)",
-   "note": "Interfax: Kyiv plus six regions lost power after attack.",
-   "src": {
-    "name": "Interfax-Ukraine",
-    "url": "https://en.interfax.com.ua/news/general/1256829.html"
+    "name": "Euromaidan Press",
+    "url": "https://euromaidanpress.com/2026/12/24/christmas-truce-begins-after-russia-fires-at-least-76-missiles-at-ukraine-moscow-claims-346-ukrainian-violations-while-a-frontline-ukrainian-city-reports-a-first-day-blackout-after-a-russian-strike/"
    }
   },
   {
    "name": "Russia–Ukraine holiday truce",
-   "state": "In effect",
+   "state": "Day 1, violation claims",
    "s": "var(--warn)",
-   "note": "48 hours from 21:01 GMT Dec 23; Kremlin says it will respond to violations (Anews).",
+   "note": "Russian MoD claims 346 violations; US EUCOM monitoring, reports several times a day.",
    "src": {
-    "name": "Anews (Peskov)",
-    "url": "https://www.anews.com.tr/europe/2026/12/23/kremlin-vows-immediate-response-to-christmas-ceasefire-violations-in-ukraine"
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/us-launches-christmas-ceasefire-monitoring-mechanism-as-ukraine-fears-russian-violations/"
    }
   },
   {
-   "name": "Iowa interstates",
-   "state": "I-80, I-35 closed",
-   "s": "var(--down)",
-   "note": "Iowa DOT: I-80 near Council Bluffs, West Des Moines; I-35 Ames north (weather.com).",
-   "src": {
-    "name": "weather.com",
-    "url": "https://weather.com/2026/12/23/storms/winter/liveblogs/christmas-storm-spawns-deadly-tornado-while-blizzards-shut-interstates"
-   }
-  },
-  {
-   "name": "X · LinkedIn apps",
-   "state": "Reports elevated",
-   "s": "var(--warn)",
-   "note": "Downdetector: 2,000+ (X) and ~2,500 (LinkedIn) reports Wed afternoon PT.",
-   "src": {
-    "name": "GV Wire (Downdetector)",
-    "url": "https://gvwire.com/2026/12/23/x-down-for-thousands-of-users-wednesday-downdetector-shows/"
-   }
-  },
-  {
-   "name": "Orlando Health systems",
+   "name": "Yahoo Mail · AOL Mail",
    "state": "Disrupted",
    "s": "var(--down)",
-   "note": "Phones, IT down; no restoration date (Cybersecurity Dive).",
+   "note": "Downdetector: 7,000+ reports Thu morning, UK and Europe.",
    "src": {
-    "name": "Cybersecurity Dive",
-    "url": "https://www.cybersecuritydive.com/news/orlando-health-cyber-disrupting-phones-it/886731/"
+    "name": "Bournemouth Echo via Yahoo UK (Downdetector)",
+    "url": "https://uk.news.yahoo.com/yahoo-mail-down-thousands-users-103324656.html"
    }
   },
   {
    "name": "US holiday air travel",
    "state": "Delays",
    "s": "var(--warn)",
-   "note": "FlightAware: 4,700+ delays by early afternoon (AP).",
+   "note": "FlightAware: 8,600 delays, 425 cancellations by 7 p.m. ET Wed.",
    "src": {
-    "name": "AP via Sentinel Colorado (FlightAware)",
-    "url": "https://sentinelcolorado.com/nation-world/nation/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel/"
+    "name": "Channels TV (FlightAware)",
+    "url": "https://www.channelstv.com/2026/12/24/bad-weather-disrupts-christmas-holiday-travel-in-us/"
+   }
+  },
+  {
+   "name": "Iowa highways",
+   "state": "~200 mi closed",
+   "s": "var(--down)",
+   "note": "State patrol figure, Wed; blizzard warnings in Iowa and Minnesota.",
+   "src": {
+    "name": "Channels TV (FlightAware)",
+    "url": "https://www.channelstv.com/2026/12/24/bad-weather-disrupts-christmas-holiday-travel-in-us/"
+   }
+  },
+  {
+   "name": "Saudi energy sites",
+   "state": "Houthi claims",
+   "s": "var(--warn)",
+   "note": "Riyadh refinery, power station, Yanbu claimed; AP could not verify.",
+   "src": {
+    "name": "AP via News4JAX",
+    "url": "https://www.news4jax.com/news/world/2026/12/24/attacks-hit-gaza-and-saudi-arabia-as-christmas-celebrations-start-and-other-mideast-news/"
+   }
+  },
+  {
+   "name": "Paraguay floods",
+   "state": "National catastrophe",
+   "s": "var(--down)",
+   "note": "120-day declaration; 200,000+ displaced or at risk.",
+   "src": {
+    "name": "Reuters via Aaj English",
+    "url": "https://english.aaj.tv/news/330486231/south-america-battles-deadly-floods-as-el-nino-threatens-more-heavy-rain"
    }
   }
  ],
  "kpis": [
   {
-   "v": 50106.46,
+   "v": 88,
    "fmt": "n",
-   "what": "Dow close, +0.65%, back above 50,000",
+   "what": "$ Brent Thu morning, −0.7%",
    "c": "var(--c-markets)",
    "src": {
-    "name": "JBizNews (closing levels)",
-    "url": "https://jbiznews.com/dow-closes-above-50000-as-chip-stocks-rebound/"
+    "name": "FX Broker Trust",
+    "url": "https://www.fxbrokertrust.com/insights/ai-rebound-lifts-us-futures-and-gold-before-christmas"
    }
   },
   {
-   "v": 90.65,
+   "v": 346,
    "fmt": "n",
-   "what": "$ Brent settle, −$3.25 (−3.46%)",
-   "c": "var(--c-markets)",
-   "src": {
-    "name": "Global Eye 24 (settlements)",
-    "url": "https://globaleye24.com/news/oil-falls-about-3-5-pct-on-wednesday-23-december-6746"
-   }
-  },
-  {
-   "v": 3,
-   "fmt": "n",
-   "what": "tankers IRGC says hit mines near Hormuz early Wed",
+   "what": "truce violations Russia's MoD says Ukraine committed",
    "c": "var(--c-war)",
    "src": {
-    "name": "Euronews (IRGC, CENTCOM)",
-    "url": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz"
+    "name": "Euromaidan Press",
+    "url": "https://euromaidanpress.com/2026/12/24/christmas-truce-begins-after-russia-fires-at-least-76-missiles-at-ukraine-moscow-claims-346-ukrainian-violations-while-a-frontline-ukrainian-city-reports-a-first-day-blackout-after-a-russian-strike/"
    }
   },
   {
-   "v": 17,
+   "v": 1820,
    "fmt": "n",
-   "what": "killed across Ukraine before truce, per officials (AP)",
+   "what": "Palestinians killed since Oct 2025 ceasefire (Health Ministry)",
    "c": "var(--c-war)",
    "src": {
-    "name": "AP via PBS NewsHour",
-    "url": "https://www.pbs.org/newshour/world/an-hourslong-russian-barrage-ahead-of-a-christmas-ceasefire-kills-17-people-in-ukraine"
+    "name": "AP via News4JAX",
+    "url": "https://www.news4jax.com/news/world/2026/12/24/attacks-hit-gaza-and-saudi-arabia-as-christmas-celebrations-start-and-other-mideast-news/"
    }
   },
   {
-   "v": 150000000,
+   "v": 8600,
    "fmt": "n",
-   "what": "people under US weather alerts (weather.com)",
+   "what": "US flight delays by 7 p.m. ET Wed (FlightAware)",
    "c": "var(--c-weather)",
    "src": {
-    "name": "weather.com",
-    "url": "https://weather.com/2026/12/23/storms/winter/liveblogs/christmas-storm-spawns-deadly-tornado-while-blizzards-shut-interstates"
+    "name": "Channels TV (FlightAware)",
+    "url": "https://www.channelstv.com/2026/12/24/bad-weather-disrupts-christmas-holiday-travel-in-us/"
    }
   },
   {
-   "v": 10,
+   "v": 54,
    "fmt": "n",
-   "what": "Crypto Fear & Greed, extreme fear (Crypto Times)",
+   "what": "killed in Puno, Peru landslide, 60 missing (Reuters)",
+   "c": "var(--c-weather)",
+   "src": {
+    "name": "Reuters via Aaj English",
+    "url": "https://english.aaj.tv/news/330486231/south-america-battles-deadly-floods-as-el-nino-threatens-more-heavy-rain"
+   }
+  },
+  {
+   "v": 13,
+   "fmt": "n",
+   "what": "Crypto Fear & Greed, extreme fear (Alternative.me)",
    "c": "var(--c-crypto)",
    "src": {
-    "name": "The Crypto Times (CoinGecko, Farside)",
-    "url": "https://www.cryptotimes.io/2026/12/23/ethereum-price-reclaims-1500-after-claude-quantum-notes-pce-data-next/"
+    "name": "CryptoTicker (Farside, Deribit)",
+    "url": "https://cryptoticker.io/en/bitcoin-price-47500-etf-inflows-options-expiry/"
    }
   }
  ],
@@ -468,33 +430,37 @@
   },
   {
    "name": "10-yr Treasury",
-   "val": "5.03",
+   "val": "5.01",
    "unit": "%",
    "bp": [
     [
-     "Wed midday",
-     2
+     "Thu a.m., flat",
+     0
     ]
    ],
-   "ctx": "VIX 16.33, −5.88% (Yahoo Finance)",
+   "ctx": "Broadly flat Thu morning (FX Broker Trust)",
    "src": {
-    "name": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+    "name": "FX Broker Trust",
+    "url": "https://www.fxbrokertrust.com/insights/ai-rebound-lifts-us-futures-and-gold-before-christmas"
    }
   },
   {
    "name": "Brent crude",
-   "val": "$90.65",
+   "val": "$88",
    "chg": [
+    [
+     "Thu a.m.",
+     -0.7
+    ],
     [
      "Wed settle",
      -3.46
     ]
    ],
-   "ctx": "−$3.25; Tue settle $93.90 (Global Eye 24)",
+   "ctx": "Fell back below $90 (FX Broker Trust)",
    "src": {
-    "name": "Global Eye 24 (settlements)",
-    "url": "https://globaleye24.com/news/oil-falls-about-3-5-pct-on-wednesday-23-december-6746"
+    "name": "FX Broker Trust",
+    "url": "https://www.fxbrokertrust.com/insights/ai-rebound-lifts-us-futures-and-gold-before-christmas"
    }
   },
   {
@@ -514,17 +480,17 @@
   },
   {
    "name": "Gold",
-   "val": "$3,614.70",
+   "val": "$3,655.02",
    "chg": [
     [
-     "Wed midday",
-     0.21
+     "Thu a.m., spot",
+     0.8
     ]
    ],
-   "ctx": "+$7.40 (Yahoo Finance ticker)",
+   "ctx": "Spot gold (FX Broker Trust)",
    "src": {
-    "name": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+    "name": "FX Broker Trust",
+    "url": "https://www.fxbrokertrust.com/insights/ai-rebound-lifts-us-futures-and-gold-before-christmas"
    }
   },
   {
@@ -573,33 +539,48 @@
    }
   },
   {
-   "name": "Anthropic (ANT)",
-   "val": "+9%",
+   "name": "S&P 500 futures",
+   "val": "+0.2%",
    "chg": [
     [
-     "Wed midday",
-     9.0
+     "Thu a.m.",
+     0.2
     ]
    ],
-   "ctx": "Best Nasdaq-100 performer midday (Yahoo Finance)",
+   "ctx": "Nasdaq 100 futures +0.2%; NYSE closes 1 p.m. ET (FX Broker Trust)",
    "src": {
-    "name": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+    "name": "FX Broker Trust",
+    "url": "https://www.fxbrokertrust.com/insights/ai-rebound-lifts-us-futures-and-gold-before-christmas"
    }
   },
   {
-   "name": "PHLX Semiconductor Index",
-   "val": "9,662.63",
+   "name": "Nikkei 225",
+   "val": "60,615.39",
    "chg": [
     [
-     "Tue close",
-     -4.57
+     "Thu close",
+     0.7
     ]
    ],
-   "ctx": "Second straight decline; YTD +36.42%",
+   "ctx": "Topix 3,925.33 +0.7%; Stoxx 600 +0.3% (FX Broker Trust)",
    "src": {
-    "name": "CEO Economy",
-    "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-22"
+    "name": "FX Broker Trust",
+    "url": "https://www.fxbrokertrust.com/insights/ai-rebound-lifts-us-futures-and-gold-before-christmas"
+   }
+  },
+  {
+   "name": "Anthropic (ANT)",
+   "val": "$157",
+   "chg": [
+    [
+     "Thu pre-market",
+     2.7
+    ]
+   ],
+   "ctx": "Above prior intraday high $155.99 (FX Broker Trust)",
+   "src": {
+    "name": "FX Broker Trust",
+    "url": "https://www.fxbrokertrust.com/insights/ai-rebound-lifts-us-futures-and-gold-before-christmas"
    }
   }
  ],
@@ -656,10 +637,10 @@
   {
    "k": "Fed funds",
    "v": "4.00–4.25%",
-   "sub": "CME FedWatch: 82.7% odds of Jan hike (Yahoo); next decision Jan 27",
+   "sub": "Markets price ~85% odds of a Jan hike (Reuters via VuFine); next decision Jan 27",
    "src": {
-    "name": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+    "name": "VuFine",
+    "url": "https://vufine.com/bitcoin-price-today-december-24-2026/"
    }
   },
   {
@@ -683,155 +664,155 @@
  ],
  "chain": [
   [
-   "Tue 22 Dec",
-   "IRGC Navy: two tankers hit mines on routes Iran had not authorized (OilPrice)"
-  ],
-  [
-   "Tue 22 Dec",
-   "CENTCOM: disabled M/V Ken G after it left Bandar Abbas (Euronews)"
-  ],
-  [
-   "Tue 22 Dec",
-   "Brent settled $93.90 (Invezz)"
-  ],
-  [
    "Wed 23 Dec",
-   "Trump said no intention of imminent military action against Iran (Euronews)"
-  ],
-  [
-   "Wed 23 Dec",
-   "IRGC: three tankers exploded after hitting mines early Wed (Euronews)"
+   "IRGC: three tankers exploded after hitting mines (Euronews)"
   ],
   [
    "Wed 23 Dec",
    "Brent settled $90.65, −$3.25 (Global Eye 24)"
+  ],
+  [
+   "Wed 23 Dec",
+   "US and China extended trade truce to July 10, 2027 (AP)"
+  ],
+  [
+   "Thu 24 Dec",
+   "IRGC says three tankers struck mines near Hormuz (Global Eye 24)"
+  ],
+  [
+   "Thu 24 Dec",
+   "09:09 UTC notice: tanker at anchor struck 22 nm N of Sohar (Hamer Intel)"
+  ],
+  [
+   "Thu 24 Dec",
+   "Brent fell 0.7% to $88 (FX Broker Trust)"
   ]
  ],
  "coins": [
   {
    "sym": "BTC",
    "name": "Bitcoin",
-   "px": "$47,266",
-   "ch": 4.8,
+   "px": "$47,121",
+   "ch": -0.34,
    "cc": "#f7931a",
    "src": {
-    "name": "The Company Chronicle (Coinbase Exchange)",
-    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-23-2026"
+    "name": "Analytics Insight (CoinGecko)",
+    "url": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-holds-above-us-47000-as-xrp-solana-and-trending-altcoins-attract-attention"
    },
-   "note": "Coinbase Exchange ~13:08 UTC Wed (Company Chronicle)"
+   "note": "CoinGecko, Thu 24 Dec morning (Analytics Insight)"
   },
   {
    "sym": "ETH",
    "name": "Ethereum",
-   "px": "$1,522.66",
-   "ch": 3.9,
+   "px": "$1,532.39",
+   "ch": 0.48,
    "cc": "#8c9eff",
    "src": {
-    "name": "The Company Chronicle (Coinbase Exchange)",
-    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-23-2026"
+    "name": "Analytics Insight (CoinGecko)",
+    "url": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-holds-above-us-47000-as-xrp-solana-and-trending-altcoins-attract-attention"
    },
-   "note": "Coinbase Exchange ~13:08 UTC Wed (Company Chronicle)"
+   "note": "CoinGecko, Thu 24 Dec morning (Analytics Insight)"
   },
   {
    "sym": "XRP",
    "name": "XRP",
-   "px": "$0.7665",
-   "ch": 3.8,
+   "px": "$0.775",
+   "ch": 1.14,
    "cc": "#9fb6c8",
    "src": {
-    "name": "The Company Chronicle (Coinbase Exchange)",
-    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-23-2026"
+    "name": "Analytics Insight (CoinGecko)",
+    "url": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-holds-above-us-47000-as-xrp-solana-and-trending-altcoins-attract-attention"
    },
-   "note": "Coinbase Exchange ~13:08 UTC Wed (Company Chronicle)"
+   "note": "CoinGecko, Thu 24 Dec morning (Analytics Insight)"
   },
   {
    "sym": "BNB",
    "name": "BNB",
-   "px": "$450.42",
-   "ch": 2.13,
+   "px": "$453.38",
+   "ch": 0.43,
    "cc": "#f3ba2f",
    "src": {
-    "name": "crypto.news",
-    "url": "https://crypto.news/coinbase-quantum-computing-threat-security-upgrades/"
+    "name": "Analytics Insight (CoinGecko)",
+    "url": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-holds-above-us-47000-as-xrp-solana-and-trending-altcoins-attract-attention"
    },
-   "note": "crypto.news ticker, page posted 08:33 UTC Wed"
+   "note": "CoinGecko, Thu 24 Dec morning (Analytics Insight)"
   },
   {
    "sym": "SOL",
    "name": "Solana",
-   "px": "$59.09",
-   "ch": 3.5,
+   "px": "$59.06",
+   "ch": 0.4,
    "cc": "#14f195",
    "src": {
-    "name": "The Company Chronicle (Coinbase Exchange)",
-    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-23-2026"
+    "name": "Analytics Insight (CoinGecko)",
+    "url": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-holds-above-us-47000-as-xrp-solana-and-trending-altcoins-attract-attention"
    },
-   "note": "Coinbase Exchange ~13:08 UTC Wed (Company Chronicle)"
+   "note": "CoinGecko, Thu 24 Dec morning (Analytics Insight)"
   },
   {
    "sym": "DOGE",
    "name": "Dogecoin",
-   "px": "$0.0494",
-   "ch": 4.9,
+   "px": "$0.04956",
+   "ch": -3.4,
    "cc": "#c2a633",
    "src": {
-    "name": "The Company Chronicle (Coinbase Exchange)",
-    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-23-2026"
+    "name": "Benzinga via NewsBreak (CoinGlass)",
+    "url": "https://www.newsbreak.com/benzinga-520061/5088331721181-bitcoin-ethereum-xrp-dogecoin-lose-steam-btc-s-year-end-relief-rally-hinges-on-one-crucial-signal-says-analytics-firm"
    },
-   "note": "Coinbase Exchange ~13:08 UTC Wed (Company Chronicle)"
+   "note": "Recorded 8:19 p.m. ET Wed (Benzinga)"
   }
  ],
  "cstats": [
   [
-   "$659.77M",
-   "24h liquidations, 120,400+ traders (CoinGlass via crypto.news)",
+   "~$220M",
+   "24h liquidations, $144M longs (CoinGlass via Benzinga, Wed evening ET)",
    {
-    "name": "crypto.news (CoinGlass, SoSoValue)",
-    "url": "https://crypto.news/why-is-bitcoin-price-up-today-anthropic-quantum/"
+    "name": "Benzinga via NewsBreak (CoinGlass)",
+    "url": "https://www.newsbreak.com/benzinga-520061/5088331721181-bitcoin-ethereum-xrp-dogecoin-lose-steam-btc-s-year-end-relief-rally-hinges-on-one-crucial-signal-says-analytics-firm"
    }
   ],
   [
-   "−$77.38M",
-   "US spot BTC ETF net flow Dec 22; IBIT +$8.3M (SoSoValue via crypto.news)",
+   "+$19.8M",
+   "US spot BTC ETF net flow Dec 23; IBIT +$58.7M, GBTC −$39.2M (Farside via CryptoTicker)",
    {
-    "name": "crypto.news (CoinGlass, SoSoValue)",
-    "url": "https://crypto.news/why-is-bitcoin-price-up-today-anthropic-quantum/"
+    "name": "CryptoTicker (Farside, Deribit)",
+    "url": "https://cryptoticker.io/en/bitcoin-price-47500-etf-inflows-options-expiry/"
    }
   ],
   [
-   "−$32.5M",
-   "US spot ETH ETF net flow Dec 22, all ETHA (Farside via Crypto Times)",
+   "195,222 BTC",
+   "Deribit options expiring 08:00 UTC Dec 25, ~$9.3B (CryptoTicker)",
    {
-    "name": "The Crypto Times (CoinGecko, Farside)",
-    "url": "https://www.cryptotimes.io/2026/12/23/ethereum-price-reclaims-1500-after-claude-quantum-notes-pce-data-next/"
+    "name": "CryptoTicker (Farside, Deribit)",
+    "url": "https://cryptoticker.io/en/bitcoin-price-47500-etf-inflows-options-expiry/"
    }
   ],
   [
-   "$35.09B",
-   "BTC 24h trading volume (crypto.news)",
+   "$1.76T",
+   "Total crypto market cap, −4.26% 24h; BTC dominance 53.7% (CoinGecko via Analytics Insight)",
    {
-    "name": "crypto.news (CoinGlass, SoSoValue)",
-    "url": "https://crypto.news/why-is-bitcoin-price-up-today-anthropic-quantum/"
+    "name": "Analytics Insight (CoinGecko)",
+    "url": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-holds-above-us-47000-as-xrp-solana-and-trending-altcoins-attract-attention"
    }
   ],
   [
-   "~$10B",
-   "BTC options expiring on Deribit 08:00 UTC Dec 25 (QCP via Crypto Times)",
+   "~$280.2B",
+   "Stablecoin supply, −$1.58B over 7 days (VuFine, Dec 23 digest)",
    {
-    "name": "The Crypto Times (CoinGecko, CoinGlass)",
-    "url": "https://www.cryptotimes.io/2026/12/23/bitcoin-price-hits-49k-after-claude-quantum-notes-10b-expiry-next/"
+    "name": "VuFine",
+    "url": "https://vufine.com/bitcoin-price-today-december-24-2026/"
    }
   ],
   [
-   "$1.72T",
-   "Total crypto market cap 06:00 UTC, +2.86% (CoinCodex)",
+   "$46,150–$47,540",
+   "BTC 24h range to ~06:00 UTC (CoinGecko via Crypto Times)",
    {
-    "name": "CoinCodex",
-    "url": "https://coincodex.com/article/97390/daily-market-update-for-december-23-2026/"
+    "name": "The Crypto Times (CoinGecko)",
+    "url": "https://www.cryptotimes.io/2026/12/24/bitcoin-price-today-47500-holds-as-anthropics-claude-notes-fuel-debate-on-quantum-security/"
    }
   ]
  ],
- "fear_greed": 10,
+ "fear_greed": 13,
  "platforms": [
   {
    "name": "Robinhood",
@@ -875,27 +856,24 @@
    "name": "Wall Street rails",
    "badge": "Banks · ETFs · custody",
    "facts": [
-    "Spot BTC ETFs −$77.38M Dec 22; BITB −$45M, TBIT −$30.5M (SoSoValue via crypto.news)",
-    "Spot ETH ETFs −$32.5M Dec 22, all from ETHA (Farside via Crypto Times)",
-    "Coinbase joined Bitmine's post-quantum alliance Dec 22 with BNY and Kraken (crypto.news)",
-    "VanEck launched tokenised money-market fund VLTXX for stablecoin reserves (Crypto Desk)"
+    "Spot BTC ETFs +$19.8M Dec 23, first net inflow since Dec 18 (Farside via CryptoTicker)",
+    "VuFine cites one tracker at −$153M for Dec 23; settled figure disputed",
+    "US Treasury released final GENIUS Act stablecoin rules, incl. state framework (KuCoin)",
+    "CFTC chair directed staff to write rules for crypto perpetuals, tokenized collateral (KuCoin)",
+    "US spot BTC ETFs do not trade Dec 25 (VuFine)"
    ],
    "sources": [
     {
-     "name": "crypto.news (CoinGlass, SoSoValue)",
-     "url": "https://crypto.news/why-is-bitcoin-price-up-today-anthropic-quantum/"
+     "name": "CryptoTicker (Farside, Deribit)",
+     "url": "https://cryptoticker.io/en/bitcoin-price-47500-etf-inflows-options-expiry/"
     },
     {
-     "name": "The Crypto Times (CoinGecko, Farside)",
-     "url": "https://www.cryptotimes.io/2026/12/23/ethereum-price-reclaims-1500-after-claude-quantum-notes-pce-data-next/"
+     "name": "VuFine",
+     "url": "https://vufine.com/bitcoin-price-today-december-24-2026/"
     },
     {
-     "name": "crypto.news",
-     "url": "https://crypto.news/coinbase-quantum-computing-threat-security-upgrades/"
-    },
-    {
-     "name": "The Crypto Desk (SoSoValue, Binance)",
-     "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-wednesday-23-december"
+     "name": "KuCoin daily report",
+     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-24-2026"
     }
    ]
   }
@@ -908,81 +886,95 @@
    "lat": 41.6,
    "lon": -93.6,
    "place": "US · Iowa · Minnesota",
-   "title": "Blizzard warnings; Winterset 14.3 in., Des Moines record 8.6 in.",
-   "text": "I-80 and I-35 closed in Iowa; blizzard warning to 6 a.m. Thu in south-central Minnesota (weather.com, CBS).",
+   "title": "Blizzard warnings; nearly 200 miles of Iowa highway closed",
+   "text": "NWS: up to 2 in. of snow per hour in central Iowa and southern Minnesota (Al Jazeera, Channels TV).",
    "src": {
-    "name": "weather.com",
-    "url": "https://weather.com/2026/12/23/storms/winter/liveblogs/christmas-storm-spawns-deadly-tornado-while-blizzards-shut-interstates"
-   }
-  },
-  {
-   "id": "wx-se",
-   "icon": "flood",
-   "sev": "hi",
-   "lat": 31.2,
-   "lon": -82.4,
-   "place": "US · inland Southeast Georgia",
-   "title": "Tornado watches across Gulf Coast and Southeast",
-   "text": "Watches for E. Florida, SE Georgia, S. South Carolina to 7 p.m. ET; N. Alabama to SW Kentucky to 8 p.m. CT (weather.com).",
-   "src": {
-    "name": "weather.com",
-    "url": "https://weather.com/2026/12/23/storms/winter/liveblogs/christmas-storm-spawns-deadly-tornado-while-blizzards-shut-interstates"
-   }
-  },
-  {
-   "id": "wx-va",
-   "icon": "flood",
-   "sev": "md",
-   "lat": 36.9,
-   "lon": -80.3,
-   "place": "US · southwest Virginia",
-   "title": "Areal flood watch along the Blue Ridge until 1 p.m. Thu",
-   "text": "2–4 in. of rain; WPC slight (2 of 4) excessive-rainfall risk (WSLS).",
-   "src": {
-    "name": "WSLS 10",
-    "url": "https://www.wsls.com/weather/2026/12/21/weather-authority-alert-day-issued-for-wednesday-december-23/"
+    "name": "Channels TV (FlightAware)",
+    "url": "https://www.channelstv.com/2026/12/24/bad-weather-disrupts-christmas-holiday-travel-in-us/"
    }
   },
   {
    "id": "wx-i95",
    "icon": "flood",
-   "sev": "md",
+   "sev": "hi",
    "lat": 40.71,
    "lon": -74.0,
-   "place": "US · I-95, Washington to Boston",
-   "title": "New Jersey statewide emergency; 2–4 in. of rain, coastal gusts 40–50 mph",
-   "text": "Worst from late Wed to midday Thu; flooding concern on Delaware Bay and tidal Delaware River (HollywoodLife).",
+   "place": "US · Florida Panhandle to Maine",
+   "title": "64 million under flood alerts; New Jersey emergency to Fri morning",
+   "text": "Forecasters said NYC could see its wettest Christmas Eve on record; NJ gusts to 50 mph (Geo.tv, Al Jazeera).",
    "src": {
-    "name": "HollywoodLife (6ABC)",
-    "url": "https://hollywoodlife.com/2026/12/23/christmas-eve-2026-storm-new-jersey-state-of-emergency-updates/"
+    "name": "Geo.tv (PowerOutage.us, NWS)",
+    "url": "https://www.geo.tv/latest/696290-christmas-travel-chaos-126-flights-cancelled-as-storm-sweeps-us"
+   }
+  },
+  {
+   "id": "wx-tx",
+   "icon": "flood",
+   "sev": "md",
+   "lat": 30.35,
+   "lon": -94.07,
+   "place": "US · East Texas",
+   "title": "Evadale tornado damaged up to 150 homes; 1 killed",
+   "text": "PowerOutage.us: nearly 65,000 Texas customers lost power; 80+ storm reports Texas to Missouri Tue (Geo.tv).",
+   "src": {
+    "name": "Geo.tv (PowerOutage.us, NWS)",
+    "url": "https://www.geo.tv/latest/696290-christmas-travel-chaos-126-flights-cancelled-as-storm-sweeps-us"
    }
   },
   {
    "id": "wx-br",
-   "icon": "flood",
-   "sev": "md",
-   "lat": -27.6,
-   "lon": -50.5,
-   "place": "Brazil · South",
-   "title": "INMET orange storm alert for RS, SC and PR through Wed night",
-   "text": "Yellow alert for São Paulo, Rio and five other states through Dec 24 (Rio Times).",
+   "icon": "heat",
+   "sev": "hi",
+   "lat": -22.91,
+   "lon": -43.17,
+   "place": "Brazil · 16 states + DF",
+   "title": "INMET red heat alert to 6 p.m. Mon 28 Dec; Rio at heat level 5",
+   "text": "Temps 5 °C above average; COR-Rio forecasts highs above 40 °C; orange storm alert for Rio Grande do Sul (Rio Times).",
    "src": {
     "name": "Rio Times expat guide",
-    "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-wednesday-december-23-2026/"
+    "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-thursday-december-24-2026/"
    }
   },
   {
    "id": "wx-pe",
    "icon": "flood",
    "sev": "hi",
-   "lat": -9.19,
-   "lon": -75.0,
-   "place": "Peru · Ecuador",
-   "title": "States of emergency for heavy rain and floods",
-   "text": "WMO: Peru emergency in hundreds of districts; Ecuador also declared one.",
+   "lat": -15.84,
+   "lon": -70.02,
+   "place": "Peru · Puno",
+   "title": "Landslide toll at least 54, 60 missing",
+   "text": "Huancavelica slide killed at least 25 earlier in week; Piura floodwater 2.1 m (Reuters, Rio Times).",
    "src": {
-    "name": "WMO",
-    "url": "https://wmo.int/media/news/record-breaking-el-nino-set-continue-until-least-march-2027"
+    "name": "Reuters via Aaj English",
+    "url": "https://english.aaj.tv/news/330486231/south-america-battles-deadly-floods-as-el-nino-threatens-more-heavy-rain"
+   }
+  },
+  {
+   "id": "wx-py",
+   "icon": "flood",
+   "sev": "hi",
+   "lat": -25.28,
+   "lon": -57.64,
+   "place": "Paraguay · Asunción",
+   "title": "Nationwide climate catastrophe declared for 120 days",
+   "text": "200,000+ displaced or needing to leave, ~70,000 in Asunción; ~40 Mato Grosso do Sul cities in emergency (Reuters).",
+   "src": {
+    "name": "Reuters via Aaj English",
+    "url": "https://english.aaj.tv/news/330486231/south-america-battles-deadly-floods-as-el-nino-threatens-more-heavy-rain"
+   }
+  },
+  {
+   "id": "wx-za",
+   "icon": "heat",
+   "sev": "md",
+   "lat": -33.92,
+   "lon": 18.42,
+   "place": "South Africa · Western Cape",
+   "title": "SAWS heat advisory to Sunday; yellow level 2 storm warning in North West",
+   "text": "Extremely high fire danger in Northern Cape; level 1 damaging winds Table Bay to Plettenberg Bay (The Citizen).",
+   "src": {
+    "name": "The Citizen (SAWS)",
+    "url": "https://www.citizen.co.za/news/south-africa/weather/weather-forecast-24-december-2026/"
    }
   }
  ],
@@ -990,28 +982,28 @@
   {
    "k": "ENSO",
    "v": "El Niño",
-   "sub": "Weekly Niño 3.4 +3.6 °C, week of Dec 9 (NOAA via El Niño Briefing)",
+   "sub": "Sea temps ~3.2 °C above average in Nov; WMO's Saulo: exceptional El Niño (Reuters)",
    "src": {
-    "name": "The El Niño Briefing (NOAA)",
-    "url": "https://buttondown.com/elninolive/archive/36-u00b0-c-and-noaas-outlook-moves-to-january/"
+    "name": "Reuters via Aaj English",
+    "url": "https://english.aaj.tv/news/330486231/south-america-battles-deadly-floods-as-el-nino-threatens-more-heavy-rain"
    }
   },
   {
-   "k": "El Niño outlook",
-   "v": "to Mar 2027",
-   "sub": "WMO: near-100% likelihood through March; peak Dec–Jan",
+   "k": "Brazil heat",
+   "v": "Level 5",
+   "sub": "Rio raised to top heat level for first time, 17:35 Dec 23 (Rio Times)",
    "src": {
-    "name": "WMO",
-    "url": "https://wmo.int/media/news/record-breaking-el-nino-set-continue-until-least-march-2027"
+    "name": "Rio Times Latin American Pulse",
+    "url": "https://www.riotimesonline.com/latin-american-pulse-for-thursday-december-24-2026/"
    }
   },
   {
    "k": "US holiday flights",
    "v": "305,000+",
-   "sub": "FAA: busiest Christmas travel period in 20 years (Boston.com)",
+   "sub": "Scheduled Dec 21–27, per Transportation Sec. Duffy (Al Jazeera)",
    "src": {
-    "name": "Boston.com (FAA, FlightAware)",
-    "url": "https://www.boston.com/travel/local-news/2026/12/23/amtrak-airlines-posting-alerts-ahead-of-christmas-eve-storm/"
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us"
    }
   }
  ],
@@ -1021,122 +1013,110 @@
    "name": "Middle East",
    "lat": 26.3,
    "lon": 56.4,
-   "place": "Hormuz · Gulf · Lebanon · Gaza",
+   "place": "Hormuz · Gulf · Saudi · Gaza · Lebanon",
    "stats": [
     [
      "3",
-     "tankers hit by mines early Wed, per the IRGC (Euronews)"
+     "tankers the IRGC says struck mines near Hormuz Thu (Global Eye 24)"
     ],
     [
-     "175 · 8",
-     "ships turned back · disabled since July (CENTCOM via Euronews)"
+     "1,820+",
+     "Palestinians killed since Oct 2025 ceasefire (Gaza Health Ministry via AP)"
     ]
    ],
    "facts": [
-    "Palestinian health officials: Israeli strikes killed 3 in central Gaza Wed (AP)",
-    "Gaza Health Ministry: 1,817+ killed since the Oct 2025 ceasefire (AP)",
-    "Hezbollah supporters blocked roads to Beirut airport as protests grew (AP)"
+    "UKMTO reported an incident 22 nm north of Sohar, Oman; cause unknown (Global Eye 24)",
+    "Houthis claim strikes on Riyadh and Yanbu energy sites; AP could not verify",
+    "Hezbollah announced a two-day Christmas pause in protests and roadblocks (AP)"
    ],
    "sources": [
     {
-     "name": "Euronews (IRGC, CENTCOM)",
-     "url": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz"
+     "name": "Global Eye 24 (IRGC, UKMTO)",
+     "url": "https://globaleye24.com/news/three-tankers-hit-mines-near-strait-of-hormuz-6835"
     },
     {
-     "name": "AP via CP24",
-     "url": "https://www.cp24.com/news/world/2026/12/23/protests-in-beirut-intensify-and-israeli-strikes-kill-3-in-gaza-and-other-mideast-news/"
+     "name": "Hamer Intel (maritime notice)",
+     "url": "https://hamerintel.com/data/articles/27511"
     },
     {
-     "name": "Particle",
-     "url": "https://particle.news/story/iran-says-third-tanker-ablaze-after-mine-strike-near-strait-of-hormuz"
+     "name": "AP via News4JAX",
+     "url": "https://www.news4jax.com/news/world/2026/12/24/attacks-hit-gaza-and-saudi-arabia-as-christmas-celebrations-start-and-other-mideast-news/"
     },
     {
-     "name": "straits.live (UKMTO, PortWatch)",
-     "url": "https://straits.live/"
+     "name": "Al Jazeera live",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz"
     }
    ]
   },
   {
    "id": "w-ua",
    "name": "Russia · Ukraine",
-   "lat": 50.45,
-   "lon": 30.52,
-   "place": "Kyiv · Zaporizhzhia · Kharkiv",
+   "lat": 48.74,
+   "lon": 37.58,
+   "place": "Kramatorsk · Kharkiv · Zaporizhzhia",
    "stats": [
     [
-     "7 · 14",
-     "killed · injured in Kyiv (Kyiv City Prosecutor's Office)"
+     "346",
+     "Ukrainian truce violations claimed (Russian Defense Ministry)"
     ],
     [
-     "17",
-     "killed across Ukraine in barrage, per officials (AP)"
+     "76+",
+     "missiles Russia fired before the truce (Euromaidan Press)"
     ]
    ],
    "facts": [
-    "Truce phase 1 from 23:01 Kyiv time Dec 23; next Dec 30–Jan 1, Jan 5–7 (Kyiv Independent)",
-    "Peskov: truce can succeed if Kyiv observes it as Moscow will (Anews)",
-    "Russian MoD said it intercepted 852 Ukrainian drones overnight (AP)"
+    "US EUCOM monitoring includes HUR and GRU representatives, per Arakhamia (Kyiv Independent)",
+    "Zelensky proposed one truce through Orthodox Christmas; Peskov: three separate pauses (Euromaidan Press)",
+    "DeepState: isolated drone strikes, no massed assaults Thu morning (Euromaidan Press)"
    ],
    "sources": [
     {
-     "name": "Al Jazeera (Kyiv City Prosecutor)",
-     "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire"
-    },
-    {
-     "name": "AP via PBS NewsHour",
-     "url": "https://www.pbs.org/newshour/world/an-hourslong-russian-barrage-ahead-of-a-christmas-ceasefire-kills-17-people-in-ukraine"
+     "name": "Euromaidan Press",
+     "url": "https://euromaidanpress.com/2026/12/24/christmas-truce-begins-after-russia-fires-at-least-76-missiles-at-ukraine-moscow-claims-346-ukrainian-violations-while-a-frontline-ukrainian-city-reports-a-first-day-blackout-after-a-russian-strike/"
     },
     {
      "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/"
+     "url": "https://kyivindependent.com/us-launches-christmas-ceasefire-monitoring-mechanism-as-ukraine-fears-russian-violations/"
     },
     {
-     "name": "Censor.NET",
-     "url": "https://censor.net/en/news/4040291/holiday-ceasefire-between-ukraine-and-russia-takes-effect-first-phase-to-last-until-december-25"
-    },
-    {
-     "name": "Anews (Peskov)",
-     "url": "https://www.anews.com.tr/europe/2026/12/23/kremlin-vows-immediate-response-to-christmas-ceasefire-violations-in-ukraine"
+     "name": "Anews (Russian MoD)",
+     "url": "https://www.anews.com.tr/world/2026/12/24/russia-claims-ukraine-violating-current-christmas-ceasefire"
     }
    ]
   },
   {
    "id": "w-sd",
    "name": "Africa · Sudan",
-   "lat": 13.0,
-   "lon": 28.4,
-   "place": "Kordofan · Darfur · Blue Nile",
+   "lat": 14.0,
+   "lon": 26.0,
+   "place": "North Darfur · Gedaref",
    "stats": [
     [
-     "24",
-     "killed in two days of RSF-attributed attacks in Al Nohud (Red Sea Emergency Room)"
+     "16",
+     "killed in drone strike on vehicles in Um Kaddada (RSF-aligned health ministry)"
     ],
     [
-     "43",
-     "killed in Nyala drone strikes Sat, 150+ wounded (MSF)"
+     "19M+",
+     "facing acute hunger (Somoud communique)"
     ]
    ],
    "facts": [
-    "Somoud, led by Hamdok, approved drafting a truce plan in Addis Ababa (Sudan Tribune)",
-    "UNSC Dec 21: Denmark, UK urged release of Panel of Experts report (Sudan Tribune)",
-    "UAE denies arming the RSF or backing any side (Sudan Tribune)"
+    "Army: drones from Ethiopia hit Basinda Dec 22 and Doka Dec 23 in Gedaref (Sudan Tribune)",
+    "Ethiopia denies supporting the RSF (Sudan Tribune)",
+    "Somoud, chaired by Hamdok, renewed call for unconditional humanitarian truce (Sudan Tribune)"
    ],
    "sources": [
     {
      "name": "Sudan Tribune",
-     "url": "https://sudantribune.com/article/322656"
+     "url": "https://sudantribune.com/article/322681"
     },
     {
-     "name": "Sudan Tribune (UNSC)",
-     "url": "https://sudantribune.com/article/322623"
+     "name": "Sudan Tribune (army)",
+     "url": "https://sudantribune.com/article/322695"
     },
     {
-     "name": "teleSUR (Red Sea Emergency Room, MSF)",
-     "url": "https://www.telesurenglish.net/at-least-24-killed-in-two-days-of-rsf-attributed-attacks-in-western-sudan/"
-    },
-    {
-     "name": "Rio Times (UNICEF, UN)",
-     "url": "https://www.riotimesonline.com/sudan-army-chief-atta-damazin-vows-crush-rsf/"
+     "name": "Sudan Tribune (Somoud)",
+     "url": "https://sudantribune.com/article/322684"
     }
    ]
   },
@@ -1148,8 +1128,8 @@
    "place": "Waters around Taiwan",
    "stats": [
     [
-     "17 · 14",
-     "aircraft · ADIZ entries to 6 a.m. Dec 23; 6 PLAN ships (MND)"
+     "23 · 19",
+     "sorties · ADIZ entries to 6 a.m. Dec 24; 6 PLAN, 5 official ships (MND)"
     ],
     [
      "114 · 91",
@@ -1157,174 +1137,187 @@
     ]
    ],
    "facts": [
-    "22 sorties, 18 entering ADIZ in a later Dec 23 report (MND via Defcon Level)",
-    "Dec 22: 9 aircraft, 7 in ADIZ, 6 PLAN ships (MND)",
-    "Dec 21: no aircraft, 5 PLAN ships, 1 official ship (MND)"
+    "Defense Minister Koo: intimidation showing no signs of easing (Focus Taiwan)",
+    "Joint combat readiness patrols on a second consecutive day (Focus Taiwan)",
+    "Dec 23 report: 17 aircraft, 14 in ADIZ, 6 PLAN ships (MND)"
    ],
    "sources": [
     {
+     "name": "Focus Taiwan (MND)",
+     "url": "https://focustaiwan.tw/politics/202612240015"
+    },
+    {
      "name": "The Taiwan Times (MND)",
      "url": "https://thetaiwantimes.com/en/world-view/strait/2026-12"
-    },
-    {
-     "name": "Defcon Level (MND)",
-     "url": "https://www.defconlevel.com/alert/2026-12-23-taiwan-ministry-of-national-defense-17-sorties-of-pla-aircraft-and-6-plan-vessels-operating-around-taiwan-detected-up-until-6-a-m-utc-8-today"
-    },
-    {
-     "name": "Defcon Level (MND)",
-     "url": "https://www.defconlevel.com/alert/2026-12-23-taiwan-ministry-of-national-defense-22-pla-aircraft-sorties-detected-18-enter-taiwan-adiz"
     }
    ]
   }
  ],
  "diplo": [
   {
-   "id": "d-eisen",
+   "id": "d-uscn",
    "layer": "diplo",
-   "place": "Palm Beach, Florida",
-   "lat": 26.68,
-   "lon": -80.04,
-   "headline": "Eisenkot says he and Trump agreed no immediate strike on Iran is needed; reaffirms 20-point Gaza plan (AP)",
+   "place": "Washington · Beijing",
+   "lat": 39.9,
+   "lon": 116.4,
+   "headline": "China's Commerce Ministry confirms six-month trade truce extension to July 10, 2027 (AP)",
    "src": {
-    "name": "AP via CP24",
-    "url": "https://www.cp24.com/news/world/2026/12/23/protests-in-beirut-intensify-and-israeli-strikes-kill-3-in-gaza-and-other-mideast-news/"
+    "name": "AP via KPBS",
+    "url": "https://www.kpbs.org/news/international/2026/12/23/u-s-and-china-agree-to-extend-their-trade-truce-for-6-months-until-july"
    }
   },
   {
    "id": "d-cease",
    "layer": "diplo",
-   "place": "Moscow · Kyiv",
-   "lat": 55.75,
-   "lon": 37.62,
-   "headline": "First 48-hour US-brokered holiday truce takes effect 23:01 Kyiv time; Zelensky says Ukraine will respond in kind to violations (Kyiv Independent, LBC)",
+   "place": "Kyiv · Moscow",
+   "lat": 50.45,
+   "lon": 30.52,
+   "headline": "EU, French, German, Italian, Polish and UK leaders call for a truce until Jan 8; Peskov says no extension discussed (Euromaidan Press)",
    "src": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/"
+    "name": "Euromaidan Press",
+    "url": "https://euromaidanpress.com/2026/12/24/christmas-truce-begins-after-russia-fires-at-least-76-missiles-at-ukraine-moscow-claims-346-ukrainian-violations-while-a-frontline-ukrainian-city-reports-a-first-day-blackout-after-a-russian-strike/"
    }
   },
   {
-   "id": "d-chips",
+   "id": "d-raam",
    "layer": "diplo",
-   "place": "Washington, DC",
-   "lat": 38.89,
-   "lon": -77.01,
-   "headline": "Trump has not said whether he will sign chip export bill S. 6088, passed by the House 331-0 (StockTitan)",
+   "place": "Jerusalem",
+   "lat": 31.78,
+   "lon": 35.22,
+   "headline": "Channel 13: PM Eisenkot has no plans soon to bring Ra'am into his coalition (Times of Israel)",
    "src": {
-    "name": "StockTitan",
-    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
+    "name": "Times of Israel live",
+    "url": "https://www.timesofisrael.com/liveblog-december-24-2026/"
    }
   },
   {
-   "id": "d-ca",
+   "id": "d-hez",
    "layer": "diplo",
-   "place": "Ottawa",
-   "lat": 45.42,
-   "lon": -75.7,
-   "headline": "Carney says Canada and US are 'almost there' on a trade deal, expects work over Christmas (Rio Times)",
+   "place": "Beirut",
+   "lat": 33.89,
+   "lon": 35.5,
+   "headline": "Hezbollah announces two-day Christmas pause in protests; denies supporters burned Beirut tree (AP)",
    "src": {
-    "name": "Rio Times USA & Canada brief",
-    "url": "https://www.riotimesonline.com/usa-canada-intelligence-brief-wednesday-december-23-2026/"
+    "name": "AP via News4JAX",
+    "url": "https://www.news4jax.com/news/world/2026/12/24/attacks-hit-gaza-and-saudi-arabia-as-christmas-celebrations-start-and-other-mideast-news/"
    }
   },
   {
-   "id": "d-canru",
+   "id": "d-gedaref",
    "layer": "diplo",
-   "place": "Ottawa · Kyiv",
-   "lat": 45.42,
-   "lon": -75.69,
-   "headline": "Canada summons Russia's ambassador after a drone hit a Canadian diplomatic residential building in Kyiv (Al Jazeera)",
+   "place": "Gedaref, Sudan",
+   "lat": 14.03,
+   "lon": 35.38,
+   "headline": "Sudan army says drones from Ethiopia hit border areas and reserves the right to respond (Sudan Tribune)",
    "src": {
-    "name": "Al Jazeera (Kyiv City Prosecutor)",
-    "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire"
+    "name": "Sudan Tribune (army)",
+    "url": "https://sudantribune.com/article/322695"
    }
   }
  ],
  "latam": [
+  {
+   "id": "l-pe",
+   "place": "Lima · Puno",
+   "flag": "Peru",
+   "lat": -12.05,
+   "lon": -77.04,
+   "headline": "Puno landslide toll at least 54; Fujimori says grid emergency will be declared",
+   "facts": [
+    "60 missing in Puno (Reuters)",
+    "Piura floodwater reached 2.1 m; Lima power demand +24% (Rio Times)",
+    "USD/PEN 3.49"
+   ],
+   "sources": [
+    {
+     "name": "Reuters via Aaj English",
+     "url": "https://english.aaj.tv/news/330486231/south-america-battles-deadly-floods-as-el-nino-threatens-more-heavy-rain"
+    },
+    {
+     "name": "Rio Times Latin American Pulse",
+     "url": "https://www.riotimesonline.com/latin-american-pulse-for-thursday-december-24-2026/"
+    }
+   ]
+  },
+  {
+   "id": "l-br",
+   "place": "Rio de Janeiro · Brasília",
+   "flag": "Brazil",
+   "lat": -22.91,
+   "lon": -43.17,
+   "headline": "Rio raised to top heat level for first time; INMET red heat alert in 16 states",
+   "facts": [
+    "Mato Grosso do Sul floods killed two; ~40 cities in emergency (Rio Times, Reuters)",
+    "B3 closed Christmas Eve",
+    "IBOV 166,987.43, +0.63%; USD/BRL 5.65"
+   ],
+   "sources": [
+    {
+     "name": "Rio Times Latin American Pulse",
+     "url": "https://www.riotimesonline.com/latin-american-pulse-for-thursday-december-24-2026/"
+    },
+    {
+     "name": "Rio Times expat guide",
+     "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-thursday-december-24-2026/"
+    },
+    {
+     "name": "Reuters via Aaj English",
+     "url": "https://english.aaj.tv/news/330486231/south-america-battles-deadly-floods-as-el-nino-threatens-more-heavy-rain"
+    }
+   ]
+  },
   {
    "id": "l-ar",
    "place": "Buenos Aires",
    "flag": "Argentina",
    "lat": -34.6,
    "lon": -58.38,
-   "headline": "State sells 90% of water utility AySA for US$340 million; private consortium gets 30 years",
+   "headline": "Blackouts in ten provinces; 57,724 customers without power in Buenos Aires",
    "facts": [
-    "ATE airport strike on hold for 15 days of mandatory talks from Dec 22 (Rio Times)",
-    "Wholesale rate 1,627.71 pesos per US$; blue rate 1,705",
-    "MERVAL 2,848,945"
+    "Fuel tax update delayed to Feb 1, ~US$2B in lost revenue (Clarín via Rio Times)",
+    "ATE airport strike on hold; hearing Jan 4 (Rio Times)",
+    "BCRA rate 1,629.22 pesos per US$; blue 1,705"
    ],
    "sources": [
     {
      "name": "Rio Times Latin American Pulse",
-     "url": "https://www.riotimesonline.com/latin-american-pulse-for-wednesday-december-23-2026/"
+     "url": "https://www.riotimesonline.com/latin-american-pulse-for-thursday-december-24-2026/"
     },
     {
      "name": "Rio Times expat guide",
-     "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-wednesday-december-23-2026/"
-    }
-   ]
-  },
-  {
-   "id": "l-br",
-   "place": "Brasília",
-   "flag": "Brazil",
-   "lat": -15.79,
-   "lon": -47.88,
-   "headline": "Brazil and US agree to end ambassador standoff after Vieira–Rubio call",
-   "facts": [
-    "Brazil grants agrément to Daniel Perez; US restores Maria Luiza Viotti's visa (Rio Times)",
-    "INMET orange storm alert for three southern states",
-    "Visa revoked Aug 4; deal agreed by phone Tue Dec 22 (Rio Times)"
-   ],
-   "sources": [
-    {
-     "name": "Rio Times Latin American Pulse",
-     "url": "https://www.riotimesonline.com/latin-american-pulse-for-wednesday-december-23-2026/"
-    },
-    {
-     "name": "Rio Times expat guide",
-     "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-wednesday-december-23-2026/"
-    }
-   ]
-  },
-  {
-   "id": "l-cl",
-   "place": "Santiago",
-   "flag": "Chile",
-   "lat": -33.45,
-   "lon": -70.67,
-   "headline": "Los Bronces spill: Anglo American shares fall 6%; water rationing not ruled out",
-   "facts": [
-    "Mine warned Santiago's water company about ten hours late (Rio Times)",
-    "IPSA 10,514.02, +0.12%; USD/CLP 1,017"
-   ],
-   "sources": [
-    {
-     "name": "Rio Times Latin American Pulse",
-     "url": "https://www.riotimesonline.com/latin-american-pulse-for-wednesday-december-23-2026/"
+     "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-thursday-december-24-2026/"
     }
    ]
   },
   {
    "id": "l-reg",
-   "place": "Lima · Bogotá · Mexico City",
+   "place": "Asunción · Santiago · La Paz · Bogotá",
    "flag": "Region",
-   "lat": -12.05,
-   "lon": -77.04,
-   "headline": "Peru: landslide on Puno highway hits buses, 23 killed; Colombia passes rescue law without wealth tax",
+   "lat": -25.28,
+   "lon": -57.64,
+   "headline": "Paraguay declares 120-day climate catastrophe; Chile orders Los Bronces mine closed after spill",
    "facts": [
-    "Venezuela: quake toll unchanged for 120 days; families paid up to US$446 (Rio Times)",
-    "Mexico: Volaris-Viva merger cleared with conditions",
-    "Peru declared emergency over gold mining in the Amazon"
+    "Bolivia: 27 miners trapped at San Lorenzo gold mine (Reuters)",
+    "Colombia central bank minutes cite minimum wage pressure (Rio Times)",
+    "IPSA 10,516.23; COLCAP 2,316.50, −0.53%"
    ],
    "sources": [
     {
+     "name": "Reuters via Aaj English",
+     "url": "https://english.aaj.tv/news/330486231/south-america-battles-deadly-floods-as-el-nino-threatens-more-heavy-rain"
+    },
+    {
      "name": "Rio Times Latin American Pulse",
-     "url": "https://www.riotimesonline.com/latin-american-pulse-for-wednesday-december-23-2026/"
+     "url": "https://www.riotimesonline.com/latin-american-pulse-for-thursday-december-24-2026/"
     }
    ]
   }
  ],
  "crowd": [
+  {
+   "label": "Yahoo Mail (Thu 24, morning UK)",
+   "v": 7000
+  },
   {
    "label": "LinkedIn (Wed 23, 2:08 p.m. PT)",
    "v": 2500
@@ -1336,27 +1329,15 @@
   {
    "label": "X (Tue 22, Downdetector peak)",
    "v": 9000
-  },
-  {
-   "label": "Xbox (Tue 22, Downdetector peak)",
-   "v": 3500
   }
  ],
- "rumors": [
-  {
-   "text": "An image of the White House ringed by security fencing circulated; Lead Stories found it AI-generated. The Park Service did fence parts of President's Park in December.",
-   "src": {
-    "name": "Lead Stories (via Yahoo)",
-    "url": "https://www.yahoo.com/news/us/articles/fact-check-fake-image-white-062051119.html"
-   }
-  }
- ],
+ "rumors": [],
  "ripple": {
   "origin": [
-   56.6,
-   26.3
+   56.9,
+   24.7
   ],
   "to": [],
-  "label": "IRGC says three tankers hit mines near Hormuz; Brent settles $90.65 (Euronews, Global Eye 24)"
+  "label": "Tanker struck off Sohar, Oman; IRGC claims mine strikes; Brent ~$88 (Hamer Intel, Global Eye 24, FX Broker Trust)"
  }
 }
