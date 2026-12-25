@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "Fri 25 Dec 2026 · 15:47 CT",
-  "updated": "2026-12-25T21:50:26Z",
+  "edition": "Fri 25 Dec 2026 · 17:47 CT",
+  "updated": "2026-12-25T23:50:12Z",
   "sweep_hours_ct": [
    5,
    11,
@@ -14,29 +14,37 @@
   {
    "id": "ua-kyiv",
    "layer": "news",
-   "place": "Front line · Donetsk region, Ukraine",
-   "lat": 48.74,
-   "lon": 37.58,
-   "when": "Thu 24 – Fri 25 Dec, ended 21:01 GMT",
-   "headline": "Two-day Christmas truce ended 21:01 GMT Friday with no extension; next pause set for Dec 30 – Jan 1",
+   "place": "Kyiv, Ukraine",
+   "lat": 50.45,
+   "lon": 30.52,
+   "when": "Fri 25 Dec 23:01 – Sat 26 Dec 00:05 Kyiv",
+   "headline": "Explosions in Kyiv after midnight as Russia launches ballistic missiles about an hour after Christmas truce expired",
    "facts": [
-    "Russian MoD via TASS: 3,556 Ukrainian violations registered during truce",
-    "Ukrainian General Staff: 38 attacks, 2,949 drones by Fri evening, after 101 attacks on Dec 24 (Reflect)",
-    "US European Command: no major long-range strikes reported by either side (Reflect)",
-    "Ukrainian soldiers: drone hit car near Orikhiv Fri, woman killed (Reflect, Ukrainska Pravda)"
+    "Kyiv Independent: blasts heard 00:05 local Sat; Klitschko told residents to stay in shelters",
+    "No casualty or damage figures available at publication (Kyiv Independent, AFP)",
+    "Truce expired 23:01 Kyiv after 48 h; Kremlin: Putin got no concrete extension proposals (AFP)",
+    "Russian MoD via TASS: 3,556 Ukrainian violations claimed during truce"
    ],
    "sources": [
     {
-     "name": "Reflect (Ukrainian General Staff, Russian MoD)",
-     "url": "https://en.reflect.ee/article/christmas-truce-in-ukraine-ends-with-no-major-long-range-strikes-reported-but-fr-f806e4"
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+    },
+    {
+     "name": "CP24 (AFP)",
+     "url": "https://www.cp24.com/news/world/2026/12/25/russian-missiles-target-kyiv-after-christmas-truce-ends/"
+    },
+    {
+     "name": "Ukraine Today (Censor.NET, Klitschko)",
+     "url": "https://ukrainetoday.org/breaking-news-russia-attacked-kyiv-with-ballistic-missiles-on-the-night-of-december-26/"
     },
     {
      "name": "TASS (Russian Defense Ministry)",
      "url": "https://tass.com/defense/2241419"
     },
     {
-     "name": "KSAT (AP)",
-     "url": "https://www.ksat.com/news/world/2026/12/25/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/"
+     "name": "Reflect (Ukrainian General Staff, Russian MoD)",
+     "url": "https://en.reflect.ee/article/christmas-truce-in-ukraine-ends-with-no-major-long-range-strikes-reported-but-fr-f806e4"
     }
    ]
   },
@@ -50,14 +58,18 @@
    "headline": "IRGC says two tankers caught fire after hitting mines early Friday; AIS tracker shows no commercial crossings to 06:12 UTC",
    "facts": [
     "IRGC Navy via IRNA: two tankers hit mines north of Ghanam Island Fri; says it controls the strait",
-    "IRNA (Iranian Navy): 12 tankers and vessels hit mines and caught fire over two days (Morung Express)",
-    "Treasury Sec. Bessent Thu said IRGC is lying about mine hits; CENTCOM had not addressed new claims (Daily Caller)",
+    "Iran's army: 14 vessels hit mines over two days (Al Jazeera via Defense Post); claims unverified",
+    "Treasury Sec. Bessent said IRGC is lying about mine hits; no CENTCOM statement cited (Defense Post)",
     "hormuz.now: 0 AIS-visible commercial crossings 00:00–06:12 UTC Fri"
    ],
    "sources": [
     {
      "name": "Morung Express (IANS, IRNA)",
      "url": "https://www.morungexpress.com/two-more-tankers-catch-fire-after-hitting-naval-mines-near-strait-of-hormuz-irgc"
+    },
+    {
+     "name": "The Defense Post (Al Jazeera, Iranian army)",
+     "url": "https://thedefensepost.com/2026/12/25/us-says-iran-is-lying-about-tankers-hitting-mines-in-strait-of-hormuz/"
     },
     {
      "name": "Daily Caller (AAA, Reuters)",
@@ -83,14 +95,18 @@
    "headline": "FlightAware: 2,000+ US delays, 400 cancellations Christmas Day; close to 200,000 without power, mostly Maine",
    "facts": [
     "FlightAware: 2,000+ US delays, 400 cancellations (TIME, 19:57 UTC)",
-    "Buffalo Niagara: 33 departures canceled, 50% of schedule (FlightAware via WHMI)",
     "PowerOutage.us: close to 200,000 out Fri afternoon, most in Maine (TIME)",
-    "NWS: winter storm warnings in Calif., Ore., Wash.; 3–10 in of snow, up to 20 in high up (TIME)"
+    "CMP: 350+ crews, full restoration could take into weekend; gusts to 72 mph on coast (BDN)",
+    "WMTW via BDN: Oxford County bridge washed away, 100–200 people cut off"
    ],
    "sources": [
     {
      "name": "TIME (FlightAware, PowerOutage.us)",
      "url": "https://time.com/article/2026/12/25/storm-disrupts-christmas-travel/"
+    },
+    {
+     "name": "Bangor Daily News (CMP, Versant, NWS)",
+     "url": "https://www.bangordailynews.com/2026/12/25/weather/maine-christmas-2026-storm-flooding-power-outages-rain-wind/"
     },
     {
      "name": "WHMI (Fox, AP, FlightAware)",
@@ -112,14 +128,18 @@
    "headline": "Sudan army says RSF fighters crossed from Ethiopia at dawn Friday near Gallabat; fighting reported on multiple Gedaref fronts",
    "facts": [
     "Army: attack repelled, dozens of RSF fighters killed or wounded (Anadolu)",
-    "Gedaref governor: more than 20 drones hit several locations (Al Jazeera)",
-    "Sudan's UN envoy asked for emergency Security Council meeting (Al Jazeera, SUNA)",
-    "Ethiopia PM Abiy Thu: Ethiopia neutral, told RSF to stay clear of border (Defense Post)"
+    "Gedaref hospital source to AFP: 3 killed when drone hit a house (Arab News)",
+    "State security committee shut Gallabat crossing with Ethiopia indefinitely (Sudan Tribune)",
+    "Sudan's UN envoy asked for emergency Security Council meeting (Al Jazeera, SUNA)"
    ],
    "sources": [
     {
      "name": "Al Jazeera (Reuters)",
      "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
+    },
+    {
+     "name": "Arab News (AFP, Gedaref hospital)",
+     "url": "https://www.arabnews.pk/middle-east/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia-3011027"
     },
     {
      "name": "Anadolu Agency",
@@ -132,6 +152,26 @@
     {
      "name": "Sudan Tribune",
      "url": "https://sudantribune.com/article/322720"
+    }
+   ]
+  },
+  {
+   "id": "in-mine",
+   "layer": "news",
+   "place": "Thangsko · East Jaintia Hills, Meghalaya, India",
+   "lat": 25.2,
+   "lon": 92.4,
+   "when": "Thu 24 – Fri 25 Dec",
+   "headline": "Explosion at illegal coal mine in Meghalaya kills at least 5 workers; others feared trapped",
+   "facts": [
+    "Local media, citing police and district officials: at least 5 killed (Reuters)",
+    "Victims were migrant workers from Assam; rescue under way (Reuters)",
+    "Assam CM's office contacting Meghalaya authorities (Reuters)"
+   ],
+   "sources": [
+    {
+     "name": "Irish Times (Reuters)",
+     "url": "https://www.irishtimes.com/world/asia-pacific/2026/12/25/at-least-five-workers-killed-in-coal-mine-explosion-in-indias-meghalaya-local-media-reports/"
     }
    ]
   },
@@ -196,26 +236,6 @@
      "url": "https://www.world-today-news.com/three-palestinians-killed-israeli-strikes-gaza-strip-despite-ongoing/"
     }
    ]
-  },
-  {
-   "id": "sy-mezzeh",
-   "layer": "news",
-   "place": "Mezzeh, Damascus, Syria",
-   "lat": 33.5,
-   "lon": 36.25,
-   "when": "Thu 24 Dec",
-   "headline": "Car explosion near security checkpoint in Damascus's Mezzeh district kills at least 3, injures 7",
-   "facts": [
-    "Syrian Health Ministry: at least 3 killed, 7 injured (Al Jazeera)",
-    "Internal Security Forces: explosive device detonated in a taxi at al-Huda Square",
-    "No group has claimed responsibility (Al Jazeera)"
-   ],
-   "sources": [
-    {
-     "name": "Al Jazeera (Syrian Health Ministry)",
-     "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus"
-    }
-   ]
   }
  ],
  "status": [
@@ -233,7 +253,7 @@
    "name": "Sudan–Ethiopia border",
    "state": "Fighting · closed",
    "s": "var(--down)",
-   "note": "Army reports RSF crossing near Gallabat; crossing closed (Al Jazeera).",
+   "note": "Army reports RSF crossing near Gallabat; crossing shut indefinitely (Sudan Tribune).",
    "src": {
     "name": "Al Jazeera (Reuters)",
     "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
@@ -243,7 +263,7 @@
    "name": "US power",
    "state": "~200,000 out",
    "s": "var(--down)",
-   "note": "PowerOutage.us Fri afternoon, most in Maine (TIME).",
+   "note": "PowerOutage.us Fri afternoon, most in Maine (TIME); CMP: restoration into weekend (BDN).",
    "src": {
     "name": "TIME (FlightAware, PowerOutage.us)",
     "url": "https://time.com/article/2026/12/25/storm-disrupts-christmas-travel/"
@@ -271,12 +291,12 @@
   },
   {
    "name": "Russia–Ukraine holiday truce",
-   "state": "Ended 21:01 GMT",
-   "s": "var(--muted)",
-   "note": "No extension; next pause 23:01 Dec 30 – 23:01 Jan 1 Kyiv, then Jan 5–7.",
+   "state": "Strikes resumed",
+   "s": "var(--down)",
+   "note": "Ballistic missiles at Kyiv ~1 h after truce ended 23:01 Kyiv; next pause Dec 30 – Jan 1.",
    "src": {
-    "name": "Reflect (Ukrainian General Staff, Russian MoD)",
-    "url": "https://en.reflect.ee/article/christmas-truce-in-ukraine-ends-with-no-major-long-range-strikes-reported-but-fr-f806e4"
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
    }
   },
   {
@@ -899,10 +919,10 @@
    "lon": -68.01,
    "place": "US · Maine",
    "title": "Close to 200,000 without power Fri afternoon, most in Maine; NWS Caribou: many roads closed",
-   "text": "Flood watches and warnings across New England as storm exits (NWS via TIME).",
+   "text": "NWS Caribou: many roads closed; gusts to 72 mph on coast; CMP restoration into weekend (BDN).",
    "src": {
-    "name": "TIME (FlightAware, PowerOutage.us)",
-    "url": "https://time.com/article/2026/12/25/storm-disrupts-christmas-travel/"
+    "name": "Bangor Daily News (CMP, Versant, NWS)",
+    "url": "https://www.bangordailynews.com/2026/12/25/weather/maine-christmas-2026-storm-flooding-power-outages-rain-wind/"
    }
   },
   {
@@ -1023,7 +1043,7 @@
     ]
    ],
    "facts": [
-    "IRGC Navy: two tankers hit mines north of Ghanam Island Fri (IRNA via Morung Express)",
+    "IRGC Navy: two tankers hit mines north of Ghanam Island Fri; Iran's army total 14 in two days (Defense Post)",
     "Israeli strikes hit 3 Gaza sites Fri; no casualties reported (AP via Arab News)",
     "Damascus car blast Thu: 3 killed, 7 injured (Syrian Health Ministry via Al Jazeera)"
    ],
@@ -1031,6 +1051,10 @@
     {
      "name": "Morung Express (IANS, IRNA)",
      "url": "https://www.morungexpress.com/two-more-tankers-catch-fire-after-hitting-naval-mines-near-strait-of-hormuz-irgc"
+    },
+    {
+     "name": "The Defense Post (Al Jazeera, Iranian army)",
+     "url": "https://thedefensepost.com/2026/12/25/us-says-iran-is-lying-about-tankers-hitting-mines-in-strait-of-hormuz/"
     },
     {
      "name": "hormuz.now (AIS tracker)",
@@ -1051,7 +1075,7 @@
    "name": "Russia · Ukraine",
    "lat": 48.74,
    "lon": 37.58,
-   "place": "Donetsk · Kherson · Kyiv",
+   "place": "Kyiv · Donetsk · Kherson",
    "stats": [
     [
      "3,556",
@@ -1063,11 +1087,19 @@
     ]
    ],
    "facts": [
-    "Truce ended 21:01 GMT Fri, not extended (TASS, Reflect)",
-    "Next pause 23:01 Dec 30 – 23:01 Jan 1 Kyiv time, then Jan 5–7 (Reflect)",
-    "Kyiv café explosion and fire Fri afternoon, 1 dead; police reviewing cause (SES)"
+    "Explosions in Kyiv 00:05 Sat as ballistic missiles launched after truce (Kyiv Independent)",
+    "Truce ended 23:01 Kyiv, not extended (TASS, AFP)",
+    "Next pause 23:01 Dec 30 – 23:01 Jan 1 Kyiv time, then Jan 5–7 (Reflect)"
    ],
    "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+    },
+    {
+     "name": "CP24 (AFP)",
+     "url": "https://www.cp24.com/news/world/2026/12/25/russian-missiles-target-kyiv-after-christmas-truce-ends/"
+    },
     {
      "name": "TASS (Russian Defense Ministry)",
      "url": "https://tass.com/defense/2241419"
@@ -1075,10 +1107,6 @@
     {
      "name": "Reflect (Ukrainian General Staff, Russian MoD)",
      "url": "https://en.reflect.ee/article/christmas-truce-in-ukraine-ends-with-no-major-long-range-strikes-reported-but-fr-f806e4"
-    },
-    {
-     "name": "UA.News (State Emergency Service)",
-     "url": "https://ua.news/en/capital/video-u-kiievi-vnaslidok-vibukhu-ta-pozhezhi-v-kaviarni-zaginula-liudina"
     }
    ]
   },
@@ -1090,8 +1118,8 @@
    "place": "Gedaref · Gallabat · Blue Nile",
    "stats": [
     [
-     "20+",
-     "drones hit several locations in Gedaref (state governor's office)"
+     "3",
+     "killed by drone strike on a house in Gedaref (hospital source via AFP)"
     ],
     [
      "~13M",
@@ -1100,7 +1128,7 @@
    ],
    "facts": [
     "Army: RSF crossed from Ethiopia at dawn Fri near Gallabat; attack repelled (Anadolu)",
-    "Sudan's UN mission asked for emergency Security Council meeting (Al Jazeera)",
+    "Gallabat crossing shut indefinitely by state security committee (Sudan Tribune)",
     "IGAD welcomed Ethiopia's statement and Khartoum's response (Al Jazeera)"
    ],
    "sources": [
@@ -1109,12 +1137,20 @@
      "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
     },
     {
+     "name": "Arab News (AFP, Gedaref hospital)",
+     "url": "https://www.arabnews.pk/middle-east/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia-3011027"
+    },
+    {
      "name": "Anadolu Agency",
      "url": "https://www.aa.com.tr/en/africa/sudanese-army-says-it-repelled-rsf-attack-in-eastern-sudan-forced-fighters-to-flee-into-ethiopia-/4170545"
     },
     {
      "name": "The Defense Post",
      "url": "https://thedefensepost.com/2026/12/25/ethiopia-tells-sudans-rsf-fighters-to-stay-clear-of-its-border/"
+    },
+    {
+     "name": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322720"
     }
    ]
   },
@@ -1166,10 +1202,10 @@
    "place": "Kyiv · Moscow",
    "lat": 50.45,
    "lon": 30.52,
-   "headline": "Christmas truce ends without extension; Kyiv and allies had sought one through the holidays, Moscow refused (BBC via Reflect)",
+   "headline": "Christmas truce ends without extension; Kremlin says Putin received no concrete proposals to extend it (AFP)",
    "src": {
-    "name": "Reflect (Ukrainian General Staff, Russian MoD)",
-    "url": "https://en.reflect.ee/article/christmas-truce-in-ukraine-ends-with-no-major-long-range-strikes-reported-but-fr-f806e4"
+    "name": "CP24 (AFP)",
+    "url": "https://www.cp24.com/news/world/2026/12/25/russian-missiles-target-kyiv-after-christmas-truce-ends/"
    }
   },
   {
@@ -1318,10 +1354,10 @@
  "rumors": [],
  "ripple": {
   "origin": [
-   37.58,
-   48.74
+   30.52,
+   50.45
   ],
   "to": [],
-  "label": "Christmas truce ended 21:01 GMT without extension; next pause Dec 30 – Jan 1 (TASS, Reflect)"
+  "label": "Ballistic missiles at Kyiv ~1 h after Christmas truce expired 23:01 Kyiv (Kyiv Independent, AFP)"
  }
 }
