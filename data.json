@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "Sun 27 Dec 2026 · 15:47 CT",
-  "updated": "2026-12-27T21:50:44Z",
+  "edition": "Sun 27 Dec 2026 · 17:47 CT",
+  "updated": "2026-12-27T23:54:47Z",
   "sweep_hours_ct": [
    5,
    11,
@@ -20,15 +20,27 @@
    "when": "Fri 25 – Sun 27 Dec, latest 19:02 UTC Sun",
    "headline": "UKMTO says a tanker was struck by an unknown projectile 18 nm northeast of Khasab, Oman, Sunday; crew safe",
    "facts": [
-    "UKMTO 273-26: inbound tanker hit 19:02 UTC; no environmental impact reported (Defcon Level)",
-    "Earlier Sun, Iran's army and IRGC said four tankers hit mines or explosions near the strait",
-    "US Treasury's Bessent said IRGC leadership is lying over mine claims (Straits.live)",
-    "UKMTO: ~25 transits a day Dec 10–16, about 80% below pre-war (Straits.live)"
+    "UKMTO 273-26: inbound tanker hit 18 nm NE of Khasab 19:02 UTC; crew safe, no pollution (TAFS)",
+    "JMIC: 251 regional maritime incidents since Mar 1; 16 vessels struck in Hormuz since Dec 1 (Gulf News)",
+    "JMIC kept threat level at severe after six attacks in 79 hours (Gulf News)",
+    "Earlier Sun, Iran's army and IRGC said four tankers hit mines or explosions near the strait"
    ],
    "sources": [
     {
      "name": "Defcon Level (UKMTO 273-26)",
      "url": "https://www.defconlevel.com/alert/2026-12-27-ukmto-tanker-struck-by-unknown-projectile-northeast-of-khasab-oman"
+    },
+    {
+     "name": "Gulf News (JMIC via UKMTO)",
+     "url": "https://gulfnews.com/world/mena/251-maritime-incidents-jmic-warns-of-more-attacks-on-tankers-in-strait-of-hormuz-1.500797724"
+    },
+    {
+     "name": "TAFS (UKMTO)",
+     "url": "https://tafs.uz/en/2026/12/28/tanker-struck-by-unidentified-projectile-in-the-strait-of-hormuz-off-oman"
+    },
+    {
+     "name": "GMA News (UKMTO)",
+     "url": "https://www.gmanetwork.com/news/topstories/world/1013877/tanker-struck-by-unknown-projectile-off-oman-s-khasab-ukmto-says/story/"
     },
     {
      "name": "Straits.live (UKMTO, IMF PortWatch)",
@@ -108,21 +120,29 @@
   {
    "id": "ua-kyiv",
    "layer": "news",
-   "place": "Kryvyi Rih · Kremenchuk · Kyiv, Ukraine",
+   "place": "Kyiv · Kovel · Kryvyi Rih, Ukraine",
    "lat": 48.91,
    "lon": 33.39,
-   "when": "Overnight into Sun 27 Dec",
-   "headline": "Ukraine's Air Force says Russia launched 229 drones overnight, 192 downed; Zelensky reports 4 killed, 12 injured",
+   "when": "Overnight into Sun 27 Dec; Kyiv daytime strikes Sun afternoon",
+   "headline": "Daytime drone strikes on Kyiv kill at least 1 and injure 6, Mayor Klitschko says, after 229-drone overnight attack",
    "facts": [
-    "144 of the drones were jet-powered; hits at 24 sites (Air Force via NV)",
-    "Kyiv: 3,000+ apartment buildings without heating, Mayor Klitschko said (Independent)",
-    "Zelensky warned of a possible massive attack days before New Year (Euronews)",
+    "Kyiv: hits in Solomianskyi, Dniprovskyi, Desnianskyi districts; a 13-year-old among injured (Klitschko)",
+    "Kovel, Volyn: drone attack killed 1, injured 1, Governor Romaniuk said (Kyiv Independent)",
+    "Air Force: 229 drones launched overnight, 192 downed; Zelensky: 4 killed, 12 injured",
     "Ukrenergo: hourly outage schedules in most regions Sunday (Ukrinform)"
    ],
    "sources": [
     {
+     "name": "Kyiv Independent (Klitschko)",
+     "url": "https://kyivindependent.com/russian-daytime-drone-strikes-on-kyiv-kill-1-injure-4-including-child-as-city-braces-for-mass-attack/"
+    },
+    {
      "name": "NV (Ukrainian Air Force, regional officials)",
      "url": "https://english.nv.ua/nation/russian-attacks-on-ukraine-overnight-into-dec-27-50671175.html"
+    },
+    {
+     "name": "Kyiv Independent (Volyn governor, DSNS)",
+     "url": "https://kyivindependent.com/russia-attacks-volyn-oblast-in-western-ukraine-killing-1-injuring-1/"
     },
     {
      "name": "Euromaidan Press (Zelensky, Kyiv city)",
@@ -153,14 +173,22 @@
    "lat": 12.96,
    "lon": 36.15,
    "when": "Fri 25 – Sun 27 Dec",
-   "headline": "Sudan declares Ethiopia an aggressor nation; Kassala state declares general mobilisation as army and RSF fight in Gedaref",
+   "headline": "Saudi Arabia, Egypt, Kuwait, Pakistan, Qatar and Turkey voice alarm over RSF crossings from Ethiopia after Sudan declares Ethiopia an aggressor state",
    "facts": [
-    "Declaration followed defence council meeting chaired by Burhan Sun (The National)",
-    "Kassala governor Rashad Ismail ordered mobilisation and high alert; Ethiopia denies RSF crossed from its territory",
-    "Burhan vowed to drive RSF from Gedaref outskirts (AFREEQUE)",
-    "IOM: 4,975 fled Gallabat Fri (Al Jazeera)"
+    "Joint statement via Saudi MFA urges neighbours to secure borders, halt cross-border support (Sudan Tribune)",
+    "Burhan-chaired Security and Defence Council cited a Dec 25 attack from Ethiopian territory (Sudan Tribune)",
+    "Ethiopia's MFA denies RSF presence on its soil, calls for ceasefire (Sudan Tribune)",
+    "IOM: more than 6,000 displaced by fighting around Gallabat (Sudan Tribune)"
    ],
    "sources": [
+    {
+     "name": "Sudan Tribune (joint statement, Saudi MFA)",
+     "url": "https://sudantribune.com/article/322807"
+    },
+    {
+     "name": "Sudan Tribune (Security and Defence Council)",
+     "url": "https://sudantribune.com/article/322797"
+    },
     {
      "name": "The National (Kassala governor, Sudan govt)",
      "url": "https://www.thenationalnews.com/news/mena/2026/12/27/sudans-kasala-region-declares-general-mobilisation-as-fears-grow-of-rsf-advances/"
@@ -190,14 +218,22 @@
    "lat": 42.36,
    "lon": -71.06,
    "when": "Sun 27 – Tue 29 Dec",
-   "headline": "Delta, United, American, Southwest and JetBlue waive change fees for Monday as NWS issues high wind warnings for New York and Boston",
+   "headline": "NWS upgrades New York City to a high wind warning for Monday as nor'easter arrives; Delta, United, JetBlue waivers in place",
    "facts": [
-    "Delta 21 airports, Southwest 13, JetBlue 11, American 10, United 9 (Eye of the Flyer)",
-    "NWS: NYC/Newark wind warning 4 a.m.–7 p.m. Mon; Boston 10 a.m.–10 p.m.; gusts to 60 mph",
-    "NWS NY: flood watch late Sun night to Tue morning (Nacionale)",
-    "FlightAware: 7,979 US delays, 402 cancellations late Sat (IANS)"
+    "NWS Upton upgraded watch to warning 1:25 p.m. ET Sun; NYC gusts to 60 mph 4 a.m.–7 p.m. Mon",
+    "NWS Boston: gusts to 65 mph 10 a.m.–10 p.m. Mon; NYC flood watch, 1.5–3 in of rain",
+    "FlightAware ~noon ET Sun: 13 US cancellations for Monday so far (AeroCorner)",
+    "Delta 21 airports, JetBlue 11, United 9 (AeroCorner)"
    ],
    "sources": [
+    {
+     "name": "News USA Today (NWS Upton)",
+     "url": "https://news-usa.today/noreaster-60-mph-gusts-threatens-york-flights-monday-airlines"
+    },
+    {
+     "name": "AeroCorner (FlightAware, NWS, airlines)",
+     "url": "https://aerocorner.com/news/noreaster-airline-waivers-december-28-29/"
+    },
     {
      "name": "Eye of the Flyer (airlines, NWS)",
      "url": "https://eyeoftheflyer.com/2026/12/27/noreaster-weather-waivers-delta-southwest-american-united/"
@@ -278,30 +314,30 @@
    "name": "Shipping · Hormuz",
    "state": "Restricted",
    "s": "var(--down)",
-   "note": "UKMTO 273-26: tanker hit NE of Khasab 19:02 UTC Sun; crew safe.",
+   "note": "JMIC threat severe; 16 vessels struck in Hormuz since Dec 1.",
    "src": {
-    "name": "Defcon Level (UKMTO 273-26)",
-    "url": "https://www.defconlevel.com/alert/2026-12-27-ukmto-tanker-struck-by-unknown-projectile-northeast-of-khasab-oman"
+    "name": "Gulf News (JMIC via UKMTO)",
+    "url": "https://gulfnews.com/world/mena/251-maritime-incidents-jmic-warns-of-more-attacks-on-tankers-in-strait-of-hormuz-1.500797724"
    }
   },
   {
    "name": "Sudan–Ethiopia border",
    "state": "Fighting · closed",
    "s": "var(--down)",
-   "note": "Sudan declares Ethiopia aggressor; Kassala state mobilises (The National).",
+   "note": "Six states urge Sudan's neighbours to secure borders (Sudan Tribune).",
    "src": {
-    "name": "The National (Kassala governor, Sudan govt)",
-    "url": "https://www.thenationalnews.com/news/mena/2026/12/27/sudans-kasala-region-declares-general-mobilisation-as-fears-grow-of-rsf-advances/"
+    "name": "Sudan Tribune (joint statement, Saudi MFA)",
+    "url": "https://sudantribune.com/article/322807"
    }
   },
   {
    "name": "Ukraine power grid",
    "state": "Outage schedules",
    "s": "var(--down)",
-   "note": "Ukrenergo hourly outages most regions; 3,000+ Kyiv buildings unheated.",
+   "note": "Kyiv daytime strikes: 1 killed, 6 injured; outage schedules most regions.",
    "src": {
-    "name": "Ukrinform (Ukrenergo)",
-    "url": "https://www.ukrinform.net/rubric-economy/4199233-power-outage-schedules-to-be-in-effect-in-most-ukrainian-regions-on-sunday.html"
+    "name": "Kyiv Independent (Klitschko)",
+    "url": "https://kyivindependent.com/russian-daytime-drone-strikes-on-kyiv-kill-1-injure-4-including-child-as-city-braces-for-mass-attack/"
    }
   },
   {
@@ -318,10 +354,10 @@
    "name": "US Northeast · nor'easter",
    "state": "Warnings",
    "s": "var(--warn)",
-   "note": "NWS wind warnings NYC, Boston Mon; five airlines waive change fees.",
+   "note": "NWS NYC wind warning 4 a.m.–7 p.m. Mon; Boston gusts to 65 mph.",
    "src": {
-    "name": "Eye of the Flyer (airlines, NWS)",
-    "url": "https://eyeoftheflyer.com/2026/12/27/noreaster-weather-waivers-delta-southwest-american-united/"
+    "name": "News USA Today (NWS Upton)",
+    "url": "https://news-usa.today/noreaster-60-mph-gusts-threatens-york-flights-monday-airlines"
    }
   },
   {
@@ -338,10 +374,10 @@
    "name": "Far North Queensland coast",
    "state": "Cyclone warning",
    "s": "var(--down)",
-   "note": "BoM 1 a.m. Mon: low 140 km NE of Cooktown; landfall late Mon morning.",
+   "note": "Low passed near Lizard Island, edging to land N of Cape Flattery Mon (SBS).",
    "src": {
-    "name": "Bushletter (BoM 28 Dec update)",
-    "url": "https://www.bushletter.com/weather-bureau-warns-cooktown-of-destructive-winds-and-flooding/"
+    "name": "SBS News (AAP, BoM)",
+    "url": "https://www.sbs.com.au/news/article/cyclone-owen-warning-intensifies-for-far-north-queensland/lrc6m71hk"
    }
   },
   {
@@ -357,13 +393,13 @@
  ],
  "kpis": [
   {
-   "v": 49880.96,
+   "v": 49799.82,
    "fmt": "n",
-   "what": "$ Bitcoin Sun ~15:58 UTC, +1.12% 24h (CoinMarketCap)",
+   "what": "$ Bitcoin Sun, +1.02% 24h (FMP via Motley Fool)",
    "c": "var(--c-crypto)",
    "src": {
-    "name": "CoinMarketCap",
-    "url": "https://coinmarketcap.com/"
+    "name": "Yahoo Finance (Motley Fool; CoinGecko, FMP)",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-27-220744971.html"
    }
   },
   {
@@ -397,13 +433,13 @@
    }
   },
   {
-   "v": 17,
+   "v": 16,
    "fmt": "n",
-   "what": "Israeli strikes on Shaara Heights, Bekaa, Sun, security officials said (Reuters)",
+   "what": "Vessels struck in the Strait of Hormuz since Dec 1 (JMIC)",
    "c": "var(--c-war)",
    "src": {
-    "name": "TimesLIVE (Reuters)",
-    "url": "https://www.timeslive.co.za/news/world/2026-12-27-israel-launches-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander/"
+    "name": "Gulf News (JMIC via UKMTO)",
+    "url": "https://gulfnews.com/world/mena/251-maritime-incidents-jmic-warns-of-more-attacks-on-tankers-in-strait-of-hormuz-1.500797724"
    }
   },
   {
@@ -718,68 +754,72 @@
   [
    "Sun 27 Dec 19:02 UTC",
    "UKMTO 273-26: tanker struck by unknown projectile NE of Khasab (Defcon Level)"
+  ],
+  [
+   "Sun 27 Dec",
+   "JMIC keeps Hormuz threat severe; 16 vessels struck since Dec 1 (Gulf News)"
   ]
  ],
  "coins": [
   {
    "sym": "BTC",
    "name": "Bitcoin",
-   "px": "$49,880.96",
-   "ch": 1.12,
+   "px": "$49,799.82",
+   "ch": 1.02,
    "cc": "#f7931a",
    "src": {
-    "name": "CoinMarketCap",
-    "url": "https://coinmarketcap.com/"
+    "name": "Yahoo Finance (Motley Fool; CoinGecko, FMP)",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-27-220744971.html"
    },
-   "note": "CoinMarketCap ~15:58 UTC Sun"
+   "note": "FMP, Sun 27 Dec (Motley Fool)"
   },
   {
    "sym": "ETH",
    "name": "Ethereum",
-   "px": "$1,597.53",
-   "ch": 1.49,
+   "px": "$1,588.85",
+   "ch": 0.68,
    "cc": "#8c9eff",
    "src": {
-    "name": "CoinMarketCap",
-    "url": "https://coinmarketcap.com/"
+    "name": "Yahoo Finance (Motley Fool; CoinGecko, FMP)",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-27-220744971.html"
    },
-   "note": "CoinMarketCap ~15:58 UTC Sun"
+   "note": "FMP, Sun 27 Dec (Motley Fool)"
   },
   {
    "sym": "XRP",
    "name": "XRP",
-   "px": "$0.8038",
-   "ch": 0.16,
+   "px": "$0.8011",
+   "ch": -0.5,
    "cc": "#9fb6c8",
    "src": {
-    "name": "CoinMarketCap",
-    "url": "https://coinmarketcap.com/"
+    "name": "Yahoo Finance (Motley Fool; CoinGecko, FMP)",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-27-220744971.html"
    },
-   "note": "CoinMarketCap ~15:58 UTC Sun"
+   "note": "CoinGecko 21:17 UTC Sun"
   },
   {
    "sym": "BNB",
    "name": "BNB",
-   "px": "$469.47",
-   "ch": 0.72,
+   "px": "$468.53",
+   "ch": 0.5,
    "cc": "#f3ba2f",
    "src": {
-    "name": "CoinMarketCap",
-    "url": "https://coinmarketcap.com/"
+    "name": "Yahoo Finance (Motley Fool; CoinGecko, FMP)",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-27-220744971.html"
    },
-   "note": "CoinMarketCap ~15:58 UTC Sun"
+   "note": "CoinGecko 21:17 UTC Sun"
   },
   {
    "sym": "SOL",
    "name": "Solana",
-   "px": "$60.67",
-   "ch": 1.1,
+   "px": "$60.46",
+   "ch": 0.89,
    "cc": "#14f195",
    "src": {
-    "name": "CoinMarketCap",
-    "url": "https://coinmarketcap.com/"
+    "name": "Yahoo Finance (Motley Fool; CoinGecko, FMP)",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-27-220744971.html"
    },
-   "note": "CoinMarketCap ~15:58 UTC Sun"
+   "note": "FMP, Sun 27 Dec (Motley Fool)"
   },
   {
    "sym": "DOGE",
@@ -804,11 +844,11 @@
    }
   ],
   [
-   "$106.56M",
-   "Leveraged positions liquidated in 24h (CoinMarketCap)",
+   "$63.3M",
+   "Liquidations in 24h, $37.92M of it BTC, ~61% shorts (Bitcoin Sistemi)",
    {
-    "name": "CoinMarketCap",
-    "url": "https://coinmarketcap.com/"
+    "name": "Cryptonews.net (Bitcoin Sistemi)",
+    "url": "https://cryptonews.net/news/bitcoin/33952982"
    }
   ],
   [
@@ -844,7 +884,7 @@
    }
   ]
  ],
- "fear_greed": 13,
+ "fear_greed": 16,
  "platforms": [
   {
    "name": "Robinhood",
@@ -912,11 +952,11 @@
    "lat": -14.6,
    "lon": 146.1,
    "place": "Australia · Far North Queensland",
-   "title": "BoM: Tropical Low 04U 140 km NE of Cooktown at 1 a.m. AEST Mon, forecast to cross coast late Mon morning",
-   "text": "Warning Cape Melville to Cape Tribulation; gusts to 100 km/h; 200–300 mm rain; would be named Owen (BoM via ABC, Bushletter).",
+   "title": "Tropical low passed near Lizard Island, edging toward land north of Cape Flattery early Mon; expected to be named Owen",
+   "text": "Warning Cape Melville to Cape Tribulation; gusts to 100 km/h Mon; flash flooding possible Cape Flattery to Wujal Wujal (SBS, AAP).",
    "src": {
-    "name": "Bushletter (BoM 28 Dec update)",
-    "url": "https://www.bushletter.com/weather-bureau-warns-cooktown-of-destructive-winds-and-flooding/"
+    "name": "SBS News (AAP, BoM)",
+    "url": "https://www.sbs.com.au/news/article/cyclone-owen-warning-intensifies-for-far-north-queensland/lrc6m71hk"
    }
   },
   {
@@ -1008,10 +1048,10 @@
   {
    "k": "Active cyclone",
    "v": "04U (Owen)",
-   "sub": "BoM 1 a.m. AEST Mon: 140 km NE of Cooktown, not yet named",
+   "sub": "SBS 9:08 a.m. AEDT Mon: near Lizard Island, not yet named",
    "src": {
-    "name": "Bushletter (BoM 28 Dec update)",
-    "url": "https://www.bushletter.com/weather-bureau-warns-cooktown-of-destructive-winds-and-flooding/"
+    "name": "SBS News (AAP, BoM)",
+    "url": "https://www.sbs.com.au/news/article/cyclone-owen-warning-intensifies-for-far-north-queensland/lrc6m71hk"
    }
   },
   {
@@ -1051,11 +1091,15 @@
     ]
    ],
    "facts": [
-    "UKMTO 273-26: tanker hit by unknown projectile NE of Khasab Sun 19:02 UTC (Defcon Level)",
+    "JMIC: 16 vessels struck in Hormuz since Dec 1; threat level severe (Gulf News)",
     "Israel struck Bekaa Valley a day after killing Hezbollah commander Abu Issa (Reuters)",
     "Hamas after Cairo talks Sat: second-phase roadmap must be applied in full (PIC)"
    ],
    "sources": [
+    {
+     "name": "Gulf News (JMIC via UKMTO)",
+     "url": "https://gulfnews.com/world/mena/251-maritime-incidents-jmic-warns-of-more-attacks-on-tankers-in-strait-of-hormuz-1.500797724"
+    },
     {
      "name": "Defcon Level (UKMTO 273-26)",
      "url": "https://www.defconlevel.com/alert/2026-12-27-ukmto-tanker-struck-by-unknown-projectile-northeast-of-khasab-oman"
@@ -1099,7 +1143,7 @@
    "name": "Russia · Ukraine",
    "lat": 48.74,
    "lon": 37.58,
-   "place": "Kryvyi Rih · Kremenchuk · Kyiv",
+   "place": "Kyiv · Kovel · Kryvyi Rih",
    "stats": [
     [
      "229 / 192",
@@ -1112,10 +1156,18 @@
    ],
    "facts": [
     "Kryvyi Rih energy facility hit in two waves of jet drones (Vilkul via NV)",
-    "Kyiv: 3,000+ apartment buildings without heating, Klitschko said (Independent)",
+    "Kyiv daytime drone strikes: at least 1 killed, 6 injured, Klitschko said (Kyiv Independent)",
     "Euronews: next 48-hour truce 31 Dec–2 Jan; Benzinga reported a pause from Dec 30"
    ],
    "sources": [
+    {
+     "name": "Kyiv Independent (Klitschko)",
+     "url": "https://kyivindependent.com/russian-daytime-drone-strikes-on-kyiv-kill-1-injure-4-including-child-as-city-braces-for-mass-attack/"
+    },
+    {
+     "name": "Kyiv Independent (Volyn governor, DSNS)",
+     "url": "https://kyivindependent.com/russia-attacks-volyn-oblast-in-western-ukraine-killing-1-injuring-1/"
+    },
     {
      "name": "NV (Ukrainian Air Force, regional officials)",
      "url": "https://english.nv.ua/nation/russian-attacks-on-ukraine-overnight-into-dec-27-50671175.html"
@@ -1160,10 +1212,18 @@
    ],
    "facts": [
     "Sudan's government declared Ethiopia an aggressor nation Sun (The National)",
-    "Kassala governor declared general mobilisation and high alert (The National)",
+    "Saudi Arabia, Egypt, Kuwait, Pakistan, Qatar, Turkey voiced alarm over RSF crossings (Sudan Tribune)",
     "Burhan vowed to drive RSF from Gedaref outskirts; Ethiopia denies involvement (AFREEQUE, The National)"
    ],
    "sources": [
+    {
+     "name": "Sudan Tribune (joint statement, Saudi MFA)",
+     "url": "https://sudantribune.com/article/322807"
+    },
+    {
+     "name": "Sudan Tribune (Security and Defence Council)",
+     "url": "https://sudantribune.com/article/322797"
+    },
     {
      "name": "The National (Kassala governor, Sudan govt)",
      "url": "https://www.thenationalnews.com/news/mena/2026/12/27/sudans-kasala-region-declares-general-mobilisation-as-fears-grow-of-rsf-advances/"
@@ -1273,15 +1333,15 @@
    }
   },
   {
-   "id": "d-brstf",
+   "id": "d-six",
    "layer": "diplo",
-   "place": "Brasília",
-   "lat": -15.79,
-   "lon": -47.88,
-   "headline": "Brazil's prosecutor-general asks STF chief to reassign Banco Master case; no ruling as of Dec 27 (Rio Times)",
+   "place": "Riyadh",
+   "lat": 24.71,
+   "lon": 46.68,
+   "headline": "Six states incl. Saudi Arabia, Egypt and Turkey urge Sudan's neighbours to secure borders and halt cross-border military support",
    "src": {
-    "name": "Rio Times Big Read Brazil",
-    "url": "https://www.riotimesonline.com/the-big-read-brazil-27-december-2026/"
+    "name": "Sudan Tribune (joint statement, Saudi MFA)",
+    "url": "https://sudantribune.com/article/322807"
    }
   }
  ],
