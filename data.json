@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "Sat 26 Dec 2026 · 17:47 CT",
-  "updated": "2026-12-26T23:49:42Z",
+  "edition": "Sun 27 Dec 2026 · 05:47 CT",
+  "updated": "2026-12-27T11:57:33Z",
   "sweep_hours_ct": [
    5,
    11,
@@ -14,111 +14,91 @@
   {
    "id": "lb-abuissa",
    "layer": "news",
-   "place": "Dohat al-Hoss, Mount Lebanon",
+   "place": "Dohat al-Hoss, south of Beirut, Lebanon",
    "lat": 33.79,
    "lon": 35.55,
-   "when": "Sat 26 Dec, evening",
-   "headline": "Israeli army says it killed Hezbollah chief of staff Bilal Abu Issa in strike south of Beirut; Hezbollah has not commented",
+   "when": "Strike Sat 26 Dec; confirmed Sun 27 Dec",
+   "headline": "Hezbollah confirms its top military commander, known as Abu Issa, was killed in Israeli strike south of Beirut",
    "facts": [
-    "IDF: strike on a Mount Lebanon hideout to remove an immediate threat (dpa)",
-    "Lebanese security sources: at least 1 killed, more casualties possible (SCMP)",
-    "First Israeli strike in greater Beirut since June 19 ceasefire (dpa); US notified in advance (JPost)",
-    "MEA cancelled 30+ Sunday flights; supporters blocked airport road (DW, dpa)"
+    "Hezbollah named him Mohammed Ali Sharaf, 55; funeral set for Sunday afternoon (Protothema)",
+    "IDF said it struck a Mount Lebanon hideout to remove an immediate threat (Al Jazeera)",
+    "Israel notified the US in advance; IDF on alert for retaliation (CBS)",
+    "NNA reported the strike hit an apartment building; no toll published (Al Jazeera)"
    ],
    "sources": [
     {
-     "name": "Yahoo News (dpa)",
-     "url": "https://www.yahoo.com/news/world/articles/israel-says-killed-hezbollah-chief-221825265.html"
+     "name": "Protothema (Hezbollah statement)",
+     "url": "https://en.protothema.gr/2026/12/27/hezbollah-confirms-its-top-military-commander-was-killed-in-an-israeli-strike-south-of-beirut/"
     },
     {
-     "name": "SCMP (Israeli army, Lebanese security sources)",
-     "url": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon"
+     "name": "Al Jazeera (IDF, NNA, Reuters)",
+     "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut"
     },
     {
-     "name": "Jerusalem Post (IDF)",
-     "url": "https://www.jpost.com/israel-news/defense-news/article-919420"
-    },
-    {
-     "name": "NewsCord (DW, CNN, i24NEWS, NNA)",
-     "url": "https://newscord.org/article/israeli-military-says-it-killed-bilal-abu-issa-in-strike-south-of-beirut--Story_20261226_Israelstrikessouthofbc9c8f25"
-    },
-    {
-     "name": "VINnews (IDF)",
-     "url": "https://vinnews.com/2026/12/26/israel-targets-senior-hezbollah-and-hamas-commanders-in-separate-strikes/"
+     "name": "CBS News (IDF, AFP)",
+     "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/"
     }
    ]
   },
   {
    "id": "ua-kyiv",
    "layer": "news",
-   "place": "Kyiv · Zaporizhzhia · Donetsk, Ukraine",
-   "lat": 50.45,
-   "lon": 30.52,
-   "when": "Sat 26 Dec, since truce ended",
-   "headline": "Russian strikes after Christmas truce kill at least 4 across Ukraine; Kyiv's east bank left without water, mayor says",
+   "place": "Kryvyi Rih · Kremenchuk · Kyiv, Ukraine",
+   "lat": 48.91,
+   "lon": 33.39,
+   "when": "Overnight into Sun 27 Dec",
+   "headline": "Ukraine's Air Force says Russia launched 229 drones overnight, 192 downed; Zelensky reports 4 killed, 12 injured",
    "facts": [
-    "Zelensky: 11 ballistic missiles fired; 3,000+ Kyiv apartment blocks without heating (AFP)",
-    "Klitschko: hit facility left east bank without water (PinkNews)",
-    "Zelensky: intelligence warns of a possible massive strike before New Year (AFP)",
-    "Kyiv: 1 killed, 13 hospitalized (SES); 4 killed nationwide (regional officials)"
+    "144 of the drones were jet-powered; hits at 24 sites (Air Force via NV)",
+    "Kryvyi Rih energy facility hit; much of the city lost power (Vilkul via NV)",
+    "Kyiv: water running in all districts by late morning, heat partly back (city via Euromaidan)",
+    "Ukrenergo: hourly outage schedules in most regions Sunday (Ukrinform)"
    ],
    "sources": [
     {
-     "name": "Kyiv Independent (regional officials, Air Force)",
-     "url": "https://kyivindependent.com/russian-attacks-across-ukraine-kill-4-injure-25-as-moscow-targets-energy-infrastructure-in-kyiv/"
+     "name": "NV (Ukrainian Air Force, regional officials)",
+     "url": "https://english.nv.ua/nation/russian-attacks-on-ukraine-overnight-into-dec-27-50671175.html"
     },
     {
-     "name": "Gulf News (AFP)",
-     "url": "https://gulfnews.com/world/europe/zelensky-warns-of-possible-massive-russian-strikes-before-new-year-1.500796909"
+     "name": "Euromaidan Press (Zelensky, Kyiv city)",
+     "url": "https://euromaidanpress.com/2026/12/27/russia-sent-mostly-jet-drones-at-ukraine-overnight-what-kyivs-intelligence-expects-before-new-year-is-worse/"
     },
     {
-     "name": "PinkNews (Klitschko, DTEK, SES)",
-     "url": "https://www.thepinknews.com/2026/12/26/kyiv-missile-attack-2026/"
-    },
-    {
-     "name": "Al Jazeera (AFP, Reuters)",
-     "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
-    },
-    {
-     "name": "The Moscow Times (Reuters)",
-     "url": "https://www.themoscowtimes.com/2026/12/26/one-killed-as-kyiv-hit-by-missiles-after-christmas-ceasefire-a812620"
+     "name": "Ukrinform (Ukrenergo)",
+     "url": "https://www.ukrinform.net/rubric-economy/4199233-power-outage-schedules-to-be-in-effect-in-most-ukrainian-regions-on-sunday.html"
     }
    ]
   },
   {
    "id": "hz-1222",
    "layer": "news",
-   "place": "Strait of Hormuz",
+   "place": "Strait of Hormuz · off Jubail, Saudi Arabia",
    "lat": 26.4,
    "lon": 56.4,
-   "when": "Fri 25 – Sat 26 Dec",
-   "headline": "Iranian Navy says another tanker caught fire after mine strike Saturday; US and shipping groups dispute Iran's mine account",
+   "when": "Fri 25 – Sun 27 Dec",
+   "headline": "IRGC Navy says two more tankers caught fire after hitting mines Sunday; UKMTO reports projectile hit tanker off Jubail",
    "facts": [
-    "Tasnim (Iranian Navy): third tanker on fire since Fri night, eastern strait; no casualty data",
-    "IRGC via IRNA: four tankers hit mines since early Fri (straits.live log)",
-    "BIMCO, Intertanko, LMA to AFP: ships hit by drones, missiles, not mines (Stockcircle)",
-    "Reuters could not verify Iran's account; Iranian Navy named no vessel (Pakistan Today)"
+    "IRGC Navy: one tanker north of Ghannam Island, one in western strait; no names (Tasnim)",
+    "UKMTO: projectile hit engine room 69 nm NE of Jubail Sat; crew safe (JBizNews)",
+    "UKMTO 272-26: tanker hit by unknown projectile on inbound transit Fri; crew safe",
+    "Mine claims not independently confirmed; US Treasury disputed earlier ones (JBizNews)"
    ],
    "sources": [
     {
-     "name": "Tasnim (Iranian Navy)",
-     "url": "https://www.tasnimnews.ir/en/news/2026/12/26/3781404/another-tanker-strikes-sea-mine-in-strait-of-hormuz"
+     "name": "Tasnim (IRGC Navy)",
+     "url": "https://www.tasnimnews.ir/en/news/2026/12/27/3782283/two-tankers-catch-fire-in-strait-of-hormuz"
     },
     {
-     "name": "straits.live (tracker)",
-     "url": "https://straits.live/"
+     "name": "JBizNews (UKMTO, IRNA)",
+     "url": "https://jbiznews.com/tanker-ablaze-off-jubail-iran-claims-mine-hits-near-hormuz-december-27/"
     },
     {
-     "name": "Stockcircle market brief (AFP)",
-     "url": "https://stockcircle.com/feed/iran-claims-new-tanker-mine-blasts-in-the-strait-of-hormuz-us-calls-it-a-lie-as-4657bee0"
+     "name": "Defcon Level (UKMTO 272-26)",
+     "url": "https://www.defconlevel.com/alert/2026-12-27-united-kingdom-maritime-trade-operations-tanker-reports-projectile-strike-in-strait-of-hormuz"
     },
     {
-     "name": "APA (Iranian Army Navy)",
-     "url": "https://en.apa.az/asia/three-oil-tankers-hit-mines-and-catch-fire-in-strait-of-hormuz-544652"
-    },
-    {
-     "name": "Pakistan Today (Reuters, agencies)",
-     "url": "https://pakistantoday.com.pk/2026/12/26/four-tankers-caught-fire-after-hitting-mines-near-strait-of-hormuz"
+     "name": "Report.az (IRGC Navy)",
+     "url": "https://report.az/en/region/irgc-reports-explosions-aboard-two-more-tankers-in-strait-of-hormuz"
     }
    ]
   },
@@ -128,104 +108,46 @@
    "place": "Gallabat · Gedaref, Sudan",
    "lat": 12.96,
    "lon": 36.15,
-   "when": "Fri 25 – Sat 26 Dec",
-   "headline": "US State Department urges end to Sudan border attacks; Sudan's army says it halted RSF advance in eastern Gedaref",
+   "when": "Fri 25 – Sun 27 Dec",
+   "headline": "IOM says 4,975 people fled Sudan's border town of Gallabat on Friday as army and RSF fight near Ethiopia",
    "facts": [
-    "US Bureau of African Affairs: urges halt, end to support from neighbouring states (Sudan Tribune)",
-    "Army sources: RSF stopped near Kunaina, 23 km north of Gallabat; residents fled (Sudan Tribune)",
-    "Gedaref hospital source: 3 killed in drone strike on a house Fri (AFP)",
-    "Sudan adviser claims 107 drones from Ethiopia struck 5 cities; Ethiopia rejects blame (Al Jazeera)"
+    "IOM: 5,750 displaced in Basunda locality since Dec 5 (Al Jazeera)",
+    "Army says it repelled RSF attack on Gallabat; RSF claims control of the town",
+    "Ethiopia says it is committed to preventing attacks from its territory (Al Jazeera)"
    ],
    "sources": [
     {
-     "name": "Sudan Tribune (US State Dept)",
-     "url": "https://sudantribune.com/article/322773"
-    },
-    {
-     "name": "Sudan Tribune (field military sources)",
-     "url": "https://sudantribune.com/article/322764"
-    },
-    {
-     "name": "Al Jazeera (Sudanese officials, Ethiopia MFA)",
-     "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border"
-    },
-    {
-     "name": "Kuwait Times (AFP)",
-     "url": "https://kuwaittimes.com/article/56180/world/three-killed-as-sudan-army-says-rsf-attacked-from-ethiopia/"
-    },
-    {
-     "name": "Dawan Africa (Ethiopia MFA, SUNA)",
-     "url": "https://www.dawan.africa/news/ethiopia-denies-links-to-rsf-attacks-in-eastern-sudan"
-    },
-    {
-     "name": "The Defense Post (SUNA)",
-     "url": "https://thedefensepost.com/2026/12/26/sudan-calls-rsf-border-attack-a-declaration-of-war-by-ethiopia/"
-    }
-   ]
-  },
-  {
-   "id": "gz-1226",
-   "layer": "news",
-   "place": "Gaza Strip",
-   "lat": 31.5,
-   "lon": 34.46,
-   "when": "Sat 26 Dec",
-   "headline": "Israel says it struck Hamas West Bank chief in Gaza City; Gaza civil defence reports 11 killed in strikes Saturday",
-   "facts": [
-    "Target named as Shakib al-Awiwi; Palestinian media report his death in Al-Rimal (IJR)",
-    "IDF, Shin Bet carried out the strike; IDF had not issued final confirmation (VINnews)",
-    "Gaza civil defence: 11 killed across Gaza Sat, including a child (IJR)",
-    "Earlier: Palestinian Civil Defense said 8 killed; IDF said it struck militants (Reuters)"
-   ],
-   "sources": [
-    {
-     "name": "IJR (Palestinian media, Gaza civil defence)",
-     "url": "https://ijr.com/discover/hamas-west-bank-chief-killed-in-gaza-935f5303"
-    },
-    {
-     "name": "VINnews (IDF)",
-     "url": "https://vinnews.com/2026/12/26/israel-targets-senior-hezbollah-and-hamas-commanders-in-separate-strikes/"
-    },
-    {
-     "name": "Al-Monitor (Reuters)",
-     "url": "https://www.al-monitor.com/originals/2026/12/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say"
+     "name": "Al Jazeera (IOM, Sudan MFA, Ethiopia)",
+     "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
     }
    ]
   },
   {
    "id": "us-storm",
    "layer": "news",
-   "place": "US · Northeast, Washington state",
-   "lat": 44.3,
-   "lon": -69.8,
-   "when": "Thu 24 – Sat 26 Dec",
-   "headline": "FlightAware: 5,968 US flights delayed and 337 canceled as of 4:52 p.m. ET Saturday; NWS warns of coastal storm Sun night",
+   "place": "US · Northeast",
+   "lat": 42.36,
+   "lon": -71.06,
+   "when": "Sat 26 – Mon 28 Dec",
+   "headline": "FlightAware counted 7,979 US flight delays and 402 cancellations late Saturday; NWS high wind warning for eastern Massachusetts Monday",
    "facts": [
-    "FlightAware 4:52 p.m. ET: FLL 369 delays, MIA 369, PBI 121 (BocaNewsNow)",
-    "FlightAware 10:25 a.m.: SFO 241 delays, LAX 177, SEA 77 (KRCR)",
-    "Northeast: 80,000+ customers out early Sat, down from 240,500+ Fri (Routes News)",
-    "NWS: coastal storm may intensify Sun night to Mon, heavy rain, strong winds"
+    "NWS Boston: high wind warning 10 a.m.–10 p.m. Mon; gusts to 65 mph (The Watchers)",
+    "NWS NY: flood watch late Sun night to Tue morning (Nacionale)",
+    "JetBlue waives change fees at 11 Northeast airports Mon–Tue (Nacionale)",
+    "PowerOutage.us: 17,000+ New England customers out late Sat (IANS)"
    ],
    "sources": [
     {
-     "name": "BocaNewsNow (FlightAware)",
-     "url": "https://bocanewsnow.com/2026/12/26/hundreds-of-flight-delays-plague-fll-mia-pbi-djt/"
+     "name": "Telangana Today (IANS, FlightAware, PowerOutage.us)",
+     "url": "https://telanganatoday.com/nearly-8-000-us-flights-delayed-amid-storm-fears"
     },
     {
-     "name": "KRCR (FlightAware)",
-     "url": "https://krcrtv.com/news/local/winter-storms-bring-rainy-end-to-2026-as-flight-disruptions-mount-nationwide"
+     "name": "The Watchers (NWS, WPC)",
+     "url": "https://watchers.news/2026/12/27/major-noreaster-forecast-to-bring-heavy-rain-from-washington-to-boston-and-heavy-snow-inland-u-s/"
     },
     {
-     "name": "Routes News (FlightAware, NWS)",
-     "url": "https://routes-news.com/us-storms-disrupt-more-than-3-400-flights-as-further-system-approaches"
-    },
-    {
-     "name": "GSM Global (CNN, PowerOutage.us)",
-     "url": "https://gsmglobalnews.com/article/d20261226-sub15155-xmasstorm1.html"
-    },
-    {
-     "name": "The Star Kenya (BBC, FlightAware, NWS)",
-     "url": "https://www.the-star.co.ke/news/world/2026-12-26-us-storm-continues-to-disrupt-holiday-travel"
+     "name": "Nacionale (NWS, JetBlue)",
+     "url": "https://www.nacionale.com/en/articles/will-flights-be-canceled-monday-december-28-noreaster-jfk-laguardia-newark-boston"
     }
    ]
   },
@@ -235,184 +157,176 @@
    "place": "Coinbase · deposit processing",
    "lat": 40.71,
    "lon": -74.01,
-   "when": "Fri 25 – Sat 26 Dec",
-   "headline": "Coinbase says deposit bug cost a 'small amount' of corporate cash and is fixed; trackers count $80M–$85.6M outflows",
+   "when": "Fri 25 – Sun 27 Dec",
+   "headline": "Salus investigator says about 604,095 USDC tied to Coinbase exploit was frozen on Bybit; Coinbase has not disclosed loss",
    "facts": [
-    "CISO Jeff Lunglhofer: bug detected Fri morning; no access to systems or accounts (Cointelegraph)",
-    "Analyst MLM: ~$80M withdrawn, mostly USDC, rest cbBTC; Lookonchain: $85.6M",
-    "Coinbase has not confirmed a figure or the link to tracked outflows"
+    "Funds moved to six Bybit deposit addresses in 17 transactions (Salus via Stocktwits)",
+    "Coinbase: bug patched; no access to systems or accounts (Stocktwits)",
+    "Lookonchain estimate ~$86M; link to bug unconfirmed (Stocktwits, briefing)"
    ],
    "sources": [
     {
-     "name": "Cointelegraph",
-     "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+     "name": "Stocktwits (Salus, Lookonchain, Chainalysis)",
+     "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/coin-stock-first-trading-test-since-christmas-attack-bybit/cNdAEiXRaBl"
     },
     {
-     "name": "CEO Economy (Lookonchain)",
-     "url": "https://ceoeconomy.com/article/coinbase-says-software-bug-let-attackers-steal-corporate-funds-on-chri"
-    },
-    {
-     "name": "Cryptoticker (CoinGecko)",
-     "url": "https://cryptoticker.io/en/crypto-market-december-26-2026"
+     "name": "CryptoHorseClub briefing (CoinGecko, Alternative.me)",
+     "url": "https://github.com/elixirevo/agentic-blog/releases/tag/post-2026-12-27-crypto-briefing"
     }
    ]
   },
   {
-   "id": "in-mine",
+   "id": "nz-akl",
    "layer": "news",
-   "place": "East Jaintia Hills, Meghalaya, India",
-   "lat": 25.36,
-   "lon": 92.37,
-   "when": "Thu 24 / Fri 25 Dec (reports differ)",
-   "headline": "Blast at illegal rat-hole coal mine in Meghalaya kills at least 8 workers from Assam; others feared trapped",
+   "place": "Auckland Airport, New Zealand",
+   "lat": -37.01,
+   "lon": 174.79,
+   "when": "Sun 27 Dec, ~7:00 a.m. NZDT",
+   "headline": "Security incident on board an aircraft halted arrivals at Auckland Airport; flights diverted to Wellington and Ohakea",
    "facts": [
-    "Deputy Commissioner Manish Kumar confirmed a blast at an illegal mine (TBS)",
-    "Assam Police officer to PTI: 8 dead; Rahul Gandhi says ~15 still trapped (Quint)",
-    "SDRF/NDRF deployed; police registered suo motu case, formed SIT (Quint)"
+    "Departures continued; arrivals resumed with NZ5120 at 8:16 a.m. NZDT (AIRLIVE)",
+    "Jetstar JQ226 and an Air NZ Papeete flight went to Wellington; Qatar QR904 to Ohakea",
+    "Auckland Airport and NZ Police had not publicly confirmed details (AIRLIVE)"
    ],
    "sources": [
     {
-     "name": "TBS News (PTI, ANI)",
-     "url": "https://www.tbsnews.net/world/south-asia/8-killed-meghalaya-coal-mine-explosion-several-feared-trapped-1643006"
-    },
-    {
-     "name": "The Quint",
-     "url": "https://www.thequint.com/news/breaking-news/meghalaya-mine-blast-eight-dead-workers-trapped"
+     "name": "AIRLIVE",
+     "url": "https://airlive.net/incident/2026/12/26/security-incident-halts-auckland-airport-arrivals-for-two-hours-as-flights-divert-to-wellington-and-ohakea/"
     }
    ]
   }
  ],
  "status": [
   {
-   "name": "Beirut airport · MEA",
-   "state": "Flights cancelled",
-   "s": "var(--down)",
-   "note": "MEA cancelled 30+ Sunday flights after strike south of Beirut (DW).",
-   "src": {
-    "name": "NewsCord (DW, CNN, i24NEWS, NNA)",
-    "url": "https://newscord.org/article/israeli-military-says-it-killed-bilal-abu-issa-in-strike-south-of-beirut--Story_20261226_Israelstrikessouthofbc9c8f25"
-   }
-  },
-  {
    "name": "Shipping · Hormuz",
    "state": "Restricted",
    "s": "var(--down)",
-   "note": "Day 301 (straits.live); Iranian Navy reports third tanker fire since Fri night.",
+   "note": "IRGC Navy reports two more tanker mine fires Sun; UKMTO: tanker hit off Jubail.",
    "src": {
-    "name": "straits.live (tracker)",
-    "url": "https://straits.live/"
+    "name": "JBizNews (UKMTO, IRNA)",
+    "url": "https://jbiznews.com/tanker-ablaze-off-jubail-iran-claims-mine-hits-near-hormuz-december-27/"
    }
   },
   {
    "name": "Sudan–Ethiopia border",
    "state": "Fighting · closed",
    "s": "var(--down)",
-   "note": "US urges halt; army says RSF advance halted in eastern Gedaref.",
+   "note": "IOM: 4,975 fled Gallabat Fri; crossing closed (Al Jazeera).",
    "src": {
-    "name": "Sudan Tribune (field military sources)",
-    "url": "https://sudantribune.com/article/322764"
+    "name": "Al Jazeera (IOM, Sudan MFA, Ethiopia)",
+    "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
    }
   },
   {
-   "name": "Ukraine grid · Kyiv water",
-   "state": "Outages",
+   "name": "Ukraine power grid",
+   "state": "Outage schedules",
    "s": "var(--down)",
-   "note": "East bank without water (Klitschko); 3,000+ blocks without heat (Zelensky).",
+   "note": "Ukrenergo: hourly outages in most regions Sun; Kryvyi Rih energy site hit.",
    "src": {
-    "name": "Gulf News (AFP)",
-    "url": "https://gulfnews.com/world/europe/zelensky-warns-of-possible-massive-russian-strikes-before-new-year-1.500796909"
-   }
-  },
-  {
-   "name": "US power",
-   "state": "Restoring",
-   "s": "var(--warn)",
-   "note": "Northeast 80,000+ out early Sat, down from 240,500+ Fri (Routes News).",
-   "src": {
-    "name": "Routes News (FlightAware, NWS)",
-    "url": "https://routes-news.com/us-storms-disrupt-more-than-3-400-flights-as-further-system-approaches"
+    "name": "Ukrinform (Ukrenergo)",
+    "url": "https://www.ukrinform.net/rubric-economy/4199233-power-outage-schedules-to-be-in-effect-in-most-ukrainian-regions-on-sunday.html"
    }
   },
   {
    "name": "US air travel",
    "state": "Delays",
    "s": "var(--warn)",
-   "note": "4:52 p.m. ET Sat: 5,968 delays, 337 cancellations (FlightAware).",
+   "note": "Late Sat: 7,979 US delays, 402 cancellations (FlightAware via IANS).",
    "src": {
-    "name": "BocaNewsNow (FlightAware)",
-    "url": "https://bocanewsnow.com/2026/12/26/hundreds-of-flight-delays-plague-fll-mia-pbi-djt/"
+    "name": "Telangana Today (IANS, FlightAware, PowerOutage.us)",
+    "url": "https://telanganatoday.com/nearly-8-000-us-flights-delayed-amid-storm-fears"
+   }
+  },
+  {
+   "name": "US Northeast · nor'easter",
+   "state": "Warnings",
+   "s": "var(--warn)",
+   "note": "NWS: high wind warning E. Mass. Mon; flood watches CT, MA, RI, NY.",
+   "src": {
+    "name": "The Watchers (NWS, WPC)",
+    "url": "https://watchers.news/2026/12/27/major-noreaster-forecast-to-bring-heavy-rain-from-washington-to-boston-and-heavy-snow-inland-u-s/"
    }
   },
   {
    "name": "Coinbase deposits",
-   "state": "Bug fixed",
+   "state": "Bug patched",
    "s": "var(--warn)",
-   "note": "Coinbase: small amount of corporate cash lost; no figure given.",
+   "note": "~604,095 USDC frozen on Bybit (Salus); loss not disclosed.",
    "src": {
-    "name": "Cointelegraph",
-    "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+    "name": "Stocktwits (Salus, Lookonchain, Chainalysis)",
+    "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/coin-stock-first-trading-test-since-christmas-attack-bybit/cNdAEiXRaBl"
    }
   },
   {
    "name": "Paraguay River · Asunción",
    "state": "Record level",
    "s": "var(--down)",
-   "note": "9.09 m Sat; govt sees crest above 9.5 m by Jan 5 (Latin Times).",
+   "note": "9.11 m Sat, above 1983 record 9.01 m; 11,700+ families sheltered.",
    "src": {
-    "name": "Latin Times",
-    "url": "https://www.latintimes.com/paraguay-river-record-flood-evacuations-603464"
+    "name": "Press TV (Ruptly, authorities)",
+    "url": "https://www.presstv.co.uk/Detail/2026/12/27/784163/paraguay-river-breaks-its-historic-record-and-leave-at-least-28-dead"
+   }
+  },
+  {
+   "name": "Far North Queensland coast",
+   "state": "Cyclone warning",
+   "s": "var(--down)",
+   "note": "BoM: Cape Melville to Cape Tribulation; landfall Mon morning.",
+   "src": {
+    "name": "EWN (BoM Advice 11)",
+    "url": "https://ewn.com.au/alerts/alert.aspx?alerturl=qld-tropical-cyclone-warning-cape-742269"
    }
   }
  ],
  "kpis": [
   {
-   "v": 49362.21,
+   "v": 49680,
    "fmt": "n",
-   "what": "$ Bitcoin ~21:56 UTC Sat, −0.99% 24h (FMP)",
+   "what": "$ Bitcoin Sun ~10:53 UTC, +1.78% 24h (crypto.news)",
    "c": "var(--c-crypto)",
    "src": {
-    "name": "Motley Fool (CoinGecko, FMP)",
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/26/crypto-market-today-dec-26-crypto-markets-show-signs-of-life-as-bitcoin-holds-near-usd50-000-heading-into-2027/"
+    "name": "crypto.news",
+    "url": "https://crypto.news/bitcoin-price-50000-pieverse-rally-weekend-watch"
    }
   },
   {
-   "v": 298.79,
+   "v": 229,
    "fmt": "n",
-   "what": "$M crypto liquidated in 24h; shorts 57.07% (Koin Bülteni)",
-   "c": "var(--c-crypto)",
-   "src": {
-    "name": "Koin Bülteni",
-    "url": "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-26-2026-296338.html"
-   }
-  },
-  {
-   "v": 3000,
-   "fmt": "n",
-   "what": "Kyiv apartment blocks without heating, per Zelensky (AFP)",
+   "what": "Russian drones launched overnight into Dec 27; 192 downed (Air Force)",
    "c": "var(--c-war)",
    "src": {
-    "name": "Gulf News (AFP)",
-    "url": "https://gulfnews.com/world/europe/zelensky-warns-of-possible-massive-russian-strikes-before-new-year-1.500796909"
+    "name": "NV (Ukrainian Air Force, regional officials)",
+    "url": "https://english.nv.ua/nation/russian-attacks-on-ukraine-overnight-into-dec-27-50671175.html"
    }
   },
   {
-   "v": 301,
+   "v": 4975,
    "fmt": "n",
-   "what": "Days since Hormuz closure began Feb 28 (straits.live)",
+   "what": "People who fled Gallabat, Sudan on Fri 25 Dec (IOM)",
    "c": "var(--c-war)",
    "src": {
-    "name": "straits.live (tracker)",
-    "url": "https://straits.live/"
+    "name": "Al Jazeera (IOM, Sudan MFA, Ethiopia)",
+    "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
    }
   },
   {
-   "v": 9.09,
+   "v": 9.11,
    "fmt": "n",
-   "what": "m Paraguay River at Asunción, Dec 26 a.m.; 1983 record 9.01 m",
+   "what": "m Paraguay River at Asunción Sat; 1983 record 9.01 m",
    "c": "var(--c-weather)",
    "src": {
-    "name": "Report.az (Latin Times)",
-    "url": "https://report.az/en/other-countries/paraguay-and-argentina-step-up-flood-response-as-paraguay-river-hits-record-high"
+    "name": "Press TV (Ruptly, authorities)",
+    "url": "https://www.presstv.co.uk/Detail/2026/12/27/784163/paraguay-river-breaks-its-historic-record-and-leave-at-least-28-dead"
+   }
+  },
+  {
+   "v": 7979,
+   "fmt": "n",
+   "what": "US flight delays late Sat; 402 cancellations (FlightAware)",
+   "c": "var(--c-weather)",
+   "src": {
+    "name": "Telangana Today (IANS, FlightAware, PowerOutage.us)",
+    "url": "https://telanganatoday.com/nearly-8-000-us-flights-delayed-amid-storm-fears"
    }
   },
   {
@@ -710,142 +624,142 @@
  "chain": [
   [
    "Thu 24 Dec",
-   "Treasury's Bessent: Iran lying about tanker mine hits (Stockcircle)"
+   "Treasury's Bessent says IRGC lying about tanker mine hits (JBizNews)"
   ],
   [
    "Fri 25 Dec",
-   "IRGC via IRNA: four tankers hit mines since early Fri (straits.live)"
+   "UKMTO: tanker hit by unknown projectile on inbound Hormuz transit (Defcon Level)"
   ],
   [
    "Sat 26 Dec",
-   "Iranian Navy: third tanker on fire in eastern strait (Tasnim)"
+   "UKMTO: projectile hits tanker engine room NE of Jubail; fire (JBizNews)"
   ],
   [
-   "Sat 26 Dec",
-   "Shipping groups to AFP: ships hit by drones and missiles (Stockcircle)"
+   "Sun 27 Dec",
+   "IRGC Navy: two tankers caught fire after hitting mines (Tasnim)"
   ]
  ],
  "coins": [
   {
    "sym": "BTC",
    "name": "Bitcoin",
-   "px": "$49,362.21",
-   "ch": -0.99,
+   "px": "$49,680",
+   "ch": 1.78,
    "cc": "#f7931a",
    "src": {
-    "name": "Motley Fool (CoinGecko, FMP)",
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/26/crypto-market-today-dec-26-crypto-markets-show-signs-of-life-as-bitcoin-holds-near-usd50-000-heading-into-2027/"
+    "name": "crypto.news",
+    "url": "https://crypto.news/bitcoin-price-50000-pieverse-rally-weekend-watch"
    },
-   "note": "FMP ~21:56 UTC Sat"
+   "note": "crypto.news ~10:53 UTC Sun"
   },
   {
    "sym": "ETH",
    "name": "Ethereum",
-   "px": "$1,575.82",
-   "ch": -0.76,
+   "px": "$1,593",
+   "ch": 2.0,
    "cc": "#8c9eff",
    "src": {
-    "name": "Motley Fool (CoinGecko, FMP)",
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/26/crypto-market-today-dec-26-crypto-markets-show-signs-of-life-as-bitcoin-holds-near-usd50-000-heading-into-2027/"
+    "name": "crypto.news",
+    "url": "https://crypto.news/bitcoin-price-50000-pieverse-rally-weekend-watch"
    },
-   "note": "FMP ~21:56 UTC Sat"
+   "note": "crypto.news ~10:53 UTC Sun"
   },
   {
    "sym": "XRP",
    "name": "XRP",
-   "px": "$0.8050",
-   "ch": -0.9,
+   "px": "$0.8067",
+   "ch": -0.97,
    "cc": "#9fb6c8",
    "src": {
-    "name": "Motley Fool (CoinGecko, FMP)",
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/26/crypto-market-today-dec-26-crypto-markets-show-signs-of-life-as-bitcoin-holds-near-usd50-000-heading-into-2027/"
+    "name": "CryptoHorseClub briefing (CoinGecko, Alternative.me)",
+    "url": "https://github.com/elixirevo/agentic-blog/releases/tag/post-2026-12-27-crypto-briefing"
    },
-   "note": "CoinGecko 21:17 UTC Sat"
+   "note": "CoinGecko 20:07 UTC Sat"
   },
   {
    "sym": "BNB",
    "name": "BNB",
-   "px": "$466.42",
-   "ch": 0.3,
+   "px": "$469",
+   "ch": 1.3,
    "cc": "#f3ba2f",
    "src": {
-    "name": "Motley Fool (CoinGecko, FMP)",
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/26/crypto-market-today-dec-26-crypto-markets-show-signs-of-life-as-bitcoin-holds-near-usd50-000-heading-into-2027/"
+    "name": "crypto.news",
+    "url": "https://crypto.news/bitcoin-price-50000-pieverse-rally-weekend-watch"
    },
-   "note": "CoinGecko 21:17 UTC Sat"
+   "note": "crypto.news ~10:53 UTC Sun"
   },
   {
    "sym": "SOL",
    "name": "Solana",
-   "px": "$60.15",
-   "ch": -1.97,
+   "px": "$60.34",
+   "ch": 1.0,
    "cc": "#14f195",
    "src": {
-    "name": "Motley Fool (CoinGecko, FMP)",
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/26/crypto-market-today-dec-26-crypto-markets-show-signs-of-life-as-bitcoin-holds-near-usd50-000-heading-into-2027/"
+    "name": "crypto.news",
+    "url": "https://crypto.news/bitcoin-price-50000-pieverse-rally-weekend-watch"
    },
-   "note": "FMP ~21:56 UTC Sat"
+   "note": "crypto.news ~10:53 UTC Sun"
   },
   {
    "sym": "DOGE",
    "name": "Dogecoin",
    "px": "$0.0492",
-   "ch": -2.5,
+   "ch": -1.55,
    "cc": "#c2a633",
    "src": {
-    "name": "The Company Chronicle (Coinbase Exchange)",
-    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-26-2026"
+    "name": "CryptoHorseClub briefing (CoinGecko, Alternative.me)",
+    "url": "https://github.com/elixirevo/agentic-blog/releases/tag/post-2026-12-27-crypto-briefing"
    },
-   "note": "Coinbase Exchange ~13:08 UTC Sat"
+   "note": "CoinGecko 20:07 UTC Sat"
   }
  ],
  "cstats": [
   [
-   "$51.3M",
-   "BTC liquidations 00:00–10:10 UTC Sat; longs $44.6M (Blockmetric)",
+   "$1.8T",
+   "Total crypto market value Sun, +1.33%; BTC dominance above 55.5% (crypto.news)",
    {
-    "name": "Altcoin Buzz (Blockmetric, Alternative.me)",
-    "url": "https://www.altcoinbuzz.io/why-is-crypto-down-today-as-bitcoin-slips-below-49k"
+    "name": "crypto.news",
+    "url": "https://crypto.news/bitcoin-price-50000-pieverse-rally-weekend-watch"
    }
   ],
   [
-   "625 BTC",
-   "Exchange net outflow; 24h volume $20.22B, −44.43% (TokenPost)",
+   "$119M",
+   "Short positions liquidated in 24h early in the Christmas rally (crypto.news)",
    {
-    "name": "TokenPost",
-    "url": "https://tokenpost.com/news/investing/82498"
+    "name": "crypto.news",
+    "url": "https://crypto.news/bitcoin-price-50000-pieverse-rally-weekend-watch"
    }
   ],
   [
-   "$1.792T",
-   "Total crypto market value ~15:16 UTC; BTC dominance 55.32% (CoinGecko)",
+   "+$281.7M",
+   "US spot BTC ETF net flow Dec 24; Fidelity $140.8M, BlackRock $135.7M (Farside)",
    {
-    "name": "News Today World (CoinGecko, Farside)",
-    "url": "https://newstodayworld.org/entertainment-news/2026/12/26/daily-crypto-news-december-26-2026/"
+    "name": "crypto.news",
+    "url": "https://crypto.news/bitcoin-price-50000-pieverse-rally-weekend-watch"
    }
   ],
   [
-   "+$51M",
-   "US crypto ETFs net, week to Dec 24, after −$842.6M prior week (Farside)",
+   "604,095 USDC",
+   "Frozen on Bybit from Coinbase-exploit-linked addresses (Salus)",
    {
-    "name": "News Today World (CoinGecko, Farside)",
-    "url": "https://newstodayworld.org/entertainment-news/2026/12/26/daily-crypto-news-december-26-2026/"
+    "name": "Stocktwits (Salus, Lookonchain, Chainalysis)",
+    "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/coin-stock-first-trading-test-since-christmas-attack-bybit/cNdAEiXRaBl"
    }
   ],
   [
-   "+$322.2M",
-   "US crypto ETF net flow, Dec 24 session (Farside)",
+   "$8.96B",
+   "2026 crypto exchange and service hack losses vs $2.73B in 2025 (Chainalysis)",
    {
-    "name": "News Today World (CoinGecko, Farside)",
-    "url": "https://newstodayworld.org/entertainment-news/2026/12/26/daily-crypto-news-december-26-2026/"
+    "name": "Stocktwits (Salus, Lookonchain, Chainalysis)",
+    "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/coin-stock-first-trading-test-since-christmas-attack-bybit/cNdAEiXRaBl"
    }
   ],
   [
-   "−$1.7B",
-   "US spot BTC ETF net flow December to date; November −$6.2B",
+   "13",
+   "CoinMarketCap Fear & Greed Sun; Alternative.me read 15 on Dec 26",
    {
-    "name": "News Today World (CoinGecko, Farside)",
-    "url": "https://newstodayworld.org/entertainment-news/2026/12/26/daily-crypto-news-december-26-2026/"
+    "name": "crypto.news",
+    "url": "https://crypto.news/bitcoin-price-50000-pieverse-rally-weekend-watch"
    }
   ]
  ],
@@ -855,13 +769,14 @@
    "name": "Robinhood",
    "badge": "Robinhood Chain · Bitstamp",
    "facts": [
-    "Tokenized NVDA 30-day volume $665.9M vs Coinbase NVDAc $1.1B, to Dec 22 (Dune via Benzinga)",
-    "Robinhood tokenized stock volume $2.0B in 30 days, −24.6% (Dune via Benzinga)"
+    "Dec 22 roadmap: quantum resistance across its crypto lineup by end of 2027 (Crowdfund Insider)",
+    "BTC, ETH and other ECDSA assets to be hardened by end of Q1 2027",
+    "Robinhood Chain to follow Arbitrum's transition"
    ],
    "sources": [
     {
-     "name": "Benzinga (Dune)",
-     "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64439432/coinbase-overtakes-robinhood-in-tokenized-nvidia-trading"
+     "name": "Crowdfund Insider",
+     "url": "https://www.crowdfundinsider.com/2026/12/332089-robinhood-markets-introduces-2027-roadmap-to-shield-bitcoin-and-crypto-holdings-against-quantum-computing-threats/"
     }
    ]
   },
@@ -869,18 +784,14 @@
    "name": "Coinbase",
    "badge": "Base · USDC",
    "facts": [
-    "Says deposit bug cost a 'small amount' of corporate cash; fixed (Cointelegraph)",
-    "MLM: ~$80M outflows, mostly USDC; swapped to ~38,000 ETH, 18.7M DAI",
-    "Tokenized stocks: $5.3B 30-day volume, +32.8%, 43% share (Dune via Benzinga)"
+    "~604,095 USDC from exploit-linked addresses frozen on Bybit, incl. ~150,985 on Base (Salus)",
+    "Coinbase says bug patched, no customer access; loss amount not disclosed",
+    "COIN first trades since the exploit on Mon 28 Dec (Stocktwits)"
    ],
    "sources": [
     {
-     "name": "Cointelegraph",
-     "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
-    },
-    {
-     "name": "Benzinga (Dune)",
-     "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64439432/coinbase-overtakes-robinhood-in-tokenized-nvidia-trading"
+     "name": "Stocktwits (Salus, Lookonchain, Chainalysis)",
+     "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/coin-stock-first-trading-test-since-christmas-attack-bybit/cNdAEiXRaBl"
     }
    ]
   },
@@ -888,49 +799,67 @@
    "name": "Wall Street rails",
    "badge": "Banks · ETFs · custody",
    "facts": [
-    "IBIT short interest hit a record in December (JPMorgan via Crypto Economy)",
-    "21Shares to liquidate six US crypto ETFs; ProShares closing 11 funds Jan 4–5 (Hodl Press)",
-    "SEC staff letters Dec 15, 18 opened share-tokenization paths for WisdomTree, Equiniti"
+    "Spot BTC ETFs took $281.7M net Dec 24; Fidelity, BlackRock 98%+ of it (Farside)",
+    "Treasury introduced GENIUS Act final rule on state stablecoin issuers (AMBCrypto)",
+    "No new ETF flow data until Mon 28 Dec; US markets closed (briefing)"
    ],
    "sources": [
     {
-     "name": "Crypto Economy (BlockBoard)",
-     "url": "https://crypto-economy.com/generational-bottom-or-bear-trap-bitcoin-faces-a-short-squeeze-amid-extreme-fear/"
+     "name": "crypto.news",
+     "url": "https://crypto.news/bitcoin-price-50000-pieverse-rally-weekend-watch"
     },
     {
-     "name": "CryptoHorseClub briefing (PlainBTC, AureaSwap)",
-     "url": "https://github.com/elixirevo/agentic-blog/releases/tag/post-2026-12-26-crypto-briefing"
+     "name": "AMBCrypto (Alternative.me)",
+     "url": "https://ambcrypto.com/crypto-fear-greed-index-rises-to-15-but-is-bitcoins-sentiment-actually-recovering/"
+    },
+    {
+     "name": "CryptoHorseClub briefing (CoinGecko, Alternative.me)",
+     "url": "https://github.com/elixirevo/agentic-blog/releases/tag/post-2026-12-27-crypto-briefing"
     }
    ]
   }
  ],
  "wx": [
   {
+   "id": "wx-qld",
+   "icon": "trop",
+   "sev": "hi",
+   "lat": -15.47,
+   "lon": 145.25,
+   "place": "Australia · Far North Queensland",
+   "title": "BoM: Tropical Low 04U to become cyclone Owen and cross coast Mon morning between Cape Melville and Cape Tribulation",
+   "text": "Gusts to 120 km/h; life-threatening flash flooding possible Cape Flattery to Wujal Wujal (BoM).",
+   "src": {
+    "name": "EWN (BoM Advice 11)",
+    "url": "https://ewn.com.au/alerts/alert.aspx?alerturl=qld-tropical-cyclone-warning-cape-742269"
+   }
+  },
+  {
    "id": "wx-ec",
    "icon": "snow",
-   "sev": "md",
-   "lat": 40.71,
-   "lon": -74.01,
-   "place": "US · Mid-Atlantic to New England",
-   "title": "NWS: low may intensify Sun night with heavy rain, high winds on East Coast, wintry mix in Northeast",
-   "text": "Showers and thunderstorms in southern states over the weekend (NWS via BBC).",
+   "sev": "hi",
+   "lat": 42.36,
+   "lon": -71.06,
+   "place": "US · New England, New York",
+   "title": "NWS high wind warning for eastern Massachusetts Mon 10 a.m.–10 p.m.; flood watches CT, MA, RI and NY area",
+   "text": "Winter storm warnings in Catskills, Adirondacks: up to 16 in of snow (NWS via The Watchers).",
    "src": {
-    "name": "The Star Kenya (BBC, FlightAware, NWS)",
-    "url": "https://www.the-star.co.ke/news/world/2026-12-26-us-storm-continues-to-disrupt-holiday-travel"
+    "name": "The Watchers (NWS, WPC)",
+    "url": "https://watchers.news/2026/12/27/major-noreaster-forecast-to-bring-heavy-rain-from-washington-to-boston-and-heavy-snow-inland-u-s/"
    }
   },
   {
    "id": "wx-nj",
    "icon": "flood",
-   "sev": "lo",
-   "lat": 40.06,
-   "lon": -74.41,
-   "place": "US · New Jersey · N. California coast",
-   "title": "NWS flood warning in New Jersey to Sat evening; coastal flood warnings on Humboldt coast through weekend",
-   "text": "Per BBC reporting of NWS warnings.",
+   "sev": "md",
+   "lat": 40.88,
+   "lon": -74.23,
+   "place": "US · New Jersey · Passaic River",
+   "title": "Passaic River at Little Falls 9.62 ft Sun 08:45 UTC, above major flood threshold",
+   "text": "WPC: 2–3 in of rain, locally 4 in, for coastal New England to Tue (The Watchers).",
    "src": {
-    "name": "The Star Kenya (BBC, FlightAware, NWS)",
-    "url": "https://www.the-star.co.ke/news/world/2026-12-26-us-storm-continues-to-disrupt-holiday-travel"
+    "name": "The Watchers (NWS, WPC)",
+    "url": "https://watchers.news/2026/12/27/major-noreaster-forecast-to-bring-heavy-rain-from-washington-to-boston-and-heavy-snow-inland-u-s/"
    }
   },
   {
@@ -940,96 +869,68 @@
    "lat": -25.28,
    "lon": -57.64,
    "place": "Paraguay · Asunción",
-   "title": "Paraguay River 9.09 m at Asunción Dec 26 morning; forecast may exceed 9.5 m",
-   "text": "~11,600 families evacuated in Asunción; 45,475 families affected nationwide (Presidency).",
+   "title": "Paraguay River 9.11 m at Asunción Sat, above 1983 record; at least 28 dead",
+   "text": "11,700+ Asunción families in shelters; 45,000+ families affected nationwide (Press TV).",
    "src": {
-    "name": "The Asunción Times (ANNP, Presidency)",
-    "url": "https://asunciontimes.com/paraguay-news/national-news/paraguay-river-in-asuncion-extends-1983-record-to-9-09-metres-families-re-evacuated/"
+    "name": "Press TV (Ruptly, authorities)",
+    "url": "https://www.presstv.co.uk/Detail/2026/12/27/784163/paraguay-river-breaks-its-historic-record-and-leave-at-least-28-dead"
    }
   },
   {
-   "id": "wx-ar",
+   "id": "wx-py2",
    "icon": "flood",
    "sev": "md",
-   "lat": -25.29,
-   "lon": -57.72,
-   "place": "Argentina · Clorinda, Formosa",
-   "title": "Water seeping through Clorinda flood embankments; 1,233 families evacuated",
-   "text": "15,000+ sandbags used; 10,000+ displaced across Litoral region (Report.az).",
+   "lat": -26.19,
+   "lon": -58.14,
+   "place": "Paraguay · Alberdi",
+   "title": "Voluntary evacuation ordered for all ~7,500 residents of Alberdi",
+   "text": "Army's Gen. Manuel Rodríguez says a 48-hour window remains (GSM Global).",
    "src": {
-    "name": "Report.az (Latin Times)",
-    "url": "https://report.az/en/other-countries/paraguay-and-argentina-step-up-flood-response-as-paraguay-river-hits-record-high"
+    "name": "GSM Global (Paraguay Presidency, Army)",
+    "url": "https://gsmglobalnews.com/article/d20261227-bfrc14.html"
    }
   },
   {
    "id": "wx-br",
    "icon": "heat",
    "sev": "hi",
-   "lat": -22.91,
-   "lon": -43.17,
+   "lat": -15.79,
+   "lon": -47.88,
    "place": "Brazil · 16 states + DF",
-   "title": "INMET red heat alert to 6 p.m. Mon 28 Dec; Rio forecast 41 °C Sat",
-   "text": "Orange storm alert Rio Grande do Sul to noon Sat, 30–60 mm/h; yellow alerts in 18 states.",
+   "title": "INMET red heat alert to 6 p.m. Mon 28 Dec; orange storm alert in five southern states Sun",
+   "text": "Storm alert: 30–60 mm/h rain, 60–100 km/h winds, hail in PR, SC, RS, SP, MS (INMET).",
    "src": {
-    "name": "Rio Times expat guide (INMET)",
-    "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-saturday-december-26-2026/"
-   }
-  },
-  {
-   "id": "wx-pnw",
-   "icon": "snow",
-   "sev": "md",
-   "lat": 40.8,
-   "lon": -124.16,
-   "place": "US · Pacific Northwest, N. California",
-   "title": "Rain returns to N. California after Sun break; gusts over 50 mph in Humboldt, Del Norte Sat",
-   "text": "Oregon, Washington: heavy rain, mountain snow, coastal flooding (KRCR); SEA 77 delays Sat.",
-   "src": {
-    "name": "KRCR (FlightAware)",
-    "url": "https://krcrtv.com/news/local/winter-storms-bring-rainy-end-to-2026-as-flight-disruptions-mount-nationwide"
-   }
-  },
-  {
-   "id": "wx-uk",
-   "icon": "snow",
-   "sev": "lo",
-   "lat": 30.07,
-   "lon": 79.02,
-   "place": "India · Uttarakhand, Delhi",
-   "title": "Uttarakhand on high alert for heavy rain and snow from Dec 27; IMD yellow alert in Delhi",
-   "text": "Srinagar flights suspended second day, 40 canceled (PTI via Outlook India).",
-   "src": {
-    "name": "Outlook India live (PTI)",
-    "url": "https://www.outlookindia.com/national/breaking-news-live-updates-sheikh-hasina-bangladesh-return-meghalaya-mine-blast-delhi-cold-wave-fog-up-election-2027-dec-26"
+    "name": "Rio Times expat guide (INMET, central banks)",
+    "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-sunday-december-27-2026/"
    }
   }
  ],
  "wxside": [
   {
-   "k": "ENSO",
-   "v": "El Niño",
-   "sub": "UN: strongest since modern records began in 1950 (ThisDay)",
+   "k": "Active cyclone",
+   "v": "04U → Owen",
+   "sub": "BoM: 270 km NNE of Cooktown 10 a.m. AEST Sun",
    "src": {
-    "name": "ThisDay (AFP, ANNP)",
-    "url": "https://www.thisdaylive.com/2026/12/26/floods-push-paraguay-river-to-43-year-high-kill-28/"
+    "name": "EWN (BoM Advice 11)",
+    "url": "https://ewn.com.au/alerts/alert.aspx?alerturl=qld-tropical-cyclone-warning-cape-742269"
    }
   },
   {
-   "k": "US outage peak",
-   "v": "260,132",
-   "sub": "Customers, 2:45 a.m. CST Fri (Electric Choice via Karmactive)",
+   "k": "Peak gusts",
+   "v": "65 mph",
+   "sub": "Eastern Massachusetts Mon, NWS Boston (The Watchers)",
    "src": {
-    "name": "Karmactive (Electric Choice, Outage Pro)",
-    "url": "https://www.karmactive.com/christmas-day-power-outages-maine-2026"
+    "name": "The Watchers (NWS, WPC)",
+    "url": "https://watchers.news/2026/12/27/major-noreaster-forecast-to-bring-heavy-rain-from-washington-to-boston-and-heavy-snow-inland-u-s/"
    }
   },
   {
    "k": "Paraguay River",
-   "v": "9.09 m",
-   "sub": "Asunción, morning Dec 26; 1983 record 9.01 m (Latin Times)",
+   "v": "9.11 m",
+   "sub": "Asunción, Sat 26 Dec; 1983 record 9.01 m (Press TV)",
    "src": {
-    "name": "Report.az (Latin Times)",
-    "url": "https://report.az/en/other-countries/paraguay-and-argentina-step-up-flood-response-as-paraguay-river-hits-record-high"
+    "name": "Press TV (Ruptly, authorities)",
+    "url": "https://www.presstv.co.uk/Detail/2026/12/27/784163/paraguay-river-breaks-its-historic-record-and-leave-at-least-28-dead"
    }
   }
  ],
@@ -1042,39 +943,39 @@
    "place": "Hormuz · Gaza · Lebanon",
    "stats": [
     [
-     "1+",
-     "killed in strike south of Beirut (Lebanese security sources via SCMP)"
+     "9",
+     "killed in Gaza Sat incl. a child (Palestinian Civil Defense via Reuters)"
     ],
     [
-     "11",
-     "killed in Gaza strikes Sat incl. a child (Gaza civil defence via IJR)"
+     "57+",
+     "killed in Gaza since Dec 10 (Palestinian health officials via Reuters)"
     ]
    ],
    "facts": [
-    "IDF says it killed Hezbollah chief of staff Abu Issa south of Beirut (dpa)",
-    "Gaza City: strike on Hamas West Bank chief al-Awiwi; IDF yet to confirm (IJR)",
-    "Kataib Hezbollah claimed Thursday attack on a US base in Kuwait (Pakistan Today)"
+    "Hezbollah confirms commander Abu Issa killed in strike south of Beirut (Protothema)",
+    "Hamas confirms West Bank leadership member Shakib al-Awiwi killed (Irish Times)",
+    "IRGC Navy: two tankers hit mines Sunday; UKMTO: tanker hit off Jubail Sat"
    ],
    "sources": [
     {
-     "name": "Tasnim (Iranian Navy)",
-     "url": "https://www.tasnimnews.ir/en/news/2026/12/26/3781404/another-tanker-strikes-sea-mine-in-strait-of-hormuz"
+     "name": "Protothema (Hezbollah statement)",
+     "url": "https://en.protothema.gr/2026/12/27/hezbollah-confirms-its-top-military-commander-was-killed-in-an-israeli-strike-south-of-beirut/"
     },
     {
-     "name": "Yahoo News (dpa)",
-     "url": "https://www.yahoo.com/news/world/articles/israel-says-killed-hezbollah-chief-221825265.html"
+     "name": "Irish Times (Reuters, Palestinian Civil Defense)",
+     "url": "https://www.irishtimes.com/world/2026/12/27/israeli-strikes-in-gaza-kill-nine-including-child-and-hamas-says-official-killed/"
     },
     {
-     "name": "VINnews (IDF)",
-     "url": "https://vinnews.com/2026/12/26/israel-targets-senior-hezbollah-and-hamas-commanders-in-separate-strikes/"
+     "name": "Tasnim (IRGC Navy)",
+     "url": "https://www.tasnimnews.ir/en/news/2026/12/27/3782283/two-tankers-catch-fire-in-strait-of-hormuz"
     },
     {
-     "name": "IJR (Palestinian media, Gaza civil defence)",
-     "url": "https://ijr.com/discover/hamas-west-bank-chief-killed-in-gaza-935f5303"
+     "name": "JBizNews (UKMTO, IRNA)",
+     "url": "https://jbiznews.com/tanker-ablaze-off-jubail-iran-claims-mine-hits-near-hormuz-december-27/"
     },
     {
-     "name": "Pakistan Today (Reuters, agencies)",
-     "url": "https://pakistantoday.com.pk/2026/12/26/four-tankers-caught-fire-after-hitting-mines-near-strait-of-hormuz"
+     "name": "Al Jazeera (IDF, NNA, Reuters)",
+     "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut"
     }
    ]
   },
@@ -1083,42 +984,34 @@
    "name": "Russia · Ukraine",
    "lat": 48.74,
    "lon": 37.58,
-   "place": "Kyiv · Zaporizhzhia · Perm",
+   "place": "Kryvyi Rih · Kremenchuk · Kyiv",
    "stats": [
     [
-     "4 / 25",
-     "killed / injured since truce ended (regional officials via Kyiv Independent)"
+     "229 / 192",
+     "drones launched / downed overnight into Dec 27 (Ukrainian Air Force)"
     ],
     [
-     "11",
-     "ballistic missiles fired after truce, Zelensky said (AFP)"
+     "4 / 12",
+     "killed / injured by 11:00 Sun, Zelensky said (Euromaidan)"
     ]
    ],
    "facts": [
-    "Klitschko: Kyiv east bank without water after facility hit (PinkNews)",
-    "Zelensky warns of possible massive strike before New Year (AFP)",
-    "Next 48-h truces from Dec 30 and Jan 5, 11:01 p.m. Kyiv (Al Jazeera)"
+    "Kryvyi Rih energy facility hit in two waves of jet drones (Vilkul via NV)",
+    "Zelensky cites HUR: Russia preparing new massive strike before year-end (Euromaidan)",
+    "Next 48-hour pause begins late Dec 30 (Euromaidan)"
    ],
    "sources": [
     {
-     "name": "Kyiv Independent (regional officials, Air Force)",
-     "url": "https://kyivindependent.com/russian-attacks-across-ukraine-kill-4-injure-25-as-moscow-targets-energy-infrastructure-in-kyiv/"
+     "name": "NV (Ukrainian Air Force, regional officials)",
+     "url": "https://english.nv.ua/nation/russian-attacks-on-ukraine-overnight-into-dec-27-50671175.html"
     },
     {
-     "name": "Gulf News (AFP)",
-     "url": "https://gulfnews.com/world/europe/zelensky-warns-of-possible-massive-russian-strikes-before-new-year-1.500796909"
+     "name": "Euromaidan Press (Zelensky, Kyiv city)",
+     "url": "https://euromaidanpress.com/2026/12/27/russia-sent-mostly-jet-drones-at-ukraine-overnight-what-kyivs-intelligence-expects-before-new-year-is-worse/"
     },
     {
-     "name": "112.ua (Espreso.tv)",
-     "url": "https://112.ua/en/vibuhi-v-permi-26-grudna-ataka-vidbita-aeroport-bolsoe-savino-zakrito-207252"
-    },
-    {
-     "name": "Al Jazeera (AFP, Reuters)",
-     "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
-    },
-    {
-     "name": "PinkNews (Klitschko, DTEK, SES)",
-     "url": "https://www.thepinknews.com/2026/12/26/kyiv-missile-attack-2026/"
+     "name": "Ukrinform (Ukrenergo)",
+     "url": "https://www.ukrinform.net/rubric-economy/4199233-power-outage-schedules-to-be-in-effect-in-most-ukrainian-regions-on-sunday.html"
     }
    ]
   },
@@ -1127,42 +1020,26 @@
    "name": "Africa · Sudan",
    "lat": 14.03,
    "lon": 35.38,
-   "place": "Gedaref · Gallabat · Blue Nile",
+   "place": "Gedaref · Gallabat · Basunda",
    "stats": [
     [
-     "3",
-     "killed by drone strike on Gedaref house Fri (hospital source via AFP)"
+     "4,975",
+     "fled Gallabat on Fri 25 Dec (IOM)"
     ],
     [
-     "Mon 28",
-     "UNSC emergency briefing (SUNA via Dawan)"
+     "5,750",
+     "displaced in Basunda locality since Dec 5 (IOM)"
     ]
    ],
    "facts": [
-    "US State Dept urges halt and end to outside support (Sudan Tribune)",
-    "Army: RSF advance halted near Kunaina, Basunda locality (Sudan Tribune)",
-    "Sudan adviser: 107 drones from Ethiopia hit 5 cities; Ethiopia rejects blame (Al Jazeera)"
+    "Army says it repelled RSF attack on Gallabat; RSF claims the town (Al Jazeera)",
+    "Sudan FM called Ethiopia's actions a declaration of war Sat (Al Jazeera)",
+    "Ethiopia calls for immediate ceasefire and negotiated settlement (Al Jazeera)"
    ],
    "sources": [
     {
-     "name": "Sudan Tribune (US State Dept)",
-     "url": "https://sudantribune.com/article/322773"
-    },
-    {
-     "name": "Sudan Tribune (field military sources)",
-     "url": "https://sudantribune.com/article/322764"
-    },
-    {
-     "name": "Al Jazeera (Sudanese officials, Ethiopia MFA)",
-     "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border"
-    },
-    {
-     "name": "Kuwait Times (AFP)",
-     "url": "https://kuwaittimes.com/article/56180/world/three-killed-as-sudan-army-says-rsf-attacked-from-ethiopia/"
-    },
-    {
-     "name": "Dawan Africa (Ethiopia MFA, SUNA)",
-     "url": "https://www.dawan.africa/news/ethiopia-denies-links-to-rsf-attacks-in-eastern-sudan"
+     "name": "Al Jazeera (IOM, Sudan MFA, Ethiopia)",
+     "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
     }
    ]
   },
@@ -1174,31 +1051,31 @@
    "place": "Taiwan Strait",
    "stats": [
     [
-     "1",
-     "PLA aircraft, 6 a.m. Dec 25 – 6 a.m. Dec 26; none entered ADIZ (MND)"
+     "0",
+     "PLA aircraft, 6 a.m. Dec 26 – 6 a.m. Dec 27 (MND)"
     ],
     [
-     "5 · 4",
+     "5 · 3",
      "PLAN ships · official ships, same period (MND)"
     ]
    ],
    "facts": [
-    "Month to date: aircraft tracked 139 times, ships 206 times (MND via Taiwan News)",
-    "Dec 25 report: 7 aircraft, 8 PLAN ships, 5 official ships (MND)",
-    "Busiest day this month: Dec 5, 23 sorties (MND via Taiwan Times)"
+    "December through Dec 26: 145 PLA aircraft sorties, 117 entered ADIZ (MND via Taiwan Times)",
+    "Busiest day this month: Dec 5, 23 sorties (MND via Taiwan Times)",
+    "2026 sorties through Dec 26: 2,700 (PLA Tracker, MND data)"
    ],
    "sources": [
     {
-     "name": "Taiwan News (MND)",
-     "url": "https://www.taiwannews.com.tw/news/6493233"
-    },
-    {
-     "name": "Taiwan MND Air Force Command",
-     "url": "https://air.mnd.gov.tw/EN/News/News_Detail.aspx?CID=214&ID=59494"
+     "name": "Defcon Level (Taiwan MND)",
+     "url": "https://www.defconlevel.com/alert/2026-12-27-taiwan-ministry-of-national-defense-5-plan-ships-and-3-official-ships-detected-around-taiwan"
     },
     {
      "name": "The Taiwan Times (MND)",
      "url": "https://thetaiwantimes.com/en/world-view/strait/2026-12"
+    },
+    {
+     "name": "PLA Tracker (MND data)",
+     "url": "https://pla-tracker.skyfaring.net/en/"
     }
    ]
   }
@@ -1210,168 +1087,150 @@
    "place": "Beirut · Washington",
    "lat": 33.89,
    "lon": 35.5,
-   "headline": "Israeli official says US was notified in advance of strike on Hezbollah chief of staff; first strike on greater Beirut since June 19 ceasefire (dpa)",
+   "headline": "Israel notified the US in advance of strike on Hezbollah commander; no public US statement reported (CBS)",
    "src": {
-    "name": "Yahoo News (dpa)",
-    "url": "https://www.yahoo.com/news/world/articles/israel-says-killed-hezbollah-chief-221825265.html"
+    "name": "CBS News (IDF, AFP)",
+    "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/"
    }
   },
   {
    "id": "d-cease",
    "layer": "diplo",
    "place": "Kyiv · Moscow",
-   "lat": 55.75,
-   "lon": 37.62,
-   "headline": "Kremlin says Putin received no concrete proposal to extend truce; next 48-h pauses set for Dec 30 and Jan 5 (Al Jazeera)",
+   "lat": 50.45,
+   "lon": 30.52,
+   "headline": "Zelensky says HUR reports Russia stockpiling missiles for year-end; next 48-hour pause begins late Dec 30 (Euromaidan)",
    "src": {
-    "name": "Al Jazeera (AFP, Reuters)",
-    "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
-   }
-  },
-  {
-   "id": "d-ussd",
-   "layer": "diplo",
-   "place": "Washington",
-   "lat": 38.89,
-   "lon": -77.05,
-   "headline": "US State Department's Bureau of African Affairs urges immediate end to Sudan border hostilities and to support from neighbours (Sudan Tribune)",
-   "src": {
-    "name": "Sudan Tribune (US State Dept)",
-    "url": "https://sudantribune.com/article/322773"
+    "name": "Euromaidan Press (Zelensky, Kyiv city)",
+    "url": "https://euromaidanpress.com/2026/12/27/russia-sent-mostly-jet-drones-at-ukraine-overnight-what-kyivs-intelligence-expects-before-new-year-is-worse/"
    }
   },
   {
    "id": "d-etsd",
    "layer": "diplo",
-   "place": "Port Sudan · UN New York",
+   "place": "Port Sudan · Addis Ababa",
    "lat": 19.62,
    "lon": 37.22,
-   "headline": "Sudan asks AU and Arab League for emergency meetings; acting UN envoy says Security Council meets Monday (MEE)",
+   "headline": "Sudan's foreign ministry accuses Ethiopia of military intervention; Ethiopia says it will prevent attacks from its soil (Al Jazeera)",
    "src": {
-    "name": "Middle East Eye",
-    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/drone-strikes-kill-three-sudan-army-says-rsf-attacked-ethiopia"
+    "name": "Al Jazeera (IOM, Sudan MFA, Ethiopia)",
+    "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
    }
   },
   {
-   "id": "d-etmfa",
+   "id": "d-mxcu",
    "layer": "diplo",
-   "place": "Addis Ababa",
-   "lat": 9.03,
-   "lon": 38.74,
-   "headline": "Ethiopia's foreign ministry rejects Sudan's accusations, offers good offices for dialogue and calls for ceasefire (Defense Post)",
+   "place": "Mexico City · Havana",
+   "lat": 19.43,
+   "lon": -99.13,
+   "headline": "Mexico's Morena party demands end to US embargo of Cuba and rejects military intervention (Rio Times)",
    "src": {
-    "name": "The Defense Post (SUNA)",
-    "url": "https://thedefensepost.com/2026/12/26/sudan-calls-rsf-border-attack-a-declaration-of-war-by-ethiopia/"
+    "name": "Rio Times Big Read Mexico",
+    "url": "https://www.riotimesonline.com/the-big-read-mexico-27-december-2026/"
+   }
+  },
+  {
+   "id": "d-brstf",
+   "layer": "diplo",
+   "place": "Brasília",
+   "lat": -15.79,
+   "lon": -47.88,
+   "headline": "Brazil's prosecutor-general asks STF chief to reassign Banco Master case; no ruling as of Dec 27 (Rio Times)",
+   "src": {
+    "name": "Rio Times Big Read Brazil",
+    "url": "https://www.riotimesonline.com/the-big-read-brazil-27-december-2026/"
    }
   }
  ],
  "latam": [
   {
    "id": "l-py",
-   "place": "Asunción",
+   "place": "Asunción · Alberdi",
    "flag": "Paraguay",
    "lat": -25.28,
    "lon": -57.64,
-   "headline": "Paraguay River at record 9.09 m in Asunción; Alberdi begins evacuating its 7,500 people",
+   "headline": "Paraguay River reaches 9.11 m at Asunción; all ~7,500 Alberdi residents told to evacuate",
    "facts": [
-    "Govt projects crest above 9.5 m in Asunción between Dec 26 and Jan 5 (Latin Times)",
-    "~11,600 Asunción families evacuated; city sees up to 20,000 by year-end (Asunción Times)",
-    "At least 28 dead since Dec 8 (Gen. Manuel Rodriguez to AFP)",
-    "Presidency: 45,475 families affected nationwide"
+    "At least 28 dead, per authorities (Press TV)",
+    "11,700+ Asunción families in temporary shelters (Press TV)",
+    "38 Brazilian military firefighters assisting (GSM Global)"
    ],
    "sources": [
     {
-     "name": "The Asunción Times (ANNP, Presidency)",
-     "url": "https://asunciontimes.com/paraguay-news/national-news/paraguay-river-in-asuncion-extends-1983-record-to-9-09-metres-families-re-evacuated/"
+     "name": "Press TV (Ruptly, authorities)",
+     "url": "https://www.presstv.co.uk/Detail/2026/12/27/784163/paraguay-river-breaks-its-historic-record-and-leave-at-least-28-dead"
     },
     {
-     "name": "Latin Times",
-     "url": "https://www.latintimes.com/paraguay-river-record-flood-evacuations-603464"
-    },
-    {
-     "name": "Jamaica Observer (AFP)",
-     "url": "https://www.jamaicaobserver.com/2026/12/26/paraguay-evacuates-town-7500-amid-floods-linked-el-nino/"
-    },
-    {
-     "name": "Report.az (Latin Times)",
-     "url": "https://report.az/en/other-countries/paraguay-and-argentina-step-up-flood-response-as-paraguay-river-hits-record-high"
+     "name": "GSM Global (Paraguay Presidency, Army)",
+     "url": "https://gsmglobalnews.com/article/d20261227-bfrc14.html"
     }
    ]
   },
   {
    "id": "l-br",
-   "place": "Rio de Janeiro · Brasília",
+   "place": "Brasília · Rio de Janeiro",
    "flag": "Brazil",
-   "lat": -22.91,
-   "lon": -43.17,
-   "headline": "INMET red heat alert in 16 states and DF to Monday; Rio forecast 41 °C Saturday",
+   "lat": -15.79,
+   "lon": -47.88,
+   "headline": "Prosecutor-General Gonet asks STF to take Banco Master case from Justice Mendonça",
    "facts": [
-    "Yellow storm alerts in 18 states Sat incl. São Paulo, Rio, Minas Gerais (Rio Times)",
-    "Ibovespa 166,987.43, +0.63% at last close (Rio Times Pulse)",
-    "Markets closed for the weekend; trading resumes Mon Dec 28"
+    "STF in duty-only recess until Jan 6; no Fachin ruling yet (Rio Times)",
+    "INMET red heat alert in 16 states and DF to Mon evening",
+    "Selic 13.75%; PTAX 5.6779 reais per US$ Dec 24 (Rio Times)"
    ],
    "sources": [
     {
-     "name": "Rio Times expat guide (INMET)",
-     "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-saturday-december-26-2026/"
+     "name": "Rio Times Big Read Brazil",
+     "url": "https://www.riotimesonline.com/the-big-read-brazil-27-december-2026/"
     },
     {
-     "name": "Rio Times Latin American Pulse",
-     "url": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-december-26-2026/"
-    },
-    {
-     "name": "Rio Times Rio brief",
-     "url": "https://www.riotimesonline.com/rio-de-janeiro-daily-brief-for-saturday-december-26-2026/"
+     "name": "Rio Times expat guide (INMET, central banks)",
+     "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-sunday-december-27-2026/"
     }
    ]
   },
   {
-   "id": "l-ar",
-   "place": "Buenos Aires · northern provinces",
-   "flag": "Argentina",
-   "lat": -24.79,
-   "lon": -65.41,
-   "headline": "Northern provinces incl. Salta, Jujuy, Tucumán lost power Dec 23, second blackout in a week (Página 12)",
+   "id": "l-co",
+   "place": "Tibú · Arauca",
+   "flag": "Colombia",
+   "lat": 8.64,
+   "lon": -72.74,
+   "headline": "Drone attack hit Tibú army cantonment Dec 23; no injuries in first count, no group named",
    "facts": [
-    "ATE airport strike on hold 15 days; talks Mon Jan 4 (Rio Times)",
-    "BCRA reference 1,629.93 pesos per US$; blue 1,705",
-    "Bank branches closed Dec 31, reopen Jan 4 (BCRA)"
+    "Soldier killed by explosive on Saravena–Arauca road Dec 21 (Rio Times)",
+    "Central bank rate 12.50%; November inflation 6.62% y/y"
    ],
    "sources": [
     {
-     "name": "Rio Times Latin American Pulse",
-     "url": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-december-26-2026/"
+     "name": "Rio Times Defense Monitor",
+     "url": "https://www.riotimesonline.com/latin-america-defense-monitor-december-20-26-2026/"
     },
     {
-     "name": "Rio Times expat guide (INMET)",
-     "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-saturday-december-26-2026/"
+     "name": "Rio Times expat guide (INMET, central banks)",
+     "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-sunday-december-27-2026/"
     }
    ]
   },
   {
    "id": "l-reg",
-   "place": "Lima · Quito · Bogotá · Santiago",
+   "place": "Buenos Aires · Quito · Santiago · Lima",
    "flag": "Region",
-   "lat": -12.05,
-   "lon": -77.04,
-   "headline": "Peru mudslide killed at least 73 this week and Ecuador landslides at least 17, AFP reports",
+   "lat": -34.6,
+   "lon": -58.38,
+   "headline": "Regional roundup: Argentina airport strike on hold; Ecuador state of exception continues",
    "facts": [
-    "Peru: at least 73 dead; Ecuador: at least 17 dead (AFP via Jamaica Observer)",
-    "Colombia central bank raised rate to 12.50% on Dec 18 (Rio Times)",
-    "Chile: 19 Mapocho farm intakes shut after Los Bronces discharges (La Tercera)"
+    "Argentina: ATE airport strike paused 15 days, talks Jan 4; official peso 1,629.93/US$",
+    "Ecuador: 60-day state of exception in seven provinces from Dec 15 (Rio Times)",
+    "Chile: markets price 38.8% odds of a January rate rise (Rio Times)"
    ],
    "sources": [
     {
-     "name": "Jamaica Observer (AFP)",
-     "url": "https://www.jamaicaobserver.com/2026/12/26/paraguay-evacuates-town-7500-amid-floods-linked-el-nino/"
+     "name": "Rio Times expat guide (INMET, central banks)",
+     "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-sunday-december-27-2026/"
     },
     {
-     "name": "Rio Times Latin American Pulse",
-     "url": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-december-26-2026/"
-    },
-    {
-     "name": "Rio Times expat guide (INMET)",
-     "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-saturday-december-26-2026/"
+     "name": "Rio Times Defense Monitor",
+     "url": "https://www.riotimesonline.com/latin-america-defense-monitor-december-20-26-2026/"
     }
    ]
   }
@@ -1401,6 +1260,6 @@
    33.79
   ],
   "to": [],
-  "label": "IDF says it killed Hezbollah chief of staff south of Beirut; MEA cancels Sunday flights (dpa, DW)"
+  "label": "Hezbollah confirms top military commander killed in Israeli strike south of Beirut (Protothema)"
  }
 }
