@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "Sun 27 Dec 2026 · 11:47 CT",
-  "updated": "2026-12-27T17:50:39Z",
+  "edition": "Sun 27 Dec 2026 · 15:47 CT",
+  "updated": "2026-12-27T21:50:44Z",
   "sweep_hours_ct": [
    5,
    11,
@@ -12,20 +12,81 @@
  },
  "stories": [
   {
-   "id": "lb-abuissa",
+   "id": "hz-1222",
    "layer": "news",
-   "place": "Dohat al-Hoss, south of Beirut, Lebanon",
-   "lat": 33.79,
-   "lon": 35.55,
-   "when": "Strike Sat 26 Dec; confirmed Sun 27 Dec",
-   "headline": "Hezbollah confirms its top military commander, known as Abu Issa, was killed in Israeli strike south of Beirut",
+   "place": "Strait of Hormuz · off Jubail, Saudi Arabia",
+   "lat": 26.4,
+   "lon": 56.5,
+   "when": "Fri 25 – Sun 27 Dec, latest 19:02 UTC Sun",
+   "headline": "UKMTO says a tanker was struck by an unknown projectile 18 nm northeast of Khasab, Oman, Sunday; crew safe",
    "facts": [
-    "Hezbollah named him Mohammed Ali Sharaf, 55; funeral 2:30 p.m. Sunday (Protothema, Euronews)",
-    "Hezbollah suspended Sunday's road sit-in near Beirut airport for the funeral (Euronews)",
-    "IDF: he became chief of staff in Nov 2025, replacing Tabatabai (Euronews)",
-    "Israel notified the US in advance; IDF on alert for retaliation (CBS)"
+    "UKMTO 273-26: inbound tanker hit 19:02 UTC; no environmental impact reported (Defcon Level)",
+    "Earlier Sun, Iran's army and IRGC said four tankers hit mines or explosions near the strait",
+    "US Treasury's Bessent said IRGC leadership is lying over mine claims (Straits.live)",
+    "UKMTO: ~25 transits a day Dec 10–16, about 80% below pre-war (Straits.live)"
    ],
    "sources": [
+    {
+     "name": "Defcon Level (UKMTO 273-26)",
+     "url": "https://www.defconlevel.com/alert/2026-12-27-ukmto-tanker-struck-by-unknown-projectile-northeast-of-khasab-oman"
+    },
+    {
+     "name": "Straits.live (UKMTO, IMF PortWatch)",
+     "url": "https://straits.live/"
+    },
+    {
+     "name": "Türkiye Today (IRNA, IRGC)",
+     "url": "https://www.turkiyetoday.com/region/four-oil-tankers-struck-by-naval-mines-near-strait-of-hormuz-iran-says-3235364"
+    },
+    {
+     "name": "Shafaq News (Iranian Navy)",
+     "url": "https://shafaq.com/en/World/Iranian-Navy-reports-two-tanker-fires-near-Strait-of-Hormuz"
+    },
+    {
+     "name": "Tasnim (IRGC Navy)",
+     "url": "https://www.tasnimnews.ir/en/news/2026/12/27/3782283/two-tankers-catch-fire-in-strait-of-hormuz"
+    },
+    {
+     "name": "JBizNews (UKMTO, IRNA)",
+     "url": "https://jbiznews.com/tanker-ablaze-off-jubail-iran-claims-mine-hits-near-hormuz-december-27/"
+    },
+    {
+     "name": "Defcon Level (UKMTO 272-26)",
+     "url": "https://www.defconlevel.com/alert/2026-12-27-united-kingdom-maritime-trade-operations-tanker-reports-projectile-strike-in-strait-of-hormuz"
+    },
+    {
+     "name": "Report.az (IRGC Navy)",
+     "url": "https://report.az/en/region/irgc-reports-explosions-aboard-two-more-tankers-in-strait-of-hormuz"
+    }
+   ]
+  },
+  {
+   "id": "lb-abuissa",
+   "layer": "news",
+   "place": "Bekaa Valley · Dohat al-Hoss, Lebanon",
+   "lat": 34.02,
+   "lon": 36.22,
+   "when": "Strike Sat 26 Dec; Bekaa strikes Sun 27 Dec",
+   "headline": "Israel strikes eastern Lebanon's Bekaa Valley a day after killing Hezbollah military commander Abu Issa",
+   "facts": [
+    "More than 17 strikes on Shaara Heights near Nabi Chit, security officials said (Reuters)",
+    "Two civil defence personnel wounded near Nabi Chit; no death toll given (Reuters)",
+    "President Aoun called it a violation of Lebanon's sovereignty (Reuters)",
+    "Middle East Airlines cancelled 36 Sunday flights (Al Jazeera)"
+   ],
+   "sources": [
+    {
+     "name": "TimesLIVE (Reuters)",
+     "url": "https://www.timeslive.co.za/news/world/2026-12-27-israel-launches-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander/"
+    },
+    {
+     "name": "Irish News (Reuters, IDF)",
+     "url": "https://www.irishnews.com/news/world/israel-launches-wave-of-strikes-on-eastern-lebanon-in-escalating-attacks-on-hezbollah-YN7O24O4N5HEDCSA77EGF55WW4/"
+    },
+    {
+     "name": "Al Jazeera (what we know)",
+     "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know"
+    },
     {
      "name": "Protothema (Hezbollah statement)",
      "url": "https://en.protothema.gr/2026/12/27/hezbollah-confirms-its-top-military-commander-was-killed-in-an-israeli-strike-south-of-beirut/"
@@ -54,8 +115,8 @@
    "headline": "Ukraine's Air Force says Russia launched 229 drones overnight, 192 downed; Zelensky reports 4 killed, 12 injured",
    "facts": [
     "144 of the drones were jet-powered; hits at 24 sites (Air Force via NV)",
-    "Zelensky: 1,750+ drones, ~1,000 guided bombs, 87 missiles over the past week (Anadolu)",
-    "Drone partially destroyed a Red Cross warehouse in Odesa region, Zelensky said (Anadolu)",
+    "Kyiv: 3,000+ apartment buildings without heating, Mayor Klitschko said (Independent)",
+    "Zelensky warned of a possible massive attack days before New Year (Euronews)",
     "Ukrenergo: hourly outage schedules in most regions Sunday (Ukrinform)"
    ],
    "sources": [
@@ -74,47 +135,14 @@
     {
      "name": "Anadolu via A News (Zelensky)",
      "url": "https://www.anews.com.tr/world/2026/12/27/zelenskyy-says-4-killed-12-injured-in-russian-strikes-on-ukraine"
-    }
-   ]
-  },
-  {
-   "id": "hz-1222",
-   "layer": "news",
-   "place": "Strait of Hormuz · off Jubail, Saudi Arabia",
-   "lat": 26.4,
-   "lon": 56.4,
-   "when": "Fri 25 – Sun 27 Dec",
-   "headline": "Iran's army and IRGC Navy say four tankers hit mines or explosions near Hormuz Sunday; vessels not identified",
-   "facts": [
-    "Iran's army (IRNA): two tankers caught fire after mines east of the strait (Türkiye Today)",
-    "IRGC: two hit west of the strait, north of Umm al-Ghanam; accused them of smuggling",
-    "IRGC warned ships on the southern route of punitive measures (Türkiye Today)",
-    "UKMTO: projectile hit tanker 69 nm NE of Jubail Sat; mine claims unconfirmed (JBizNews)"
-   ],
-   "sources": [
-    {
-     "name": "Türkiye Today (IRNA, IRGC)",
-     "url": "https://www.turkiyetoday.com/region/four-oil-tankers-struck-by-naval-mines-near-strait-of-hormuz-iran-says-3235364"
     },
     {
-     "name": "Shafaq News (Iranian Navy)",
-     "url": "https://shafaq.com/en/World/Iranian-Navy-reports-two-tanker-fires-near-Strait-of-Hormuz"
+     "name": "Euronews (Zelensky, local officials)",
+     "url": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year"
     },
     {
-     "name": "Tasnim (IRGC Navy)",
-     "url": "https://www.tasnimnews.ir/en/news/2026/12/27/3782283/two-tankers-catch-fire-in-strait-of-hormuz"
-    },
-    {
-     "name": "JBizNews (UKMTO, IRNA)",
-     "url": "https://jbiznews.com/tanker-ablaze-off-jubail-iran-claims-mine-hits-near-hormuz-december-27/"
-    },
-    {
-     "name": "Defcon Level (UKMTO 272-26)",
-     "url": "https://www.defconlevel.com/alert/2026-12-27-united-kingdom-maritime-trade-operations-tanker-reports-projectile-strike-in-strait-of-hormuz"
-    },
-    {
-     "name": "Report.az (IRGC Navy)",
-     "url": "https://report.az/en/region/irgc-reports-explosions-aboard-two-more-tankers-in-strait-of-hormuz"
+     "name": "Independent live blog via Yahoo (Klitschko)",
+     "url": "https://nz.news.yahoo.com/ukraine-russia-war-latest-zelensky-064717579.html"
     }
    ]
   },
@@ -125,13 +153,22 @@
    "lat": 12.96,
    "lon": 36.15,
    "when": "Fri 25 – Sun 27 Dec",
-   "headline": "US State Department says RSF attacked Sudan's army in Gedaref and Blue Nile; army says it destroyed RSF vehicles near Ethiopia",
+   "headline": "Sudan declares Ethiopia an aggressor nation; Kassala state declares general mobilisation as army and RSF fight in Gedaref",
    "facts": [
-    "State Dept Africa bureau: RSF ground and drone attacks on Dec 25; no country named (Defense Post)",
-    "Army said Sun it destroyed RSF vehicles in Gedaref; no count given; RSF no comment (TAFS)",
-    "IOM: 4,975 fled Gallabat Fri; RSF claims town, army says it repelled attack (Al Jazeera)"
+    "Declaration followed defence council meeting chaired by Burhan Sun (The National)",
+    "Kassala governor Rashad Ismail ordered mobilisation and high alert; Ethiopia denies RSF crossed from its territory",
+    "Burhan vowed to drive RSF from Gedaref outskirts (AFREEQUE)",
+    "IOM: 4,975 fled Gallabat Fri (Al Jazeera)"
    ],
    "sources": [
+    {
+     "name": "The National (Kassala governor, Sudan govt)",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/27/sudans-kasala-region-declares-general-mobilisation-as-fears-grow-of-rsf-advances/"
+    },
+    {
+     "name": "AFREEQUE (Burhan, Sudan army)",
+     "url": "https://afreeque.com/en/news/burhan-vows-to-drive-rapid-support-forces-out-of-gedaref"
+    },
     {
      "name": "The Defense Post (US State Dept)",
      "url": "https://thedefensepost.com/2026/12/27/us-says-rsf-attacked-sudans-army-from-across-international-borders/"
@@ -152,15 +189,23 @@
    "place": "US · Northeast",
    "lat": 42.36,
    "lon": -71.06,
-   "when": "Sat 26 – Mon 28 Dec",
-   "headline": "FlightAware counted 7,979 US flight delays and 402 cancellations late Saturday; NWS high wind warning for eastern Massachusetts Monday",
+   "when": "Sun 27 – Tue 29 Dec",
+   "headline": "Delta, United, American, Southwest and JetBlue waive change fees for Monday as NWS issues high wind warnings for New York and Boston",
    "facts": [
-    "NWS Boston: high wind warning 10 a.m.–10 p.m. Mon; gusts to 65 mph (The Watchers)",
+    "Delta 21 airports, Southwest 13, JetBlue 11, American 10, United 9 (Eye of the Flyer)",
+    "NWS: NYC/Newark wind warning 4 a.m.–7 p.m. Mon; Boston 10 a.m.–10 p.m.; gusts to 60 mph",
     "NWS NY: flood watch late Sun night to Tue morning (Nacionale)",
-    "JetBlue waives change fees at 11 Northeast airports Mon–Tue (Nacionale)",
-    "PowerOutage.us: 17,000+ New England customers out late Sat (IANS)"
+    "FlightAware: 7,979 US delays, 402 cancellations late Sat (IANS)"
    ],
    "sources": [
+    {
+     "name": "Eye of the Flyer (airlines, NWS)",
+     "url": "https://eyeoftheflyer.com/2026/12/27/noreaster-weather-waivers-delta-southwest-american-united/"
+    },
+    {
+     "name": "The Daily Letter (airlines, NWS)",
+     "url": "https://dailyletter.us/story/five-big-airlines-waive-monday-change-fees-nor-easter-gusts-reach-60-miles-hour"
+    },
     {
      "name": "Telangana Today (IANS, FlightAware, PowerOutage.us)",
      "url": "https://telanganatoday.com/nearly-8-000-us-flights-delayed-amid-storm-fears"
@@ -172,6 +217,30 @@
     {
      "name": "Nacionale (NWS, JetBlue)",
      "url": "https://www.nacionale.com/en/articles/will-flights-be-canceled-monday-december-28-noreaster-jfk-laguardia-newark-boston"
+    }
+   ]
+  },
+  {
+   "id": "us-ase",
+   "layer": "news",
+   "place": "Aspen/Pitkin County Airport · San Francisco",
+   "lat": 39.22,
+   "lon": -106.87,
+   "when": "Sun 27 Dec, advisory from 21:00 UTC",
+   "headline": "FAA command center issues ground stop for Aspen, with a ground delay program expected after; SFO delay program for low ceilings",
+   "facts": [
+    "Advisory 144: ground delay programs also at SAN, EGE, MTJ, HDN, TEX and others",
+    "Low ceilings constrain ATL, CLT, SEA; SFO program runs to 07:29",
+    "Las Vegas staffing ground stop of Sat night was lifted at 10:07 p.m. PT (The Contrail)"
+   ],
+   "sources": [
+    {
+     "name": "FAA ATCSCC advisory 144",
+     "url": "https://www.fly.faa.gov/adv/adv_spt"
+    },
+    {
+     "name": "The Contrail (FAA advisories)",
+     "url": "https://www.thecontrail.org/faa-staffing-ground-stop-las-vegas-harry-reid-dec-2026/"
     }
    ]
   },
@@ -202,26 +271,6 @@
      "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/coin-stock-first-trading-test-since-christmas-attack-bybit/cNdAEiXRaBl"
     }
    ]
-  },
-  {
-   "id": "us-las",
-   "layer": "news",
-   "place": "Harry Reid International Airport, Las Vegas",
-   "lat": 36.08,
-   "lon": -115.15,
-   "when": "Sat 26 Dec, 9:00–10:07 p.m. PT",
-   "headline": "FAA ground stop for Las Vegas-bound flights over air traffic control staffing; lifted after about an hour",
-   "facts": [
-    "FAA Advisory 045: staffing; departures from LA, Salt Lake, Denver, Oakland, Albuquerque centers",
-    "Advisory 048 cancelled the stop at 10:07 p.m. PT, ahead of 10:15 schedule",
-    "San Francisco had a staffing ground delay program Sat, max delays 9 h 10 min (The Contrail)"
-   ],
-   "sources": [
-    {
-     "name": "The Contrail (FAA advisories)",
-     "url": "https://www.thecontrail.org/faa-staffing-ground-stop-las-vegas-harry-reid-dec-2026/"
-    }
-   ]
   }
  ],
  "status": [
@@ -229,27 +278,27 @@
    "name": "Shipping · Hormuz",
    "state": "Restricted",
    "s": "var(--down)",
-   "note": "Iran's army and IRGC: four tankers hit Sun; IRGC warns southern route.",
+   "note": "UKMTO 273-26: tanker hit NE of Khasab 19:02 UTC Sun; crew safe.",
    "src": {
-    "name": "Türkiye Today (IRNA, IRGC)",
-    "url": "https://www.turkiyetoday.com/region/four-oil-tankers-struck-by-naval-mines-near-strait-of-hormuz-iran-says-3235364"
+    "name": "Defcon Level (UKMTO 273-26)",
+    "url": "https://www.defconlevel.com/alert/2026-12-27-ukmto-tanker-struck-by-unknown-projectile-northeast-of-khasab-oman"
    }
   },
   {
    "name": "Sudan–Ethiopia border",
    "state": "Fighting · closed",
    "s": "var(--down)",
-   "note": "US State Dept: RSF attacks in Gedaref, Blue Nile Dec 25; crossing closed.",
+   "note": "Sudan declares Ethiopia aggressor; Kassala state mobilises (The National).",
    "src": {
-    "name": "The Defense Post (US State Dept)",
-    "url": "https://thedefensepost.com/2026/12/27/us-says-rsf-attacked-sudans-army-from-across-international-borders/"
+    "name": "The National (Kassala governor, Sudan govt)",
+    "url": "https://www.thenationalnews.com/news/mena/2026/12/27/sudans-kasala-region-declares-general-mobilisation-as-fears-grow-of-rsf-advances/"
    }
   },
   {
    "name": "Ukraine power grid",
    "state": "Outage schedules",
    "s": "var(--down)",
-   "note": "Ukrenergo: hourly outages in most regions Sun; Kryvyi Rih energy site hit.",
+   "note": "Ukrenergo hourly outages most regions; 3,000+ Kyiv buildings unheated.",
    "src": {
     "name": "Ukrinform (Ukrenergo)",
     "url": "https://www.ukrinform.net/rubric-economy/4199233-power-outage-schedules-to-be-in-effect-in-most-ukrainian-regions-on-sunday.html"
@@ -259,30 +308,20 @@
    "name": "US air travel",
    "state": "Delays",
    "s": "var(--warn)",
-   "note": "FAA staffing ground stop for Las Vegas Sat night, lifted 10:07 p.m. PT.",
+   "note": "FAA: Aspen ground stop; delay programs at SFO, SAN, EGE and others.",
    "src": {
-    "name": "The Contrail (FAA advisories)",
-    "url": "https://www.thecontrail.org/faa-staffing-ground-stop-las-vegas-harry-reid-dec-2026/"
+    "name": "FAA ATCSCC advisory 144",
+    "url": "https://www.fly.faa.gov/adv/adv_spt"
    }
   },
   {
    "name": "US Northeast · nor'easter",
    "state": "Warnings",
    "s": "var(--warn)",
-   "note": "NWS: high wind warning E. Mass. Mon; flood watches CT, MA, RI, NY.",
+   "note": "NWS wind warnings NYC, Boston Mon; five airlines waive change fees.",
    "src": {
-    "name": "The Watchers (NWS, WPC)",
-    "url": "https://watchers.news/2026/12/27/major-noreaster-forecast-to-bring-heavy-rain-from-washington-to-boston-and-heavy-snow-inland-u-s/"
-   }
-  },
-  {
-   "name": "Coinbase deposits",
-   "state": "Bug patched",
-   "s": "var(--warn)",
-   "note": "Coinbase: small amount of corporate cash taken; customer funds unaffected.",
-   "src": {
-    "name": "GV Wire (Reuters, Coinbase)",
-    "url": "https://gvwire.com/2026/12/27/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash/"
+    "name": "Eye of the Flyer (airlines, NWS)",
+    "url": "https://eyeoftheflyer.com/2026/12/27/noreaster-weather-waivers-delta-southwest-american-united/"
    }
   },
   {
@@ -299,22 +338,32 @@
    "name": "Far North Queensland coast",
    "state": "Cyclone warning",
    "s": "var(--down)",
-   "note": "BoM 1 p.m.: low 235 km NNE of Cooktown; landfall Mon morning.",
+   "note": "BoM 1 a.m. Mon: low 140 km NE of Cooktown; landfall late Mon morning.",
    "src": {
-    "name": "Barlekha Today (BoM, Reuters)",
-    "url": "https://barlekhatoday.com/en/news/bn-20261227-27311"
+    "name": "Bushletter (BoM 28 Dec update)",
+    "url": "https://www.bushletter.com/weather-bureau-warns-cooktown-of-destructive-winds-and-flooding/"
+   }
+  },
+  {
+   "name": "Beirut flights",
+   "state": "Cancellations",
+   "s": "var(--warn)",
+   "note": "MEA cancelled 36 Sunday flights; Lufthansa, Swiss, Qatar cancelled Sat.",
+   "src": {
+    "name": "Al Jazeera (what we know)",
+    "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know"
    }
   }
  ],
  "kpis": [
   {
-   "v": 49790,
+   "v": 49880.96,
    "fmt": "n",
-   "what": "$ Bitcoin Sun ~15:16 UTC, +0.91% 24h (CoinGecko)",
+   "what": "$ Bitcoin Sun ~15:58 UTC, +1.12% 24h (CoinMarketCap)",
    "c": "var(--c-crypto)",
    "src": {
-    "name": "News Today World (CoinGecko, Farside)",
-    "url": "https://newstodayworld.org/entertainment-news/2026/12/27/daily-crypto-news-december-27-2026/"
+    "name": "CoinMarketCap",
+    "url": "https://coinmarketcap.com/"
    }
   },
   {
@@ -348,13 +397,13 @@
    }
   },
   {
-   "v": 4,
+   "v": 17,
    "fmt": "n",
-   "what": "Tankers Iran's army and IRGC say were hit near Hormuz Sun",
+   "what": "Israeli strikes on Shaara Heights, Bekaa, Sun, security officials said (Reuters)",
    "c": "var(--c-war)",
    "src": {
-    "name": "Türkiye Today (IRNA, IRGC)",
-    "url": "https://www.turkiyetoday.com/region/four-oil-tankers-struck-by-naval-mines-near-strait-of-hormuz-iran-says-3235364"
+    "name": "TimesLIVE (Reuters)",
+    "url": "https://www.timeslive.co.za/news/world/2026-12-27-israel-launches-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander/"
    }
   },
   {
@@ -665,97 +714,101 @@
   [
    "Sun 27 Dec",
    "Iran's army: two tankers hit mines east of strait; IRGC: two more west (Türkiye Today)"
+  ],
+  [
+   "Sun 27 Dec 19:02 UTC",
+   "UKMTO 273-26: tanker struck by unknown projectile NE of Khasab (Defcon Level)"
   ]
  ],
  "coins": [
   {
    "sym": "BTC",
    "name": "Bitcoin",
-   "px": "$49,790",
-   "ch": 0.91,
+   "px": "$49,880.96",
+   "ch": 1.12,
    "cc": "#f7931a",
    "src": {
-    "name": "News Today World (CoinGecko, Farside)",
-    "url": "https://newstodayworld.org/entertainment-news/2026/12/27/daily-crypto-news-december-27-2026/"
+    "name": "CoinMarketCap",
+    "url": "https://coinmarketcap.com/"
    },
-   "note": "CoinGecko ~10:16 a.m. EST Sun"
+   "note": "CoinMarketCap ~15:58 UTC Sun"
   },
   {
    "sym": "ETH",
    "name": "Ethereum",
-   "px": "$1,592.60",
-   "ch": 0.97,
+   "px": "$1,597.53",
+   "ch": 1.49,
    "cc": "#8c9eff",
    "src": {
-    "name": "News Today World (CoinGecko, Farside)",
-    "url": "https://newstodayworld.org/entertainment-news/2026/12/27/daily-crypto-news-december-27-2026/"
+    "name": "CoinMarketCap",
+    "url": "https://coinmarketcap.com/"
    },
-   "note": "CoinGecko ~10:16 a.m. EST Sun"
+   "note": "CoinMarketCap ~15:58 UTC Sun"
   },
   {
    "sym": "XRP",
    "name": "XRP",
-   "px": "$0.8024",
-   "ch": -0.43,
+   "px": "$0.8038",
+   "ch": 0.16,
    "cc": "#9fb6c8",
    "src": {
-    "name": "News Today World (CoinGecko, Farside)",
-    "url": "https://newstodayworld.org/entertainment-news/2026/12/27/daily-crypto-news-december-27-2026/"
+    "name": "CoinMarketCap",
+    "url": "https://coinmarketcap.com/"
    },
-   "note": "CoinGecko ~10:16 a.m. EST Sun"
+   "note": "CoinMarketCap ~15:58 UTC Sun"
   },
   {
    "sym": "BNB",
    "name": "BNB",
-   "px": "$468.88",
-   "ch": 0.63,
+   "px": "$469.47",
+   "ch": 0.72,
    "cc": "#f3ba2f",
    "src": {
-    "name": "News Today World (CoinGecko, Farside)",
-    "url": "https://newstodayworld.org/entertainment-news/2026/12/27/daily-crypto-news-december-27-2026/"
+    "name": "CoinMarketCap",
+    "url": "https://coinmarketcap.com/"
    },
-   "note": "CoinGecko ~10:16 a.m. EST Sun"
+   "note": "CoinMarketCap ~15:58 UTC Sun"
   },
   {
    "sym": "SOL",
    "name": "Solana",
-   "px": "$60.46",
-   "ch": 0.56,
+   "px": "$60.67",
+   "ch": 1.1,
    "cc": "#14f195",
    "src": {
-    "name": "News Today World (CoinGecko, Farside)",
-    "url": "https://newstodayworld.org/entertainment-news/2026/12/27/daily-crypto-news-december-27-2026/"
+    "name": "CoinMarketCap",
+    "url": "https://coinmarketcap.com/"
    },
-   "note": "CoinGecko ~10:16 a.m. EST Sun"
+   "note": "CoinMarketCap ~15:58 UTC Sun"
   },
   {
    "sym": "DOGE",
    "name": "Dogecoin",
-   "px": "$0.0485",
-   "ch": -1.74,
+   "px": "$0.04861",
+   "ch": 1.34,
    "cc": "#c2a633",
    "src": {
-    "name": "News Today World (CoinGecko, Farside)",
-    "url": "https://newstodayworld.org/entertainment-news/2026/12/27/daily-crypto-news-december-27-2026/"
+    "name": "CoinMarketCap",
+    "url": "https://coinmarketcap.com/"
    },
-   "note": "CoinGecko ~10:16 a.m. EST Sun"
+   "note": "CoinMarketCap ~15:58 UTC Sun"
   }
  ],
  "cstats": [
   [
-   "$1.803T",
-   "Total crypto market value Sun, −2.18%; BTC dominance 55.47% (CoinGecko)",
+   "$1.8T",
+   "Total crypto market value Sun, +0.88% 24h; BTC dominance 55.66% (CoinMarketCap)",
    {
-    "name": "News Today World (CoinGecko, Farside)",
-    "url": "https://newstodayworld.org/entertainment-news/2026/12/27/daily-crypto-news-december-27-2026/"
+    "name": "CoinMarketCap",
+    "url": "https://coinmarketcap.com/"
    }
   ],
   [
-   "$63.3M",
-   "Leveraged positions liquidated in 24h; BTC $37.92M, ~61% shorts (Bitcoin Sistemi)",
+   "$106.56M",
+   "Leveraged positions liquidated in 24h (CoinMarketCap)",
    {
-    "name": "Bitcoin Sistemi",
-    "url": "https://en.bitcoinsistemi.com/bitcoin-rises-7-74-in-a-week-market-enters-new-week-with-extreme-fear-here-s-the-key-data/"
+    "name": "CoinMarketCap",
+    "url": "https://coinmarketcap.com/"
    }
   ],
   [
@@ -791,7 +844,7 @@
    }
   ]
  ],
- "fear_greed": 16,
+ "fear_greed": 13,
  "platforms": [
   {
    "name": "Robinhood",
@@ -856,14 +909,14 @@
    "id": "wx-qld",
    "icon": "trop",
    "sev": "hi",
-   "lat": -15.47,
-   "lon": 145.25,
+   "lat": -14.6,
+   "lon": 146.1,
    "place": "Australia · Far North Queensland",
-   "title": "BoM: Tropical Low 04U 235 km NNE of Cooktown Sun 1 p.m., forecast to cross coast Mon morning near Cape Melville",
-   "text": "Warning Cape Melville to Cape Tribulation; 200–300 mm rain possible by Tue; Cairns watch withdrawn (BoM via Reuters).",
+   "title": "BoM: Tropical Low 04U 140 km NE of Cooktown at 1 a.m. AEST Mon, forecast to cross coast late Mon morning",
+   "text": "Warning Cape Melville to Cape Tribulation; gusts to 100 km/h; 200–300 mm rain; would be named Owen (BoM via ABC, Bushletter).",
    "src": {
-    "name": "Barlekha Today (BoM, Reuters)",
-    "url": "https://barlekhatoday.com/en/news/bn-20261227-27311"
+    "name": "Bushletter (BoM 28 Dec update)",
+    "url": "https://www.bushletter.com/weather-bureau-warns-cooktown-of-destructive-winds-and-flooding/"
    }
   },
   {
@@ -873,11 +926,11 @@
    "lat": 42.36,
    "lon": -71.06,
    "place": "US · New England, New York",
-   "title": "NWS high wind warning for eastern Massachusetts Mon 10 a.m.–10 p.m.; flood watches CT, MA, RI and NY area",
-   "text": "Winter storm warnings in Catskills, Adirondacks: up to 16 in of snow (NWS via The Watchers).",
+   "title": "NWS high wind warnings Mon: NYC/Newark 4 a.m.–7 p.m., Boston 10 a.m.–10 p.m.; gusts to 60 mph",
+   "text": "Catskills above 1,500 ft: 7–14 in of snow; flood watches CT, MA, RI, NY area (NWS via Eye of the Flyer, The Watchers).",
    "src": {
-    "name": "The Watchers (NWS, WPC)",
-    "url": "https://watchers.news/2026/12/27/major-noreaster-forecast-to-bring-heavy-rain-from-washington-to-boston-and-heavy-snow-inland-u-s/"
+    "name": "Eye of the Flyer (airlines, NWS)",
+    "url": "https://eyeoftheflyer.com/2026/12/27/noreaster-weather-waivers-delta-southwest-american-united/"
    }
   },
   {
@@ -954,11 +1007,11 @@
  "wxside": [
   {
    "k": "Active cyclone",
-   "v": "04U → Owen",
-   "sub": "BoM 1 p.m. AEST Sun: 235 km NNE of Cooktown, gusts 85 km/h",
+   "v": "04U (Owen)",
+   "sub": "BoM 1 a.m. AEST Mon: 140 km NE of Cooktown, not yet named",
    "src": {
-    "name": "Barlekha Today (BoM, Reuters)",
-    "url": "https://barlekhatoday.com/en/news/bn-20261227-27311"
+    "name": "Bushletter (BoM 28 Dec update)",
+    "url": "https://www.bushletter.com/weather-bureau-warns-cooktown-of-destructive-winds-and-flooding/"
    }
   },
   {
@@ -989,20 +1042,36 @@
    "place": "Hormuz · Gaza · Lebanon",
    "stats": [
     [
-     "4",
-     "killed in Gaza Sun incl. an 11-year-old girl (Gaza civil defense via AFP)"
+     "10",
+     "Palestinians killed in Gaza in 24h to Sun (Hamas-run health ministry via Reuters)"
     ],
     [
-     "84+",
-     "killed in Gaza since Dec 10 (AFP tally, Gaza health ministry)"
+     "17+",
+     "Israeli strikes on Shaara Heights, Bekaa, Sun (Lebanese security officials via Reuters)"
     ]
    ],
    "facts": [
-    "Iran's army and IRGC say four tankers hit near Hormuz Sunday (Türkiye Today)",
-    "Hezbollah held funeral for commander Abu Issa Sunday afternoon (Euronews)",
-    "Hamas reaffirmed commitment to 20-point Gaza plan; talks expected this week (ToI)"
+    "UKMTO 273-26: tanker hit by unknown projectile NE of Khasab Sun 19:02 UTC (Defcon Level)",
+    "Israel struck Bekaa Valley a day after killing Hezbollah commander Abu Issa (Reuters)",
+    "Hamas after Cairo talks Sat: second-phase roadmap must be applied in full (PIC)"
    ],
    "sources": [
+    {
+     "name": "Defcon Level (UKMTO 273-26)",
+     "url": "https://www.defconlevel.com/alert/2026-12-27-ukmto-tanker-struck-by-unknown-projectile-northeast-of-khasab-oman"
+    },
+    {
+     "name": "TimesLIVE (Reuters)",
+     "url": "https://www.timeslive.co.za/news/world/2026-12-27-israel-launches-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander/"
+    },
+    {
+     "name": "Palestinian Information Center (Hamas statement)",
+     "url": "https://english.palinfo.com/news/2026/12/27/376188/"
+    },
+    {
+     "name": "Al Jazeera (what we know)",
+     "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know"
+    },
     {
      "name": "Arab News (AFP, Gaza civil defense)",
      "url": "https://www.arabnews.com/middle-east/israeli-forces-kill-4-in-gaza-including-girl-civil-defense-3017962"
@@ -1043,8 +1112,8 @@
    ],
    "facts": [
     "Kryvyi Rih energy facility hit in two waves of jet drones (Vilkul via NV)",
-    "Red Cross warehouse in Odesa region partly destroyed by drone, Zelensky said (Anadolu)",
-    "Next 48-hour pause from Dec 30; another planned around Jan 5 (Benzinga)"
+    "Kyiv: 3,000+ apartment buildings without heating, Klitschko said (Independent)",
+    "Euronews: next 48-hour truce 31 Dec–2 Jan; Benzinga reported a pause from Dec 30"
    ],
    "sources": [
     {
@@ -1062,6 +1131,14 @@
     {
      "name": "Benzinga (Zelensky, Klitschko)",
      "url": "https://www.benzinga.com/news/politics/26/12/64442273/zelenskyy-warns-of-massive-russian-attacks-before-new-year"
+    },
+    {
+     "name": "Euronews (Zelensky, local officials)",
+     "url": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year"
+    },
+    {
+     "name": "Independent live blog via Yahoo (Klitschko)",
+     "url": "https://nz.news.yahoo.com/ukraine-russia-war-latest-zelensky-064717579.html"
     }
    ]
   },
@@ -1082,11 +1159,19 @@
     ]
    ],
    "facts": [
-    "US State Dept: RSF ground and drone attacks in Gedaref, Blue Nile Dec 25 (Defense Post)",
-    "Army says it destroyed RSF vehicles in Gedaref Sun; RSF did not comment (TAFS)",
-    "Sudan FM called Ethiopia's actions a declaration of war; Ethiopia rejects claims (TAFS)"
+    "Sudan's government declared Ethiopia an aggressor nation Sun (The National)",
+    "Kassala governor declared general mobilisation and high alert (The National)",
+    "Burhan vowed to drive RSF from Gedaref outskirts; Ethiopia denies involvement (AFREEQUE, The National)"
    ],
    "sources": [
+    {
+     "name": "The National (Kassala governor, Sudan govt)",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/27/sudans-kasala-region-declares-general-mobilisation-as-fears-grow-of-rsf-advances/"
+    },
+    {
+     "name": "AFREEQUE (Burhan, Sudan army)",
+     "url": "https://afreeque.com/en/news/burhan-vows-to-drive-rapid-support-forces-out-of-gedaref"
+    },
     {
      "name": "The Defense Post (US State Dept)",
      "url": "https://thedefensepost.com/2026/12/27/us-says-rsf-attacked-sudans-army-from-across-international-borders/"
@@ -1140,27 +1225,15 @@
  ],
  "diplo": [
   {
-   "id": "d-lbus",
+   "id": "d-lbaoun",
    "layer": "diplo",
-   "place": "Beirut · Washington",
+   "place": "Beirut",
    "lat": 33.89,
    "lon": 35.5,
-   "headline": "Israel notified the US in advance of strike on Hezbollah commander; no public US statement reported (CBS)",
+   "headline": "Lebanese President Aoun calls Israeli strikes a violation of Lebanon's sovereignty and territorial integrity (Reuters)",
    "src": {
-    "name": "CBS News (IDF, AFP)",
-    "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/"
-   }
-  },
-  {
-   "id": "d-cease",
-   "layer": "diplo",
-   "place": "Kyiv · Moscow",
-   "lat": 50.45,
-   "lon": 30.52,
-   "headline": "Next 48-hour Russia–Ukraine pause scheduled from Dec 30, another around Jan 5; Zelensky asks partners for Patriot interceptors (Benzinga)",
-   "src": {
-    "name": "Benzinga (Zelensky, Klitschko)",
-    "url": "https://www.benzinga.com/news/politics/26/12/64442273/zelenskyy-warns-of-massive-russian-attacks-before-new-year"
+    "name": "TimesLIVE (Reuters)",
+    "url": "https://www.timeslive.co.za/news/world/2026-12-27-israel-launches-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander/"
    }
   },
   {
@@ -1169,22 +1242,34 @@
    "place": "Port Sudan · Addis Ababa",
    "lat": 19.62,
    "lon": 37.22,
-   "headline": "US State Department urges end to hostilities and calls on neighbors to stop supporting Sudan war; Ethiopia and Sudan pledged de-escalation Dec 24",
+   "headline": "Sudan declares Ethiopia an aggressor nation after Burhan-chaired defence council; Ethiopia denies RSF crossed from its soil",
    "src": {
-    "name": "The Defense Post (US State Dept)",
-    "url": "https://thedefensepost.com/2026/12/27/us-says-rsf-attacked-sudans-army-from-across-international-borders/"
+    "name": "The National (Kassala governor, Sudan govt)",
+    "url": "https://www.thenationalnews.com/news/mena/2026/12/27/sudans-kasala-region-declares-general-mobilisation-as-fears-grow-of-rsf-advances/"
    }
   },
   {
-   "id": "d-ilprot",
+   "id": "d-cease",
    "layer": "diplo",
-   "place": "Tel Aviv",
-   "lat": 32.07,
-   "lon": 34.78,
-   "headline": "Protest against Eisenkot government in Tel Aviv: MDA says 74 wounded, 31 of them police; police report arrests (ToI)",
+   "place": "Kyiv · Moscow",
+   "lat": 50.45,
+   "lon": 30.52,
+   "headline": "Euronews: next 48-hour Russia–Ukraine truce 31 Dec–2 Jan; Zelensky warns of possible massive strike before New Year",
    "src": {
-    "name": "Times of Israel liveblog (police, MDA)",
-    "url": "https://www.timesofisrael.com/liveblog-december-27-2026/"
+    "name": "Euronews (Zelensky, local officials)",
+    "url": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year"
+   }
+  },
+  {
+   "id": "d-cairo",
+   "layer": "diplo",
+   "place": "Cairo",
+   "lat": 30.04,
+   "lon": 31.24,
+   "headline": "Hamas delegation led by Zaher Jabarin met Palestinian factions in Cairo Sat; statement calls for full roadmap enforcement (PIC)",
+   "src": {
+    "name": "Palestinian Information Center (Hamas statement)",
+    "url": "https://english.palinfo.com/news/2026/12/27/376188/"
    }
   },
   {
@@ -1322,10 +1407,10 @@
  "rumors": [],
  "ripple": {
   "origin": [
-   35.55,
-   33.79
+   56.5,
+   26.4
   ],
   "to": [],
-  "label": "Hezbollah confirms top military commander killed in Israeli strike south of Beirut (Protothema)"
+  "label": "UKMTO 273-26: tanker struck by unknown projectile 18 nm NE of Khasab, Oman (Defcon Level)"
  }
 }
