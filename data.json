@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "Sun 27 Dec 2026 · 17:47 CT",
-  "updated": "2026-12-27T23:54:47Z",
+  "edition": "Mon 28 Dec 2026 · 05:47 CT",
+  "updated": "2026-12-28T11:53:11Z",
   "sweep_hours_ct": [
    5,
    11,
@@ -12,20 +12,65 @@
  },
  "stories": [
   {
+   "id": "cu-strike",
+   "layer": "news",
+   "place": "Havana, Cuba · port of Havana",
+   "lat": 23.14,
+   "lon": -82.35,
+   "when": "Mon 28 Dec, from 07:00 UTC (CBS via Al Jazeera)",
+   "headline": "Trump says the US carried out a 'precision strike' on Cuba's drone and missile program at Havana's port",
+   "facts": [
+    "Targets: military facility and naval shipyard in Havana; 32 guided bombs, Trump said (ABC)",
+    "Hegseth: F-35s led by Southern Command hit air and sea attack drones (Al Jazeera)",
+    "Cuba deputy FM Fernández de Cossío and ambassador condemned it; no casualty figures given",
+    "FAA NOTAM bars US airlines from Cuban airspace until 2 p.m. ET Mon (ABC)"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera (Trump, Hegseth, CBS)",
+     "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+    },
+    {
+     "name": "ABC News (Trump, FAA, Kremlin)",
+     "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908"
+    },
+    {
+     "name": "Fox News live (Trump, Hegseth)",
+     "url": "https://www.foxnews.com/live-news/trump-announces-us-precision-strike-against-military-facility-naval-shipyard-in-cuba"
+    },
+    {
+     "name": "Click2Houston (AP markets)",
+     "url": "https://click2houston.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down"
+    }
+   ]
+  },
+  {
    "id": "hz-1222",
    "layer": "news",
    "place": "Strait of Hormuz · off Jubail, Saudi Arabia",
    "lat": 26.4,
    "lon": 56.5,
-   "when": "Fri 25 – Sun 27 Dec, latest 19:02 UTC Sun",
-   "headline": "UKMTO says a tanker was struck by an unknown projectile 18 nm northeast of Khasab, Oman, Sunday; crew safe",
+   "when": "Sun 27 Dec 19:02 UTC; talks report Mon 28 Dec",
+   "headline": "Tanker struck off Khasab as reports say a US letter demanded direct talks with Iran 'within days'",
    "facts": [
-    "UKMTO 273-26: inbound tanker hit 18 nm NE of Khasab 19:02 UTC; crew safe, no pollution (TAFS)",
-    "JMIC: 251 regional maritime incidents since Mar 1; 16 vessels struck in Hormuz since Dec 1 (Gulf News)",
-    "JMIC kept threat level at severe after six attacks in 79 hours (Gulf News)",
-    "Earlier Sun, Iran's army and IRGC said four tankers hit mines or explosions near the strait"
+    "UKMTO: tanker hit by unidentified projectile 18 nm NE of Khasab; all crew safe (APA)",
+    "Axios, Channel 12: Dec 5 letter signed by Vance and Bessent sought direct contact (Social News XYZ)",
+    "Senior Iranian official to Reuters: no reply yet; Fars says Tehran ignored it",
+    "JMIC: 16 vessels struck in Hormuz since Dec 1; threat level severe (Gulf News)"
    ],
    "sources": [
+    {
+     "name": "APA (UKMTO)",
+     "url": "https://en.apa.az/asia/ukmto-another-tanker-attacked-in-strait-of-hormuz-544793"
+    },
+    {
+     "name": "Social News XYZ (Axios, Channel 12, Fars)",
+     "url": "https://www.socialnews.xyz/2026/12/28/us-demanded-direct-talks-with-iran-within-days-in-secret-letter-tehran-yet-to-reply"
+    },
+    {
+     "name": "Khaleej Times live (Iranian official, Reuters)",
+     "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-28-2026"
+    },
     {
      "name": "Defcon Level (UKMTO 273-26)",
      "url": "https://www.defconlevel.com/alert/2026-12-27-ukmto-tanker-struck-by-unknown-projectile-northeast-of-khasab-oman"
@@ -41,173 +86,6 @@
     {
      "name": "GMA News (UKMTO)",
      "url": "https://www.gmanetwork.com/news/topstories/world/1013877/tanker-struck-by-unknown-projectile-off-oman-s-khasab-ukmto-says/story/"
-    },
-    {
-     "name": "Straits.live (UKMTO, IMF PortWatch)",
-     "url": "https://straits.live/"
-    },
-    {
-     "name": "Türkiye Today (IRNA, IRGC)",
-     "url": "https://www.turkiyetoday.com/region/four-oil-tankers-struck-by-naval-mines-near-strait-of-hormuz-iran-says-3235364"
-    },
-    {
-     "name": "Shafaq News (Iranian Navy)",
-     "url": "https://shafaq.com/en/World/Iranian-Navy-reports-two-tanker-fires-near-Strait-of-Hormuz"
-    },
-    {
-     "name": "Tasnim (IRGC Navy)",
-     "url": "https://www.tasnimnews.ir/en/news/2026/12/27/3782283/two-tankers-catch-fire-in-strait-of-hormuz"
-    },
-    {
-     "name": "JBizNews (UKMTO, IRNA)",
-     "url": "https://jbiznews.com/tanker-ablaze-off-jubail-iran-claims-mine-hits-near-hormuz-december-27/"
-    },
-    {
-     "name": "Defcon Level (UKMTO 272-26)",
-     "url": "https://www.defconlevel.com/alert/2026-12-27-united-kingdom-maritime-trade-operations-tanker-reports-projectile-strike-in-strait-of-hormuz"
-    },
-    {
-     "name": "Report.az (IRGC Navy)",
-     "url": "https://report.az/en/region/irgc-reports-explosions-aboard-two-more-tankers-in-strait-of-hormuz"
-    }
-   ]
-  },
-  {
-   "id": "lb-abuissa",
-   "layer": "news",
-   "place": "Bekaa Valley · Dohat al-Hoss, Lebanon",
-   "lat": 34.02,
-   "lon": 36.22,
-   "when": "Strike Sat 26 Dec; Bekaa strikes Sun 27 Dec",
-   "headline": "Israel strikes eastern Lebanon's Bekaa Valley a day after killing Hezbollah military commander Abu Issa",
-   "facts": [
-    "More than 17 strikes on Shaara Heights near Nabi Chit, security officials said (Reuters)",
-    "Two civil defence personnel wounded near Nabi Chit; no death toll given (Reuters)",
-    "President Aoun called it a violation of Lebanon's sovereignty (Reuters)",
-    "Middle East Airlines cancelled 36 Sunday flights (Al Jazeera)"
-   ],
-   "sources": [
-    {
-     "name": "TimesLIVE (Reuters)",
-     "url": "https://www.timeslive.co.za/news/world/2026-12-27-israel-launches-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander/"
-    },
-    {
-     "name": "Irish News (Reuters, IDF)",
-     "url": "https://www.irishnews.com/news/world/israel-launches-wave-of-strikes-on-eastern-lebanon-in-escalating-attacks-on-hezbollah-YN7O24O4N5HEDCSA77EGF55WW4/"
-    },
-    {
-     "name": "Al Jazeera (what we know)",
-     "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know"
-    },
-    {
-     "name": "Protothema (Hezbollah statement)",
-     "url": "https://en.protothema.gr/2026/12/27/hezbollah-confirms-its-top-military-commander-was-killed-in-an-israeli-strike-south-of-beirut/"
-    },
-    {
-     "name": "Euronews (AP, IDF, Hezbollah)",
-     "url": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon"
-    },
-    {
-     "name": "Al Jazeera (IDF, NNA, Reuters)",
-     "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut"
-    },
-    {
-     "name": "CBS News (IDF, AFP)",
-     "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/"
-    }
-   ]
-  },
-  {
-   "id": "ua-kyiv",
-   "layer": "news",
-   "place": "Kyiv · Kovel · Kryvyi Rih, Ukraine",
-   "lat": 48.91,
-   "lon": 33.39,
-   "when": "Overnight into Sun 27 Dec; Kyiv daytime strikes Sun afternoon",
-   "headline": "Daytime drone strikes on Kyiv kill at least 1 and injure 6, Mayor Klitschko says, after 229-drone overnight attack",
-   "facts": [
-    "Kyiv: hits in Solomianskyi, Dniprovskyi, Desnianskyi districts; a 13-year-old among injured (Klitschko)",
-    "Kovel, Volyn: drone attack killed 1, injured 1, Governor Romaniuk said (Kyiv Independent)",
-    "Air Force: 229 drones launched overnight, 192 downed; Zelensky: 4 killed, 12 injured",
-    "Ukrenergo: hourly outage schedules in most regions Sunday (Ukrinform)"
-   ],
-   "sources": [
-    {
-     "name": "Kyiv Independent (Klitschko)",
-     "url": "https://kyivindependent.com/russian-daytime-drone-strikes-on-kyiv-kill-1-injure-4-including-child-as-city-braces-for-mass-attack/"
-    },
-    {
-     "name": "NV (Ukrainian Air Force, regional officials)",
-     "url": "https://english.nv.ua/nation/russian-attacks-on-ukraine-overnight-into-dec-27-50671175.html"
-    },
-    {
-     "name": "Kyiv Independent (Volyn governor, DSNS)",
-     "url": "https://kyivindependent.com/russia-attacks-volyn-oblast-in-western-ukraine-killing-1-injuring-1/"
-    },
-    {
-     "name": "Euromaidan Press (Zelensky, Kyiv city)",
-     "url": "https://euromaidanpress.com/2026/12/27/russia-sent-mostly-jet-drones-at-ukraine-overnight-what-kyivs-intelligence-expects-before-new-year-is-worse/"
-    },
-    {
-     "name": "Ukrinform (Ukrenergo)",
-     "url": "https://www.ukrinform.net/rubric-economy/4199233-power-outage-schedules-to-be-in-effect-in-most-ukrainian-regions-on-sunday.html"
-    },
-    {
-     "name": "Anadolu via A News (Zelensky)",
-     "url": "https://www.anews.com.tr/world/2026/12/27/zelenskyy-says-4-killed-12-injured-in-russian-strikes-on-ukraine"
-    },
-    {
-     "name": "Euronews (Zelensky, local officials)",
-     "url": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year"
-    },
-    {
-     "name": "Independent live blog via Yahoo (Klitschko)",
-     "url": "https://nz.news.yahoo.com/ukraine-russia-war-latest-zelensky-064717579.html"
-    }
-   ]
-  },
-  {
-   "id": "sd-gallabat",
-   "layer": "news",
-   "place": "Gallabat · Gedaref, Sudan",
-   "lat": 12.96,
-   "lon": 36.15,
-   "when": "Fri 25 – Sun 27 Dec",
-   "headline": "Saudi Arabia, Egypt, Kuwait, Pakistan, Qatar and Turkey voice alarm over RSF crossings from Ethiopia after Sudan declares Ethiopia an aggressor state",
-   "facts": [
-    "Joint statement via Saudi MFA urges neighbours to secure borders, halt cross-border support (Sudan Tribune)",
-    "Burhan-chaired Security and Defence Council cited a Dec 25 attack from Ethiopian territory (Sudan Tribune)",
-    "Ethiopia's MFA denies RSF presence on its soil, calls for ceasefire (Sudan Tribune)",
-    "IOM: more than 6,000 displaced by fighting around Gallabat (Sudan Tribune)"
-   ],
-   "sources": [
-    {
-     "name": "Sudan Tribune (joint statement, Saudi MFA)",
-     "url": "https://sudantribune.com/article/322807"
-    },
-    {
-     "name": "Sudan Tribune (Security and Defence Council)",
-     "url": "https://sudantribune.com/article/322797"
-    },
-    {
-     "name": "The National (Kassala governor, Sudan govt)",
-     "url": "https://www.thenationalnews.com/news/mena/2026/12/27/sudans-kasala-region-declares-general-mobilisation-as-fears-grow-of-rsf-advances/"
-    },
-    {
-     "name": "AFREEQUE (Burhan, Sudan army)",
-     "url": "https://afreeque.com/en/news/burhan-vows-to-drive-rapid-support-forces-out-of-gedaref"
-    },
-    {
-     "name": "The Defense Post (US State Dept)",
-     "url": "https://thedefensepost.com/2026/12/27/us-says-rsf-attacked-sudans-army-from-across-international-borders/"
-    },
-    {
-     "name": "TAFS (Sudan army, Gedaref state)",
-     "url": "https://tafs.uz/en/2026/12/27/sudans-army-says-it-destroyed-rsf-equipment-near-the-ethiopian-border"
-    },
-    {
-     "name": "Al Jazeera (IOM, Sudan MFA, Ethiopia)",
-     "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
     }
    ]
   },
@@ -217,15 +95,31 @@
    "place": "US · Northeast",
    "lat": 42.36,
    "lon": -71.06,
-   "when": "Sun 27 – Tue 29 Dec",
-   "headline": "NWS upgrades New York City to a high wind warning for Monday as nor'easter arrives; Delta, United, JetBlue waivers in place",
+   "when": "Sun 27 – Tue 29 Dec; latest ~5 a.m. ET Mon",
+   "headline": "More than 700 US flights cancelled for Monday as nor'easter hits; LaGuardia and Boston lead, FlightAware data show",
    "facts": [
-    "NWS Upton upgraded watch to warning 1:25 p.m. ET Sun; NYC gusts to 60 mph 4 a.m.–7 p.m. Mon",
-    "NWS Boston: gusts to 65 mph 10 a.m.–10 p.m. Mon; NYC flood watch, 1.5–3 in of rain",
-    "FlightAware ~noon ET Sun: 13 US cancellations for Monday so far (AeroCorner)",
-    "Delta 21 airports, JetBlue 11, United 9 (AeroCorner)"
+    "LaGuardia 87 cancellations (19%), Boston Logan 86 (16%), JFK 54 (JBizNews, FlightAware)",
+    "PowerOutage.us: 93,427 customers out Sun night, 56,304 in Virginia (Gulf News)",
+    "NJ Gov. Sherrill declared emergency for all 21 counties from midnight (QUE.com)",
+    "NWS: NYC high wind warning to 7 p.m., gusts to 60 mph; flood watch into Tue"
    ],
    "sources": [
+    {
+     "name": "JBizNews (FlightAware)",
+     "url": "https://jbiznews.com/us-flights-canceled-noreaster-laguardia-boston-december-28/"
+    },
+    {
+     "name": "QUE.com (FlightAware, NWS, CNN)",
+     "url": "https://que.com/noreaster-hits-monday-travel-557-flights-already-canceled-as-five-airlines-waive-change-fees/"
+    },
+    {
+     "name": "Gulf News (IANS, PowerOutage.us, NWS)",
+     "url": "https://gulfnews.com/world/americas/us-storm-threat-grows-93000-without-power-1.500797838"
+    },
+    {
+     "name": "Nacionale (NWS, FlightAware)",
+     "url": "https://www.nacionale.com/en/articles/will-flights-be-canceled-monday-december-28-noreaster-jfk-laguardia-newark-boston"
+    },
     {
      "name": "News USA Today (NWS Upton)",
      "url": "https://news-usa.today/noreaster-60-mph-gusts-threatens-york-flights-monday-airlines"
@@ -237,219 +131,290 @@
     {
      "name": "Eye of the Flyer (airlines, NWS)",
      "url": "https://eyeoftheflyer.com/2026/12/27/noreaster-weather-waivers-delta-southwest-american-united/"
-    },
-    {
-     "name": "The Daily Letter (airlines, NWS)",
-     "url": "https://dailyletter.us/story/five-big-airlines-waive-monday-change-fees-nor-easter-gusts-reach-60-miles-hour"
-    },
-    {
-     "name": "Telangana Today (IANS, FlightAware, PowerOutage.us)",
-     "url": "https://telanganatoday.com/nearly-8-000-us-flights-delayed-amid-storm-fears"
-    },
-    {
-     "name": "The Watchers (NWS, WPC)",
-     "url": "https://watchers.news/2026/12/27/major-noreaster-forecast-to-bring-heavy-rain-from-washington-to-boston-and-heavy-snow-inland-u-s/"
-    },
-    {
-     "name": "Nacionale (NWS, JetBlue)",
-     "url": "https://www.nacionale.com/en/articles/will-flights-be-canceled-monday-december-28-noreaster-jfk-laguardia-newark-boston"
     }
    ]
   },
   {
-   "id": "us-ase",
+   "id": "sn-cyber",
    "layer": "news",
-   "place": "Aspen/Pitkin County Airport · San Francisco",
-   "lat": 39.22,
-   "lon": -106.87,
-   "when": "Sun 27 Dec, advisory from 21:00 UTC",
-   "headline": "FAA command center issues ground stop for Aspen, with a ground delay program expected after; SFO delay program for low ceilings",
+   "place": "Springer Nature · Berlin / London (global)",
+   "lat": 52.52,
+   "lon": 13.4,
+   "when": "Offline since Thu 24 Dec; phased restore week of 28 Dec",
+   "headline": "Nature, SpringerLink, BMC and the SNAPP submission system stay offline after a Springer Nature cybersecurity incident",
    "facts": [
-    "Advisory 144: ground delay programs also at SAN, EGE, MTJ, HDN, TEX and others",
-    "Low ceilings constrain ATL, CLT, SEA; SFO program runs to 07:29",
-    "Las Vegas staffing ground stop of Sat night was lifted at 10:07 p.m. PT (The Contrail)"
+    "Company found evidence Dec 24 and shut systems itself; no evidence customer data affected, it said",
+    "SNAPP serves more than 1,000 journals (TNW, CASRAI)",
+    "Dec 27 notice: phased restoration to begin week of Dec 28; no full-recovery date (TMC)"
    ],
    "sources": [
     {
-     "name": "FAA ATCSCC advisory 144",
-     "url": "https://www.fly.faa.gov/adv/adv_spt"
+     "name": "TMC Insight (Springer Nature notice)",
+     "url": "https://insight.tmcnet.com/insight/cyber-outage-springer-nature-plans-phased-return-to-access-0f8581"
     },
     {
-     "name": "The Contrail (FAA advisories)",
-     "url": "https://www.thecontrail.org/faa-staffing-ground-stop-las-vegas-harry-reid-dec-2026/"
+     "name": "TNW (Springer Nature)",
+     "url": "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline"
+    },
+    {
+     "name": "TRT World (Anadolu)",
+     "url": "https://www.trtworld.com/article/1d7712ec4ad8"
     }
    ]
   },
   {
-   "id": "cb-xmas",
-   "layer": "crypto",
-   "place": "Coinbase · deposit processing",
-   "lat": 40.71,
-   "lon": -74.01,
-   "when": "Fri 25 – Sun 27 Dec",
-   "headline": "Coinbase says hackers used a deposit bug to take a small amount of corporate cash; amount not disclosed, customer funds unaffected",
+   "id": "in-banks",
+   "layer": "news",
+   "place": "Mumbai · India; China; Malaysia",
+   "lat": 19.08,
+   "lon": 72.88,
+   "when": "Dec 14 – 27; reports Mon 28 Dec",
+   "headline": "Cyber incidents at 8 Indian banks in 14 days; Axis and Saraswat disclosed incidents Dec 27, Business Today reports",
    "facts": [
-    "CSO Jeff Lunglhofer: bug patched; firm pursuing those responsible (Reuters via GV Wire)",
-    "Investigator r00k: withdrawals took 99% of balances as ~$380K–400K credits arrived (TokenPost)",
-    "Salus: ~604,095 USDC tied to exploit frozen on Bybit (Stocktwits)"
+    "Saraswat Co-op suspended mobile and internet banking; says no accounts affected (Business Today)",
+    "Bank of Maharashtra: ~₹92.54 crore taken in 1,113 transactions Dec 14–17",
+    "Bloomberg: Chinese banks adding payment checks after attacks on 50+ payment firms' accounts",
+    "Maybank: 138 customers hit by unauthorised transfers of ~$175,000 (Bloomberg)"
    ],
    "sources": [
     {
-     "name": "GV Wire (Reuters, Coinbase)",
-     "url": "https://gvwire.com/2026/12/27/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash/"
+     "name": "Business Today (bank filings)",
+     "url": "https://businesstoday.in/technology/news/story/cyberattacks-hit-8-indian-banks-in-14-days-what-happened-at-axis-saraswat-boi-and-others-575956-2026-12-28"
     },
     {
-     "name": "TokenPost (investigator r00k)",
-     "url": "https://www.tokenpost.com/news/technology/82671"
+     "name": "Insurance Journal (Bloomberg, Caixin)",
+     "url": "https://www.insurancejournal.com/news/international/2026/12/28/897120.htm"
     },
     {
-     "name": "Stocktwits (Salus, Lookonchain, Chainalysis)",
-     "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/coin-stock-first-trading-test-since-christmas-attack-bybit/cNdAEiXRaBl"
+     "name": "The Crypto Times (CoinGecko, Glassnode)",
+     "url": "https://www.cryptotimes.io/2026/12/28/bitcoin-price-quantum-exposed-supply-falls-1-77m-btc/"
+    }
+   ]
+  },
+  {
+   "id": "lb-abuissa",
+   "layer": "news",
+   "place": "Beirut southern suburbs · Bekaa Valley, Lebanon",
+   "lat": 33.85,
+   "lon": 35.5,
+   "when": "Bekaa strikes Sun 27 Dec; Beirut blasts early Mon 28 Dec",
+   "headline": "Three blasts hit Beirut's southern suburbs early Monday; IDF denies striking the Beirut area",
+   "facts": [
+    "Two Lebanese security sources told Reuters Israel was behind the Hay Madi blasts (Al Jazeera)",
+    "Israeli military official: IDF did not carry out a strike in Beirut area (Defense Post)",
+    "No casualties reported yet; buildings destroyed, Al Jazeera reported",
+    "Sunday: IDF said it hit a Hezbollah missile-production site in Janta, Bekaa"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera (Reuters, Lebanese security sources)",
+     "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs"
+    },
+    {
+     "name": "Jerusalem Post (Reuters, IDF)",
+     "url": "https://www.jpost.com/israel-news/defense-news/article-919538"
+    },
+    {
+     "name": "The Defense Post (IDF, Aoun)",
+     "url": "https://thedefensepost.com/2026/12/28/israel-strikes-lebanon-bekaa/"
+    },
+    {
+     "name": "ABC Australia (Aoun, IDF)",
+     "url": "https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456"
+    },
+    {
+     "name": "TimesLIVE (Reuters)",
+     "url": "https://www.timeslive.co.za/news/world/2026-12-27-israel-launches-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander/"
+    },
+    {
+     "name": "Irish News (Reuters, IDF)",
+     "url": "https://www.irishnews.com/news/world/israel-launches-wave-of-strikes-on-eastern-lebanon-in-escalating-attacks-on-hezbollah-YN7O24O4N5HEDCSA77EGF55WW4/"
+    }
+   ]
+  },
+  {
+   "id": "ua-kyiv",
+   "layer": "news",
+   "place": "Kyiv · Kovel · Kryvyi Rih, Ukraine",
+   "lat": 48.91,
+   "lon": 33.39,
+   "when": "Sun 27 – Mon 28 Dec",
+   "headline": "Russia launched 197 drones overnight into Monday, 165 downed, Ukraine's Air Force says; 10 killed over past day",
+   "facts": [
+    "Air Force: 155 of the drones jet-powered; hits at 15 locations (Censor.NET)",
+    "Regional officials: at least 10 killed, 66 injured across Ukraine in 24h (Kyiv Independent)",
+    "Kyiv: fires in Dniprovskyi and Darnytskyi districts, no casualties overnight (DSNS)",
+    "Kherson city without power, First Deputy Energy Minister Nekrasov said"
+   ],
+   "sources": [
+    {
+     "name": "Kyiv Independent (Air Force, regional officials)",
+     "url": "https://kyivindependent.com/russian-attacks-kill-at-least-10-injure-66-across-ukraine-over-past-day-power-outages-in-7-oblasts/"
+    },
+    {
+     "name": "Censor.NET (Ukrainian Air Force)",
+     "url": "https://censor.net/en/news/4040869/russian-nighttime-attack-ukrainian-air-defense-shot-down-and-neutralized-165-drones"
+    },
+    {
+     "name": "Kyiv Independent (DSNS, Kyiv)",
+     "url": "https://kyivindependent.com/russian-drones-attack-kyiv-setting-fires-during-waves-of-air-raid-alerts/"
+    },
+    {
+     "name": "LB.ua (DSNS)",
+     "url": "https://en.lb.ua/news/2026/12/28/56522_russia_attacks_kyiv_overnight.html"
+    },
+    {
+     "name": "Kyiv Independent (Klitschko)",
+     "url": "https://kyivindependent.com/russian-daytime-drone-strikes-on-kyiv-kill-1-injure-4-including-child-as-city-braces-for-mass-attack/"
+    },
+    {
+     "name": "NV (Ukrainian Air Force, regional officials)",
+     "url": "https://english.nv.ua/nation/russian-attacks-on-ukraine-overnight-into-dec-27-50671175.html"
     }
    ]
   }
  ],
  "status": [
   {
-   "name": "Shipping · Hormuz",
-   "state": "Restricted",
+   "name": "Cuban airspace (US carriers)",
+   "state": "Closed",
    "s": "var(--down)",
-   "note": "JMIC threat severe; 16 vessels struck in Hormuz since Dec 1.",
+   "note": "FAA NOTAM bars US airlines and pilots until 2 p.m. ET Mon.",
    "src": {
-    "name": "Gulf News (JMIC via UKMTO)",
-    "url": "https://gulfnews.com/world/mena/251-maritime-incidents-jmic-warns-of-more-attacks-on-tankers-in-strait-of-hormuz-1.500797724"
+    "name": "ABC News (Trump, FAA, Kremlin)",
+    "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908"
    }
   },
   {
-   "name": "Sudan–Ethiopia border",
-   "state": "Fighting · closed",
+   "name": "Shipping · Hormuz",
+   "state": "Restricted",
    "s": "var(--down)",
-   "note": "Six states urge Sudan's neighbours to secure borders (Sudan Tribune).",
+   "note": "Tanker hit off Khasab, crew safe; JMIC threat severe.",
    "src": {
-    "name": "Sudan Tribune (joint statement, Saudi MFA)",
-    "url": "https://sudantribune.com/article/322807"
+    "name": "APA (UKMTO)",
+    "url": "https://en.apa.az/asia/ukmto-another-tanker-attacked-in-strait-of-hormuz-544793"
+   }
+  },
+  {
+   "name": "US Northeast air travel",
+   "state": "Cancellations",
+   "s": "var(--down)",
+   "note": "700+ Monday cancellations by ~5 a.m. ET; LGA 19%, BOS 16%.",
+   "src": {
+    "name": "JBizNews (FlightAware)",
+    "url": "https://jbiznews.com/us-flights-canceled-noreaster-laguardia-boston-december-28/"
+   }
+  },
+  {
+   "name": "US East power",
+   "state": "Outages",
+   "s": "var(--warn)",
+   "note": "93,427 customers out Sun night, most in Virginia (PowerOutage.us).",
+   "src": {
+    "name": "Gulf News (IANS, PowerOutage.us, NWS)",
+    "url": "https://gulfnews.com/world/americas/us-storm-threat-grows-93000-without-power-1.500797838"
+   }
+  },
+  {
+   "name": "Springer Nature platforms",
+   "state": "Offline",
+   "s": "var(--down)",
+   "note": "Nature, SpringerLink, SNAPP down since Dec 24; phased restore this week.",
+   "src": {
+    "name": "TMC Insight (Springer Nature notice)",
+    "url": "https://insight.tmcnet.com/insight/cyber-outage-springer-nature-plans-phased-return-to-access-0f8581"
+   }
+  },
+  {
+   "name": "Indian bank digital services",
+   "state": "Partial",
+   "s": "var(--warn)",
+   "note": "Saraswat suspended online banking Dec 27; Axis disclosed incident.",
+   "src": {
+    "name": "Business Today (bank filings)",
+    "url": "https://businesstoday.in/technology/news/story/cyberattacks-hit-8-indian-banks-in-14-days-what-happened-at-axis-saraswat-boi-and-others-575956-2026-12-28"
    }
   },
   {
    "name": "Ukraine power grid",
-   "state": "Outage schedules",
+   "state": "Outages",
    "s": "var(--down)",
-   "note": "Kyiv daytime strikes: 1 killed, 6 injured; outage schedules most regions.",
+   "note": "Power disrupted in 7 oblasts; Kherson city without power.",
    "src": {
-    "name": "Kyiv Independent (Klitschko)",
-    "url": "https://kyivindependent.com/russian-daytime-drone-strikes-on-kyiv-kill-1-injure-4-including-child-as-city-braces-for-mass-attack/"
-   }
-  },
-  {
-   "name": "US air travel",
-   "state": "Delays",
-   "s": "var(--warn)",
-   "note": "FAA: Aspen ground stop; delay programs at SFO, SAN, EGE and others.",
-   "src": {
-    "name": "FAA ATCSCC advisory 144",
-    "url": "https://www.fly.faa.gov/adv/adv_spt"
-   }
-  },
-  {
-   "name": "US Northeast · nor'easter",
-   "state": "Warnings",
-   "s": "var(--warn)",
-   "note": "NWS NYC wind warning 4 a.m.–7 p.m. Mon; Boston gusts to 65 mph.",
-   "src": {
-    "name": "News USA Today (NWS Upton)",
-    "url": "https://news-usa.today/noreaster-60-mph-gusts-threatens-york-flights-monday-airlines"
+    "name": "Kyiv Independent (Air Force, regional officials)",
+    "url": "https://kyivindependent.com/russian-attacks-kill-at-least-10-injure-66-across-ukraine-over-past-day-power-outages-in-7-oblasts/"
    }
   },
   {
    "name": "Paraguay River · Asunción",
    "state": "Record level",
    "s": "var(--down)",
-   "note": "9.17 m Sun 07:00, up 8 cm in 24h; DMH outlook ~9.6 m by Jan 5.",
+   "note": "9.20 m Sun, 20 cm above Christmas Eve; rise seen to Jan 5 (AP).",
    "src": {
-    "name": "Asunción Times (DMH, SEN)",
-    "url": "https://asunciontimes.com/paraguay-news/national-news/paraguay-river-reaches-9-17-metres-in-asuncion-as-flooding-continues/"
-   }
-  },
-  {
-   "name": "Far North Queensland coast",
-   "state": "Cyclone warning",
-   "s": "var(--down)",
-   "note": "Low passed near Lizard Island, edging to land N of Cape Flattery Mon (SBS).",
-   "src": {
-    "name": "SBS News (AAP, BoM)",
-    "url": "https://www.sbs.com.au/news/article/cyclone-owen-warning-intensifies-for-far-north-queensland/lrc6m71hk"
-   }
-  },
-  {
-   "name": "Beirut flights",
-   "state": "Cancellations",
-   "s": "var(--warn)",
-   "note": "MEA cancelled 36 Sunday flights; Lufthansa, Swiss, Qatar cancelled Sat.",
-   "src": {
-    "name": "Al Jazeera (what we know)",
-    "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know"
+    "name": "Cook County Chronicle (AP)",
+    "url": "https://cookcountychronicle.com/article/paraguay-river-hits-9-20-meters-at-asuncio-n-officials-report/"
    }
   }
  ],
  "kpis": [
   {
-   "v": 49799.82,
+   "v": 32,
    "fmt": "n",
-   "what": "$ Bitcoin Sun, +1.02% 24h (FMP via Motley Fool)",
-   "c": "var(--c-crypto)",
-   "src": {
-    "name": "Yahoo Finance (Motley Fool; CoinGecko, FMP)",
-    "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-27-220744971.html"
-   }
-  },
-  {
-   "v": 229,
-   "fmt": "n",
-   "what": "Russian drones launched overnight into Dec 27; 192 downed (Air Force)",
+   "what": "Precision-guided bombs dropped on Havana targets, Trump said",
    "c": "var(--c-war)",
    "src": {
-    "name": "NV (Ukrainian Air Force, regional officials)",
-    "url": "https://english.nv.ua/nation/russian-attacks-on-ukraine-overnight-into-dec-27-50671175.html"
+    "name": "ABC News (Trump, FAA, Kremlin)",
+    "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908"
    }
   },
   {
-   "v": 4975,
+   "v": 197,
    "fmt": "n",
-   "what": "People who fled Gallabat, Sudan on Fri 25 Dec (IOM)",
+   "what": "Russian drones launched overnight into Dec 28; 165 downed (Air Force)",
    "c": "var(--c-war)",
    "src": {
-    "name": "Al Jazeera (IOM, Sudan MFA, Ethiopia)",
-    "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
+    "name": "Kyiv Independent (Air Force, regional officials)",
+    "url": "https://kyivindependent.com/russian-attacks-kill-at-least-10-injure-66-across-ukraine-over-past-day-power-outages-in-7-oblasts/"
    }
   },
   {
-   "v": 9.17,
+   "v": 700,
    "fmt": "n",
-   "what": "m Paraguay River at Asunción Sun 07:00; 1983 record 9.01 m",
+   "what": "US flights cancelled for Monday by ~5 a.m. ET (FlightAware)",
    "c": "var(--c-weather)",
    "src": {
-    "name": "Asunción Times (DMH, SEN)",
-    "url": "https://asunciontimes.com/paraguay-news/national-news/paraguay-river-reaches-9-17-metres-in-asuncion-as-flooding-continues/"
+    "name": "JBizNews (FlightAware)",
+    "url": "https://jbiznews.com/us-flights-canceled-noreaster-laguardia-boston-december-28/"
    }
   },
   {
-   "v": 16,
+   "v": 48094.18,
    "fmt": "n",
-   "what": "Vessels struck in the Strait of Hormuz since Dec 1 (JMIC)",
-   "c": "var(--c-war)",
+   "what": "$ Bitcoin 08:45 UTC Mon, −2.35% since 00:00 UTC",
+   "c": "var(--c-crypto)",
    "src": {
-    "name": "Gulf News (JMIC via UKMTO)",
-    "url": "https://gulfnews.com/world/mena/251-maritime-incidents-jmic-warns-of-more-attacks-on-tankers-in-strait-of-hormuz-1.500797724"
+    "name": "UkrMedia (prices 08:45 UTC)",
+    "url": "https://ukrmedia.news/en/economics/crypto-prices-december-28-2026/"
    }
   },
   {
-   "v": 7430.93,
+   "v": -0.6,
    "fmt": "n",
-   "what": "S&P 500 Thu close, +0.71%; week +1.78%; closed Fri",
+   "what": "% S&P 500 futures early Mon after Cuba strike (AP)",
    "c": "var(--c-markets)",
    "src": {
-    "name": "Kalkine (weekly)",
-    "url": "https://kalkine.com/news/general-news/did-wall-street-post-a-second-straight-weekly-gain-as-the-sp-500-rose-178"
+    "name": "Click2Houston (AP markets)",
+    "url": "https://click2houston.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down"
+   }
+  },
+  {
+   "v": 9.2,
+   "fmt": "n",
+   "what": "m Paraguay River at Asunción Sun; 1983 record 9.01 m (AP)",
+   "c": "var(--c-weather)",
+   "src": {
+    "name": "Cook County Chronicle (AP)",
+    "url": "https://cookcountychronicle.com/article/paraguay-river-hits-9-20-meters-at-asuncio-n-officials-report/"
    }
   }
  ],
@@ -581,6 +546,21 @@
    }
   },
   {
+   "name": "WTI · early Mon",
+   "val": "$80.96",
+   "chg": [
+    [
+     "vs prior",
+     0.1
+    ]
+   ],
+   "ctx": "Brent $88.23, up less than 0.1% (AP)",
+   "src": {
+    "name": "Click2Houston (AP markets)",
+    "url": "https://click2houston.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down"
+   }
+  },
+  {
    "name": "Gold",
    "val": "$3,646.49",
    "chg": [
@@ -589,7 +569,7 @@
      0.37
     ]
    ],
-   "ctx": "Spot +$13.54; down 15%+ in 2026",
+   "ctx": "Thu spot +$13.54; Mon Asia: down over 1% (Khaleej Times)",
    "src": {
     "name": "USAGOLD",
     "url": "https://www.usagold.com/daily-precious-metals-market-report-december-24-2026/"
@@ -608,21 +588,6 @@
    "src": {
     "name": "USAGOLD",
     "url": "https://www.usagold.com/daily-precious-metals-market-report-december-24-2026/"
-   }
-  },
-  {
-   "name": "US crude stocks (EIA)",
-   "val": "423.3M bbl",
-   "chg": [
-    [
-     "Week to Dec 18",
-     0.2
-    ]
-   ],
-   "ctx": "+828,000 bbl vs expected draw",
-   "src": {
-    "name": "Khaleej Times (Reuters, EIA)",
-    "url": "https://www.khaleejtimes.com/business/oil-slips-as-trump-eases-iran-fears-but-set-for-big-annual-gain"
    }
   },
   {
@@ -653,6 +618,36 @@
    "src": {
     "name": "Kalkine (Christmas Eve session)",
     "url": "https://kalkine.com/news/general-news/why-did-the-sp-500-rise-071-to-743093-in-the-christmas-eve-half-day-session"
+   }
+  },
+  {
+   "name": "Kospi",
+   "val": "5,139.09",
+   "chg": [
+    [
+     "Mon",
+     -2.1
+    ]
+   ],
+   "ctx": "Nikkei −0.5% to 59,947.27; Hang Seng −1.4% (AP)",
+   "src": {
+    "name": "Click2Houston (AP markets)",
+    "url": "https://click2houston.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down"
+   }
+  },
+  {
+   "name": "S&P 500 futures",
+   "val": "−0.6%",
+   "chg": [
+    [
+     "Early Mon",
+     -0.6
+    ]
+   ],
+   "ctx": "Dow futures −0.3%; DAX +0.3% (AP)",
+   "src": {
+    "name": "Click2Houston (AP markets)",
+    "url": "https://click2houston.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down"
    }
   }
  ],
@@ -737,118 +732,142 @@
  "chain": [
   [
    "Thu 24 Dec",
-   "Treasury's Bessent says IRGC lying about tanker mine hits (JBizNews)"
-  ],
-  [
-   "Fri 25 Dec",
-   "UKMTO: tanker hit by unknown projectile on inbound Hormuz transit (Defcon Level)"
-  ],
-  [
-   "Sat 26 Dec",
-   "UKMTO: projectile hits tanker engine room NE of Jubail; fire (JBizNews)"
+   "Trump says he will decide on Cuba 'over the next couple of weeks' (El-Balad)"
   ],
   [
    "Sun 27 Dec",
-   "Iran's army: two tankers hit mines east of strait; IRGC: two more west (Türkiye Today)"
+   "Trump tells Fox News Cuba has drones and missiles (El-Balad)"
   ],
   [
-   "Sun 27 Dec 19:02 UTC",
-   "UKMTO 273-26: tanker struck by unknown projectile NE of Khasab (Defcon Level)"
+   "Mon 28 Dec 07:00 UTC",
+   "US operation against Havana targets begins, per CBS (Al Jazeera)"
   ],
   [
-   "Sun 27 Dec",
-   "JMIC keeps Hormuz threat severe; 16 vessels struck since Dec 1 (Gulf News)"
+   "Mon 28 Dec",
+   "Trump: precision strike to eliminate Cuba's drone and missile program (ABC)"
+  ],
+  [
+   "Mon 28 Dec",
+   "FAA NOTAM prohibits US flights in Cuban airspace to 2 p.m. ET (ABC)"
+  ],
+  [
+   "Mon 28 Dec",
+   "AP: US futures slip and oil climbs after strike announcement"
   ]
  ],
  "coins": [
   {
    "sym": "BTC",
    "name": "Bitcoin",
-   "px": "$49,799.82",
-   "ch": 1.02,
+   "px": "$48,094.18",
+   "ch": -2.35,
    "cc": "#f7931a",
    "src": {
-    "name": "Yahoo Finance (Motley Fool; CoinGecko, FMP)",
-    "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-27-220744971.html"
+    "name": "UkrMedia (prices 08:45 UTC)",
+    "url": "https://ukrmedia.news/en/economics/crypto-prices-december-28-2026/"
    },
-   "note": "FMP, Sun 27 Dec (Motley Fool)"
+   "note": "since 00:00 UTC; UkrMedia 08:45 UTC"
   },
   {
    "sym": "ETH",
    "name": "Ethereum",
-   "px": "$1,588.85",
-   "ch": 0.68,
+   "px": "$1,534.19",
+   "ch": -2.73,
    "cc": "#8c9eff",
    "src": {
-    "name": "Yahoo Finance (Motley Fool; CoinGecko, FMP)",
-    "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-27-220744971.html"
+    "name": "UkrMedia (prices 08:45 UTC)",
+    "url": "https://ukrmedia.news/en/economics/crypto-prices-december-28-2026/"
    },
-   "note": "FMP, Sun 27 Dec (Motley Fool)"
+   "note": "since 00:00 UTC; UkrMedia 08:45 UTC"
   },
   {
    "sym": "XRP",
    "name": "XRP",
-   "px": "$0.8011",
-   "ch": -0.5,
+   "px": "$0.806",
+   "ch": -1.1,
    "cc": "#9fb6c8",
    "src": {
-    "name": "Yahoo Finance (Motley Fool; CoinGecko, FMP)",
-    "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-27-220744971.html"
+    "name": "Crypto Corner (Farside)",
+    "url": "https://crypto-corner.com/2026/12/28/crypto-market-weekly-dec-29/"
    },
-   "note": "CoinGecko 21:17 UTC Sun"
+   "note": "~ value, Mon 28 Dec (Crypto Corner)"
   },
   {
    "sym": "BNB",
    "name": "BNB",
-   "px": "$468.53",
-   "ch": 0.5,
+   "px": "$460.71",
+   "ch": -0.69,
    "cc": "#f3ba2f",
    "src": {
-    "name": "Yahoo Finance (Motley Fool; CoinGecko, FMP)",
-    "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-27-220744971.html"
+    "name": "UkrMedia (prices 08:45 UTC)",
+    "url": "https://ukrmedia.news/en/economics/crypto-prices-december-28-2026/"
    },
-   "note": "CoinGecko 21:17 UTC Sun"
+   "note": "since 00:00 UTC; UkrMedia 08:45 UTC"
   },
   {
    "sym": "SOL",
    "name": "Solana",
-   "px": "$60.46",
-   "ch": 0.89,
+   "px": "$59.09",
+   "ch": -1.47,
    "cc": "#14f195",
    "src": {
-    "name": "Yahoo Finance (Motley Fool; CoinGecko, FMP)",
-    "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-27-220744971.html"
+    "name": "UkrMedia (prices 08:45 UTC)",
+    "url": "https://ukrmedia.news/en/economics/crypto-prices-december-28-2026/"
    },
-   "note": "FMP, Sun 27 Dec (Motley Fool)"
+   "note": "24h; UkrMedia 08:45 UTC"
   },
   {
    "sym": "DOGE",
    "name": "Dogecoin",
-   "px": "$0.04861",
-   "ch": 1.34,
+   "px": "$0.04742",
+   "ch": -1.74,
    "cc": "#c2a633",
    "src": {
-    "name": "CoinMarketCap",
-    "url": "https://coinmarketcap.com/"
+    "name": "UkrMedia (prices 08:45 UTC)",
+    "url": "https://ukrmedia.news/en/economics/crypto-prices-december-28-2026/"
    },
-   "note": "CoinMarketCap ~15:58 UTC Sun"
+   "note": "since 01:05 UTC; UkrMedia 08:45 UTC"
   }
  ],
  "cstats": [
   [
-   "$1.8T",
-   "Total crypto market value Sun, +0.88% 24h; BTC dominance 55.66% (CoinMarketCap)",
+   "$1.75T",
+   "Total crypto market value 08:21 UTC, −5.5% 24h; BTC dominance 55.1% (CoinGecko)",
    {
-    "name": "CoinMarketCap",
-    "url": "https://coinmarketcap.com/"
+    "name": "Top100CEX (CoinGecko, Alternative.me)",
+    "url": "https://www.top100cex.com/crypto-market-today"
    }
   ],
   [
-   "$63.3M",
-   "Liquidations in 24h, $37.92M of it BTC, ~61% shorts (Bitcoin Sistemi)",
+   "$74.2M",
+   "Liquidations in 24h, mostly longs (Gate, 01:40 UTC)",
    {
-    "name": "Cryptonews.net (Bitcoin Sistemi)",
-    "url": "https://cryptonews.net/news/bitcoin/33952982"
+    "name": "Gate daily report",
+    "url": "https://www.gate.com/news/detail/BTC/gate-crypto-daily-market-report-dec-28-2026-26531009"
+   }
+  ],
+  [
+   "+$7.6M",
+   "US spot BTC ETF net flow, Dec 22–24; Dec 24 +$281.7M (Farside)",
+   {
+    "name": "Crypto Corner (Farside)",
+    "url": "https://crypto-corner.com/2026/12/28/crypto-market-weekly-dec-29/"
+   }
+  ],
+  [
+   "−$7.5B",
+   "US spot BTC ETF 2026 net flow through Dec 24 (Farside)",
+   {
+    "name": "Crypto Corner (Farside)",
+    "url": "https://crypto-corner.com/2026/12/28/crypto-market-weekly-dec-29/"
+   }
+  ],
+  [
+   "5.45M BTC",
+   "With publicly visible keys Dec 26, down 1.77M in 30 days (Glassnode)",
+   {
+    "name": "The Crypto Times (CoinGecko, Glassnode)",
+    "url": "https://www.cryptotimes.io/2026/12/28/bitcoin-price-quantum-exposed-supply-falls-1-77m-btc/"
    }
   ],
   [
@@ -858,33 +877,9 @@
     "name": "News Today World (CoinGecko, Farside)",
     "url": "https://newstodayworld.org/entertainment-news/2026/12/27/daily-crypto-news-december-27-2026/"
    }
-  ],
-  [
-   "+$7.6M",
-   "US spot BTC ETF net flow, holiday-shortened week; Dec 24 +$281.7M (Farside)",
-   {
-    "name": "The Company Chronicle (Coinbase Exchange, Farside)",
-    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-27-2026"
-   }
-  ],
-  [
-   "−$7.45B",
-   "US spot BTC ETF 2026 net flow through Dec 24, first annual outflow (Farside)",
-   {
-    "name": "News Today World (CoinGecko, Farside)",
-    "url": "https://newstodayworld.org/entertainment-news/2026/12/27/daily-crypto-news-december-27-2026/"
-   }
-  ],
-  [
-   "604,095 USDC",
-   "Frozen on Bybit from Coinbase-exploit-linked addresses (Salus)",
-   {
-    "name": "Stocktwits (Salus, Lookonchain, Chainalysis)",
-    "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/coin-stock-first-trading-test-since-christmas-attack-bybit/cNdAEiXRaBl"
-   }
   ]
  ],
- "fear_greed": 16,
+ "fear_greed": 13,
  "platforms": [
   {
    "name": "Robinhood",
@@ -906,21 +901,21 @@
    "badge": "Base · USDC",
    "facts": [
     "Coinbase: deposit bug exploited, small amount of corporate cash taken; customer funds safe (Reuters)",
-    "Amount not disclosed; CSO says firm is working to recover funds (GV Wire)",
-    "~604,095 USDC from exploit-linked addresses frozen on Bybit (Salus via Stocktwits)"
+    "On-chain monitors flagged ~$81.4M USDC and $5M cbBTC from 43 wallets Dec 25; Coinbase gave no figure (KuCoin)",
+    "~604,000 USDC frozen on Bybit with Salus (KuCoin)"
    ],
    "sources": [
     {
+     "name": "KuCoin daily report (on-chain monitors)",
+     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-28-2026"
+    },
+    {
+     "name": "UkrMedia (prices 08:45 UTC)",
+     "url": "https://ukrmedia.news/en/economics/crypto-prices-december-28-2026/"
+    },
+    {
      "name": "GV Wire (Reuters, Coinbase)",
      "url": "https://gvwire.com/2026/12/27/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash/"
-    },
-    {
-     "name": "TokenPost (investigator r00k)",
-     "url": "https://www.tokenpost.com/news/technology/82671"
-    },
-    {
-     "name": "Stocktwits (Salus, Lookonchain, Chainalysis)",
-     "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/coin-stock-first-trading-test-since-christmas-attack-bybit/cNdAEiXRaBl"
     }
    ]
   },
@@ -928,18 +923,18 @@
    "name": "Wall Street rails",
    "badge": "Banks · ETFs · custody",
    "facts": [
-    "Spot BTC ETFs +$7.6M net for Christmas week; Dec 24 +$281.7M (Farside)",
-    "2026 spot BTC ETF net flow −$7.45B through Dec 24, first annual outflow (Farside)",
-    "Strategy held 855,000 BTC on Dec 20; Saylor set out plan to keep buying (News Today World)"
+    "Dec 24 spot BTC ETF inflow +$281.7M: Fidelity FBTC +$140.8M, BlackRock IBIT +$135.7M (Farside)",
+    "December to date about −$1.63B; 2026 about −$7.5B through Dec 24 (Crypto Corner)",
+    "Bitmine Ethereum post-quantum alliance includes Coinbase, BitGo and BNY (Blockhead)"
    ],
    "sources": [
     {
-     "name": "The Company Chronicle (Coinbase Exchange, Farside)",
-     "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-27-2026"
+     "name": "Crypto Corner (Farside)",
+     "url": "https://crypto-corner.com/2026/12/28/crypto-market-weekly-dec-29/"
     },
     {
-     "name": "News Today World (CoinGecko, Farside)",
-     "url": "https://newstodayworld.org/entertainment-news/2026/12/27/daily-crypto-news-december-27-2026/"
+     "name": "Blockhead",
+     "url": "https://www.blockhead.co/2026/12/28/bitcoins-christmas-bounce-is-a-liquidity-mirage-not-a-reversal/"
     }
    ]
   }
@@ -948,15 +943,29 @@
   {
    "id": "wx-qld",
    "icon": "trop",
-   "sev": "hi",
-   "lat": -14.6,
-   "lon": 146.1,
+   "sev": "md",
+   "lat": -15.47,
+   "lon": 145.25,
    "place": "Australia · Far North Queensland",
-   "title": "Tropical low passed near Lizard Island, edging toward land north of Cape Flattery early Mon; expected to be named Owen",
-   "text": "Warning Cape Melville to Cape Tribulation; gusts to 100 km/h Mon; flash flooding possible Cape Flattery to Wujal Wujal (SBS, AAP).",
+   "title": "BoM cancels cyclone warning; low not named Owen, heavy rain and gusts to 85 km/h around Cooktown",
+   "text": "Flood watch current; flash flooding possible Cape Flattery to Wujal Wujal (The Nightly, The New Daily).",
    "src": {
-    "name": "SBS News (AAP, BoM)",
-    "url": "https://www.sbs.com.au/news/article/cyclone-owen-warning-intensifies-for-far-north-queensland/lrc6m71hk"
+    "name": "The Nightly (BoM)",
+    "url": "https://thenightly.com.au/australia/cyclone-owen-threat-cancelled-for-far-north-queensland-as-catastrophic-fire-danger-hits-sa-and-victoria-c-23345756"
+   }
+  },
+  {
+   "id": "wx-safire",
+   "icon": "heat",
+   "sev": "hi",
+   "lat": -35.5,
+   "lon": 140.5,
+   "place": "Australia · South Australia, Victoria",
+   "title": "Catastrophic fire danger forecast Tue 29 Dec for SA's lower and upper South-East and Riverland",
+   "text": "Wimmera and Mallee residents told to leave and delay travel; cool change due later Tue (The Nightly).",
+   "src": {
+    "name": "The Nightly (BoM)",
+    "url": "https://thenightly.com.au/australia/cyclone-owen-threat-cancelled-for-far-north-queensland-as-catastrophic-fire-danger-hits-sa-and-victoria-c-23345756"
    }
   },
   {
@@ -965,26 +974,26 @@
    "sev": "hi",
    "lat": 42.36,
    "lon": -71.06,
-   "place": "US · New England, New York",
-   "title": "NWS high wind warnings Mon: NYC/Newark 4 a.m.–7 p.m., Boston 10 a.m.–10 p.m.; gusts to 60 mph",
-   "text": "Catskills above 1,500 ft: 7–14 in of snow; flood watches CT, MA, RI, NY area (NWS via Eye of the Flyer, The Watchers).",
+   "place": "US · Mid-Atlantic to New England",
+   "title": "NWS high wind warnings Mon: NYC to 7 p.m., Boston 10 a.m.–10 p.m.; gusts to 70 mph possible on coast (CNN)",
+   "text": "10 in of snow in Highland County, Va.; 4–14 in above 1,500 ft in NWS Albany area (QUE.com, Gulf News).",
    "src": {
-    "name": "Eye of the Flyer (airlines, NWS)",
-    "url": "https://eyeoftheflyer.com/2026/12/27/noreaster-weather-waivers-delta-southwest-american-united/"
+    "name": "QUE.com (FlightAware, NWS, CNN)",
+    "url": "https://que.com/noreaster-hits-monday-travel-557-flights-already-canceled-as-five-airlines-waive-change-fees/"
    }
   },
   {
    "id": "wx-nj",
    "icon": "flood",
    "sev": "md",
-   "lat": 40.88,
-   "lon": -74.23,
-   "place": "US · New Jersey · Passaic River",
-   "title": "Passaic River at Little Falls 9.62 ft Sun 08:45 UTC, above major flood threshold",
-   "text": "WPC: 2–3 in of rain, locally 4 in, for coastal New England to Tue (The Watchers).",
+   "lat": 40.3,
+   "lon": -74.2,
+   "place": "US · New Jersey coast",
+   "title": "NWS coastal flood warning for Middlesex and Monmouth counties 9 a.m.–5 p.m. Mon",
+   "text": "Low-lying areas could see 1–2 ft of flooding; 63M+ under flood watches (Gulf News, CNN via QUE.com).",
    "src": {
-    "name": "The Watchers (NWS, WPC)",
-    "url": "https://watchers.news/2026/12/27/major-noreaster-forecast-to-bring-heavy-rain-from-washington-to-boston-and-heavy-snow-inland-u-s/"
+    "name": "Gulf News (IANS, PowerOutage.us, NWS)",
+    "url": "https://gulfnews.com/world/americas/us-storm-threat-grows-93000-without-power-1.500797838"
    }
   },
   {
@@ -994,11 +1003,11 @@
    "lat": -25.28,
    "lon": -57.64,
    "place": "Paraguay · Asunción",
-   "title": "Paraguay River 9.17 m at Asunción Sun 07:00, above 1983 record; DMH outlook ~9.6 m by Jan 5",
-   "text": "Alberdi at 10.37 m; voluntary evacuation of ~7,500 residents (Asunción Times, SEN).",
+   "title": "Paraguay River 9.20 m at Asunción Sun, above the 1983 record; rises expected until at least Jan 5",
+   "text": "45,610 families affected; more than 50,000 people evacuated (AP via Cook County Chronicle).",
    "src": {
-    "name": "Asunción Times (DMH, SEN)",
-    "url": "https://asunciontimes.com/paraguay-news/national-news/paraguay-river-reaches-9-17-metres-in-asuncion-as-flooding-continues/"
+    "name": "Cook County Chronicle (AP)",
+    "url": "https://cookcountychronicle.com/article/paraguay-river-hits-9-20-meters-at-asuncio-n-officials-report/"
    }
   },
   {
@@ -1008,59 +1017,45 @@
    "lat": -26.19,
    "lon": -58.14,
    "place": "Paraguay · Alberdi",
-   "title": "Voluntary evacuation ordered for all ~7,500 residents of Alberdi",
-   "text": "Army's Gen. Manuel Rodríguez says a 48-hour window remains (GSM Global).",
+   "title": "River at Alberdi 10.49 m Sun, a few cm from evacuation-alert threshold",
+   "text": "Clorinda, Argentina: 1,233 families evacuated, Naval Prefecture 9.32 m Fri (Latin Times).",
    "src": {
-    "name": "GSM Global (Paraguay Presidency, Army)",
-    "url": "https://gsmglobalnews.com/article/d20261227-bfrc14.html"
+    "name": "Cook County Chronicle (AP)",
+    "url": "https://cookcountychronicle.com/article/paraguay-river-hits-9-20-meters-at-asuncio-n-officials-report/"
    }
   },
   {
-   "id": "wx-br",
-   "icon": "heat",
+   "id": "wx-ecu",
+   "icon": "flood",
    "sev": "hi",
-   "lat": -15.79,
-   "lon": -47.88,
-   "place": "Brazil · 16 states + DF",
-   "title": "INMET red heat alert to 6 p.m. Mon 28 Dec; orange storm alert in five southern states Sun",
-   "text": "Storm alert: 30–60 mm/h rain, 60–100 km/h winds, hail in PR, SC, RS, SP, MS (INMET).",
+   "lat": -1.83,
+   "lon": -78.18,
+   "place": "Ecuador",
+   "title": "Rain-related death toll in Ecuador reaches 108",
+   "text": "Peru warned of floods as El Niño rains build (Rio Times).",
    "src": {
-    "name": "Rio Times expat guide (INMET, central banks)",
-    "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-sunday-december-27-2026/"
-   }
-  },
-  {
-   "id": "wx-bo",
-   "icon": "heat",
-   "sev": "hi",
-   "lat": -22.73,
-   "lon": -64.34,
-   "place": "Bolivia · Tarija",
-   "title": "13 deaths in three days in Bermejo and Villa Montes during heat, President Paz says",
-   "text": "SENAMHI forecast 36–42 °C in Tarija; heat not confirmed as cause of every death (Euronews, AFP).",
-   "src": {
-    "name": "Euronews (AFP, Bolivia presidency, WMO)",
-    "url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods"
+    "name": "Rio Times Latin American Pulse",
+    "url": "https://www.riotimesonline.com/latin-american-pulse-for-monday-december-28-2026/"
    }
   }
  ],
  "wxside": [
   {
    "k": "Active cyclone",
-   "v": "04U (Owen)",
-   "sub": "SBS 9:08 a.m. AEDT Mon: near Lizard Island, not yet named",
+   "v": "None named",
+   "sub": "BoM cancelled FNQ warning Mon; Owen did not form (The Nightly)",
    "src": {
-    "name": "SBS News (AAP, BoM)",
-    "url": "https://www.sbs.com.au/news/article/cyclone-owen-warning-intensifies-for-far-north-queensland/lrc6m71hk"
+    "name": "The Nightly (BoM)",
+    "url": "https://thenightly.com.au/australia/cyclone-owen-threat-cancelled-for-far-north-queensland-as-catastrophic-fire-danger-hits-sa-and-victoria-c-23345756"
    }
   },
   {
    "k": "Peak gusts",
-   "v": "65 mph",
-   "sub": "Eastern Massachusetts Mon, NWS Boston (The Watchers)",
+   "v": "70 mph",
+   "sub": "Possible Chesapeake Bay to coastal Maine, NWS (CNN via QUE.com)",
    "src": {
-    "name": "The Watchers (NWS, WPC)",
-    "url": "https://watchers.news/2026/12/27/major-noreaster-forecast-to-bring-heavy-rain-from-washington-to-boston-and-heavy-snow-inland-u-s/"
+    "name": "QUE.com (FlightAware, NWS, CNN)",
+    "url": "https://que.com/noreaster-hits-monday-travel-557-flights-already-canceled-as-five-airlines-waive-change-fees/"
    }
   },
   {
@@ -1082,20 +1077,44 @@
    "place": "Hormuz · Gaza · Lebanon",
    "stats": [
     [
-     "10",
-     "Palestinians killed in Gaza in 24h to Sun (Hamas-run health ministry via Reuters)"
+     "4",
+     "Killed in Gaza Sun incl. an 11-year-old girl (Gaza civil defence via AFP)"
     ],
     [
-     "17+",
-     "Israeli strikes on Shaara Heights, Bekaa, Sun (Lebanese security officials via Reuters)"
+     "1,804",
+     "Killed since Oct 2025 ceasefire (health ministry tally via AFP)"
     ]
    ],
    "facts": [
-    "JMIC: 16 vessels struck in Hormuz since Dec 1; threat level severe (Gulf News)",
-    "Israel struck Bekaa Valley a day after killing Hezbollah commander Abu Issa (Reuters)",
-    "Hamas after Cairo talks Sat: second-phase roadmap must be applied in full (PIC)"
+    "Three blasts in Beirut's southern suburbs early Mon; IDF denies Beirut strike (Al Jazeera, JPost)",
+    "Tanker struck 18 nm NE of Khasab, crew safe (UKMTO via APA)",
+    "Reports: US letter sought direct talks with Iran within days; no reply (Social News XYZ)"
    ],
    "sources": [
+    {
+     "name": "Al Arabiya (AFP, Gaza civil defence)",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/28/israeli-forces-kill-four-in-gaza-including-11yearold-girl-civil-defense-says"
+    },
+    {
+     "name": "Al Jazeera (Reuters, Lebanese security sources)",
+     "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs"
+    },
+    {
+     "name": "Jerusalem Post (Reuters, IDF)",
+     "url": "https://www.jpost.com/israel-news/defense-news/article-919538"
+    },
+    {
+     "name": "APA (UKMTO)",
+     "url": "https://en.apa.az/asia/ukmto-another-tanker-attacked-in-strait-of-hormuz-544793"
+    },
+    {
+     "name": "Social News XYZ (Axios, Channel 12, Fars)",
+     "url": "https://www.socialnews.xyz/2026/12/28/us-demanded-direct-talks-with-iran-within-days-in-secret-letter-tehran-yet-to-reply"
+    },
+    {
+     "name": "Khaleej Times live (Iranian official, Reuters)",
+     "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-28-2026"
+    },
     {
      "name": "Gulf News (JMIC via UKMTO)",
      "url": "https://gulfnews.com/world/mena/251-maritime-incidents-jmic-warns-of-more-attacks-on-tankers-in-strait-of-hormuz-1.500797724"
@@ -1107,34 +1126,6 @@
     {
      "name": "TimesLIVE (Reuters)",
      "url": "https://www.timeslive.co.za/news/world/2026-12-27-israel-launches-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander/"
-    },
-    {
-     "name": "Palestinian Information Center (Hamas statement)",
-     "url": "https://english.palinfo.com/news/2026/12/27/376188/"
-    },
-    {
-     "name": "Al Jazeera (what we know)",
-     "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know"
-    },
-    {
-     "name": "Arab News (AFP, Gaza civil defense)",
-     "url": "https://www.arabnews.com/middle-east/israeli-forces-kill-4-in-gaza-including-girl-civil-defense-3017962"
-    },
-    {
-     "name": "Türkiye Today (IRNA, IRGC)",
-     "url": "https://www.turkiyetoday.com/region/four-oil-tankers-struck-by-naval-mines-near-strait-of-hormuz-iran-says-3235364"
-    },
-    {
-     "name": "Euronews (AP, IDF, Hezbollah)",
-     "url": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon"
-    },
-    {
-     "name": "Times of Israel liveblog (police, MDA)",
-     "url": "https://www.timesofisrael.com/liveblog-december-27-2026/"
-    },
-    {
-     "name": "Protothema (Hezbollah statement)",
-     "url": "https://en.protothema.gr/2026/12/27/hezbollah-confirms-its-top-military-commander-was-killed-in-an-israeli-strike-south-of-beirut/"
     }
    ]
   },
@@ -1146,20 +1137,36 @@
    "place": "Kyiv · Kovel · Kryvyi Rih",
    "stats": [
     [
-     "229 / 192",
-     "drones launched / downed overnight into Dec 27 (Ukrainian Air Force)"
+     "197 / 165",
+     "drones launched / downed overnight into Dec 28 (Ukrainian Air Force)"
     ],
     [
-     "1,750+ / 87",
-     "drones / missiles launched over the past week (Zelensky)"
+     "10 / 66",
+     "killed / injured across Ukraine in 24h (regional officials via Kyiv Independent)"
     ]
    ],
    "facts": [
-    "Kryvyi Rih energy facility hit in two waves of jet drones (Vilkul via NV)",
-    "Kyiv daytime drone strikes: at least 1 killed, 6 injured, Klitschko said (Kyiv Independent)",
-    "Euronews: next 48-hour truce 31 Dec–2 Jan; Benzinga reported a pause from Dec 30"
+    "Kherson city without power; outages in 7 oblasts (Kyiv Independent)",
+    "Lavrov: Moscow rules out a permanent ceasefire (Kyiv Independent)",
+    "Kyiv Independent: New Year ceasefire set for Dec 30–Jan 1"
    ],
    "sources": [
+    {
+     "name": "Kyiv Independent (Air Force, regional officials)",
+     "url": "https://kyivindependent.com/russian-attacks-kill-at-least-10-injure-66-across-ukraine-over-past-day-power-outages-in-7-oblasts/"
+    },
+    {
+     "name": "Censor.NET (Ukrainian Air Force)",
+     "url": "https://censor.net/en/news/4040869/russian-nighttime-attack-ukrainian-air-defense-shot-down-and-neutralized-165-drones"
+    },
+    {
+     "name": "Kyiv Independent (DSNS, Kyiv)",
+     "url": "https://kyivindependent.com/russian-drones-attack-kyiv-setting-fires-during-waves-of-air-raid-alerts/"
+    },
+    {
+     "name": "LB.ua (DSNS)",
+     "url": "https://en.lb.ua/news/2026/12/28/56522_russia_attacks_kyiv_overnight.html"
+    },
     {
      "name": "Kyiv Independent (Klitschko)",
      "url": "https://kyivindependent.com/russian-daytime-drone-strikes-on-kyiv-kill-1-injure-4-including-child-as-city-braces-for-mass-attack/"
@@ -1167,30 +1174,6 @@
     {
      "name": "Kyiv Independent (Volyn governor, DSNS)",
      "url": "https://kyivindependent.com/russia-attacks-volyn-oblast-in-western-ukraine-killing-1-injuring-1/"
-    },
-    {
-     "name": "NV (Ukrainian Air Force, regional officials)",
-     "url": "https://english.nv.ua/nation/russian-attacks-on-ukraine-overnight-into-dec-27-50671175.html"
-    },
-    {
-     "name": "Euromaidan Press (Zelensky, Kyiv city)",
-     "url": "https://euromaidanpress.com/2026/12/27/russia-sent-mostly-jet-drones-at-ukraine-overnight-what-kyivs-intelligence-expects-before-new-year-is-worse/"
-    },
-    {
-     "name": "Anadolu via A News (Zelensky)",
-     "url": "https://www.anews.com.tr/world/2026/12/27/zelenskyy-says-4-killed-12-injured-in-russian-strikes-on-ukraine"
-    },
-    {
-     "name": "Benzinga (Zelensky, Klitschko)",
-     "url": "https://www.benzinga.com/news/politics/26/12/64442273/zelenskyy-warns-of-massive-russian-attacks-before-new-year"
-    },
-    {
-     "name": "Euronews (Zelensky, local officials)",
-     "url": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year"
-    },
-    {
-     "name": "Independent live blog via Yahoo (Klitschko)",
-     "url": "https://nz.news.yahoo.com/ukraine-russia-war-latest-zelensky-064717579.html"
     }
    ]
   },
@@ -1202,20 +1185,28 @@
    "place": "Gedaref · Gallabat · Basunda",
    "stats": [
     [
-     "4,975",
-     "fled Gallabat on Fri 25 Dec (IOM)"
+     "3",
+     "killed by drone strikes in Gedaref city (hospital source via AFP)"
     ],
     [
      "5,750",
-     "displaced in Basunda locality since Dec 5 (IOM)"
+     "displaced from the Gallabat area since Dec 5 (IOM)"
     ]
    ],
    "facts": [
-    "Sudan's government declared Ethiopia an aggressor nation Sun (The National)",
-    "Saudi Arabia, Egypt, Kuwait, Pakistan, Qatar, Turkey voiced alarm over RSF crossings (Sudan Tribune)",
-    "Burhan vowed to drive RSF from Gedaref outskirts; Ethiopia denies involvement (AFREEQUE, The National)"
+    "UN Security Council emergency meeting Mon at Sudan's request (Sudan UN mission via RFI)",
+    "Sudan recalled its ambassador to Addis Ababa; Ethiopia denies involvement (AFP)",
+    "UN's Denise Brown: 55,000 refugees, 150,000 displaced in Gedaref at risk"
    ],
    "sources": [
+    {
+     "name": "Kuwait Times (AFP, IOM, UN)",
+     "url": "https://kuwaittimes.com/article/56306/world/sudan-declares-ethiopia-aggressor-state-as-thousands-flee-border-fighting/"
+    },
+    {
+     "name": "AOL (RFI; Sudan UN mission)",
+     "url": "https://www.aol.co.uk/articles/sudan-declares-ethiopia-aggressor-state-070334000.html"
+    },
     {
      "name": "Sudan Tribune (joint statement, Saudi MFA)",
      "url": "https://sudantribune.com/article/322807"
@@ -1231,18 +1222,6 @@
     {
      "name": "AFREEQUE (Burhan, Sudan army)",
      "url": "https://afreeque.com/en/news/burhan-vows-to-drive-rapid-support-forces-out-of-gedaref"
-    },
-    {
-     "name": "The Defense Post (US State Dept)",
-     "url": "https://thedefensepost.com/2026/12/27/us-says-rsf-attacked-sudans-army-from-across-international-borders/"
-    },
-    {
-     "name": "TAFS (Sudan army, Gedaref state)",
-     "url": "https://tafs.uz/en/2026/12/27/sudans-army-says-it-destroyed-rsf-equipment-near-the-ethiopian-border"
-    },
-    {
-     "name": "Al Jazeera (IOM, Sudan MFA, Ethiopia)",
-     "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
     }
    ]
   },
@@ -1285,63 +1264,63 @@
  ],
  "diplo": [
   {
+   "id": "d-curu",
+   "layer": "diplo",
+   "place": "Moscow · Tehran",
+   "lat": 55.75,
+   "lon": 37.62,
+   "headline": "Kremlin aide Ushakov calls US strike on Cuba 'unprovoked aggression'; Iran's Baghaei calls it a crime",
+   "src": {
+    "name": "ABC News (Trump, FAA, Kremlin)",
+    "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908"
+   }
+  },
+  {
+   "id": "d-irtalks",
+   "layer": "diplo",
+   "place": "Tehran · Washington",
+   "lat": 35.69,
+   "lon": 51.39,
+   "headline": "Senior Iranian official says US asked for direct talks; Axios says a Vance–Bessent letter set a days-long window",
+   "src": {
+    "name": "Social News XYZ (Axios, Channel 12, Fars)",
+    "url": "https://www.socialnews.xyz/2026/12/28/us-demanded-direct-talks-with-iran-within-days-in-secret-letter-tehran-yet-to-reply"
+   }
+  },
+  {
+   "id": "d-unsc",
+   "layer": "diplo",
+   "place": "UN, New York",
+   "lat": 40.75,
+   "lon": -73.97,
+   "headline": "UN Security Council to hold emergency meeting Monday on attacks on eastern Sudan from Ethiopian soil, Sudan's envoy says",
+   "src": {
+    "name": "AOL (RFI; Sudan UN mission)",
+    "url": "https://www.aol.co.uk/articles/sudan-declares-ethiopia-aggressor-state-070334000.html"
+   }
+  },
+  {
    "id": "d-lbaoun",
    "layer": "diplo",
    "place": "Beirut",
    "lat": 33.89,
    "lon": 35.5,
-   "headline": "Lebanese President Aoun calls Israeli strikes a violation of Lebanon's sovereignty and territorial integrity (Reuters)",
+   "headline": "Lebanese President Aoun calls Israeli strikes a 'dangerous escalation', says Lebanon will use diplomatic channels",
    "src": {
-    "name": "TimesLIVE (Reuters)",
-    "url": "https://www.timeslive.co.za/news/world/2026-12-27-israel-launches-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander/"
+    "name": "ABC Australia (Aoun, IDF)",
+    "url": "https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456"
    }
   },
   {
-   "id": "d-etsd",
+   "id": "d-brru",
    "layer": "diplo",
-   "place": "Port Sudan · Addis Ababa",
-   "lat": 19.62,
-   "lon": 37.22,
-   "headline": "Sudan declares Ethiopia an aggressor nation after Burhan-chaired defence council; Ethiopia denies RSF crossed from its soil",
+   "place": "Brasília · Moscow",
+   "lat": -15.79,
+   "lon": -47.88,
+   "headline": "Russia frees Brazilian Lelê Villar and five others in exchange for Sergei Cherkasov, Itamaraty and Justice Ministry say",
    "src": {
-    "name": "The National (Kassala governor, Sudan govt)",
-    "url": "https://www.thenationalnews.com/news/mena/2026/12/27/sudans-kasala-region-declares-general-mobilisation-as-fears-grow-of-rsf-advances/"
-   }
-  },
-  {
-   "id": "d-cease",
-   "layer": "diplo",
-   "place": "Kyiv · Moscow",
-   "lat": 50.45,
-   "lon": 30.52,
-   "headline": "Euronews: next 48-hour Russia–Ukraine truce 31 Dec–2 Jan; Zelensky warns of possible massive strike before New Year",
-   "src": {
-    "name": "Euronews (Zelensky, local officials)",
-    "url": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year"
-   }
-  },
-  {
-   "id": "d-cairo",
-   "layer": "diplo",
-   "place": "Cairo",
-   "lat": 30.04,
-   "lon": 31.24,
-   "headline": "Hamas delegation led by Zaher Jabarin met Palestinian factions in Cairo Sat; statement calls for full roadmap enforcement (PIC)",
-   "src": {
-    "name": "Palestinian Information Center (Hamas statement)",
-    "url": "https://english.palinfo.com/news/2026/12/27/376188/"
-   }
-  },
-  {
-   "id": "d-six",
-   "layer": "diplo",
-   "place": "Riyadh",
-   "lat": 24.71,
-   "lon": 46.68,
-   "headline": "Six states incl. Saudi Arabia, Egypt and Turkey urge Sudan's neighbours to secure borders and halt cross-border military support",
-   "src": {
-    "name": "Sudan Tribune (joint statement, Saudi MFA)",
-    "url": "https://sudantribune.com/article/322807"
+    "name": "Rio Times Latin American Pulse",
+    "url": "https://www.riotimesonline.com/latin-american-pulse-for-monday-december-28-2026/"
    }
   }
  ],
@@ -1352,20 +1331,20 @@
    "flag": "Paraguay",
    "lat": -25.28,
    "lon": -57.64,
-   "headline": "Paraguay River reaches 9.17 m at Asunción; Brazil sends humanitarian mission",
+   "headline": "Paraguay River reaches 9.20 m at Asunción; 45,610 families affected",
    "facts": [
-    "Reading at 07:00 Sun, up 8 cm in 24h; DMH outlook ~9.6 m by Jan 5 (Asunción Times)",
-    "At least 28 dead; 45,475 families affected nationwide (Euronews, AFP)",
-    "Lula ordered humanitarian mission to Paraguay (MercoPress)"
+    "Sunday reading 20 cm above Christmas Eve, when it passed 1983's 9.01 m (AP)",
+    "At least 28 dead; 50,000+ people evacuated (AP, AFP)",
+    "Paraguay and Argentina agreed on cooperation for civil evacuations (AP)"
    ],
    "sources": [
     {
-     "name": "Asunción Times (DMH, SEN)",
-     "url": "https://asunciontimes.com/paraguay-news/national-news/paraguay-river-reaches-9-17-metres-in-asuncion-as-flooding-continues/"
+     "name": "Cook County Chronicle (AP)",
+     "url": "https://cookcountychronicle.com/article/paraguay-river-hits-9-20-meters-at-asuncio-n-officials-report/"
     },
     {
-     "name": "Euronews (AFP, Bolivia presidency, WMO)",
-     "url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods"
+     "name": "Latin Times (AFP, Paraguay meteorology)",
+     "url": "https://www.latintimes.com/paraguay-river-record-flood-evacuations-603464"
     },
     {
      "name": "MercoPress (Brazil mission)",
@@ -1379,69 +1358,57 @@
    "flag": "Brazil",
    "lat": -15.79,
    "lon": -47.88,
-   "headline": "Prosecutor-General Gonet asks STF to take Banco Master case from Justice Mendonça",
+   "headline": "STF chief Fachin says full court should decide by end of March whether to probe three justices over Banco Master",
    "facts": [
-    "STF in duty-only recess until Jan 6; no Fachin ruling yet (Rio Times)",
-    "INMET red heat alert in 16 states and DF to Mon evening",
-    "Selic 13.75%; PTAX 5.6779 reais per US$ Dec 24 (Rio Times)"
+    "Named: Moraes, Toffoli, Nunes Marques; all deny wrongdoing (Rio Times)",
+    "Fachin rejected a grand bargain with Congress; court in recess to Jan 6",
+    "USD/BRL 5.65 on Rio Times ticker Mon"
    ],
    "sources": [
     {
      "name": "Rio Times Big Read Brazil",
-     "url": "https://www.riotimesonline.com/the-big-read-brazil-27-december-2026/"
+     "url": "https://www.riotimesonline.com/the-big-read-brazil-28-december-2026/"
     },
     {
-     "name": "Rio Times expat guide (INMET, central banks)",
-     "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-sunday-december-27-2026/"
+     "name": "Rio Times Latin American Pulse",
+     "url": "https://www.riotimesonline.com/latin-american-pulse-for-monday-december-28-2026/"
     }
    ]
   },
   {
    "id": "l-co",
-   "place": "Tibú · Arauca",
+   "place": "Bogotá · Cauca · Valle",
    "flag": "Colombia",
-   "lat": 8.64,
-   "lon": -72.74,
-   "headline": "Drone attack hit Tibú army cantonment Dec 23; no injuries in first count, no group named",
+   "lat": 4.71,
+   "lon": -74.07,
+   "headline": "President de la Espriella plans a 40% cut to the state, El Tiempo reports; military bombs rebel road in Cauca and Valle",
    "facts": [
-    "Soldier killed by explosive on Saravena–Arauca road Dec 21 (Rio Times)",
-    "Central bank rate 12.50%; November inflation 6.62% y/y"
+    "Tax agency DIAN activated cyber protocols; says no conclusive evidence data was taken (Rio Times)",
+    "USD/COP 3,382 on Rio Times ticker Mon"
    ],
    "sources": [
     {
-     "name": "Rio Times Defense Monitor",
-     "url": "https://www.riotimesonline.com/latin-america-defense-monitor-december-20-26-2026/"
-    },
-    {
-     "name": "Rio Times expat guide (INMET, central banks)",
-     "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-sunday-december-27-2026/"
+     "name": "Rio Times Latin American Pulse",
+     "url": "https://www.riotimesonline.com/latin-american-pulse-for-monday-december-28-2026/"
     }
    ]
   },
   {
    "id": "l-reg",
-   "place": "La Paz · Lima · Buenos Aires",
+   "place": "Santiago · Quito · Caracas · Buenos Aires",
    "flag": "Region",
-   "lat": -34.6,
-   "lon": -58.38,
-   "headline": "Regional roundup: Bolivia heat deaths; Peru border post raided; Argentina's Milei acknowledges recession",
+   "lat": -33.45,
+   "lon": -70.67,
+   "headline": "Regional roundup: Chile's Kast blames Anglo American for Mapocho crisis; Ecuador rain toll 108",
    "facts": [
-    "Bolivia: 13 deaths in Tarija in three days, President Paz said (Euronews)",
-    "Peru: ~15 armed people raided San Fernando post in Loreto, took police weapons (MercoPress)",
-    "Argentina: Milei acknowledges recession ahead of 2027 campaign (MercoPress)"
+    "Chile: Los Bronces mine shut; Cadem approval 21% (Rio Times)",
+    "Venezuela: government began handing over 3,355 homes to earthquake victims",
+    "Argentina: November monthly inflation 1.5%"
    ],
    "sources": [
     {
-     "name": "Euronews (AFP, Bolivia presidency, WMO)",
-     "url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods"
-    },
-    {
-     "name": "MercoPress (Peru border post)",
-     "url": "https://en.mercopress.com/2026/12/26/armed-group-raids-peru-border-post-with-brazil-and-steals-police-weapons"
-    },
-    {
-     "name": "MercoPress (Argentina)",
-     "url": "https://en.mercopress.com/2026/12/26/milei-acknowledges-recession-and-softens-tone-ahead-of-2027-campaign"
+     "name": "Rio Times Latin American Pulse",
+     "url": "https://www.riotimesonline.com/latin-american-pulse-for-monday-december-28-2026/"
     }
    ]
   }
@@ -1464,13 +1431,21 @@
    "v": 9000
   }
  ],
- "rumors": [],
+ "rumors": [
+  {
+   "text": "A Dec 26 post from an account named 'US Army' (not the official one) claimed a deadly US air attack on Cuba with night footage. Misbar and Newtral matched the clip to Oct 2024 video of Iranian missiles over Israel. The actual US strike announced Mon was separate.",
+   "src": {
+    "name": "El-Balad (Misbar, Newtral fact-checks)",
+    "url": "https://el-balad.com/17080294"
+   }
+  }
+ ],
  "ripple": {
   "origin": [
-   56.5,
-   26.4
+   -82.35,
+   23.14
   ],
   "to": [],
-  "label": "UKMTO 273-26: tanker struck by unknown projectile 18 nm NE of Khasab, Oman (Defcon Level)"
+  "label": "US strike on Havana port targets, Mon 28 Dec (Al Jazeera, ABC)"
  }
 }
