@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "Tue 29 Dec 2026 · 15:47 CT",
-  "updated": "2026-12-29T21:59:43Z",
+  "edition": "Tue 29 Dec 2026 · 17:47 CT",
+  "updated": "2026-12-29T23:50:55Z",
   "sweep_hours_ct": [
    5,
    11,
@@ -17,15 +17,19 @@
    "place": "UN, New York · Havana, Cuba",
    "lat": 40.75,
    "lon": -73.97,
-   "when": "UNSC Tue 29 Dec; NOTAM effective 1843 UTC Tue",
-   "headline": "Waltz defends Cuba strike at UN Security Council; FAA narrows ban to eastern Cuba",
+   "when": "UNSC session Tue 29 Dec; NOTAM eastern block to 1900 UTC Wed",
+   "headline": "UN Security Council session on US strike on Cuba ends with no vote, resolution or statement",
    "facts": [
-    "Waltz: Trump was 'damn right' to order the strikes (The Hill)",
-    "Russia, China, France condemned; UK said it could not support it (The Hill)",
-    "NOTAM A0062/26 drops Havana FIR; eastern block to 1900 UTC Wed (GSM)",
-    "Guterres: all concerned must step back from further military action (AP)"
+    "10,314th session, called by Cuba, Russia and China; no vote held (AP via Cuba Headlines)",
+    "Waltz defended the strike; UK said it could not support it (AP, The Hill)",
+    "Panama offered to host a US–Cuba meeting (AP via Cuba Headlines)",
+    "FAA NOTAM A0062/26: eastern Cuba block to 1900 UTC Wed (GSM)"
    ],
    "sources": [
+    {
+     "name": "Cuba Headlines (AP, UNSC outcome)",
+     "url": "https://www.cubaheadlines.com/articles/349561"
+    },
     {
      "name": "Yahoo News (The Hill, Waltz at UNSC)",
      "url": "https://www.yahoo.com/news/politics/articles/waltz-defends-damn-cuba-strikes-183247869.html"
@@ -51,14 +55,18 @@
    "lat": 26.4,
    "lon": 56.5,
    "when": "Mon 28 – Tue 29 Dec; Brent settle Tue",
-   "headline": "Brent settles at $89.37, down 0.9%, after drone strike on Ocean Freedom killed an Indian sailor",
+   "headline": "IRGC says three tankers hit naval mines near Hormuz; Brent settled $89.37 Tue, down 0.9%",
    "facts": [
-    "UKMTO: two tankers struck near Oman Mon while transiting Hormuz (Reuters)",
+    "IRGC Navy: three tankers caught fire after hitting mines, one north of Khasab (state media via Iran Intl)",
+    "IMO: 187 maritime incidents confirmed since the war began, 32 seafarers killed",
     "Ocean Freedom: one Indian sailor killed, 16 crew safe (India via Baird Maritime)",
-    "Iran: no talks with US unless sanctions lifted and blockade ends (Reuters)",
     "Brent touched $91.36 Tue before settling at $89.37 (BBN, AP)"
    ],
    "sources": [
+    {
+     "name": "Iran International (IRGC mines claim, IMO)",
+     "url": "https://www.iranintl.com/en/202612299619"
+    },
     {
      "name": "BBN Times (oil, Hormuz, Iran)",
      "url": "https://www.bbntimes.com/financial/oil-price-today-brent-hormuz-attack-iran-terms"
@@ -111,46 +119,46 @@
    ]
   },
   {
+   "id": "cftc-perp",
+   "layer": "crypto",
+   "place": "US District Court · New York",
+   "lat": 40.71,
+   "lon": -74.0,
+   "when": "Ruling Tue 29 Dec; CFTC has 7 days to comply",
+   "headline": "Judge halts approvals of single-stock perpetuals at Coinbase, Kalshi and Bitnomial",
+   "facts": [
+    "Judge Lorna Schofield: CFTC likely lacked authority to approve the contracts (Yahoo Finance)",
+    "Suit brought by Capital Markets Alliance Association; members include Citadel Securities, Cboe",
+    "Freeze lasts until the case is decided unless lifted or appealed; HOOD −2%+ Tue afternoon"
+   ],
+   "sources": [
+    {
+     "name": "Yahoo Finance (judge halts stock perpetuals)",
+     "url": "https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html"
+    }
+   ]
+  },
+  {
    "id": "us-storm",
    "layer": "news",
    "place": "US Northeast · Maine to Virginia",
    "lat": 42.36,
    "lon": -71.06,
    "when": "Sun 27 – Tue 29 Dec",
-   "headline": "Nor'easter outages top 635,000; Appalachian Power says crashes and closed roads slow repairs",
+   "headline": "Nor'easter outages top 650,000; NWS says a weaker offshore storm may bring more Appalachian snow",
    "facts": [
     "Outages concentrated in VA, WV, ME and MA (PowerOutage.us via Bloomberg)",
-    "Appalachian Power using helicopters and drones; CMP says flooding could slow restoration",
-    "NWS: more than 2 ft of snow in parts of the central Appalachians (Bloomberg)"
+    "NWS: new storm off the East Coast could bring heavy Appalachian snow late Tue–Wed",
+    "NWS: more than 2 ft of snow in parts of the central Appalachians; gusts over 75 mph"
    ],
    "sources": [
+    {
+     "name": "Insurance Journal (Bloomberg, 650,000 outages)",
+     "url": "https://www.insurancejournal.com/news/east/2026/12/29/897298.htm"
+    },
     {
      "name": "Claims Journal (Bloomberg, PowerOutage.us, NWS)",
      "url": "https://www.claimsjournal.com/news/national/2026/12/29/342043.htm"
-    }
-   ]
-  },
-  {
-   "id": "au-fire",
-   "layer": "news",
-   "place": "Western Victoria · South Australia",
-   "lat": -37.6,
-   "lon": 142.0,
-   "when": "Tue 29 – Wed 30 Dec AEDT",
-   "headline": "More than 50 fires in Victoria contained; emergency warnings downgraded as cool change arrives",
-   "facts": [
-    "Kiata, Grassmere, Winslow and Cressy downgraded to advice (ABC AU)",
-    "40,000+ Victorian homes lost power; fewer than 500 out by Wed morning (Powercor)",
-    "BoM: gusts over 120 km/h in places; Mildura 45°C, Melbourne 40°C (ABC AU)"
-   ],
-   "sources": [
-    {
-     "name": "ABC News Australia (Victoria fires wrap)",
-     "url": "https://www.abc.net.au/news/2026-12-29/close-call-for-victorian-bushfires/107521584"
-    },
-    {
-     "name": "ABC News Australia live (CFA, CFS, BoM, Powercor)",
-     "url": "https://www.abc.net.au/news/2026-12-29/victoria-south-australia-extreme-heat-bushfire-danger/107541346"
     }
    ]
   },
@@ -160,15 +168,19 @@
    "place": "Zaporizhzhia · Sumy · Kharkiv, Ukraine",
    "lat": 47.84,
    "lon": 35.14,
-   "when": "Mon 28 – Tue 29 Dec",
-   "headline": "Russian attacks kill at least 8 across Ukraine in a day; 700-for-700 prisoner swap set for Wed–Thu",
+   "when": "Tue 29 Dec; swap and truce Wed 30 – Thu 31 Dec",
+   "headline": "1,400-prisoner swap set for Wed as two-day truce begins; Russian attacks killed at least 8 Tue",
    "facts": [
-    "Air Force: 169 drones launched overnight, 130 shot down or suppressed",
-    "Zaporizhzhia: 3 killed, at least 8 wounded (Ukrainian police via Al Jazeera)",
-    "Sumy, Shostka: 3 killed near a shelter entrance (regional officials via Euronews)",
-    "Medinsky: swap runs Wed–Thu under Abu Dhabi agreements (Interfax via Al Jazeera)"
+    "700-for-700 swap, US-mediated, confirmed by Arakhamia and Medinsky (AP via ABC AU)",
+    "Truce Dec 30–31; New Year pause to Jan 2; Orthodox Christmas pause Jan 6–8 (AP)",
+    "Zaporizhzhia: 3 killed Tue (regional authorities); 8 killed across Ukraine in a day",
+    "Ukraine MoD recorded 7,383 Russian ceasefire violations (AP)"
    ],
    "sources": [
+    {
+     "name": "ABC News Australia (AP, POW swap, truces)",
+     "url": "https://www.abc.net.au/news/2026-12-30/ukraine-russia-pow-swap-new-years/107544344"
+    },
     {
      "name": "Al Jazeera (Zaporizhzhia, prisoner swap)",
      "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap"
@@ -223,20 +235,20 @@
    "name": "Shipping · Hormuz",
    "state": "Restricted",
    "s": "var(--down)",
-   "note": "Traffic far below normal; two tankers hit near Oman Mon (UKMTO).",
+   "note": "IRGC says three tankers hit mines; IMO: 187 incidents since war began.",
    "src": {
-    "name": "BBN Times (oil, Hormuz, Iran)",
-    "url": "https://www.bbntimes.com/financial/oil-price-today-brent-hormuz-attack-iran-terms"
+    "name": "Iran International (IRGC mines claim, IMO)",
+    "url": "https://www.iranintl.com/en/202612299619"
    }
   },
   {
    "name": "US Northeast power",
    "state": "Outages",
    "s": "var(--down)",
-   "note": "635,000+ out across VA, WV, ME, MA (Bloomberg).",
+   "note": "650,000+ out across VA, WV, ME, MA; another storm late Tue–Wed (Bloomberg).",
    "src": {
-    "name": "Claims Journal (Bloomberg, PowerOutage.us, NWS)",
-    "url": "https://www.claimsjournal.com/news/national/2026/12/29/342043.htm"
+    "name": "Insurance Journal (Bloomberg, 650,000 outages)",
+    "url": "https://www.insurancejournal.com/news/east/2026/12/29/897298.htm"
    }
   },
   {
@@ -260,6 +272,16 @@
    }
   },
   {
+   "name": "Single-stock perps (Coinbase, Kalshi, Bitnomial)",
+   "state": "Halted",
+   "s": "var(--warn)",
+   "note": "Court froze CFTC approvals Tue; CFTC has 7 days to comply.",
+   "src": {
+    "name": "Yahoo Finance (judge halts stock perpetuals)",
+    "url": "https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html"
+   }
+  },
+  {
    "name": "Springer Nature platforms",
    "state": "Offline",
    "s": "var(--down)",
@@ -267,16 +289,6 @@
    "src": {
     "name": "The Next Web (Springer Nature incident)",
     "url": "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline"
-   }
-  },
-  {
-   "name": "Google Gemini test env.",
-   "state": "Blocked",
-   "s": "var(--warn)",
-   "note": "Attacker access blocked; law enforcement investigating (8-K).",
-   "src": {
-    "name": "Alphabet Form 8-K, Item 1.05 (SEC)",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm"
    }
   },
   {
@@ -292,13 +304,13 @@
  ],
  "kpis": [
   {
-   "v": 635000,
+   "v": 650000,
    "fmt": "n",
    "what": "US Northeast homes and businesses without power after nor'easter (Bloomberg)",
    "c": "var(--c-weather)",
    "src": {
-    "name": "Claims Journal (Bloomberg, PowerOutage.us, NWS)",
-    "url": "https://www.claimsjournal.com/news/national/2026/12/29/342043.htm"
+    "name": "Insurance Journal (Bloomberg, 650,000 outages)",
+    "url": "https://www.insurancejournal.com/news/east/2026/12/29/897298.htm"
    }
   },
   {
@@ -322,13 +334,13 @@
    }
   },
   {
-   "v": 8,
+   "v": 1400,
    "fmt": "n",
-   "what": "Killed in Russian attacks across Ukraine over past day (local authorities)",
+   "what": "POWs to be exchanged Wed, 700 per side (Arakhamia, Medinsky)",
    "c": "var(--c-war)",
    "src": {
-    "name": "Yahoo News (Kyiv Independent, daily toll)",
-    "url": "https://www.yahoo.com/news/world/articles/russian-attacks-kill-least-8-111251670.html"
+    "name": "ABC News Australia (AP, POW swap, truces)",
+    "url": "https://www.abc.net.au/news/2026-12-30/ukraine-russia-pow-swap-new-years/107544344"
    }
   },
   {
@@ -366,10 +378,10 @@
      -0.54
     ]
    ],
-   "ctx": "−25.57 pts; +8% in 2026 (AP); wk from Zacks Mon close",
+   "ctx": "−25.57 pts; +8% in 2026 (AP)",
    "src": {
-    "name": "BNN Bloomberg (AP, Wall Street close)",
-    "url": "https://bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market"
+    "name": "Yahoo Finance (AP, how US indexes fared Tue)",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
    }
   },
   {
@@ -412,17 +424,21 @@
   },
   {
    "name": "Russell 2000",
-   "val": "2,680.25",
+   "val": "2,686.33",
    "chg": [
     [
-     "2:11 ET",
-     -0.44
+     "Day",
+     -0.22
+    ],
+    [
+     "Wk",
+     -0.56
     ]
    ],
-   "ctx": "Intraday, Yahoo ticker",
+   "ctx": "−5.86 pts; +8.2% in 2026 (AP)",
    "src": {
-    "name": "Yahoo Finance live (tickers, FedWatch)",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+    "name": "Yahoo Finance (AP, how US indexes fared Tue)",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
    }
   },
   {
@@ -473,17 +489,27 @@
   },
   {
    "name": "Gold",
-   "val": "$3,558.50",
+   "val": "$3,564.20",
    "chg": [
     [
-     "2:11 ET",
-     -1.24
+     "Settle",
+     -1.1
     ]
    ],
-   "ctx": "Futures, Yahoo ticker, intraday",
+   "ctx": "Feb futures settle; spot down 17%+ in 2026 (Reuters)",
    "src": {
-    "name": "Yahoo Finance live (tickers, FedWatch)",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+    "name": "The Company Chronicle (Reuters, Kitco, gold settle)",
+    "url": "https://thecompanychronicle.com/story/gold-morning-bounce-fails-3564-settle-december-29-2026"
+   }
+  },
+  {
+   "name": "Silver",
+   "val": "$40.99",
+   "chg": [],
+   "ctx": "Spot, Tue afternoon (Reuters); $42.16 at 8:50 a.m. ET (Kitco)",
+   "src": {
+    "name": "The Company Chronicle (Reuters, Kitco, gold settle)",
+    "url": "https://thecompanychronicle.com/story/gold-morning-bounce-fails-3564-settle-december-29-2026"
    }
   },
   {
@@ -573,6 +599,11 @@
    "label": "Dow",
    "day": -0.05,
    "wk": -0.16
+  },
+  {
+   "label": "Russell 2000",
+   "day": -0.22,
+   "wk": -0.56
   }
  ],
  "infl": [
@@ -587,11 +618,11 @@
   },
   {
    "k": "Jan hike odds",
-   "v": "82%",
-   "sub": "25 bp, CME FedWatch (Yahoo Finance)",
+   "v": "85%",
+   "sub": "Later Tue, per Reuters; 83% morning (Kitco)",
    "src": {
-    "name": "Yahoo Finance live (tickers, FedWatch)",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+    "name": "The Company Chronicle (Reuters, Kitco, gold settle)",
+    "url": "https://thecompanychronicle.com/story/gold-morning-bounce-fails-3564-settle-december-29-2026"
    }
   },
   {
@@ -649,6 +680,10 @@
    "Iran: no talks with US unless sanctions lifted and blockade ends (Reuters)"
   ],
   [
+   "Mon 28 Dec",
+   "IRGC: three tankers hit naval mines near Hormuz (state media via Iran Intl)"
+  ],
+  [
    "Tue 29 Dec",
    "Brent rose to $91.36, then settled at $89.37, −0.9% (BBN, AP)"
   ]
@@ -657,62 +692,62 @@
   {
    "sym": "BTC",
    "name": "Bitcoin",
-   "px": "$48,942",
-   "ch": -0.44,
+   "px": "$48,452",
+   "ch": 0.6,
    "cc": "#f7931a",
    "src": {
-    "name": "Analytics Insight (prices 03:45 UTC)",
-    "url": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-dominance-holds-above-52-as-market-cap-stands-at-us-187t"
+    "name": "The Crypto Desk (Binance API, 10:41 UTC)",
+    "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-tuesday-29-december"
    },
-   "note": "Analytics Insight snapshot, 03:45 UTC Dec 29"
+   "note": "Binance API via The Crypto Desk, 10:41 UTC Dec 29"
   },
   {
    "sym": "ETH",
    "name": "Ethereum",
-   "px": "$1,572",
-   "ch": -0.21,
+   "px": "$1,554",
+   "ch": 1.5,
    "cc": "#8c9eff",
    "src": {
-    "name": "Analytics Insight (prices 03:45 UTC)",
-    "url": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-dominance-holds-above-52-as-market-cap-stands-at-us-187t"
+    "name": "The Crypto Desk (Binance API, 10:41 UTC)",
+    "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-tuesday-29-december"
    },
-   "note": "Analytics Insight snapshot, 03:45 UTC Dec 29"
+   "note": "Binance API via The Crypto Desk, 10:41 UTC Dec 29"
   },
   {
    "sym": "XRP",
    "name": "XRP",
-   "px": "$0.7698",
-   "ch": -2.44,
+   "px": "$0.7580",
+   "ch": -1.1,
    "cc": "#9fb6c8",
    "src": {
-    "name": "Analytics Insight (prices 03:45 UTC)",
-    "url": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-dominance-holds-above-52-as-market-cap-stands-at-us-187t"
+    "name": "The Crypto Desk (Binance API, 10:41 UTC)",
+    "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-tuesday-29-december"
    },
-   "note": "Analytics Insight snapshot, 03:45 UTC Dec 29"
+   "note": "Binance API via The Crypto Desk, 10:41 UTC Dec 29"
   },
   {
    "sym": "BNB",
    "name": "BNB",
-   "px": "$461.84",
-   "ch": -0.57,
+   "px": "$461.20",
+   "ch": 1.5,
    "cc": "#f3ba2f",
    "src": {
-    "name": "Analytics Insight (prices 03:45 UTC)",
-    "url": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-dominance-holds-above-52-as-market-cap-stands-at-us-187t"
+    "name": "The Crypto Desk (Binance API, 10:41 UTC)",
+    "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-tuesday-29-december"
    },
-   "note": "Analytics Insight snapshot, 03:45 UTC Dec 29"
+   "note": "Binance API via The Crypto Desk, 10:41 UTC Dec 29"
   },
   {
    "sym": "SOL",
    "name": "Solana",
-   "px": "$60.36",
-   "ch": 1.83,
+   "px": "$59.63",
+   "ch": 1.9,
    "cc": "#14f195",
    "src": {
-    "name": "Analytics Insight (prices 03:45 UTC)",
-    "url": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-dominance-holds-above-52-as-market-cap-stands-at-us-187t"
+    "name": "The Crypto Desk (Binance API, 10:41 UTC)",
+    "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-tuesday-29-december"
    },
-   "note": "Analytics Insight, separate snapshot Dec 29"
+   "note": "Binance API via The Crypto Desk, 10:41 UTC Dec 29"
   },
   {
    "sym": "DOGE",
@@ -742,6 +777,14 @@
    {
     "name": "Analytics Insight (prices 03:45 UTC)",
     "url": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-dominance-holds-above-52-as-market-cap-stands-at-us-187t"
+   }
+  ],
+  [
+   "+$147.9M",
+   "Spot BTC ETF net inflows Mon, third day in a row (SoSoValue via The Crypto Desk)",
+   {
+    "name": "The Crypto Desk (Binance API, 10:41 UTC)",
+    "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-tuesday-29-december"
    }
   ],
   [
@@ -783,11 +826,15 @@
    "name": "Robinhood",
    "badge": "Robinhood Chain · Bitstamp",
    "facts": [
-    "HOOD down 33.5% in 2026; closed $73.83 Mon, −3.7% (TIKR via Yahoo)",
+    "HOOD fell 2%+ Tue afternoon; not named in the stock-perpetuals freeze (Yahoo Finance)",
     "Applied for a national trust bank charter for customer crypto; comments close Jan 7",
     "Robinhood Chain daily DEX volume down ~85% from early December (Gate)"
    ],
    "sources": [
+    {
+     "name": "Yahoo Finance (judge halts stock perpetuals)",
+     "url": "https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html"
+    },
     {
      "name": "Yahoo Finance (TIKR, Robinhood 2026)",
      "url": "https://finance.yahoo.com/markets/stocks/articles/robinhood-fell-33-5-2026-152219357.html"
@@ -802,11 +849,20 @@
    "name": "Coinbase",
    "badge": "Base · USDC",
    "facts": [
-    "CSO Jeff Lunglhofer: Christmas Day deposit bug used to take corporate cash; bug patched",
-    "Analysts trace ~$84M to 38 wallets, much in USDC; Coinbase has not confirmed (Cybernews)",
-    "Morgan Stanley cut to Underweight, KBW to Market Perform; COIN $98.08 Mon (24/7 Wall St.)"
+    "Court froze CFTC approval of Coinbase single-stock perpetuals Tue (Yahoo Finance)",
+    "CSO Lunglhofer: Christmas Day deposit bug used to take corporate cash; bug repaired",
+    "BitOK estimates $87.56M taken; Coinbase has not confirmed the figure (crypto.news)",
+    "Morgan Stanley cut to Underweight, KBW to Market Perform (24/7 Wall St.)"
    ],
    "sources": [
+    {
+     "name": "Yahoo Finance (judge halts stock perpetuals)",
+     "url": "https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html"
+    },
+    {
+     "name": "crypto.news (BitOK, Coinbase exploit)",
+     "url": "https://crypto.news/coinbase-hacker-probed-crypto-exchanges-19-months"
+    },
     {
      "name": "Cybernews (Coinbase deposit bug)",
      "url": "https://cybernews.com/news/coinbase-christmas-day-deposit-bug-funds-theft"
@@ -822,10 +878,18 @@
    "badge": "Banks · ETFs · custody",
    "facts": [
     "Coinbase holds an OCC national trust bank charter granted Nov 9 (24/7 Wall St.)",
-    "Robinhood trust bank charter application open for comment to Jan 7 (Yahoo)",
-    "Spot BTC ETFs: 133,500 BTC net outflows this year, worst on record (Gate)"
+    "EU bars business with all Kyrgyzstan-based crypto providers from Jan 7 (CryptoTicker)",
+    "Spot BTC ETFs: +$147.9M Mon; 133,500 BTC net outflows in 2026 (SoSoValue, Gate)"
    ],
    "sources": [
+    {
+     "name": "CryptoTicker (market Dec 29, EU ban)",
+     "url": "https://cryptoticker.io/en/crypto-market-december-29-2026"
+    },
+    {
+     "name": "The Crypto Desk (Binance API, 10:41 UTC)",
+     "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-tuesday-29-december"
+    },
     {
      "name": "24/7 Wall St. (Coinbase charter, downgrades)",
      "url": "https://247wallst.com/investing/2026/12/29/wall-street-downgraded-coinbase-right-after-it-landed-a-bank-charter-im-buying"
@@ -877,11 +941,11 @@
    "lat": 38.4,
    "lon": -80.0,
    "place": "US · central Appalachians · northern NY",
-   "title": "More than 2 ft of snow in parts of the central Appalachians (NWS)",
-   "text": "Northern NY warning to 7 p.m. ET Tue, 6–16 in (NWS Burlington).",
+   "title": "NWS: weaker offshore storm may bring more heavy Appalachian snow late Tue–Wed",
+   "text": "Over 2 ft already in central Appalachians; warnings for eastern NY, northern Maine (Bloomberg).",
    "src": {
-    "name": "Claims Journal (Bloomberg, PowerOutage.us, NWS)",
-    "url": "https://www.claimsjournal.com/news/national/2026/12/29/342043.htm"
+    "name": "Insurance Journal (Bloomberg, 650,000 outages)",
+    "url": "https://www.insurancejournal.com/news/east/2026/12/29/897298.htm"
    }
   },
   {
@@ -948,11 +1012,11 @@
   },
   {
    "k": "US outages",
-   "v": "635,000+",
+   "v": "650,000+",
    "sub": "Northeast homes and businesses after nor'easter (Bloomberg)",
    "src": {
-    "name": "Claims Journal (Bloomberg, PowerOutage.us, NWS)",
-    "url": "https://www.claimsjournal.com/news/national/2026/12/29/342043.htm"
+    "name": "Insurance Journal (Bloomberg, 650,000 outages)",
+    "url": "https://www.insurancejournal.com/news/east/2026/12/29/897298.htm"
    }
   }
  ],
@@ -965,8 +1029,8 @@
    "place": "Hormuz · Gulf of Oman · Gaza · Lebanon",
    "stats": [
     [
-     "4+",
-     "Vessels hit by projectiles in or near Hormuz Dec 26–28 (Baird Maritime via BBN)"
+     "187",
+     "Maritime incidents confirmed since the war began, 32 seafarers killed (IMO)"
     ],
     [
      "5",
@@ -974,12 +1038,20 @@
     ]
    ],
    "facts": [
-    "UKMTO: two tankers struck near Oman Mon while transiting Hormuz (Reuters)",
-    "Iran: no talks unless sanctions lifted and US blockade ends (Reuters)",
-    "Lebanese sources report IDF strikes in the border security zone (JPost)",
-    "Israeli NSC head Nitzan Alon meets JD Vance on Iran (JPost)"
+    "IRGC Navy: three tankers hit mines near Hormuz (state media via Iran Intl)",
+    "CENTCOM: destroyed an Iranian maritime drone suspected of mine-laying (via Il Sole 24 Ore)",
+    "Gaza: 10-year-old girl killed by gunfire in Beit Lahiya (Wafa); IDF unaware of incident",
+    "Iran: no talks unless sanctions lifted and US blockade ends (Reuters)"
    ],
    "sources": [
+    {
+     "name": "Iran International (IRGC mines claim, IMO)",
+     "url": "https://www.iranintl.com/en/202612299619"
+    },
+    {
+     "name": "Il Sole 24 Ore live (Middle East, Dec 29)",
+     "url": "https://en.ilsole24ore.com/art/middle-east-war-latest-news-29-december-iran-three-oil-tankers-strike-mines-in-the-strait-of-hormuz-AJ6qOczC"
+    },
     {
      "name": "BBN Times (oil, Hormuz, Iran)",
      "url": "https://www.bbntimes.com/financial/oil-price-today-brent-hormuz-attack-iran-terms"
@@ -1015,11 +1087,15 @@
     ]
    ],
    "facts": [
-    "At least 8 killed, 25 injured over the past day (local authorities)",
-    "700-for-700 prisoner swap set for Wed–Thu (Arakhamia; Medinsky via Interfax)",
-    "Zelenskyy warned of a possible ~70-missile strike on infrastructure (Al Jazeera)"
+    "1,400-POW swap Wed; just over 3,400 exchanged this month (AP via ABC AU)",
+    "Two-day truce Dec 30–31; Ukraine MoD logged 7,383 ceasefire violations",
+    "At least 8 killed, 25 injured over the past day (local authorities)"
    ],
    "sources": [
+    {
+     "name": "ABC News Australia (AP, POW swap, truces)",
+     "url": "https://www.abc.net.au/news/2026-12-30/ukraine-russia-pow-swap-new-years/107544344"
+    },
     {
      "name": "Yahoo News (Kyiv Independent, daily toll)",
      "url": "https://www.yahoo.com/news/world/articles/russian-attacks-kill-least-8-111251670.html"
@@ -1051,11 +1127,15 @@
     ]
    ],
    "facts": [
-    "Russia and China reportedly blocked a UNSC statement naming Ethiopia (diplomats via Sudan Tribune)",
-    "Sudan's envoy says Gallabat attacks were launched from Ethiopia; Ethiopia denies it",
+    "RSF drone attack killed 3 government personnel in Gallabat (Sudanese official via Al Jazeera)",
+    "Sudan recalled its ambassador to Ethiopia; Ethiopia rejects the accusations (Al Jazeera)",
     "OCHA: 55,000+ refugees and 150,000 IDPs in Gedaref at risk (Defense Post)"
    ],
    "sources": [
+    {
+     "name": "Al Jazeera (Sudan army accuses Ethiopia)",
+     "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf"
+    },
     {
      "name": "Al Jazeera (IOM, Sudan-Ethiopia)",
      "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise"
@@ -1086,16 +1166,20 @@
      "PLA aircraft sorties to 6 a.m. Tue, 5 crossed median line (MND)"
     ],
     [
-     "6",
-     "PLAN vessels, same report (MND)"
+     "152",
+     "PLA aircraft sorties in December through Dec 29 (MND reports, Taiwan Times tally)"
     ]
    ],
    "facts": [
-    "Crossings entered northern, central, southwestern and eastern ADIZ (MND via ANI)",
-    "Dec 24 report: 23 sorties, 6 vessels, 5 official ships (MND via ANI)",
-    "No official ships in the Dec 29 report (MND via ANI)"
+    "Dec 29 report: 7 aircraft, 6 PLAN vessels, no official ships (MND)",
+    "Dec 28 report: no aircraft, 6 PLAN vessels (MND via Taiwan Times)",
+    "Busiest December day: Dec 5, 23 sorties (Taiwan Times tally)"
    ],
    "sources": [
+    {
+     "name": "The Taiwan Times (MND daily tally, Dec)",
+     "url": "https://thetaiwantimes.com/en/world-view/strait/2026-12"
+    },
     {
      "name": "webindia123 (ANI, Taiwan MND)",
      "url": "https://news.webindia123.com/news/Articles/World/20261229/4537927.html"
@@ -1118,10 +1202,22 @@
    "place": "UN, New York",
    "lat": 40.75,
    "lon": -73.97,
-   "headline": "Waltz tells UN Security Council the strike stopped Cuba becoming 'the Houthis of the Caribbean'",
+   "headline": "UNSC emergency session on US strike on Cuba ends without a vote or joint statement",
    "src": {
-    "name": "Yahoo News (The Hill, Waltz at UNSC)",
-    "url": "https://www.yahoo.com/news/politics/articles/waltz-defends-damn-cuba-strikes-183247869.html"
+    "name": "Cuba Headlines (AP, UNSC outcome)",
+    "url": "https://www.cubaheadlines.com/articles/349561"
+   }
+  },
+  {
+   "id": "d-pa",
+   "layer": "diplo",
+   "place": "Panama City",
+   "lat": 8.98,
+   "lon": -79.52,
+   "headline": "Panama offers to host a meeting between US and Cuban representatives",
+   "src": {
+    "name": "Cuba Headlines (AP, UNSC outcome)",
+    "url": "https://www.cubaheadlines.com/articles/349561"
    }
   },
   {
@@ -1158,18 +1254,6 @@
    "src": {
     "name": "Sudan Tribune (Sudan envoy at UNSC)",
     "url": "https://sudantribune.com/article/322893"
-   }
-  },
-  {
-   "id": "d-vance",
-   "layer": "diplo",
-   "place": "Washington",
-   "lat": 38.89,
-   "lon": -77.01,
-   "headline": "Vance meets Israel's national security chief Nitzan Alon on Iran and regional matters",
-   "src": {
-    "name": "Jerusalem Post live (Dec 29)",
-    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/2026-12-29/live-updates-919640"
    }
   }
  ],
@@ -1283,6 +1367,6 @@
    23.14
   ],
   "to": [],
-  "label": "UNSC debates US strike on Havana shipyard; Waltz defends it (The Hill)"
+  "label": "UNSC session on US strike on Havana ends with no resolution (AP)"
  }
 }
