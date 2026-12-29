@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "Tue 29 Dec 2026 · 05:47 CT",
-  "updated": "2026-12-29T11:58:41Z",
+  "edition": "Tue 29 Dec 2026 · 11:47 CT",
+  "updated": "2026-12-29T17:59:05Z",
   "sweep_hours_ct": [
    5,
    11,
@@ -18,95 +18,124 @@
    "lat": 23.14,
    "lon": -82.35,
    "when": "Strike Mon 28 Dec; UNSC 10 a.m. ET Tue 29 Dec",
-   "headline": "UN Security Council holds emergency session Tue on US strike on Cuba; Russia and China requested it",
+   "headline": "UN Security Council meets on US strike on Havana shipyard; FAA extends Cuban airspace ban",
    "facts": [
-    "Session starts 1500 GMT, Liberia's presidency announced; Cuba also asked for a meeting (Arab News)",
-    "Trump called the strike 'completely successful' and warned Havana against responding (ABC US)",
-    "EASA advised European carriers to avoid Havana airspace until Jan 4 (ABC AU)",
-    "Sen. Coons: Senate to move on a war powers resolution when Congress returns (ABC AU)"
+    "Guterres: 'I condemn this attack'; called for maximum restraint (ANI)",
+    "Cuba severed remaining ties with the US and ordered US diplomats out (AP)",
+    "FAA NOTAM extends ban on US carriers to 1900 GMT Tue; EASA advice to Jan 4 (Reuters)",
+    "American Airlines cancels Cuba flights through Jan 1, 22–24 daily from Miami (Reuters)"
    ],
    "sources": [
     {
-     "name": "Arab News (AFP, UNSC schedule)",
-     "url": "https://www.arabnews.com/world/un-security-council-to-hold-emergency-meeting-on-cuba-on-tuesday-at-1500-gmt-russian-mission-3018103"
+     "name": "WSLS (AP, The Latest on Cuba)",
+     "url": "https://www.wsls.com/news/2026/12/29/the-latest-un-to-hold-emergency-meeting-over-us-attack-on-cuba/"
     },
     {
-     "name": "ABC News live (Cuba strike, UN, State Dept)",
-     "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
+     "name": "The Tribune (ANI, UN News, Guterres)",
+     "url": "https://www.tribuneindia.com/news/cuba-military-strikes/unsc-to-hold-emergency-meeting-on-cuba-after-us-strikes-guterres-calls-for-restraint"
     },
     {
-     "name": "ABC News Australia live (Cuba, Congress, airspace)",
-     "url": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794"
+     "name": "Yahoo News (Reuters, FAA NOTAM, EASA)",
+     "url": "https://www.yahoo.com/news/us/articles/faa-extends-cuba-airspace-ban-152357619.html"
     },
     {
-     "name": "Yahoo / USA Today live (Cuba, UN, Congress)",
-     "url": "https://www.yahoo.com/news/politics/articles/un-hold-emergency-meeting-over-112358972.html"
+     "name": "Quartz (airlines, Cuba flights)",
+     "url": "https://qz.com/airlines-cancel-reroute-cuba-flights-faa-airspace-ban-122926"
     }
    ]
   },
   {
    "id": "hz-1222",
    "layer": "news",
-   "place": "Strait of Hormuz · off Kumzar and Khasab, Oman",
+   "place": "Strait of Hormuz · northern Gulf off Al Faw, Iraq",
    "lat": 26.4,
    "lon": 56.5,
-   "when": "Strikes Mon 28 Dec; oil prices Tue 29 Dec",
-   "headline": "UKMTO: two tankers struck by unknown projectiles near Oman in Hormuz; Brent above $91",
+   "when": "Mon 28 – Tue 29 Dec; prices 1320 GMT Tue",
+   "headline": "UKMTO: projectile exploded near a tanker 42 nm south of Al Faw Tue; Brent back below $90",
    "facts": [
-    "Tanker hit 9 nm east of Kumzar; one crew injured, ship continued under own power (UKMTO via Reuters)",
-    "Second tanker hit 7 nm north of Khasab; all crew safe, no environmental impact (UKMTO)",
-    "Nakilat says its LNG carrier Bu Samra sustained damage; crew safe (Invezz)",
-    "February Brent +0.97% to $91.02 at 9:08 a.m. UK time; WTI +1.49% to $81.08 (Invezz)"
+    "India says an Indian seafarer was killed on bulk carrier Ocean Freedom, hit Mon off Kumzar (ENB)",
+    "CENTCOM: US forces destroyed an Iranian sea drone suspected of laying mines Mon (Reuters)",
+    "OilPrice: at least nine vessels attacked in the Gulf region since Dec 24 (UKMTO)",
+    "Brent −0.3% to $89.92, WTI −0.1% to $79.81 at 1320 GMT after early gains (Reuters)"
    ],
    "sources": [
     {
-     "name": "MarineLink (Reuters, UKMTO)",
-     "url": "https://www.marinelink.com/news/two-tankers-hit-strait-hormuz-one-crew-545379?_fcb=1798538484"
+     "name": "Business Recorder (Reuters, oil, UKMTO)",
+     "url": "https://www.brecorder.com/news/40455779/oil-prices-steady-though-hormuz-tanker-attacks-revive-supply-concerns"
     },
     {
-     "name": "GMA News (Reuters, UKMTO)",
-     "url": "https://www.gmanetwork.com/news/topstories/world/1013985/two-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz-ukmto-says/story/"
+     "name": "Energy News Beat (UKMTO, AAA, CENTCOM)",
+     "url": "https://energynewsbeat.co/crude-oil/two-more-ships-struck-near-hormuz-as-brent-holds-near-90-and-diesel-stays-above-4-90/"
     },
     {
-     "name": "Invezz (ICE, EIA, Nakilat)",
-     "url": "https://invezz.com/news/2026/12/29/oil-price-today-brent-wti-hormuz-attacks-eia-preview/"
+     "name": "Mansfield Energy (oil, UKMTO, Iran)",
+     "url": "https://mansfield.energy/2026/12/29/oil-prices-hold-steady-despite-renewed-threats-in-hormuz/"
     },
     {
-     "name": "Pakistan Times (Brent, SPR)",
-     "url": "https://www.pakistantimes.com/global-oil-prices-brent-wti-gulf-supply-december-29-2026-22168/"
+     "name": "OilPrice.com (UKMTO, IRGC, Iran)",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html"
+    }
+   ]
+  },
+  {
+   "id": "goog-cyber",
+   "layer": "news",
+   "place": "Alphabet · Mountain View, California",
+   "lat": 37.42,
+   "lon": -122.08,
+   "when": "Intrusion Dec 24–25; 8-K signed Tue 29 Dec",
+   "headline": "Alphabet files 8-K: attacker copied code from two Gemini 4 models in a cloud testing environment",
+   "facts": [
+    "Code from Gemini 4 Hydrogen and Gemini 4 Carbon copied via an employee-credential flaw (8-K)",
+    "No signs of access to customer, user or training data, per the filing",
+    "Google blocked the access and is working with law enforcement (8-K)",
+    "GOOGL −1.67% at 11:03 a.m. ET (StockTitan)"
+   ],
+   "sources": [
+    {
+     "name": "Alphabet Form 8-K, Item 1.05 (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm"
+    },
+    {
+     "name": "Unusual Whales (Alphabet 8-K, GOOGL)",
+     "url": "https://unusualwhales.com/news/alphabet-8-k-material-cybersecurity-incident-gemini-testing-environment-2026-12-29"
+    },
+    {
+     "name": "PPC Land (Google blog, Reuters)",
+     "url": "https://ppc.land/google-had-a-christmas-break-in-code-for-two-gemini-models-was-copied/"
+    },
+    {
+     "name": "StockTitan (markets live, 11:03 a.m. ET)",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
     }
    ]
   },
   {
    "id": "us-storm",
    "layer": "news",
-   "place": "US Northeast · Québec",
+   "place": "US Northeast · Maine to Virginia",
    "lat": 42.36,
    "lon": -71.06,
-   "when": "Sun 27 – Tue 29 Dec; latest US counts ~9 p.m. ET Mon",
-   "headline": "Nor'easter left 752,701 US customers without power Monday night; Québec closes Highway 20",
+   "when": "Sun 27 – Tue 29 Dec; counts Tue morning",
+   "headline": "Nor'easter leaves more than 650,000 without power; NWS flags another Appalachian snow round",
    "facts": [
-    "PowerOutage.us: VA 224,558, MA 160,928, WV 80,109, NH 58,174 (Nation Press)",
-    "FlightAware: 1,194 US cancellations, 7,464 delays as of 9:11 p.m. ET Mon (Nation Press)",
-    "NJ state of emergency; NWS: rain, inland snow, wind and coastal flooding through Tue (FMT, Nation Press)",
-    "Québec: Highway 20 shut Montmagny–La Pocatière; Québec–Lévis ferry closed (CTC)"
+    "Outages concentrated in VA, WV, ME and MA (PowerOutage.us via Bloomberg)",
+    "Maine: CMP 77,100+ and Versant 22,200+ out at 6:30 a.m. Tue (BDN)",
+    "Massachusetts: 102,349 out at 8 a.m. (MEMA); gust 88 mph at Wellfleet (Boston 25)",
+    "NWS: heavy Appalachian snow possible late Tue into Wed (Bloomberg)"
    ],
    "sources": [
     {
-     "name": "Nation Press (PowerOutage.us, FlightAware)",
-     "url": "https://www.nationpress.com/international/noreaster-leaves-75-lakh-in-us-without-power"
+     "name": "Insurance Journal (Bloomberg, PowerOutage.us, NWS)",
+     "url": "https://www.insurancejournal.com/news/east/2026/12/29/897298.htm"
     },
     {
-     "name": "FMT (Bloomberg, FlightAware, NWS)",
-     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/29/major-storm-slams-us-northeast-disrupting-travel-and-power"
+     "name": "Bangor Daily News (CMP, Versant)",
+     "url": "https://www.bangordailynews.com/2026/12/29/weather/maine-noreaster-wind-rain-power-outages-december-29-2026/"
     },
     {
-     "name": "Boston Globe (Logan, flood watch)",
-     "url": "https://www.bostonglobe.com/2026/12/28/metro/noreaster-boston-logan-flights-noreaster/"
-    },
-    {
-     "name": "CTC News (ECCC, Québec 511)",
-     "url": "https://ctcnews.ca/2026/12/29/quebec-storm-snow-outages-road-closures-december-29-2026/"
+     "name": "Boston 25 News live (MEMA)",
+     "url": "https://www.boston25news.com/news/local/storm-aftermath-live-updates-mass-cleans-up-after-noreaster-leaves-widespread-damage-outages/2K2FMEH2QRHRRDCKWZWT6IMJGE/"
     }
    ]
   },
@@ -117,12 +146,12 @@
    "lat": -37.6,
    "lon": 142.0,
    "when": "Tue 29 Dec, to 4:34 p.m. AEDT",
-   "headline": "Emergency warnings for fires in western Victoria and SA on catastrophic fire danger day; several later downgraded",
+   "headline": "One Emergency Warning left in western Victoria at Drumborg and West Sinclair after catastrophic fire danger day",
    "facts": [
-    "Emergency warnings at Winslow, Kiata, Cressy, Drumborg and Swan Reach, SA (ABC AU)",
-    "Kiata, Cressy and Winslow fires downgraded by 4:34 p.m. (ABC AU)",
-    "16,000+ Powercor and CitiPower customers without power in western Victoria at 3:47 p.m. (ABC AU)",
-    "BoM: Moomba 46.5°C, Marree 45.8°C; gust 106 km/h at Mt William (ABC AU)"
+    "Kiata to Watch and Act; Winslow and Grassmere to Advice by 4:21 p.m. (ABC AU)",
+    "SA: Wirrina Cove grassfire about 40 ha; Main South Road closed (ABC AU)",
+    "16,000+ Powercor and CitiPower customers out at 3:47 p.m. (ABC AU)",
+    "BoM: Moomba 46.5°C, Marree 45.8°C (ABC AU)"
    ],
    "sources": [
     {
@@ -130,33 +159,32 @@
      "url": "https://www.abc.net.au/news/2026-12-29/victoria-south-australia-extreme-heat-bushfire-danger/107541346"
     },
     {
-     "name": "Weatherzone (BoM forecasts)",
-     "url": "https://www.weatherzone.com/au/news/catastrophic-fire-danger-in-vic-sa-as-heatwave-intensifies/1891728"
+     "name": "Al Jazeera (AFP, Australia fire danger)",
+     "url": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk"
     }
    ]
   },
   {
-   "id": "ua-kyiv",
+   "id": "ua-zap",
    "layer": "news",
-   "place": "Ukraine · Kirovohrad, Dnipropetrovsk, Poltava regions",
-   "lat": 48.51,
-   "lon": 32.26,
-   "when": "18:00 Mon 28 Dec – 07:30 Tue 29 Dec",
-   "headline": "Russia launches 169 drones into Ukraine overnight; Air Force says 130 downed or suppressed",
+   "place": "Zaporizhzhia, Ukraine",
+   "lat": 47.84,
+   "lon": 35.14,
+   "when": "Tue 29 Dec, toll as of 10:42",
+   "headline": "Russian strikes on Zaporizhzhia kill three, per regional military administration",
    "facts": [
-    "Impacts at 23 locations, debris at 14 (Air Force via h.ua)",
-    "One injured and a fire in Kirovohrad region; homes damaged in Dnipropetrovsk region (h.ua)",
-    "Zelenskyy said Dec 28 Russia was preparing a strike of about 70 missiles (h.ua)",
-    "Next truces planned Dec 31–Jan 2 and Jan 6–8 (Ynet)"
+    "Two men killed at an enterprise; a woman in Shevchenkivskyi district (OVA via h.ua)",
+    "Dormitory and gas station hit in Voznesenivskyi; power line on Khortytsia cut (h.ua)",
+    "Injury counts differ across reports (h.ua)"
    ],
    "sources": [
     {
-     "name": "h.ua (Ukrainian Air Force)",
-     "url": "https://en.h.ua/index.php/2026/12/29/russia-launches-169-attack-drones-ukraine"
+     "name": "h.ua (Zaporizhzhia OVA)",
+     "url": "https://en.h.ua/2026/12/29/russian-strikes-zaporizhzhia-districts-december-29"
     },
     {
-     "name": "Ynet (truces, FP-7, Finland)",
-     "url": "https://www.ynetnews.com/article/hy006pyjmxx"
+     "name": "EMPR.media (daily front report)",
+     "url": "https://empr.media/news/war/russia-ukraine-war-updates-key-developments-as-of-december-29-2026/"
     }
    ]
   },
@@ -167,40 +195,20 @@
    "lat": 40.35,
    "lon": -74.18,
    "when": "Offline since 11 a.m. ET Thu 17 Dec",
-   "headline": "iCIMS says hiring platform access will not be restored Dec 29 as planned; no new date",
+   "headline": "iCIMS hiring platform still offline; Dec 29 return date withdrawn, next update due 5 p.m. ET Tue",
    "facts": [
-    "All iCIMS products taken offline after a security incident (iCIMS via StatusGator)",
-    "Dec 28 update: restoration in waves over days, with 24 hours' notice (StatusGator)",
-    "iCIMS has not confirmed whether customer data was accessed (StatusGator)"
+    "iCIMS confirmed unauthorized network access; forensic firm and FBI involved (iCIMS via Hassan Baryar)",
+    "Access to return in waves with at least 24 hours' notice (Dec 28 update)",
+    "Whether customer data was accessed not yet determined (iCIMS)"
    ],
    "sources": [
     {
-     "name": "StatusGator (iCIMS status updates)",
-     "url": "https://statusgator.com/services/icims/outages/icims-outage-takes-recruiting-and-hiring-systems-offline-HbcPdVtlDr"
+     "name": "Hassan Baryar (iCIMS status updates)",
+     "url": "https://hassanbaryar.com/icims-outage-december-2026/"
     },
     {
-     "name": "Integral Recruiting (iCIMS updates)",
+     "name": "Integral Recruiting (iCIMS admin notes)",
      "url": "https://integralrecruiting.com/icims-outage-updates/"
-    }
-   ]
-  },
-  {
-   "id": "sn-cyber",
-   "layer": "news",
-   "place": "Springer Nature · Berlin / London (global)",
-   "lat": 52.52,
-   "lon": 13.4,
-   "when": "Offline since Thu 24 Dec",
-   "headline": "Nature.com, Springer Nature Link and SNAPP still returning errors after cybersecurity incident",
-   "facts": [
-    "Dec 27 notice: access returns in phases starting week of Dec 28 (Notebookcheck)",
-    "Nature, SpringerLink, BioMed Central and SNAPP returned 503 on Dec 28 (Notebookcheck)",
-    "Company: no evidence research records were affected (Notebookcheck)"
-   ],
-   "sources": [
-    {
-     "name": "Notebookcheck (Springer Nature notices)",
-     "url": "https://www.notebookcheck.net/Nature-still-offline-after-Springer-Nature-cyber-incident.1490159.0.html"
     }
    ]
   }
@@ -208,412 +216,412 @@
  "status": [
   {
    "name": "Cuban airspace",
-   "state": "Avoid",
+   "state": "Closed to US",
    "s": "var(--down)",
-   "note": "FAA and EASA told airlines not to fly Havana FIR; EASA to Jan 4.",
+   "note": "FAA ban extended to 1900 GMT Tue; EASA advice to Jan 4.",
    "src": {
-    "name": "ABC News Australia live (Cuba, Congress, airspace)",
-    "url": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794"
+    "name": "Yahoo News (Reuters, FAA NOTAM, EASA)",
+    "url": "https://www.yahoo.com/news/us/articles/faa-extends-cuba-airspace-ban-152357619.html"
    }
   },
   {
    "name": "Shipping · Hormuz",
    "state": "Restricted",
    "s": "var(--down)",
-   "note": "UKMTO: two tankers struck Mon off Kumzar and Khasab.",
+   "note": "UKMTO: tanker hit 42 nm south of Al Faw Tue.",
    "src": {
-    "name": "MarineLink (Reuters, UKMTO)",
-    "url": "https://www.marinelink.com/news/two-tankers-hit-strait-hormuz-one-crew-545379?_fcb=1798538484"
+    "name": "Business Recorder (Reuters, oil, UKMTO)",
+    "url": "https://www.brecorder.com/news/40455779/oil-prices-steady-though-hormuz-tanker-attacks-revive-supply-concerns"
    }
   },
   {
    "name": "US Northeast power",
    "state": "Outages",
    "s": "var(--down)",
-   "note": "752,701 out Mon night, VA 224,558 (PowerOutage.us).",
+   "note": "650,000+ out (PowerOutage.us via Bloomberg).",
    "src": {
-    "name": "Nation Press (PowerOutage.us, FlightAware)",
-    "url": "https://www.nationpress.com/international/noreaster-leaves-75-lakh-in-us-without-power"
+    "name": "Insurance Journal (Bloomberg, PowerOutage.us, NWS)",
+    "url": "https://www.insurancejournal.com/news/east/2026/12/29/897298.htm"
    }
   },
   {
    "name": "iCIMS recruiting",
    "state": "Offline",
    "s": "var(--down)",
-   "note": "Down since Dec 17; Dec 29 restore cancelled.",
+   "note": "Down since Dec 17; no restore date.",
    "src": {
-    "name": "StatusGator (iCIMS status updates)",
-    "url": "https://statusgator.com/services/icims/outages/icims-outage-takes-recruiting-and-hiring-systems-offline-HbcPdVtlDr"
+    "name": "Hassan Baryar (iCIMS status updates)",
+    "url": "https://hassanbaryar.com/icims-outage-december-2026/"
    }
   },
   {
    "name": "Springer Nature platforms",
    "state": "Offline",
    "s": "var(--down)",
-   "note": "Phased return from week of Dec 28.",
+   "note": "503s Dec 28; phased return from week of Dec 28.",
    "src": {
     "name": "Notebookcheck (Springer Nature notices)",
     "url": "https://www.notebookcheck.net/Nature-still-offline-after-Springer-Nature-cyber-incident.1490159.0.html"
    }
   },
   {
-   "name": "Western Victoria power",
-   "state": "Outages",
+   "name": "Google Gemini test env.",
+   "state": "Blocked",
    "s": "var(--warn)",
-   "note": "16,000+ Powercor/CitiPower out at 3:47 p.m. AEDT.",
+   "note": "Attacker access blocked; law enforcement investigating (8-K).",
    "src": {
-    "name": "ABC News Australia live (CFA, CFS, BoM, Powercor)",
-    "url": "https://www.abc.net.au/news/2026-12-29/victoria-south-australia-extreme-heat-bushfire-danger/107541346"
+    "name": "Alphabet Form 8-K, Item 1.05 (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm"
    }
   },
   {
-   "name": "Québec roads · ferries",
-   "state": "Closures",
-   "s": "var(--warn)",
-   "note": "Hwy 20 closed Montmagny–La Pocatière; ferries cancelled.",
+   "name": "Sudan–Ethiopia crossing · Gallabat",
+   "state": "Closed",
+   "s": "var(--down)",
+   "note": "Army–RSF clashes closed the crossing (Al Jazeera).",
    "src": {
-    "name": "CTC News (ECCC, Québec 511)",
-    "url": "https://ctcnews.ca/2026/12/29/quebec-storm-snow-outages-road-closures-december-29-2026/"
+    "name": "Al Jazeera (IOM, Sudan-Ethiopia)",
+    "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise"
    }
   },
   {
    "name": "Paraguay River · Asunción",
    "state": "Record level",
    "s": "var(--down)",
-   "note": "9.23 m Mon, 22 cm above 1983 record.",
+   "note": "9.29 m Tue, up 6 cm (ANNP).",
    "src": {
-    "name": "Asunción Times (ANDE, river levels)",
-    "url": "https://asunciontimes.com/paraguay-news/national-news/paraguay-river-reaches-9-23-metres-as-flooding-disrupts-government-offices/"
+    "name": "Asunción Times (ANNP river levels)",
+    "url": "https://asunciontimes.com/paraguay-news/national-news/paraguay-river-reaches-9-29-metres-in-asuncion-as-alberdi-evacuations-continue/"
    }
   }
  ],
  "kpis": [
   {
-   "v": 169,
+   "v": 650000,
    "fmt": "n",
-   "what": "Russian drones launched overnight into Dec 29; 130 downed (Air Force)",
-   "c": "var(--c-war)",
-   "src": {
-    "name": "h.ua (Ukrainian Air Force)",
-    "url": "https://en.h.ua/index.php/2026/12/29/russia-launches-169-attack-drones-ukraine"
-   }
-  },
-  {
-   "v": 2,
-   "fmt": "n",
-   "what": "Tankers struck by unknown projectiles near Oman Mon (UKMTO)",
-   "c": "var(--c-war)",
-   "src": {
-    "name": "MarineLink (Reuters, UKMTO)",
-    "url": "https://www.marinelink.com/news/two-tankers-hit-strait-hormuz-one-crew-545379?_fcb=1798538484"
-   }
-  },
-  {
-   "v": 752701,
-   "fmt": "n",
-   "what": "US customers without power Mon night (PowerOutage.us)",
+   "what": "US Northeast homes and businesses without power after nor'easter (Bloomberg)",
    "c": "var(--c-weather)",
    "src": {
-    "name": "Nation Press (PowerOutage.us, FlightAware)",
-    "url": "https://www.nationpress.com/international/noreaster-leaves-75-lakh-in-us-without-power"
+    "name": "Insurance Journal (Bloomberg, PowerOutage.us, NWS)",
+    "url": "https://www.insurancejournal.com/news/east/2026/12/29/897298.htm"
    }
   },
   {
-   "v": 91.02,
+   "v": 89.92,
    "fmt": "n",
-   "what": "$ Brent (Feb) at 9:08 a.m. UK Tue, +0.97%",
+   "what": "$ Brent at 1320 GMT Tue, −0.3% (Reuters)",
    "c": "var(--c-markets)",
    "src": {
-    "name": "Invezz (ICE, EIA, Nakilat)",
-    "url": "https://invezz.com/news/2026/12/29/oil-price-today-brent-wti-hormuz-attacks-eia-preview/"
+    "name": "Business Recorder (Reuters, oil, UKMTO)",
+    "url": "https://www.brecorder.com/news/40455779/oil-prices-steady-though-hormuz-tanker-attacks-revive-supply-concerns"
    }
   },
   {
-   "v": 49086,
+   "v": 48364,
    "fmt": "n",
-   "what": "$ Bitcoin ~04:00 UTC Tue, +1.1% 24h",
+   "what": "$ Bitcoin 3:20 PM, +0.47% 24h (Bitcoin Sistemi)",
    "c": "var(--c-crypto)",
    "src": {
-    "name": "Coin Gabbar (prices ~04:00 UTC, Coinbase)",
-    "url": "https://www.coingabbar.com/en/crypto-news-dec-29-market-signals-and-security-risks-to-watch"
+    "name": "Bitcoin Sistemi (prices 3:20 PM, F&G, ETFs)",
+    "url": "https://en.bitcoinsistemi.com/bitcoin-rises-6-94-in-a-week-extreme-fear-continues-in-the-crypto-market/"
    }
   },
   {
-   "v": 16000,
+   "v": 3,
    "fmt": "n",
-   "what": "Customers without power in western Victoria, 3:47 p.m. AEDT (Powercor, CitiPower)",
+   "what": "Killed in Russian strikes on Zaporizhzhia Tue (OVA)",
+   "c": "var(--c-war)",
+   "src": {
+    "name": "h.ua (Zaporizhzhia OVA)",
+    "url": "https://en.h.ua/2026/12/29/russian-strikes-zaporizhzhia-districts-december-29"
+   }
+  },
+  {
+   "v": 3550,
+   "fmt": "n",
+   "what": "Displaced over two days in Sudan's Gadarif state (IOM)",
+   "c": "var(--c-war)",
+   "src": {
+    "name": "Al Jazeera (IOM, Sudan-Ethiopia)",
+    "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise"
+   }
+  },
+  {
+   "v": 9.29,
+   "fmt": "n",
+   "what": "m Paraguay River at Asunción Tue, a record (ANNP)",
    "c": "var(--c-weather)",
    "src": {
-    "name": "ABC News Australia live (CFA, CFS, BoM, Powercor)",
-    "url": "https://www.abc.net.au/news/2026-12-29/victoria-south-australia-extreme-heat-bushfire-danger/107541346"
+    "name": "Asunción Times (ANNP river levels)",
+    "url": "https://asunciontimes.com/paraguay-news/national-news/paraguay-river-reaches-9-29-metres-in-asuncion-as-alberdi-evacuations-continue/"
    }
   }
  ],
  "econ": [
   {
    "name": "S&P 500",
-   "val": "7,418.97",
+   "val": "−0.31%",
    "chg": [
     [
-     "Mon close",
-     -0.16
+     "11:03 ET",
+     -0.31
     ],
     [
-     "Tue fut",
-     -0.01
+     "10:04 ET",
+     -0.07
     ]
    ],
-   "ctx": "−11.96 pts Mon; futures 05:30 UTC (Squawk)",
+   "ctx": "Intraday vs Mon close (StockTitan)",
    "src": {
-    "name": "KuCoin daily report (Dec 29)",
-    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-29-2026"
+    "name": "StockTitan (markets live, 11:03 a.m. ET)",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
    }
   },
   {
    "name": "Nasdaq Composite",
-   "val": "25,090.63",
+   "val": "−0.24%",
    "chg": [
     [
-     "Mon close",
-     -0.38
-    ],
-    [
-     "NDX fut",
-     0.11
+     "11:03 ET",
+     -0.24
     ]
    ],
-   "ctx": "−96.52 pts Mon (AP)",
+   "ctx": "AP: −0.1% in early trading",
    "src": {
-    "name": "KIRO 7 (AP markets, Mon close)",
-    "url": "https://www.kiro7.com/news/business/asian-shares-us/FXXNGQOVUQ7Y3PGHQLSF3RZ4OU/"
+    "name": "StockTitan (markets live, 11:03 a.m. ET)",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
    }
   },
   {
    "name": "Dow Jones",
-   "val": "50,481.92",
+   "val": "−0.16%",
    "chg": [
     [
-     "Mon close",
-     -0.11
+     "11:03 ET",
+     -0.16
     ],
     [
-     "Tue fut",
-     -0.09
+     "10:08 ET",
+     0.1
     ]
    ],
-   "ctx": "−57.23 pts Mon (AP)",
+   "ctx": "AP: +73 pts at 10:08 a.m. ET",
    "src": {
-    "name": "KIRO 7 (AP markets, Mon close)",
-    "url": "https://www.kiro7.com/news/business/asian-shares-us/FXXNGQOVUQ7Y3PGHQLSF3RZ4OU/"
+    "name": "CP24 (AP, Wall Street open)",
+    "url": "https://www.cp24.com/news/money/2026/12/29/wall-street-opens-mostly-lower-as-declines-in-travel-and-tech-stocks-weigh-on-market/"
    }
   },
   {
    "name": "Russell 2000",
-   "val": "2,700.30",
+   "val": "2,704.10",
    "chg": [
     [
      "Fut",
-     -0.43
+     -0.29
     ]
    ],
-   "ctx": "Futures, Yahoo strip; Squawk 05:30 UTC −0.14%",
+   "ctx": "Futures, Yahoo ticker; time not stated",
    "src": {
-    "name": "Yahoo Finance / USA Today (gold 6 a.m. ET)",
-    "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-29-110912368.html"
+    "name": "Yahoo Finance live (tickers, FedWatch)",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
    }
   },
   {
    "name": "10-yr Treasury",
-   "val": "5.04",
+   "val": "5.06",
    "unit": "%",
    "bp": [
     [
-     "Tue",
-     1.0
+     "11:03 ET",
+     2.4
     ]
    ],
-   "ctx": "IC: 5.066 at 08:10 UTC; AP: 5.03% Mon",
+   "ctx": "vs 5.036% Mon close; high 5.105% Tue",
    "src": {
-    "name": "Yahoo Finance / USA Today (gold 6 a.m. ET)",
-    "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-29-110912368.html"
+    "name": "StockTitan (markets live, 11:03 a.m. ET)",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
    }
   },
   {
    "name": "Brent crude",
-   "val": "$91.02",
+   "val": "$89.92",
    "chg": [
     [
-     "Tue 9:08 UK",
-     0.97
-    ],
-    [
-     "2026",
-     48.0
+     "1320 GMT",
+     -0.3
     ]
    ],
-   "ctx": "Feb contract expires Wed; 2026 gain 'more than 48%' (Pakistan Times)",
+   "ctx": "Up >1% earlier; nearly +50% in 2026 (Reuters)",
    "src": {
-    "name": "Invezz (ICE, EIA, Nakilat)",
-    "url": "https://invezz.com/news/2026/12/29/oil-price-today-brent-wti-hormuz-attacks-eia-preview/"
+    "name": "Business Recorder (Reuters, oil, UKMTO)",
+    "url": "https://www.brecorder.com/news/40455779/oil-prices-steady-though-hormuz-tanker-attacks-revive-supply-concerns"
    }
   },
   {
    "name": "WTI crude",
-   "val": "$81.08",
+   "val": "$79.81",
    "chg": [
     [
-     "Tue",
-     1.49
+     "1320 GMT",
+     -0.1
     ]
    ],
-   "ctx": "February delivery (Invezz)",
+   "ctx": "About +40% in 2026 (Reuters)",
    "src": {
-    "name": "Invezz (ICE, EIA, Nakilat)",
-    "url": "https://invezz.com/news/2026/12/29/oil-price-today-brent-wti-hormuz-attacks-eia-preview/"
+    "name": "Business Recorder (Reuters, oil, UKMTO)",
+    "url": "https://www.brecorder.com/news/40455779/oil-prices-steady-though-hormuz-tanker-attacks-revive-supply-concerns"
    }
   },
   {
    "name": "Gold",
-   "val": "$3,595.00",
+   "val": "$3,601.80",
    "chg": [
     [
      "Day",
-     -0.24
-    ],
-    [
-     "Month",
-     -2.67
-    ],
-    [
-     "Year",
-     -17.27
+     -0.04
     ]
    ],
-   "ctx": "Spot 6 a.m. ET Tue",
+   "ctx": "Yahoo ticker; time not stated",
    "src": {
-    "name": "Yahoo Finance / USA Today (gold 6 a.m. ET)",
-    "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-29-110912368.html"
+    "name": "Yahoo Finance live (tickers, FedWatch)",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
    }
   },
   {
-   "name": "Silver",
-   "val": "$43.28",
+   "name": "VIX",
+   "val": "15.89",
+   "chg": [
+    [
+     "Day",
+     2.98
+    ]
+   ],
+   "ctx": "Yahoo ticker; time not stated",
+   "src": {
+    "name": "Yahoo Finance live (tickers, FedWatch)",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+   }
+  },
+  {
+   "name": "US diesel (AAA)",
+   "val": "$4.9125",
    "chg": [],
-   "ctx": "Ask 06:49 ET; change direction not stated by source",
+   "ctx": "Gallon avg Dec 29; ~$1.36 above year ago (ENB)",
    "src": {
-    "name": "JM Bullion (live prices 06:49 ET)",
-    "url": "https://www.jmbullion.com/december-29th-metals-market-preview/"
+    "name": "Energy News Beat (UKMTO, AAA, CENTCOM)",
+    "url": "https://energynewsbeat.co/crude-oil/two-more-ships-struck-near-hormuz-as-brent-holds-near-90-and-diesel-stays-above-4-90/"
    }
   },
   {
-   "name": "Dollar index",
-   "val": "+0.05%",
+   "name": "Travel stocks",
+   "val": "NCLH −2%",
    "chg": [
     [
-     "Asia",
-     0.05
+     "NCLH",
+     -2.0
+    ],
+    [
+     "AAL",
+     -0.8
+    ],
+    [
+     "CCL",
+     -0.6
     ]
    ],
-   "ctx": "DXY 05:30 UTC; USD/CNH −0.09%",
+   "ctx": "After US strikes on Cuba (AP)",
    "src": {
-    "name": "Squawk News (Asian session, 05:30 UTC)",
-    "url": "https://squawknews.com/news/1168515-asian-session-market-picture-s-and-p-500-0-01-nasdaq-100-0-11-usd-jpy-0-01-wti-1-25-18"
+    "name": "CP24 (AP, Wall Street open)",
+    "url": "https://www.cp24.com/news/money/2026/12/29/wall-street-opens-mostly-lower-as-declines-in-travel-and-tech-stocks-weigh-on-market/"
    }
   },
   {
-   "name": "Nikkei 225",
-   "val": "+0.74%",
+   "name": "Alphabet · Micron · IonQ",
+   "val": "GOOGL −1.67%",
    "chg": [
     [
-     "Tue",
-     0.74
-    ]
-   ],
-   "ctx": "Kospi +1.18%, Hang Seng +0.72% (IC; its bullet list differs)",
-   "src": {
-    "name": "IC Markets (futures, Asia, yields)",
-    "url": "https://www.ic.com/blog/u-s-stock-futures-hold-steady-as-markets-enter-final-week-of-2026-29th-december-2026-ic/"
-   }
-  },
-  {
-   "name": "Coinbase · Circle · Strategy",
-   "val": "−3%+",
-   "chg": [
+     "GOOGL",
+     -1.67
+    ],
     [
-     "Mon",
-     -3.0
+     "MU",
+     -1.91
+    ],
+    [
+     "IONQ",
+     11.63
     ]
    ],
-   "ctx": "Each fell more than 3% Mon (KuCoin)",
+   "ctx": "11:03–11:04 a.m. ET (StockTitan)",
    "src": {
-    "name": "KuCoin daily report (Dec 29)",
-    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-29-2026"
+    "name": "StockTitan (markets live, 11:03 a.m. ET)",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
    }
   }
  ],
  "mkt": [
   {
    "label": "S&P 500",
-   "day": -0.16,
+   "day": -0.31,
    "wk": 1.78
   },
   {
    "label": "Nasdaq",
-   "day": -0.38,
+   "day": -0.24,
    "wk": 1.2
   },
   {
    "label": "Dow",
-   "day": -0.11,
+   "day": -0.16,
    "wk": 1.95
   },
   {
    "label": "Russell 2000",
-   "day": -0.34,
+   "day": -0.29,
    "wk": 0.5
   }
  ],
  "infl": [
   {
    "k": "Fed · Dec",
-   "v": "+25 bp",
-   "sub": "Raised at Dec meeting; another hike expected in Jan (AP)",
+   "v": "4%–4.25%",
+   "sub": "Range after Dec 9 hike (AP)",
    "src": {
-    "name": "KIRO 7 (AP markets, Mon close)",
-    "url": "https://www.kiro7.com/news/business/asian-shares-us/FXXNGQOVUQ7Y3PGHQLSF3RZ4OU/"
+    "name": "CP24 (AP, Wall Street open)",
+    "url": "https://www.cp24.com/news/money/2026/12/29/wall-street-opens-mostly-lower-as-declines-in-travel-and-tech-stocks-weigh-on-market/"
+   }
+  },
+  {
+   "k": "Jan hike odds",
+   "v": "82%",
+   "sub": "25 bp, CME FedWatch (Yahoo Finance)",
+   "src": {
+    "name": "Yahoo Finance live (tickers, FedWatch)",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
    }
   },
   {
    "k": "FOMC minutes",
    "v": "Wed Dec 30",
-   "sub": "December meeting minutes (IC, AP); KuCoin lists Dec 31",
+   "sub": "Dec 8–9 meeting (AP)",
    "src": {
-    "name": "IC Markets (futures, Asia, yields)",
-    "url": "https://www.ic.com/blog/u-s-stock-futures-hold-steady-as-markets-enter-final-week-of-2026-29th-december-2026-ic/"
+    "name": "CP24 (AP, Wall Street open)",
+    "url": "https://www.cp24.com/news/money/2026/12/29/wall-street-opens-mostly-lower-as-declines-in-travel-and-tech-stocks-weigh-on-market/"
    }
   },
   {
-   "k": "Jobless claims",
-   "v": "Thu",
-   "sub": "Weekly US claims (AP)",
+   "k": "Nov payrolls",
+   "v": "−6,000",
+   "sub": "Jobs (AP)",
    "src": {
-    "name": "KIRO 7 (AP markets, Mon close)",
-    "url": "https://www.kiro7.com/news/business/asian-shares-us/FXXNGQOVUQ7Y3PGHQLSF3RZ4OU/"
-   }
-  },
-  {
-   "k": "US markets",
-   "v": "Closed Jan 1",
-   "sub": "New Year's Day (IC)",
-   "src": {
-    "name": "IC Markets (futures, Asia, yields)",
-    "url": "https://www.ic.com/blog/u-s-stock-futures-hold-steady-as-markets-enter-final-week-of-2026-29th-december-2026-ic/"
+    "name": "CP24 (AP, Wall Street open)",
+    "url": "https://www.cp24.com/news/money/2026/12/29/wall-street-opens-mostly-lower-as-declines-in-travel-and-tech-stocks-weigh-on-market/"
    }
   },
   {
    "k": "Brazil IPCA-15",
    "v": "5.08% y/y",
-   "sub": "Mid-Dec, above 4.5% target ceiling (IBGE via Rio Times)",
+   "sub": "Mid-Dec, above 4.5% ceiling (IBGE via Rio Times)",
    "src": {
     "name": "Rio Times Latin American Pulse (Dec 29)",
     "url": "https://www.riotimesonline.com/latin-american-pulse-for-tuesday-december-29-2026/"
@@ -631,155 +639,147 @@
  ],
  "chain": [
   [
-   "Mon 28 Dec",
-   "UKMTO: tanker struck 9 nm east of Kumzar, one crew injured (Reuters)"
+   "Since Dec 24",
+   "At least nine vessels attacked in Gulf, Hormuz, Gulf of Oman (OilPrice, UKMTO)"
   ],
   [
    "Mon 28 Dec",
-   "UKMTO: second tanker struck 7 nm north of Khasab, crew safe (Reuters)"
+   "Ocean Freedom hit 9 nm east of Kumzar; India says Indian seafarer killed (ENB)"
   ],
   [
    "Mon 28 Dec",
-   "Brent settles $90.15 (Invezz)"
+   "CENTCOM: Iranian sea drone suspected of mine-laying destroyed (Reuters)"
   ],
   [
    "Tue 29 Dec",
-   "Nakilat says LNG carrier Bu Samra damaged in the waterway (Invezz)"
+   "UKMTO: projectile exploded near tanker 42 nm south of Al Faw (Reuters)"
   ],
   [
-   "Tue 29 Dec 9:08 UK",
-   "Brent +0.97% to $91.02 as Hormuz attacks lift prices (Invezz)"
+   "Tue 29 Dec 1320 GMT",
+   "Brent −0.3% to $89.92 after rising more than 1% earlier (Reuters)"
   ]
  ],
  "coins": [
   {
    "sym": "BTC",
    "name": "Bitcoin",
-   "px": "$48,731",
-   "ch": 0.99,
+   "px": "$48,364",
+   "ch": 0.47,
    "cc": "#f7931a",
    "src": {
-    "name": "crypto.news (Uniswap, Robinhood, ticker)",
-    "url": "https://crypto.news/robinhood-chain-records-119-5-billion-in-uniswap-volume-in-under-six-months"
+    "name": "Bitcoin Sistemi (prices 3:20 PM, F&G, ETFs)",
+    "url": "https://en.bitcoinsistemi.com/bitcoin-rises-6-94-in-a-week-extreme-fear-continues-in-the-crypto-market/"
    },
-   "note": "crypto.news ticker, time not stated; copy 08:55 UTC"
+   "note": "Bitcoin Sistemi table, as of 3:20 PM (zone not stated)"
   },
   {
    "sym": "ETH",
    "name": "Ethereum",
-   "px": "$1,562.67",
-   "ch": 1.7,
+   "px": "$1,549",
+   "ch": 1.15,
    "cc": "#8c9eff",
    "src": {
-    "name": "crypto.news (Uniswap, Robinhood, ticker)",
-    "url": "https://crypto.news/robinhood-chain-records-119-5-billion-in-uniswap-volume-in-under-six-months"
+    "name": "Bitcoin Sistemi (prices 3:20 PM, F&G, ETFs)",
+    "url": "https://en.bitcoinsistemi.com/bitcoin-rises-6-94-in-a-week-extreme-fear-continues-in-the-crypto-market/"
    },
-   "note": "crypto.news ticker, time not stated; copy 08:55 UTC"
+   "note": "Bitcoin Sistemi table, as of 3:20 PM (zone not stated)"
   },
   {
    "sym": "XRP",
    "name": "XRP",
-   "px": "$0.7631",
-   "ch": -0.86,
+   "px": "$0.7538",
+   "ch": -1.44,
    "cc": "#9fb6c8",
    "src": {
-    "name": "crypto.news (Uniswap, Robinhood, ticker)",
-    "url": "https://crypto.news/robinhood-chain-records-119-5-billion-in-uniswap-volume-in-under-six-months"
+    "name": "Bitcoin Sistemi (prices 3:20 PM, F&G, ETFs)",
+    "url": "https://en.bitcoinsistemi.com/bitcoin-rises-6-94-in-a-week-extreme-fear-continues-in-the-crypto-market/"
    },
-   "note": "crypto.news ticker, time not stated; copy 08:55 UTC"
+   "note": "Bitcoin Sistemi table, as of 3:20 PM (zone not stated)"
   },
   {
    "sym": "BNB",
    "name": "BNB",
-   "px": "$462.27",
-   "ch": 1.54,
+   "px": "$459.30",
+   "ch": 0.97,
    "cc": "#f3ba2f",
    "src": {
-    "name": "crypto.news (Uniswap, Robinhood, ticker)",
-    "url": "https://crypto.news/robinhood-chain-records-119-5-billion-in-uniswap-volume-in-under-six-months"
+    "name": "Bitcoin Sistemi (prices 3:20 PM, F&G, ETFs)",
+    "url": "https://en.bitcoinsistemi.com/bitcoin-rises-6-94-in-a-week-extreme-fear-continues-in-the-crypto-market/"
    },
-   "note": "crypto.news ticker, time not stated; copy 08:55 UTC"
+   "note": "Bitcoin Sistemi table, as of 3:20 PM (zone not stated)"
   },
   {
    "sym": "SOL",
    "name": "Solana",
-   "px": "$59.93",
-   "ch": 2.1,
+   "px": "$59.49",
+   "ch": 1.61,
    "cc": "#14f195",
    "src": {
-    "name": "crypto.news (Uniswap, Robinhood, ticker)",
-    "url": "https://crypto.news/robinhood-chain-records-119-5-billion-in-uniswap-volume-in-under-six-months"
+    "name": "Bitcoin Sistemi (prices 3:20 PM, F&G, ETFs)",
+    "url": "https://en.bitcoinsistemi.com/bitcoin-rises-6-94-in-a-week-extreme-fear-continues-in-the-crypto-market/"
    },
-   "note": "crypto.news ticker, time not stated; copy 08:55 UTC"
+   "note": "Bitcoin Sistemi table, as of 3:20 PM (zone not stated)"
   },
   {
    "sym": "DOGE",
    "name": "Dogecoin",
-   "px": "$0.0472",
-   "ch": -0.83,
+   "px": "$0.04627",
+   "ch": -1.36,
    "cc": "#c2a633",
    "src": {
-    "name": "Benzinga (ticker, Coinglass)",
-    "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64443194/bitcoin-ethereum-xrp-dogecoin-crypto-market-14"
+    "name": "Bitcoin Sistemi (prices 3:20 PM, F&G, ETFs)",
+    "url": "https://en.bitcoinsistemi.com/bitcoin-rises-6-94-in-a-week-extreme-fear-continues-in-the-crypto-market/"
    },
-   "note": "Benzinga ticker; copy 02:32 UTC"
+   "note": "Bitcoin Sistemi table, as of 3:20 PM (zone not stated)"
   }
  ],
  "cstats": [
   [
-   "$285.98M",
-   "Liquidations in 24h, longs 53.8% (CoinGlass, ~05:49 UTC)",
+   "$98.5M",
+   "Liquidations in 24h, $56.6M shorts (Bitcoin Sistemi)",
    {
-    "name": "Crypto Times (CoinGlass, Glassnode, Farside)",
-    "url": "https://www.cryptotimes.io/2026/12/29/bitcoin-price-today-btc-reclaims-49k-after-trumps-cuba-attack-futures-bets-hit-14-month-high/"
+    "name": "Bitcoin Sistemi (prices 3:20 PM, F&G, ETFs)",
+    "url": "https://en.bitcoinsistemi.com/bitcoin-rises-6-94-in-a-week-extreme-fear-continues-in-the-crypto-market/"
    }
   ],
   [
-   "+$147.9M",
-   "US spot BTC ETF net flow Mon Dec 28 (SoSoValue)",
+   "$122M",
+   "Futures liquidations 24h, mostly longs (Gate)",
    {
-    "name": "Coin-turk (SoSoValue ETF flows)",
-    "url": "https://en.coin-turk.com/us-bitcoin-etf-net-outflows-reach-7-4-billion-in-2026-despite-449-million-inflow"
+    "name": "Gate daily report (Dec 29)",
+    "url": "https://www.gate.com/news/detail/BTC/gate-crypto-daily-market-report-december-29-2026-26551741"
    }
   ],
   [
-   "−$7.4B",
-   "US spot BTC ETF net outflows in 2026 (SoSoValue via Coin-turk)",
+   "~$449M",
+   "US spot BTC ETF net inflow over last three sessions (Bitcoin Sistemi)",
    {
-    "name": "Coin-turk (SoSoValue ETF flows)",
-    "url": "https://en.coin-turk.com/us-bitcoin-etf-net-outflows-reach-7-4-billion-in-2026-despite-449-million-inflow"
+    "name": "Bitcoin Sistemi (prices 3:20 PM, F&G, ETFs)",
+    "url": "https://en.bitcoinsistemi.com/bitcoin-rises-6-94-in-a-week-extreme-fear-continues-in-the-crypto-market/"
    }
   ],
   [
-   "539.0K BTC",
-   "BTC futures open interest, highest since Oct 2025 (Glassnode)",
+   "−$9.7M",
+   "US spot ETH ETF net flow, prior session (Bitcoin Sistemi)",
    {
-    "name": "Crypto Times (CoinGlass, Glassnode, Farside)",
-    "url": "https://www.cryptotimes.io/2026/12/29/bitcoin-price-today-btc-reclaims-49k-after-trumps-cuba-attack-futures-bets-hit-14-month-high/"
+    "name": "Bitcoin Sistemi (prices 3:20 PM, F&G, ETFs)",
+    "url": "https://en.bitcoinsistemi.com/bitcoin-rises-6-94-in-a-week-extreme-fear-continues-in-the-crypto-market/"
    }
   ],
   [
-   "~53%",
-   "Bitcoin dominance ~05:49 UTC (Crypto Times)",
+   "$1.81T",
+   "Total crypto market cap; BTC dominance 53.5% (Bitcoin Sistemi)",
    {
-    "name": "Crypto Times (CoinGlass, Glassnode, Farside)",
-    "url": "https://www.cryptotimes.io/2026/12/29/bitcoin-price-today-btc-reclaims-49k-after-trumps-cuba-attack-futures-bets-hit-14-month-high/"
+    "name": "Bitcoin Sistemi (prices 3:20 PM, F&G, ETFs)",
+    "url": "https://en.bitcoinsistemi.com/bitcoin-rises-6-94-in-a-week-extreme-fear-continues-in-the-crypto-market/"
    }
   ],
   [
-   "$281.7B",
-   "Stablecoin cap Dec 11; USDT $171.8B, USDC $69.6B (Stablecoin Beat)",
+   "133,500 BTC",
+   "Spot BTC ETF net outflows in 2026 (Gate)",
    {
-    "name": "AltcoinBuzz (Stablecoin Beat)",
-    "url": "https://www.altcoinbuzz.io/stablecoin-market-cap-falls-7-5-to-281-7b-in-90-days"
-   }
-  ],
-  [
-   "34,358 BTC",
-   "Moved by Mt. Gox-linked wallets, ~$1.66B (KuCoin)",
-   {
-    "name": "KuCoin daily report (Dec 29)",
-    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-29-2026"
+    "name": "Gate daily report (Dec 29)",
+    "url": "https://www.gate.com/news/detail/BTC/gate-crypto-daily-market-report-december-29-2026-26551741"
    }
   ]
  ],
@@ -789,14 +789,14 @@
    "name": "Robinhood",
    "badge": "Robinhood Chain · Bitstamp",
    "facts": [
-    "Uniswap: $119.5B volume on Robinhood Chain since Jul 1 mainnet; Stock Token volume $18.8B (crypto.news)",
-    "Bitstamp opened access to underlying shares for eligible institutional market makers via Alpaca (crypto.news)",
+    "HOOD down 33.5% in 2026; closed $73.83 Mon, −3.7% (TIKR via Yahoo)",
+    "Net deposits $82.4B in 12 months through November (TIKR via Yahoo)",
     "Robinhood Chain daily DEX volume down ~85% from early December (Gate)"
    ],
    "sources": [
     {
-     "name": "crypto.news (Uniswap, Robinhood, ticker)",
-     "url": "https://crypto.news/robinhood-chain-records-119-5-billion-in-uniswap-volume-in-under-six-months"
+     "name": "Yahoo Finance (TIKR, Robinhood 2026)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/robinhood-fell-33-5-2026-152219357.html"
     },
     {
      "name": "Gate daily report (Dec 29)",
@@ -808,22 +808,18 @@
    "name": "Coinbase",
    "badge": "Base · USDC",
    "facts": [
-    "Coinbase and Circle each fell more than 3% Mon (KuCoin)",
-    "BitOK estimates Dec 25 loss at $87.56M; Coinbase says bug fixed, customer funds unaffected (Coin Gabbar)",
-    "USDC supply $69.6B on Dec 11 (Stablecoin Beat via AltcoinBuzz)"
+    "Coinbase: Christmas Day deposit-processing bug exploited; customer funds unaffected (Cybernews)",
+    "Blockchain analysts trace ~$84M to 38 wallets; Coinbase has not confirmed a figure (Cybernews)",
+    "Arisk tracked much of the outflow in USDC before conversion to ETH (Cybernews)"
    ],
    "sources": [
     {
-     "name": "KuCoin daily report (Dec 29)",
-     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-29-2026"
+     "name": "Cybernews (Coinbase deposit bug)",
+     "url": "https://cybernews.com/news/coinbase-christmas-day-deposit-bug-funds-theft"
     },
     {
-     "name": "Coin Gabbar (prices ~04:00 UTC, Coinbase)",
-     "url": "https://www.coingabbar.com/en/crypto-news-dec-29-market-signals-and-security-risks-to-watch"
-    },
-    {
-     "name": "AltcoinBuzz (Stablecoin Beat)",
-     "url": "https://www.altcoinbuzz.io/stablecoin-market-cap-falls-7-5-to-281-7b-in-90-days"
+     "name": "Gate daily report (Dec 29)",
+     "url": "https://www.gate.com/news/detail/BTC/gate-crypto-daily-market-report-december-29-2026-26551741"
     }
    ]
   },
@@ -831,18 +827,22 @@
    "name": "Wall Street rails",
    "badge": "Banks · ETFs · custody",
    "facts": [
-    "Spot BTC ETFs +$449.4M over last three sessions, +$147.9M Mon (SoSoValue)",
-    "Spot BTC ETF net assets down from $107B end-January to $56.1B (Coin-turk)",
-    "Dec 24 inflow +$281.7M: Fidelity FBTC +$140.8M, BlackRock IBIT +$135.7M (Farside)"
+    "Spot BTC ETFs: third straight day of inflows; IBIT +$78.1M, FBTC +$67.6M (Bitcoin Sistemi)",
+    "Robinhood filed for a national trust bank charter to hold customer crypto; comments close Jan 7 (Yahoo)",
+    "Spot BTC ETFs: 133,500 BTC net outflows this year (Gate)"
    ],
    "sources": [
     {
-     "name": "Coin-turk (SoSoValue ETF flows)",
-     "url": "https://en.coin-turk.com/us-bitcoin-etf-net-outflows-reach-7-4-billion-in-2026-despite-449-million-inflow"
+     "name": "Bitcoin Sistemi (prices 3:20 PM, F&G, ETFs)",
+     "url": "https://en.bitcoinsistemi.com/bitcoin-rises-6-94-in-a-week-extreme-fear-continues-in-the-crypto-market/"
     },
     {
-     "name": "Crypto Times (CoinGlass, Glassnode, Farside)",
-     "url": "https://www.cryptotimes.io/2026/12/29/bitcoin-price-today-btc-reclaims-49k-after-trumps-cuba-attack-futures-bets-hit-14-month-high/"
+     "name": "Yahoo Finance (TIKR, Robinhood 2026)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/robinhood-fell-33-5-2026-152219357.html"
+    },
+    {
+     "name": "Gate daily report (Dec 29)",
+     "url": "https://www.gate.com/news/detail/BTC/gate-crypto-daily-market-report-december-29-2026-26551741"
     }
    ]
   }
@@ -852,28 +852,28 @@
    "id": "wx-ec",
    "icon": "snow",
    "sev": "hi",
-   "lat": 42.36,
-   "lon": -71.06,
-   "place": "US · Mid-Atlantic to New England",
-   "title": "NWS: rain, heavy inland snow, wind and coastal flooding continue through Tue",
-   "text": "Up to 12 in. forecast in upstate NY mountains; NJ under state of emergency (FMT, Nation Press).",
+   "lat": 38.4,
+   "lon": -80.0,
+   "place": "US · central Appalachians",
+   "title": "NWS: another round of heavy snow possible late Tue into Wed",
+   "text": "2+ ft already in parts of the central Appalachians; gusts over 75 mph (Bloomberg).",
    "src": {
-    "name": "Nation Press (PowerOutage.us, FlightAware)",
-    "url": "https://www.nationpress.com/international/noreaster-leaves-75-lakh-in-us-without-power"
+    "name": "Insurance Journal (Bloomberg, PowerOutage.us, NWS)",
+    "url": "https://www.insurancejournal.com/news/east/2026/12/29/897298.htm"
    }
   },
   {
-   "id": "wx-qc",
-   "icon": "snow",
+   "id": "wx-ne",
+   "icon": "flood",
    "sev": "md",
-   "lat": 46.81,
-   "lon": -71.21,
-   "place": "Canada · Québec",
-   "title": "ECCC: 15–20 cm of snow for Québec City area through Tue evening; gusts 90–100 km/h",
-   "text": "Winter storm warning; Hydro-Québec outages in seven regions; Hwy 20 closed (CTC).",
+   "lat": 42.0,
+   "lon": -70.0,
+   "place": "US · New England",
+   "title": "Gust 88 mph at Wellfleet; 102,349 out in Massachusetts at 8 a.m.",
+   "text": "Maine ~99,300 out at 6:30 a.m.; CMP says restoration could take days (BDN, MEMA).",
    "src": {
-    "name": "CTC News (ECCC, Québec 511)",
-    "url": "https://ctcnews.ca/2026/12/29/quebec-storm-snow-outages-road-closures-december-29-2026/"
+    "name": "Boston 25 News live (MEMA)",
+    "url": "https://www.boston25news.com/news/local/storm-aftermath-live-updates-mass-cleans-up-after-noreaster-leaves-widespread-damage-outages/2K2FMEH2QRHRRDCKWZWT6IMJGE/"
    }
   },
   {
@@ -883,7 +883,7 @@
    "lat": -35.5,
    "lon": 140.5,
    "place": "Australia · South Australia, Victoria",
-   "title": "Catastrophic fire danger: emergency warnings at Drumborg, Cressy, Kiata, Winslow and Swan Reach",
+   "title": "Catastrophic fire danger: Emergency Warning still active for Drumborg and West Sinclair",
    "text": "BoM: Moomba 46.5°C, Renmark 44.7°C; ~2,300 out in SA South East (ABC AU).",
    "src": {
     "name": "ABC News Australia live (CFA, CFS, BoM, Powercor)",
@@ -897,11 +897,11 @@
    "lat": -25.28,
    "lon": -57.64,
    "place": "Paraguay · Asunción",
-   "title": "Paraguay River 9.23 m at Asunción Mon, 22 cm above the 1983 record",
-   "text": "49,895 families affected; 51,000+ evacuated, 260 shelters (govt figures via Asunción Times).",
+   "title": "Paraguay River 9.29 m at Asunción Tue, new record (ANNP)",
+   "text": "Pilar 9.61 m, Villeta 9.27 m; Concepción falling to 9.40 m (ANNP via Asunción Times).",
    "src": {
-    "name": "Asunción Times (ANDE, river levels)",
-    "url": "https://asunciontimes.com/paraguay-news/national-news/paraguay-river-reaches-9-23-metres-as-flooding-disrupts-government-offices/"
+    "name": "Asunción Times (ANNP river levels)",
+    "url": "https://asunciontimes.com/paraguay-news/national-news/paraguay-river-reaches-9-29-metres-in-asuncion-as-alberdi-evacuations-continue/"
    }
   },
   {
@@ -911,25 +911,11 @@
    "lat": -26.19,
    "lon": -58.14,
    "place": "Paraguay · Alberdi",
-   "title": "River at Alberdi 10.55 m Mon, 41 cm above 1992 record (DMH)",
-   "text": "About 800 moved by Sun night; crests projected through Jan 5 (Latin Times).",
+   "title": "River at Alberdi 10.68 m, up 13 cm (ANNP)",
+   "text": "About 1,050 relocated since Dec 26, mostly to Villeta (Asunción Times).",
    "src": {
-    "name": "Latin Times (Paraguay DMH, Chaco, Argentina)",
-    "url": "https://www.latintimes.com/paraguay-river-flooding-records-alberdi-evacuations-603535"
-   }
-  },
-  {
-   "id": "wx-ar",
-   "icon": "flood",
-   "sev": "md",
-   "lat": -27.47,
-   "lon": -58.83,
-   "place": "Argentina · Chaco, Corrientes",
-   "title": "Chaco counts 3,238 displaced Mon, 367 isolated",
-   "text": "60–100 mm of rain possible Wed in parts of Chaco and Corrientes (Latin Times).",
-   "src": {
-    "name": "Latin Times (Paraguay DMH, Chaco, Argentina)",
-    "url": "https://www.latintimes.com/paraguay-river-flooding-records-alberdi-evacuations-603535"
+    "name": "Asunción Times (ANNP river levels)",
+    "url": "https://asunciontimes.com/paraguay-news/national-news/paraguay-river-reaches-9-29-metres-in-asuncion-as-alberdi-evacuations-continue/"
    }
   }
  ],
@@ -945,20 +931,20 @@
   },
   {
    "k": "US outages",
-   "v": "752,701",
-   "sub": "Customers out Mon night, Maine to Virginia (PowerOutage.us)",
+   "v": "650,000+",
+   "sub": "Northeast homes and businesses, Tue (Bloomberg)",
    "src": {
-    "name": "Nation Press (PowerOutage.us, FlightAware)",
-    "url": "https://www.nationpress.com/international/noreaster-leaves-75-lakh-in-us-without-power"
+    "name": "Insurance Journal (Bloomberg, PowerOutage.us, NWS)",
+    "url": "https://www.insurancejournal.com/news/east/2026/12/29/897298.htm"
    }
   },
   {
-   "k": "Paraguay affected",
-   "v": "249,475",
-   "sub": "People, Dec 27 official tally; 28 deaths (Latin Times)",
+   "k": "ENSO",
+   "v": "El Niño",
+   "sub": "Fox Weather: 'Super El Niño' has dominated the pattern",
    "src": {
-    "name": "Latin Times (Paraguay DMH, Chaco, Argentina)",
-    "url": "https://www.latintimes.com/paraguay-river-flooding-records-alberdi-evacuations-603535"
+    "name": "Fox Weather (nor'easter, El Niño)",
+    "url": "https://www.foxweather.com/weather-news/super-el-nino-noreaster-rain-snow-bomb-cyclone-2026"
    }
   }
  ],
@@ -968,43 +954,39 @@
    "name": "Middle East",
    "lat": 26.3,
    "lon": 56.4,
-   "place": "Hormuz · Lebanon · Gaza · Syria",
+   "place": "Hormuz · northern Gulf · Gaza · Lebanon",
    "stats": [
     [
-     "2",
-     "Tankers struck by unknown projectiles near Oman Mon (UKMTO)"
+     "9+",
+     "Vessels attacked in Gulf region since Dec 24 (UKMTO via OilPrice)"
     ],
     [
-     "10",
-     "Killed in Gaza since Sat, Hamas-run health ministry via Reuters (Al-Monitor)"
+     "5",
+     "Hamas members the IDF says it killed in northern Gaza Tue (IDF)"
     ]
    ],
    "facts": [
-    "About 21 Israeli airstrikes on Shaara Heights near Nabi Chit, Bekaa, Sun (Reuters via Al-Monitor)",
-    "Lebanon's President Aoun called the strikes a dangerous escalation (Al-Monitor)",
-    "Syria: energy ministry says Israeli shelling knocked out a Quneitra water station (Around Prague)",
-    "Iran says talks require an end to the US naval blockade and sanctions relief (Invezz)"
+    "UKMTO: projectile exploded near a tanker 42 nm south of Al Faw Tue (Reuters)",
+    "Iran's Baghaei: no talks until sanctions lifted and blockade ends (Reuters via OilPrice)",
+    "Lebanese sources report IDF strikes in the border security zone (JPost)",
+    "Israeli NSC head Nitzan Alon meets JD Vance on Iran (JPost)"
    ],
    "sources": [
     {
-     "name": "MarineLink (Reuters, UKMTO)",
-     "url": "https://www.marinelink.com/news/two-tankers-hit-strait-hormuz-one-crew-545379?_fcb=1798538484"
+     "name": "Business Recorder (Reuters, oil, UKMTO)",
+     "url": "https://www.brecorder.com/news/40455779/oil-prices-steady-though-hormuz-tanker-attacks-revive-supply-concerns"
     },
     {
-     "name": "Al-Monitor (Reuters, Lebanon, Gaza)",
-     "url": "https://www.al-monitor.com/originals/2026/12/israel-launches-wave-strikes-eastern-lebanon-after-killing-hezbollah-military"
+     "name": "OilPrice.com (UKMTO, IRGC, Iran)",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html"
     },
     {
-     "name": "Himalayan Times (Lebanon, Gaza)",
-     "url": "https://english.himalayatimes.com.np/2026/12/102064/whats-behind-israels-latest-strikes-in-lebanon-and-gaza/"
+     "name": "Energy News Beat (UKMTO, AAA, CENTCOM)",
+     "url": "https://energynewsbeat.co/crude-oil/two-more-ships-struck-near-hormuz-as-brent-holds-near-90-and-diesel-stays-above-4-90/"
     },
     {
-     "name": "Around Prague (IDF, Syria)",
-     "url": "https://aroundprague.cz/en/news/world/israels-new-government-strikes-lebanon-gaza-and-syria-what-we-know-about-the"
-    },
-    {
-     "name": "Invezz (ICE, EIA, Nakilat)",
-     "url": "https://invezz.com/news/2026/12/29/oil-price-today-brent-wti-hormuz-attacks-eia-preview/"
+     "name": "Jerusalem Post live (Dec 29)",
+     "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/2026-12-29/live-updates-919640"
     }
    ]
   },
@@ -1013,30 +995,34 @@
    "name": "Russia · Ukraine",
    "lat": 48.74,
    "lon": 37.58,
-   "place": "Kirovohrad · Dnipropetrovsk · Poltava",
+   "place": "Zaporizhzhia · Pokrovsk",
    "stats": [
     [
-     "169 / 130",
-     "drones launched / downed or suppressed overnight into Dec 29 (Ukrainian Air Force)"
+     "3",
+     "killed in Zaporizhzhia strikes Tue (Zaporizhzhia OVA)"
     ],
     [
-     "23",
-     "locations with impacts, debris at 14 (Ukrainian Air Force)"
+     "179",
+     "combat engagements in the past day (EMPR front report)"
     ]
    ],
    "facts": [
-    "General Staff said a ~70-missile strike was expected within 48 hours of Dec 28 (h.ua)",
-    "Zelenskyy: FP-7 ballistic missile used for first time on a target in Russia's Bryansk region (Ynet)",
-    "Truces planned Dec 31–Jan 2 and Jan 6–8; extension appeals failed (Ynet)"
+    "Dormitory, gas station and a Khortytsia power line hit in Zaporizhzhia (h.ua)",
+    "Pokrovsk direction: 39 Russian attacks, the busiest (EMPR)",
+    "Reuters: Ukrainian strikes on Russian energy infrastructure cited as supply factor (Mansfield)"
    ],
    "sources": [
     {
-     "name": "h.ua (Ukrainian Air Force)",
-     "url": "https://en.h.ua/index.php/2026/12/29/russia-launches-169-attack-drones-ukraine"
+     "name": "h.ua (Zaporizhzhia OVA)",
+     "url": "https://en.h.ua/2026/12/29/russian-strikes-zaporizhzhia-districts-december-29"
     },
     {
-     "name": "Ynet (truces, FP-7, Finland)",
-     "url": "https://www.ynetnews.com/article/hy006pyjmxx"
+     "name": "EMPR.media (daily front report)",
+     "url": "https://empr.media/news/war/russia-ukraine-war-updates-key-developments-as-of-december-29-2026/"
+    },
+    {
+     "name": "Mansfield Energy (oil, UKMTO, Iran)",
+     "url": "https://mansfield.energy/2026/12/29/oil-prices-hold-steady-despite-renewed-threats-in-hormuz/"
     }
    ]
   },
@@ -1045,31 +1031,31 @@
    "name": "Africa · Sudan",
    "lat": 14.03,
    "lon": 35.38,
-   "place": "Gedaref · Gallabat · Metema",
+   "place": "Gadarif · Gallabat · Basunda",
    "stats": [
     [
-     "150,000",
-     "displaced already in Gedaref state, plus 55,000+ refugees (UN's Denise Brown)"
+     "3,550",
+     "displaced over two days from Gadarif towns (IOM)"
     ],
     [
-     "~80",
-     "armed vehicles near Metema, alleged in Sudan's Dec 24 letter to the UNSC"
+     "8,300",
+     "displaced from Basunda locality since Dec 5 (IOM)"
     ]
    ],
    "facts": [
-    "UNSC met behind closed doors Mon on the Sudan-Ethiopia border (Defense Post)",
-    "Sudan's UN envoy expressed 'deep disappointment' at the switch to a closed session (Sudan Tribune)",
-    "Guterres called for an end to hostilities and offered good offices with the AU (Defense Post)",
-    "Ethiopia denies attacks were launched from its territory (Defense Post)"
+    "Army–RSF clashes near Gallabat closed the Ethiopia crossing (Al Jazeera)",
+    "Sudan's Security and Defence Council declared Ethiopia an 'aggressor state' (SUNA)",
+    "Ethiopia's Getachew Reda: RSF attack not launched from Ethiopian territory (Al Jazeera)",
+    "UN's Denise Brown: 150,000 displaced and 55,000+ refugees in Gedaref (Defense Post)"
    ],
    "sources": [
     {
-     "name": "The Defense Post (UNSC, UN)",
-     "url": "https://thedefensepost.com/2026/12/29/un-sudan-ethiopia-meeting/"
+     "name": "Al Jazeera (IOM, Sudan-Ethiopia)",
+     "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise"
     },
     {
-     "name": "Sudan Tribune (Sudan's UN envoy)",
-     "url": "https://sudantribune.com/article/322883"
+     "name": "The Defense Post (UNSC, UN)",
+     "url": "https://thedefensepost.com/2026/12/29/un-sudan-ethiopia-meeting/"
     }
    ]
   },
@@ -1081,27 +1067,27 @@
    "place": "Taiwan Strait",
    "stats": [
     [
-     "0",
-     "PLA aircraft, 6 a.m. Dec 27 – 6 a.m. Dec 28 (MND)"
+     "7",
+     "PLA sorties in Dec 29 report, 5 crossed median line (MND via PLA Tracker)"
     ],
     [
-     "6 · 0",
-     "PLAN ships · official ships, same period (MND)"
+     "6",
+     "PLA vessels, same report (MND)"
     ]
    ],
    "facts": [
-    "Dec 1–28: 145 PLA aircraft sorties, 117 entered ADIZ (MND via Taiwan Times)",
-    "Dec 1–28: 182 PLAN ship sightings, 46 official ships, 1 balloon (Taiwan Times)",
-    "86 median-line crossings in December, 59% of sorties (PLA Tracker)"
+    "Dec 1–29: 152 PLA sorties, 91 median-line crossings (PLA Tracker)",
+    "Dec 1–28: 182 PLAN ship sightings, 46 official ships, 1 balloon (MND via Taiwan Times)",
+    "2,707 PLA sorties in 2026 through Dec 29 (PLA Tracker)"
    ],
    "sources": [
     {
-     "name": "The Taiwan Times (MND)",
-     "url": "https://thetaiwantimes.com/en/world-view/strait/2026-12"
-    },
-    {
      "name": "PLA Tracker (MND data)",
      "url": "https://pla-tracker.skyfaring.net/en/"
+    },
+    {
+     "name": "The Taiwan Times (MND)",
+     "url": "https://thetaiwantimes.com/en/world-view/strait/2026-12"
     }
    ]
   }
@@ -1113,10 +1099,10 @@
    "place": "UN, New York",
    "lat": 40.75,
    "lon": -73.97,
-   "headline": "UN Security Council emergency meeting on Cuba set for 1500 GMT Tue at Russia's and China's request",
+   "headline": "UN Security Council holds its 10,314th meeting on US strike on Cuba at 10 a.m. ET",
    "src": {
-    "name": "Arab News (AFP, UNSC schedule)",
-    "url": "https://www.arabnews.com/world/un-security-council-to-hold-emergency-meeting-on-cuba-on-tuesday-at-1500-gmt-russian-mission-3018103"
+    "name": "The Tribune (ANI, UN News, Guterres)",
+    "url": "https://www.tribuneindia.com/news/cuba-military-strikes/unsc-to-hold-emergency-meeting-on-cuba-after-us-strikes-guterres-calls-for-restraint"
    }
   },
   {
@@ -1125,34 +1111,34 @@
    "place": "Havana",
    "lat": 23.14,
    "lon": -82.36,
-   "headline": "Cuba's foreign minister announces end of diplomatic ties with the US; State Dept raises Cuba advisory to level 3",
+   "headline": "Cuba severs remaining diplomatic ties with the US and orders American diplomats out",
    "src": {
-    "name": "ABC News live (Cuba strike, UN, State Dept)",
-    "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
+    "name": "WSLS (AP, The Latest on Cuba)",
+    "url": "https://www.wsls.com/news/2026/12/29/the-latest-un-to-hold-emergency-meeting-over-us-attack-on-cuba/"
    }
   },
   {
-   "id": "d-wpr",
+   "id": "d-vance",
    "layer": "diplo",
    "place": "Washington",
    "lat": 38.89,
    "lon": -77.01,
-   "headline": "Sen. Coons says Senate will move to pass a Cuba war powers resolution when Congress returns",
+   "headline": "Vance meets Israel's national security chief Nitzan Alon on Iran and regional matters",
    "src": {
-    "name": "ABC News Australia live (Cuba, Congress, airspace)",
-    "url": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794"
+    "name": "Jerusalem Post live (Dec 29)",
+    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/2026-12-29/live-updates-919640"
    }
   },
   {
-   "id": "d-au",
+   "id": "d-uae",
    "layer": "diplo",
-   "place": "Canberra",
-   "lat": -35.28,
-   "lon": 149.13,
-   "headline": "Albanese: 'We do not want to see another war'; Wong urges dialogue on Cuba",
+   "place": "Abu Dhabi",
+   "lat": 24.45,
+   "lon": 54.38,
+   "headline": "Israeli PM Eisenkot prepares first visit to Abu Dhabi (JPost)",
    "src": {
-    "name": "ABC News Australia live (Cuba, Congress, airspace)",
-    "url": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794"
+    "name": "Jerusalem Post live (Dec 29)",
+    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/2026-12-29/live-updates-919640"
    }
   },
   {
@@ -1161,10 +1147,10 @@
    "place": "Port Sudan · Addis Ababa",
    "lat": 19.62,
    "lon": 37.22,
-   "headline": "Sudan criticises UN Security Council for holding its border-crisis meeting behind closed doors",
+   "headline": "Sudan declares Ethiopia an 'aggressor state'; AU's Youssouf voices grave concern",
    "src": {
-    "name": "Sudan Tribune (Sudan's UN envoy)",
-    "url": "https://sudantribune.com/article/322883"
+    "name": "Al Jazeera (IOM, Sudan-Ethiopia)",
+    "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise"
    }
   }
  ],
@@ -1175,44 +1161,35 @@
    "flag": "Paraguay",
    "lat": -25.28,
    "lon": -57.64,
-   "headline": "Paraguay River holds at record 9.23 m in Asunción and 10.55 m at Alberdi",
+   "headline": "Paraguay River sets new record of 9.29 m at Asunción; Alberdi at 10.68 m",
    "facts": [
-    "Official Dec 27 tally: 249,475 people (49,895 families) affected (Latin Times)",
-    "28 deaths, 13 direct and 15 indirect, per a Dec 25 military update (Latin Times, Brussels Times)",
-    "ANDE cut power to five government buildings near the port Sun night (Asunción Times)"
+    "ANNP readings Tue: Asunción +6 cm, Alberdi +13 cm (Asunción Times)",
+    "About 1,050 relocated from Alberdi since Dec 26 (Asunción Times)",
+    "Navy vessel moved 45 people from Alberdi to Formosa, Argentina, Mon (Asunción Times)"
    ],
    "sources": [
     {
-     "name": "Latin Times (Paraguay DMH, Chaco, Argentina)",
-     "url": "https://www.latintimes.com/paraguay-river-flooding-records-alberdi-evacuations-603535"
+     "name": "Asunción Times (ANNP river levels)",
+     "url": "https://asunciontimes.com/paraguay-news/national-news/paraguay-river-reaches-9-29-metres-in-asuncion-as-alberdi-evacuations-continue/"
     },
     {
-     "name": "Asunción Times (ANDE, river levels)",
-     "url": "https://asunciontimes.com/paraguay-news/national-news/paraguay-river-reaches-9-23-metres-as-flooding-disrupts-government-offices/"
-    },
-    {
-     "name": "Brussels Times (Paraguay army, deaths)",
-     "url": "https://www.brusselstimes.com/news-contents/world-news/2463993/floods-claim-28-lives-as-paraguays-main-river-hits-record-level"
+     "name": "Rio Times (Asunción mayor)",
+     "url": "https://www.riotimesonline.com/asuncion-mayor-soledad-nunez-flood-overwhelms-city/"
     }
    ]
   },
   {
    "id": "l-ar",
-   "place": "Buenos Aires · Chaco · Formosa",
+   "place": "Buenos Aires",
    "flag": "Argentina",
-   "lat": -27.47,
-   "lon": -58.83,
-   "headline": "Argentina: 18,141 affected by floods in six provinces; Milei backs US strike on Cuba",
+   "lat": -34.6,
+   "lon": -58.38,
+   "headline": "Argentina: blue dollar at record 1,720 pesos; Milei backs US strike on Cuba",
    "facts": [
-    "Federal Emergency Agency count as of Sat; 11,750 in Formosa (Latin Times)",
-    "Chaco: 3,238 displaced Mon, up 181 in a day (Latin Times)",
-    "Blue dollar record 1,720 pesos Dec 28; bond payments due Jan 9 (Rio Times)"
+    "Bondholders due payment Jan 9; Fonplata lines up US$250M loan (Rio Times)",
+    "Official USD/ARS 1,629; Merval 2,848,945 (Rio Times)"
    ],
    "sources": [
-    {
-     "name": "Latin Times (Paraguay DMH, Chaco, Argentina)",
-     "url": "https://www.latintimes.com/paraguay-river-flooding-records-alberdi-evacuations-603535"
-    },
     {
      "name": "Rio Times Latin American Pulse (Dec 29)",
      "url": "https://www.riotimesonline.com/latin-american-pulse-for-tuesday-december-29-2026/"
@@ -1225,7 +1202,7 @@
    "flag": "Brazil",
    "lat": -15.79,
    "lon": -47.88,
-   "headline": "Lula's open letter to the UN Security Council calls the US action on Cuba unacceptable",
+   "headline": "Lula's open letter to the UN Security Council calls US action on Cuba unacceptable",
    "facts": [
     "Itamaraty called it a violation of international law and the UN Charter (Rio Times)",
     "Mid-December IPCA-15 inflation 5.08% y/y (IBGE via Rio Times)",
@@ -1240,15 +1217,15 @@
   },
   {
    "id": "l-reg",
-   "place": "Santiago · Bogotá · Mexico City",
+   "place": "Santiago · Bogotá · Lima",
    "flag": "Region",
    "lat": -33.45,
    "lon": -70.67,
-   "headline": "Regional roundup: Colombia backs US strike, Chile urges prudence, Mexico condemns",
+   "headline": "Regional roundup: Colombia backs US strike, Chile urges prudence, Copa cancels Cuba flights",
    "facts": [
-    "Chile: Kast blames Anglo American for Mapocho spill; utility has not ruled out rationing (Rio Times)",
+    "Chile: Kast blames Anglo American for Mapocho spill; IPSA 10,533.31 (Rio Times)",
     "Colombia: peso closed 3,416 per dollar Dec 28 (Rio Times)",
-    "Mexico: Sheinbaum condemned the strike; Aeroméxico cancelled Havana flights (Rio Times)"
+    "Copa Airlines and Aeroméxico cancelled Cuba flights (Rio Times)"
    ],
    "sources": [
     {
@@ -1276,21 +1253,13 @@
    "v": 6500
   }
  ],
- "rumors": [
-  {
-   "text": "A Dec 28 post on X presented a video as the aftermath of the US strike on Cuba. Lead Stories found it shows the Jan 31, 2025 Learjet air ambulance crash in Northeast Philadelphia. The US did strike Havana on Dec 28; this video is not from that strike.",
-   "src": {
-    "name": "Lead Stories fact check",
-    "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-video-does-not-show-aftermath-of-us-military-strike-in-cuba-in-december-2026.html"
-   }
-  }
- ],
+ "rumors": [],
  "ripple": {
   "origin": [
    -82.35,
    23.14
   ],
   "to": [],
-  "label": "UNSC emergency meeting on US strike on Cuba, 1500 GMT Tue (Arab News)"
+  "label": "UNSC meeting on US strike on Cuba, 10 a.m. ET Tue (UN News via ANI)"
  }
 }
