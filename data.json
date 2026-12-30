@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "Wed 30 Dec 2026 · 15:47 CT",
-  "updated": "2026-12-30T21:52:00Z",
+  "edition": "Wed 30 Dec 2026 · 17:47 CT",
+  "updated": "2026-12-30T23:54:50Z",
   "sweep_hours_ct": [
    5,
    11,
@@ -21,7 +21,7 @@
    "headline": "UKMTO logs tanker hits in Hormuz and near Jazan; Brent settles $87.03 after US crude build",
    "facts": [
     "UKMTO: tankers hit on inbound Hormuz transit and near Jazan refinery; crews safe (Gulf News)",
-    "IRGC Navy: two tankers caught fire since dawn, one off Musandam (unverified)",
+    "Iran navy: four tankers hit mines east of strait overnight; IRGC claims two more (unverified)",
     "37 AIS-visible vessels holding in Strait/Gulf box at 20:30 UTC (Straits brief)",
     "Brent $87.03, −2.6%; EIA crude stocks up almost 5M bbl (Bloomberg via Rigzone)"
    ],
@@ -33,6 +33,10 @@
     {
      "name": "Worldwide News (IRGC Navy tanker fires)",
      "url": "https://www.worldwidenews.ca/two-tankers-catch-fire-in-strait-of-hormuz-iran-says/"
+    },
+    {
+     "name": "The Defense Post (Iran navy mine claims, Dec 30)",
+     "url": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/"
     },
     {
      "name": "Straits Daily Brief (Dec 30)",
@@ -79,15 +83,23 @@
    "place": "Southern California · Bay Area · Sierra",
    "lat": 34.05,
    "lon": -118.24,
-   "when": "LA warnings 6 p.m. Wed 30 Dec – 8 a.m. Sat 2 Jan; peak late Thu–Fri",
-   "headline": "Los Angeles County evacuation warnings start tonight; Rose Parade decision pending",
+   "when": "Postponement reported 3:40 p.m. PT Wed 30 Dec; LA warnings 6 p.m. Wed – 8 a.m. Sat",
+   "headline": "Rose Parade postponed to Saturday 2 Jan as atmospheric river reaches Southern California",
    "facts": [
+    "Tournament of Roses: parade moved from Fri 1 Jan to Sat 2 Jan; start time not set (FOX 11)",
+    "LAFD: debris-flow evacuation warning for Palisades, Hurst, Sunset burn scars from 6 p.m. Wed",
     "NWS LA projections Wed–Sat: downtown LA 7.63 in, Ojai 13.99 in, foothills 8–16 in (CBS LA)",
-    "Evacuation orders in Marin and Santa Cruz counties, incl. Soquel Village (ABC7 via Archynewsy)",
-    "Tournament of Roses: no change to 8 a.m. Fri start yet; decision promised within 24 h",
-    "Grand Park New Year's Eve event in downtown LA canceled (CBS LA)"
+    "Evacuation orders in Marin and Santa Cruz counties, incl. Soquel Village (ABC7 via Archynewsy)"
    ],
    "sources": [
+    {
+     "name": "FOX 11 LA (Rose Parade postponed, Dec 30)",
+     "url": "https://www.foxla.com/news/rose-parade-2027-pasadena-update"
+    },
+    {
+     "name": "MyNewsLA (NWS, LAFD storm warnings, Dec 30)",
+     "url": "https://mynewsla.com/orange-county/2026/12/30/dangerous-storm-to-intensify-across-southland-through-new-years-day/"
+    },
     {
      "name": "CBS Los Angeles (NWS totals, Rose Parade)",
      "url": "https://www.cbsnews.com/losangeles/news/significant-southern-california-atmospheric-river-storm-new-years-iconic-events-limbo/"
@@ -95,14 +107,6 @@
     {
      "name": "Archynewsy (evacuations, Tahoe blizzard)",
      "url": "https://www.archynewsy.com/california-county-orders-evacuations-through-january-2-due-atmospheric/"
-    },
-    {
-     "name": "Deseret News (Rose Parade decision)",
-     "url": "https://www.deseret.com/entertainment/2026/12/30/rose-parade-el-nino-heavy-rain-macys-postponed/"
-    },
-    {
-     "name": "Yahoo News (KTLA, Rose Parade options)",
-     "url": "https://www.yahoo.com/news/weather-news/articles/rose-parade-officials-weighing-options-031427551.html"
     }
    ]
   },
@@ -242,10 +246,20 @@
    "name": "Southern California",
    "state": "Evac warnings",
    "s": "var(--down)",
-   "note": "LA County warnings 6 p.m. Wed to 8 a.m. Sat; Marin, Santa Cruz orders.",
+   "note": "LAFD burn-scar warnings 6 p.m. Wed to at least 8 a.m. Sat; NWS flood watch LA County.",
    "src": {
-    "name": "Archynewsy (evacuations, Tahoe blizzard)",
-    "url": "https://www.archynewsy.com/california-county-orders-evacuations-through-january-2-due-atmospheric/"
+    "name": "MyNewsLA (NWS, LAFD storm warnings, Dec 30)",
+    "url": "https://mynewsla.com/orange-county/2026/12/30/dangerous-storm-to-intensify-across-southland-through-new-years-day/"
+   }
+  },
+  {
+   "name": "Rose Parade · Pasadena",
+   "state": "Postponed",
+   "s": "var(--warn)",
+   "note": "Moved to Sat 2 Jan; official start time not yet set (FOX 11).",
+   "src": {
+    "name": "FOX 11 LA (Rose Parade postponed, Dec 30)",
+    "url": "https://www.foxla.com/news/rose-parade-2027-pasadena-update"
    }
   },
   {
@@ -259,23 +273,13 @@
    }
   },
   {
-   "name": "Cuban airspace",
-   "state": "East restricted",
-   "s": "var(--warn)",
-   "note": "FAA ban over eastern Cuba set to expire 2 p.m. ET Wed; no later status found.",
-   "src": {
-    "name": "PBS NewsHour (The latest on US strikes on Cuba)",
-    "url": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba"
-   }
-  },
-  {
    "name": "iCIMS recruiting",
    "state": "Offline",
    "s": "var(--down)",
-   "note": "First restore wave week of Jan 4; next update 5 p.m. ET Wed.",
+   "note": "iCIMS: first group regains access mid-week of Jan 4; all groups 7–14 days later.",
    "src": {
-    "name": "Hassan Baryar (iCIMS status updates)",
-    "url": "https://hassanbaryar.com/icims-outage-december-2026/"
+    "name": "TMC Insight (iCIMS Dec 29 update)",
+    "url": "https://insight.tmcnet.com/insight/recruiting-outage-at-icims-extends-into-january-after-intrusion-c34f7b"
    }
   },
   {
@@ -321,13 +325,13 @@
    }
   },
   {
-   "v": 48243,
+   "v": 48349,
    "fmt": "n",
-   "what": "$ Bitcoin 4:06 p.m. ET, +0.33% 24h (TokenPost)",
+   "what": "$ Bitcoin 21:17 UTC, +0.7% 24h (CoinGecko via Motley Fool)",
    "c": "var(--c-crypto)",
    "src": {
-    "name": "TokenPost (crypto market 4:06 p.m. ET)",
-    "url": "https://www.tokenpost.com/news/investing/84349"
+    "name": "Motley Fool (crypto market, CoinGecko 21:17 UTC)",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/30/crypto-market-today-dec-30-bitcoin-holds-above-usd48-000-as-the-fed-signals-more-pain-ahead/"
    }
   },
   {
@@ -689,62 +693,62 @@
   {
    "sym": "BTC",
    "name": "Bitcoin",
-   "px": "$48,243",
-   "ch": 0.33,
+   "px": "$48,349",
+   "ch": 0.7,
    "cc": "#f7931a",
    "src": {
-    "name": "TokenPost (crypto market 4:06 p.m. ET)",
-    "url": "https://www.tokenpost.com/news/investing/84349"
+    "name": "Motley Fool (crypto market, CoinGecko 21:17 UTC)",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/30/crypto-market-today-dec-30-bitcoin-holds-above-usd48-000-as-the-fed-signals-more-pain-ahead/"
    },
-   "note": "TokenPost, 4:06 p.m. ET Dec 30; 24h %"
+   "note": "CoinGecko via Motley Fool, 21:17 UTC Dec 30; 24h %"
   },
   {
    "sym": "ETH",
    "name": "Ethereum",
-   "px": "$1,557",
-   "ch": 1.2,
+   "px": "$1,558",
+   "ch": 1.4,
    "cc": "#8c9eff",
    "src": {
-    "name": "TokenPost (crypto market 4:06 p.m. ET)",
-    "url": "https://www.tokenpost.com/news/investing/84349"
+    "name": "Motley Fool (crypto market, CoinGecko 21:17 UTC)",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/30/crypto-market-today-dec-30-bitcoin-holds-above-usd48-000-as-the-fed-signals-more-pain-ahead/"
    },
-   "note": "TokenPost, 4:06 p.m. ET Dec 30; 24h %"
+   "note": "CoinGecko via Motley Fool, 21:17 UTC Dec 30; 24h %"
   },
   {
    "sym": "XRP",
    "name": "XRP",
-   "px": "$0.740",
-   "ch": -1.16,
+   "px": "$0.742",
+   "ch": -0.8,
    "cc": "#9fb6c8",
    "src": {
-    "name": "TokenPost (crypto market 4:06 p.m. ET)",
-    "url": "https://www.tokenpost.com/news/investing/84349"
+    "name": "Motley Fool (crypto market, CoinGecko 21:17 UTC)",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/30/crypto-market-today-dec-30-bitcoin-holds-above-usd48-000-as-the-fed-signals-more-pain-ahead/"
    },
-   "note": "TokenPost, 4:06 p.m. ET Dec 30; 24h %"
+   "note": "CoinGecko via Motley Fool, 21:17 UTC Dec 30; 24h %"
   },
   {
    "sym": "BNB",
    "name": "BNB",
-   "px": "$455.00",
-   "ch": -0.72,
+   "px": "$455.39",
+   "ch": -0.5,
    "cc": "#f3ba2f",
    "src": {
-    "name": "TokenPost (crypto market 4:06 p.m. ET)",
-    "url": "https://www.tokenpost.com/news/investing/84349"
+    "name": "Motley Fool (crypto market, CoinGecko 21:17 UTC)",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/30/crypto-market-today-dec-30-bitcoin-holds-above-usd48-000-as-the-fed-signals-more-pain-ahead/"
    },
-   "note": "TokenPost, 4:06 p.m. ET Dec 30; 24h %"
+   "note": "CoinGecko via Motley Fool, 21:17 UTC Dec 30; 24h %"
   },
   {
    "sym": "SOL",
    "name": "Solana",
-   "px": "$58.76",
-   "ch": -0.68,
+   "px": "$58.84",
+   "ch": -0.7,
    "cc": "#14f195",
    "src": {
-    "name": "TokenPost (crypto market 4:06 p.m. ET)",
-    "url": "https://www.tokenpost.com/news/investing/84349"
+    "name": "Motley Fool (crypto market, CoinGecko 21:17 UTC)",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/30/crypto-market-today-dec-30-bitcoin-holds-above-usd48-000-as-the-fed-signals-more-pain-ahead/"
    },
-   "note": "TokenPost, 4:06 p.m. ET Dec 30; 24h %"
+   "note": "CoinGecko via Motley Fool, 21:17 UTC Dec 30; 24h %"
   },
   {
    "sym": "DOGE",
@@ -806,6 +810,14 @@
    {
     "name": "KuCoin daily report (Dec 30)",
     "url": "https://kucoin.com/news/articles/crypto-daily-market-report-december-30-2026"
+   }
+  ],
+  [
+   "10",
+   "Crypto Fear & Greed, down from 12 Tue; extreme fear (alternative.me via CryptoTicker)",
+   {
+    "name": "CryptoTicker (market, Dec 30)",
+    "url": "https://cryptoticker.io/en/crypto-market-december-30-2026/"
    }
   ]
  ],
@@ -891,10 +903,10 @@
    "lon": -118.24,
    "place": "US · Los Angeles, Ventura, Ojai",
    "title": "NWS LA: 7.63 in downtown, 8–16 in foothills Wed–Sat",
-   "text": "Peak late Thu–Fri; 90%+ rain chance each 6-h period through Fri evening (CBS LA).",
+   "text": "LAFD debris-flow warnings for burn scars from 6 p.m. Wed; NWS: rates 1–2 in/hr possible (MyNewsLA).",
    "src": {
-    "name": "CBS Los Angeles (NWS totals, Rose Parade)",
-    "url": "https://www.cbsnews.com/losangeles/news/significant-southern-california-atmospheric-river-storm-new-years-iconic-events-limbo/"
+    "name": "MyNewsLA (NWS, LAFD storm warnings, Dec 30)",
+    "url": "https://mynewsla.com/orange-county/2026/12/30/dangerous-storm-to-intensify-across-southland-through-new-years-day/"
    }
   },
   {
@@ -989,11 +1001,11 @@
   },
   {
    "k": "Rose Parade",
-   "v": "138 yrs",
-   "sub": "Never postponed for weather; decision pending (CBS LA)",
+   "v": "Sat 2 Jan",
+   "sub": "Postponed from New Year’s Day; start time not set (FOX 11)",
    "src": {
-    "name": "CBS Los Angeles (NWS totals, Rose Parade)",
-    "url": "https://www.cbsnews.com/losangeles/news/significant-southern-california-atmospheric-river-storm-new-years-iconic-events-limbo/"
+    "name": "FOX 11 LA (Rose Parade postponed, Dec 30)",
+    "url": "https://www.foxla.com/news/rose-parade-2027-pasadena-update"
    }
   }
  ],
@@ -1015,7 +1027,7 @@
     ]
    ],
    "facts": [
-    "Iranian tallies of tankers hit range up to six; no maritime authority confirmed mines (Straits)",
+    "Iran navy: four tankers hit mines overnight; claims not independently verified (Defense Post)",
     "Saudi Civil Defence issued, then lifted, a Jazan emergency warning Wed (Gulf News)",
     "Tehran: no talks unless sanctions lifted and naval blockade ends (Gulf News)"
    ],
@@ -1031,6 +1043,10 @@
     {
      "name": "Worldwide News (IRGC Navy tanker fires)",
      "url": "https://www.worldwidenews.ca/two-tankers-catch-fire-in-strait-of-hormuz-iran-says/"
+    },
+    {
+     "name": "The Defense Post (Iran navy mine claims, Dec 30)",
+     "url": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/"
     }
    ]
   },
@@ -1308,6 +1324,6 @@
    26.4
   ],
   "to": [],
-  "label": "UKMTO: tankers hit in Hormuz and near Saudi Jazan refinery; Brent settles $87.03 (Gulf News, Rigzone)"
+  "label": "Iran navy claims four tankers hit mines; UKMTO logs Hormuz and Jazan hits; Brent $87.03 (Defense Post, Gulf News, Rigzone)"
  }
 }
