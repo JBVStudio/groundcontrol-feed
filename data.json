@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "Tue 29 Dec 2026 · 17:47 CT",
-  "updated": "2026-12-29T23:50:55Z",
+  "edition": "Wed 30 Dec 2026 · 05:47 CT",
+  "updated": "2026-12-30T11:55:00Z",
   "sweep_hours_ct": [
    5,
    11,
@@ -12,109 +12,152 @@
  },
  "stories": [
   {
-   "id": "cu-strike",
+   "id": "hz-1222",
    "layer": "news",
-   "place": "UN, New York · Havana, Cuba",
-   "lat": 40.75,
-   "lon": -73.97,
-   "when": "UNSC session Tue 29 Dec; NOTAM eastern block to 1900 UTC Wed",
-   "headline": "UN Security Council session on US strike on Cuba ends with no vote, resolution or statement",
+   "place": "Strait of Hormuz · Jazan, Saudi Arabia",
+   "lat": 26.4,
+   "lon": 56.5,
+   "when": "Wed 30 Dec, early morning (UKMTO)",
+   "headline": "UKMTO: two more tankers hit by projectiles, in Hormuz and near Saudi Jazan refinery",
    "facts": [
-    "10,314th session, called by Cuba, Russia and China; no vote held (AP via Cuba Headlines)",
-    "Waltz defended the strike; UK said it could not support it (AP, The Hill)",
-    "Panama offered to host a US–Cuba meeting (AP via Cuba Headlines)",
-    "FAA NOTAM A0062/26: eastern Cuba block to 1900 UTC Wed (GSM)"
+    "Tanker hit on inbound Hormuz transit; all crew safe (UKMTO via Gulf News)",
+    "Tanker struck near Jazan refinery ~5:46 a.m. UAE; Saudi Civil Defence warning lifted",
+    "39 AIS-visible vessels holding in the Strait and Gulf, 08:30 UTC (Straits)",
+    "Brent $88.40, −1.09%, 06:27 UTC (OilPrice via Gulf News)"
    ],
    "sources": [
+    {
+     "name": "Gulf News (UKMTO, oil, Dec 30)",
+     "url": "https://gulfnews.com/world/mena/us-iran-war-what-uae-residents-need-to-know-today-dec-30-2026-as-tanker-attacks-spread-1.500800225"
+    },
+    {
+     "name": "Straits Daily Brief (Dec 30)",
+     "url": "https://straits.live/briefs/2026-12-30"
+    },
+    {
+     "name": "Business Recorder (Reuters, oil, UKMTO)",
+     "url": "https://www.brecorder.com/news/40455779/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concerns"
+    },
+    {
+     "name": "Iran International (Reuters, oil settle)",
+     "url": "https://www.iranintl.com/en/202612299665"
+    }
+   ]
+  },
+  {
+   "id": "cu-strike",
+   "layer": "news",
+   "place": "Havana, Cuba · UN, New York",
+   "lat": 23.14,
+   "lon": -82.36,
+   "when": "Strike Mon 28 Dec; FAA eastern-Cuba block to 2 p.m. ET Wed",
+   "headline": "Trump says Rubio dispatched to deliver US terms to Cuba; no new strikes reported",
+   "facts": [
+    "Trump: Rubio sent to deliver 'our terms'; terms not made public (ABC)",
+    "Guterres at UNSC: all must step back from further military action (PBS)",
+    "FAA restriction narrowed to eastern Cuba, to 2 p.m. ET Wed (PBS)",
+    "Non-Aligned Movement called the strike illegal (Rio Times)"
+   ],
+   "sources": [
+    {
+     "name": "ABC News live (Cuba strike)",
+     "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
+    },
+    {
+     "name": "PBS NewsHour (The latest on US strikes on Cuba)",
+     "url": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba"
+    },
+    {
+     "name": "Rio Times Latin American Pulse (Dec 30)",
+     "url": "https://www.riotimesonline.com/latin-american-pulse-for-wednesday-december-30-2026"
+    },
     {
      "name": "Cuba Headlines (AP, UNSC outcome)",
      "url": "https://www.cubaheadlines.com/articles/349561"
-    },
-    {
-     "name": "Yahoo News (The Hill, Waltz at UNSC)",
-     "url": "https://www.yahoo.com/news/politics/articles/waltz-defends-damn-cuba-strikes-183247869.html"
-    },
-    {
-     "name": "KSAT (AP, The Latest on Cuba)",
-     "url": "https://www.ksat.com/news/2026/12/29/the-latest-un-holds-emergency-meeting-over-us-attack-on-cuba/"
-    },
-    {
-     "name": "GSM Global News (FAA NOTAM A0062/26)",
-     "url": "https://gsmglobalnews.com/article/d20261229-faacuba3.html"
-    },
-    {
-     "name": "Al Jazeera live (US strikes Cuba)",
-     "url": "https://aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail"
     }
    ]
   },
   {
-   "id": "hz-1222",
+   "id": "de-coll",
    "layer": "news",
-   "place": "Strait of Hormuz · Gulf of Oman",
-   "lat": 26.4,
-   "lon": 56.5,
-   "when": "Mon 28 – Tue 29 Dec; Brent settle Tue",
-   "headline": "IRGC says three tankers hit naval mines near Hormuz; Brent settled $89.37 Tue, down 0.9%",
+   "place": "Leverkusen-Alkenrath, Germany",
+   "lat": 51.04,
+   "lon": 7.03,
+   "when": "Collapse ~3:30 a.m. CET Mon 28 Dec; toll updated Wed",
+   "headline": "Leverkusen building collapse death toll rises to eight, police say",
    "facts": [
-    "IRGC Navy: three tankers caught fire after hitting mines, one north of Khasab (state media via Iran Intl)",
-    "IMO: 187 maritime incidents confirmed since the war began, 32 seafarers killed",
-    "Ocean Freedom: one Indian sailor killed, 16 crew safe (India via Baird Maritime)",
-    "Brent touched $91.36 Tue before settling at $89.37 (BBN, AP)"
+    "Four-storey, eight-flat building; fire service believed 16 inside (Reuters via Al Jazeera)",
+    "Police: growing indications a resident was involved; 56-year-old man in hospital (Euronews)",
+    "About 250 rescuers on site Wed; asbestos found in rubble (Euronews)"
    ],
    "sources": [
     {
-     "name": "Iran International (IRGC mines claim, IMO)",
-     "url": "https://www.iranintl.com/en/202612299619"
+     "name": "Euronews (Leverkusen collapse, 8 dead)",
+     "url": "https://www.euronews.com/2026/12/30/german-building-collapse-death-toll-rises-to-eight-police-in-leverkusen-say"
     },
     {
-     "name": "BBN Times (oil, Hormuz, Iran)",
-     "url": "https://www.bbntimes.com/financial/oil-price-today-brent-hormuz-attack-iran-terms"
-    },
-    {
-     "name": "Eastern Herald (Reuters, oil, UKMTO)",
-     "url": "https://easternherald.com/market/oil-prices-today-december-29-2026/"
-    },
-    {
-     "name": "Yahoo Finance (Reuters, oil 11:38 GMT)",
-     "url": "https://finance.yahoo.com/energy/articles/oil-prices-steady-traders-weigh-125158417.html"
-    },
-    {
-     "name": "BNN Bloomberg (AP, Wall Street close)",
-     "url": "https://bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market"
+     "name": "Al Jazeera (Leverkusen collapse)",
+     "url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse"
     }
    ]
   },
   {
-   "id": "goog-cyber",
+   "id": "ua-zap",
    "layer": "news",
-   "place": "Alphabet · Mountain View, California",
-   "lat": 37.42,
-   "lon": -122.08,
-   "when": "Intrusion Dec 24–25; 8-K filed 9:24 a.m. ET Tue",
-   "headline": "Alphabet 8-K: attacker copied code from two Gemini 4 models; shares close down 1.6%",
+   "place": "Kyiv · Belarus border",
+   "lat": 50.45,
+   "lon": 30.52,
+   "when": "Swap Wed 30 – Thu 31 Dec",
+   "headline": "1,400-prisoner exchange set for Dec 30–31; Kyiv says Russia preparing about 70 missiles",
    "facts": [
-    "Code from Gemini 4 Hydrogen and Carbon copied via an employee-credential flaw (8-K)",
-    "No signs of access to customer, user or training data, per the filing",
-    "Google is working with law enforcement to identify the attacker (8-K)",
-    "Alphabet −1.6% at Tuesday's close (AP)"
+    "Final part of a 3,400-prisoner exchange, per Medinsky (Reuters via GV Wire)",
+    "Trump said the prisoners would again be released in Belarus (Reuters)",
+    "President's Office: ~70 missiles readied for energy targets; not independently verified (Storm)"
    ],
    "sources": [
     {
-     "name": "Alphabet Form 8-K, Item 1.05 (SEC)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm"
+     "name": "GV Wire (Reuters, 1,400 POW exchange)",
+     "url": "https://gvwire.com/2026/12/29/russia-ukraine-to-exchange-1400-prisoners-of-war-dec-30-31/"
     },
     {
-     "name": "Unusual Whales (Alphabet 8-K, GOOGL)",
-     "url": "https://unusualwhales.com/news/alphabet-8-k-material-cybersecurity-incident-gemini-testing-environment-2026-12-29"
+     "name": "Storm Media (AFP, POW swap, missile warning)",
+     "url": "https://world.storm.mg/articles/1195706"
     },
     {
-     "name": "StockTitan (Alphabet 8-K filing)",
-     "url": "https://www.stocktitan.net/sec-filings/GOOG/8-k-alphabet-inc-reports-material-event-8156e929be1a.html"
+     "name": "The Defense Post (Arakhamia, swap lists)",
+     "url": "https://thedefensepost.com/2026/12/29/ukraine-russia-prisoner-swap/"
     },
     {
-     "name": "BNN Bloomberg (AP, Wall Street close)",
-     "url": "https://bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market"
+     "name": "LIGA (Arakhamia statement)",
+     "url": "https://news.liga.net/en/war/news/ukraine-and-russia-to-exchange-prisoners-on-december-30"
+    }
+   ]
+  },
+  {
+   "id": "ca-storm",
+   "layer": "news",
+   "place": "California · Sierra Nevada",
+   "lat": 39.1,
+   "lon": -120.0,
+   "when": "Peak Wed 30 Dec; blizzard warning to 4 a.m. PT Sat 2 Jan",
+   "headline": "Atmospheric river: NWS blizzard warnings across the Sierra, flood warnings from Bay Area to LA",
+   "facts": [
+    "NWS: 6–9 ft above 7,000 ft, up to 10–11 ft on highest crest peaks",
+    "Chain controls on I-80 and US 50 (Caltrans via The Watchers)",
+    "Cal OES urged against unnecessary travel; Bay Area gusts near 70 mph (TAG24)"
+   ],
+   "sources": [
+    {
+     "name": "The Watchers (NWS Sierra blizzard warnings)",
+     "url": "https://watchers.news/2026/12/29/sierra-nevada-blizzard-warning/"
+    },
+    {
+     "name": "TAG24 (NWS, California storms)",
+     "url": "https://www.tag24.com/en/topic/environment/storms-set-to-slam-california-ahead-of-new-years-day-3560797"
+    },
+    {
+     "name": "Ryan Hall Y'all (NWS data desk)",
+     "url": "https://ryanhallyall.com/news/heavy-snow-tuesday-from-the-adirondacks-to-the-northern-california-mountains"
     }
    ]
   },
@@ -125,73 +168,28 @@
    "lat": 40.71,
    "lon": -74.0,
    "when": "Ruling Tue 29 Dec; CFTC has 7 days to comply",
-   "headline": "Judge halts approvals of single-stock perpetuals at Coinbase, Kalshi and Bitnomial",
+   "headline": "CFTC chair says agency will appeal court freeze on single-stock perpetuals",
    "facts": [
-    "Judge Lorna Schofield: CFTC likely lacked authority to approve the contracts (Yahoo Finance)",
-    "Suit brought by Capital Markets Alliance Association; members include Citadel Securities, Cboe",
-    "Freeze lasts until the case is decided unless lifted or appealed; HOOD −2%+ Tue afternoon"
+    "Judge Lorna Schofield stayed CFTC approvals for Coinbase, Kalshi, Bitnomial (KuCoin)",
+    "CFTC Chairman Michael Selig: agency plans to appeal to the Second Circuit (Gate)",
+    "HYPE fell about 5% Wed morning; Hyperliquid is not a party (CryptoTicker)"
    ],
    "sources": [
     {
      "name": "Yahoo Finance (judge halts stock perpetuals)",
      "url": "https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html"
-    }
-   ]
-  },
-  {
-   "id": "us-storm",
-   "layer": "news",
-   "place": "US Northeast · Maine to Virginia",
-   "lat": 42.36,
-   "lon": -71.06,
-   "when": "Sun 27 – Tue 29 Dec",
-   "headline": "Nor'easter outages top 650,000; NWS says a weaker offshore storm may bring more Appalachian snow",
-   "facts": [
-    "Outages concentrated in VA, WV, ME and MA (PowerOutage.us via Bloomberg)",
-    "NWS: new storm off the East Coast could bring heavy Appalachian snow late Tue–Wed",
-    "NWS: more than 2 ft of snow in parts of the central Appalachians; gusts over 75 mph"
-   ],
-   "sources": [
-    {
-     "name": "Insurance Journal (Bloomberg, 650,000 outages)",
-     "url": "https://www.insurancejournal.com/news/east/2026/12/29/897298.htm"
     },
     {
-     "name": "Claims Journal (Bloomberg, PowerOutage.us, NWS)",
-     "url": "https://www.claimsjournal.com/news/national/2026/12/29/342043.htm"
-    }
-   ]
-  },
-  {
-   "id": "ua-zap",
-   "layer": "news",
-   "place": "Zaporizhzhia · Sumy · Kharkiv, Ukraine",
-   "lat": 47.84,
-   "lon": 35.14,
-   "when": "Tue 29 Dec; swap and truce Wed 30 – Thu 31 Dec",
-   "headline": "1,400-prisoner swap set for Wed as two-day truce begins; Russian attacks killed at least 8 Tue",
-   "facts": [
-    "700-for-700 swap, US-mediated, confirmed by Arakhamia and Medinsky (AP via ABC AU)",
-    "Truce Dec 30–31; New Year pause to Jan 2; Orthodox Christmas pause Jan 6–8 (AP)",
-    "Zaporizhzhia: 3 killed Tue (regional authorities); 8 killed across Ukraine in a day",
-    "Ukraine MoD recorded 7,383 Russian ceasefire violations (AP)"
-   ],
-   "sources": [
-    {
-     "name": "ABC News Australia (AP, POW swap, truces)",
-     "url": "https://www.abc.net.au/news/2026-12-30/ukraine-russia-pow-swap-new-years/107544344"
+     "name": "Gate daily report (Dec 30)",
+     "url": "https://www.gate.com/news/detail/BTC/gate-crypto-daily-market-report-december-30-2026-26569544"
     },
     {
-     "name": "Al Jazeera (Zaporizhzhia, prisoner swap)",
-     "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap"
+     "name": "KuCoin daily report (Dec 30)",
+     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-30-2026"
     },
     {
-     "name": "Yahoo News (Kyiv Independent, daily toll)",
-     "url": "https://www.yahoo.com/news/world/articles/russian-attacks-kill-least-8-111251670.html"
-    },
-    {
-     "name": "Euronews (Sumy, prisoner swap)",
-     "url": "https://www.euronews.com/2026/12/29/russian-strikes-kill-three-in-ukraines-northeast-as-kyiv-and-moscow-prepare-prisoner-swap"
+     "name": "CryptoTicker (market Dec 30)",
+     "url": "https://cryptoticker.io/en/crypto-market-december-30-2026/"
     }
    ]
   },
@@ -201,12 +199,12 @@
    "place": "iCIMS · Holmdel, New Jersey (global)",
    "lat": 40.35,
    "lon": -74.18,
-   "when": "Offline since Thu 17 Dec",
-   "headline": "iCIMS hiring platform still offline; Dec 29 return date withdrawn, update promised by 5 p.m. ET Tue",
+   "when": "Offline since Thu 17 Dec; update due 5 p.m. ET Wed",
+   "headline": "iCIMS: first customer restore wave set for week of Jan 4; platform still offline",
    "facts": [
-    "iCIMS confirmed unauthorized network access (Dec 28, 6 p.m. ET update)",
-    "Customers to return in waves over several days; no new date given",
-    "Whether customer data was accessed not yet determined (iCIMS)"
+    "Wave assignments emailed by midnight ET Jan 5; all waves within 7–14 days (iCIMS)",
+    "Forensic confirmation of containment expected by Jan 1 at the latest",
+    "Whether customer data was accessed not yet determined; FBI notified"
    ],
    "sources": [
     {
@@ -214,31 +212,51 @@
      "url": "https://hassanbaryar.com/icims-outage-december-2026/"
     },
     {
-     "name": "Integral Recruiting (iCIMS admin notes)",
-     "url": "https://integralrecruiting.com/icims-outage-updates/"
+     "name": "Cybersixt (iCIMS security incident)",
+     "url": "https://cybersixt.com/originals/icims-security-incident-outage"
     }
    ]
   }
  ],
  "status": [
   {
-   "name": "Cuban airspace",
-   "state": "East closed",
-   "s": "var(--warn)",
-   "note": "Havana FIR reopened to US carriers; Santiago–Guantánamo block to 1900 UTC Wed.",
-   "src": {
-    "name": "GSM Global News (FAA NOTAM A0062/26)",
-    "url": "https://gsmglobalnews.com/article/d20261229-faacuba3.html"
-   }
-  },
-  {
    "name": "Shipping · Hormuz",
    "state": "Restricted",
    "s": "var(--down)",
-   "note": "IRGC says three tankers hit mines; IMO: 187 incidents since war began.",
+   "note": "UKMTO: tankers hit Wed in Hormuz and near Jazan; 39 vessels holding.",
    "src": {
-    "name": "Iran International (IRGC mines claim, IMO)",
-    "url": "https://www.iranintl.com/en/202612299619"
+    "name": "Gulf News (UKMTO, oil, Dec 30)",
+    "url": "https://gulfnews.com/world/mena/us-iran-war-what-uae-residents-need-to-know-today-dec-30-2026-as-tanker-attacks-spread-1.500800225"
+   }
+  },
+  {
+   "name": "Cuban airspace",
+   "state": "East closed",
+   "s": "var(--warn)",
+   "note": "FAA block over eastern Cuba incl. Santiago, Guantánamo to 2 p.m. ET Wed.",
+   "src": {
+    "name": "PBS NewsHour (The latest on US strikes on Cuba)",
+    "url": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba"
+   }
+  },
+  {
+   "name": "Sierra Nevada travel",
+   "state": "Blizzard warning",
+   "s": "var(--down)",
+   "note": "NWS: avoid travel; chain controls I-80, US 50; to 4 a.m. PT Sat.",
+   "src": {
+    "name": "The Watchers (NWS Sierra blizzard warnings)",
+    "url": "https://watchers.news/2026/12/29/sierra-nevada-blizzard-warning/"
+   }
+  },
+  {
+   "name": "California coast",
+   "state": "Flood warnings",
+   "s": "var(--warn)",
+   "note": "Bay Area to LA, Ventura, Santa Barbara; high wind warnings (NWS via TAG24).",
+   "src": {
+    "name": "TAG24 (NWS, California storms)",
+    "url": "https://www.tag24.com/en/topic/environment/storms-set-to-slam-california-ahead-of-new-years-day-3560797"
    }
   },
   {
@@ -252,20 +270,10 @@
    }
   },
   {
-   "name": "Sierra Nevada travel",
-   "state": "Blizzard warning",
-   "s": "var(--down)",
-   "note": "NWS: up to 9 ft above 7,000 ft; warnings to 4 a.m. PT Sat.",
-   "src": {
-    "name": "Nacionale (NWS winter storm warnings, Dec 29)",
-    "url": "https://www.nacionale.com/en/articles/where-are-winter-storm-warnings-tuesday-december-29-california-sierra-new-york"
-   }
-  },
-  {
    "name": "iCIMS recruiting",
    "state": "Offline",
    "s": "var(--down)",
-   "note": "Down since Dec 17; no restore date.",
+   "note": "First restore wave week of Jan 4; next update 5 p.m. ET Wed.",
    "src": {
     "name": "Hassan Baryar (iCIMS status updates)",
     "url": "https://hassanbaryar.com/icims-outage-december-2026/"
@@ -275,20 +283,10 @@
    "name": "Single-stock perps (Coinbase, Kalshi, Bitnomial)",
    "state": "Halted",
    "s": "var(--warn)",
-   "note": "Court froze CFTC approvals Tue; CFTC has 7 days to comply.",
+   "note": "CFTC plans Second Circuit appeal (Gate).",
    "src": {
-    "name": "Yahoo Finance (judge halts stock perpetuals)",
-    "url": "https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html"
-   }
-  },
-  {
-   "name": "Springer Nature platforms",
-   "state": "Offline",
-   "s": "var(--down)",
-   "note": "Service Unavailable on Dec 28; phased return expected this week.",
-   "src": {
-    "name": "The Next Web (Springer Nature incident)",
-    "url": "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline"
+    "name": "Gate daily report (Dec 30)",
+    "url": "https://www.gate.com/news/detail/BTC/gate-crypto-daily-market-report-december-30-2026-26569544"
    }
   },
   {
@@ -304,53 +302,53 @@
  ],
  "kpis": [
   {
-   "v": 650000,
+   "v": 8,
    "fmt": "n",
-   "what": "US Northeast homes and businesses without power after nor'easter (Bloomberg)",
-   "c": "var(--c-weather)",
+   "what": "Dead in Leverkusen building collapse (police via Euronews)",
+   "c": "var(--c-news)",
    "src": {
-    "name": "Insurance Journal (Bloomberg, 650,000 outages)",
-    "url": "https://www.insurancejournal.com/news/east/2026/12/29/897298.htm"
+    "name": "Euronews (Leverkusen collapse, 8 dead)",
+    "url": "https://www.euronews.com/2026/12/30/german-building-collapse-death-toll-rises-to-eight-police-in-leverkusen-say"
    }
   },
   {
-   "v": 89.37,
+   "v": 88.4,
    "fmt": "n",
-   "what": "$ Brent settlement Tue, −0.9% (AP)",
+   "what": "$ Brent Wed 06:27 UTC, −1.09% (OilPrice via Gulf News)",
    "c": "var(--c-markets)",
    "src": {
-    "name": "BNN Bloomberg (AP, Wall Street close)",
-    "url": "https://bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market"
+    "name": "Gulf News (UKMTO, oil, Dec 30)",
+    "url": "https://gulfnews.com/world/mena/us-iran-war-what-uae-residents-need-to-know-today-dec-30-2026-as-tanker-attacks-spread-1.500800225"
    }
   },
   {
-   "v": 48206,
+   "v": 48658,
    "fmt": "n",
-   "what": "$ Bitcoin 8:30 a.m. ET Tue (Fortune)",
+   "what": "$ Bitcoin 09:30 UTC Wed (UkrMedia)",
    "c": "var(--c-crypto)",
    "src": {
-    "name": "Fortune (Bitcoin price, 8:30 a.m. ET)",
-    "url": "https://fortune.com/article/price-of-bitcoin-12-29-2026/"
+    "name": "UkrMedia (crypto prices 09:30 UTC)",
+    "url": "https://ukrmedia.news/en/economics/bitcoin-price-december-30-2026-btc-usd/"
    }
   },
   {
    "v": 1400,
    "fmt": "n",
-   "what": "POWs to be exchanged Wed, 700 per side (Arakhamia, Medinsky)",
+   "what": "POWs to be exchanged Dec 30–31 (Medinsky, Arakhamia)",
    "c": "var(--c-war)",
    "src": {
-    "name": "ABC News Australia (AP, POW swap, truces)",
-    "url": "https://www.abc.net.au/news/2026-12-30/ukraine-russia-pow-swap-new-years/107544344"
+    "name": "GV Wire (Reuters, 1,400 POW exchange)",
+    "url": "https://gvwire.com/2026/12/29/russia-ukraine-to-exchange-1400-prisoners-of-war-dec-30-31/"
    }
   },
   {
-   "v": 3550,
+   "v": 70,
    "fmt": "n",
-   "what": "Displaced over two days in Sudan's Gadarif state (IOM)",
+   "what": "Missiles Russia is preparing, per Ukraine's President's Office (unverified)",
    "c": "var(--c-war)",
    "src": {
-    "name": "Al Jazeera (IOM, Sudan-Ethiopia)",
-    "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise"
+    "name": "Storm Media (AFP, POW swap, missile warning)",
+    "url": "https://world.storm.mg/articles/1195706"
    }
   },
   {
@@ -359,8 +357,8 @@
    "what": "ft of snow forecast above 7,000 ft in the Sierra (NWS)",
    "c": "var(--c-weather)",
    "src": {
-    "name": "Nacionale (NWS winter storm warnings, Dec 29)",
-    "url": "https://www.nacionale.com/en/articles/where-are-winter-storm-warnings-tuesday-december-29-california-sierra-new-york"
+    "name": "The Watchers (NWS Sierra blizzard warnings)",
+    "url": "https://watchers.news/2026/12/29/sierra-nevada-blizzard-warning/"
    }
   }
  ],
@@ -378,7 +376,7 @@
      -0.54
     ]
    ],
-   "ctx": "−25.57 pts; +8% in 2026 (AP)",
+   "ctx": "−25.57 pts; +8% in 2026 (AP); Tue close",
    "src": {
     "name": "Yahoo Finance (AP, how US indexes fared Tue)",
     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
@@ -397,7 +395,7 @@
      -1.01
     ]
    ],
-   "ctx": "−154.30 pts (AP)",
+   "ctx": "−154.30 pts (AP); Tue close",
    "src": {
     "name": "BNN Bloomberg (AP, Wall Street close)",
     "url": "https://bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market"
@@ -416,7 +414,7 @@
      -0.16
     ]
    ],
-   "ctx": "−25.98 pts (AP)",
+   "ctx": "−25.98 pts (AP); Tue close",
    "src": {
     "name": "BNN Bloomberg (AP, Wall Street close)",
     "url": "https://bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market"
@@ -435,96 +433,119 @@
      -0.56
     ]
    ],
-   "ctx": "−5.86 pts; +8.2% in 2026 (AP)",
+   "ctx": "−5.86 pts; +8.2% in 2026 (AP); Tue close",
    "src": {
     "name": "Yahoo Finance (AP, how US indexes fared Tue)",
     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
    }
   },
   {
+   "name": "US futures (Wed)",
+   "val": "S&P +0.06%",
+   "chg": [
+    [
+     "S&P",
+     0.06
+    ],
+    [
+     "NDX",
+     0.32
+    ],
+    [
+     "Dow",
+     0.02
+    ]
+   ],
+   "ctx": "5:26 a.m. ET; FOMC minutes 2 p.m. ET (TipRanks)",
+   "src": {
+    "name": "TipRanks (futures, FOMC minutes)",
+    "url": "https://www.tipranks.com/news/u-s-markets-await-fed-minutes-and-2027-rate-clues-as-2026-winds-down"
+   }
+  },
+  {
    "name": "10-yr Treasury",
-   "val": "5.06",
+   "val": "5.07",
    "unit": "%",
    "bp": [
     [
-     "Close",
-     2
+     "Wed AM",
+     1
     ]
    ],
-   "ctx": "From 5.04% Mon; briefly 5.10%, 4-week high (AP)",
+   "ctx": "5.06% Tue close (AP); highest since Dec 3 (Goodreturns)",
    "src": {
-    "name": "BNN Bloomberg (AP, Wall Street close)",
-    "url": "https://bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market"
+    "name": "IC Markets (futures, yields, metals Dec 30)",
+    "url": "https://www.ic.com/blog/u-s-futures-steady-ahead-of-fed-minutes-30th-december-2026-ic/"
    }
   },
   {
    "name": "Brent crude",
-   "val": "$89.37",
+   "val": "$88.40",
    "chg": [
     [
-     "Settle",
-     -0.9
+     "Wed",
+     -1.09
     ]
    ],
-   "ctx": "High $91.36 Tue; ~48% higher in 2026 (BBN)",
+   "ctx": "06:27 UTC (OilPrice via Gulf News); settled $89.37 Tue",
    "src": {
-    "name": "BNN Bloomberg (AP, Wall Street close)",
-    "url": "https://bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market"
+    "name": "Gulf News (UKMTO, oil, Dec 30)",
+    "url": "https://gulfnews.com/world/mena/us-iran-war-what-uae-residents-need-to-know-today-dec-30-2026-as-tanker-attacks-spread-1.500800225"
    }
   },
   {
    "name": "WTI crude",
-   "val": "$78.88",
+   "val": "$78.00",
    "chg": [
     [
-     "2:11 ET",
-     -1.26
+     "Wed",
+     -1.18
     ]
    ],
-   "ctx": "Intraday, Yahoo ticker; ~+40% in 2026 (Reuters)",
+   "ctx": "06:27 UTC (OilPrice via Gulf News); ~+40% in 2026 (Reuters)",
    "src": {
-    "name": "Yahoo Finance live (tickers, FedWatch)",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+    "name": "Gulf News (UKMTO, oil, Dec 30)",
+    "url": "https://gulfnews.com/world/mena/us-iran-war-what-uae-residents-need-to-know-today-dec-30-2026-as-tanker-attacks-spread-1.500800225"
    }
   },
   {
    "name": "Gold",
-   "val": "$3,564.20",
+   "val": "$3,560.82",
    "chg": [
     [
-     "Settle",
-     -1.1
+     "Wed",
+     -0.09
     ]
    ],
-   "ctx": "Feb futures settle; spot down 17%+ in 2026 (Reuters)",
+   "ctx": "09:45 UTC (IC Markets); Feb futures settled $3,564.20 Tue",
    "src": {
-    "name": "The Company Chronicle (Reuters, Kitco, gold settle)",
-    "url": "https://thecompanychronicle.com/story/gold-morning-bounce-fails-3564-settle-december-29-2026"
+    "name": "IC Markets (futures, yields, metals Dec 30)",
+    "url": "https://www.ic.com/blog/u-s-futures-steady-ahead-of-fed-minutes-30th-december-2026-ic/"
    }
   },
   {
    "name": "Silver",
-   "val": "$40.99",
-   "chg": [],
-   "ctx": "Spot, Tue afternoon (Reuters); $42.16 at 8:50 a.m. ET (Kitco)",
+   "val": "$41.25",
+   "chg": [
+    [
+     "Wed",
+     -0.53
+    ]
+   ],
+   "ctx": "09:45 UTC (IC Markets)",
    "src": {
-    "name": "The Company Chronicle (Reuters, Kitco, gold settle)",
-    "url": "https://thecompanychronicle.com/story/gold-morning-bounce-fails-3564-settle-december-29-2026"
+    "name": "IC Markets (futures, yields, metals Dec 30)",
+    "url": "https://www.ic.com/blog/u-s-futures-steady-ahead-of-fed-minutes-30th-december-2026-ic/"
    }
   },
   {
-   "name": "VIX",
-   "val": "15.79",
-   "chg": [
-    [
-     "2:11 ET",
-     2.33
-    ]
-   ],
-   "ctx": "Yahoo ticker, intraday",
+   "name": "Yen",
+   "val": "~162 per $",
+   "chg": [],
+   "ctx": "Strengthened up to 0.4% in Asia afternoon (Bloomberg)",
    "src": {
-    "name": "Yahoo Finance live (tickers, FedWatch)",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+    "name": "Swissinfo (Bloomberg markets wrap)",
+    "url": "https://www.swissinfo.ch/eng/stocks-edge-up-as-2026-nears-end,-yen-advances:-markets-wrap/92612489"
    }
   },
   {
@@ -535,6 +556,33 @@
    "src": {
     "name": "BBN Times (oil, Hormuz, Iran)",
     "url": "https://www.bbntimes.com/financial/oil-price-today-brent-hormuz-attack-iran-terms"
+   }
+  },
+  {
+   "name": "Asia · chips",
+   "val": "Kospi −1.4%",
+   "chg": [
+    [
+     "Kospi",
+     -1.4
+    ],
+    [
+     "HSI",
+     1.2
+    ],
+    [
+     "Samsung",
+     -2.9
+    ],
+    [
+     "SK Hynix",
+     -3.0
+    ]
+   ],
+   "ctx": "2:54 p.m. Tokyo (Bloomberg)",
+   "src": {
+    "name": "Swissinfo (Bloomberg markets wrap)",
+    "url": "https://www.swissinfo.ch/eng/stocks-edge-up-as-2026-nears-end,-yen-advances:-markets-wrap/92612489"
    }
   },
   {
@@ -555,29 +603,6 @@
     ]
    ],
    "ctx": "At close; Moderna top S&P 500 gainer (AP)",
-   "src": {
-    "name": "BNN Bloomberg (AP, Wall Street close)",
-    "url": "https://bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market"
-   }
-  },
-  {
-   "name": "Alphabet · travel",
-   "val": "GOOGL −1.6%",
-   "chg": [
-    [
-     "GOOGL",
-     -1.6
-    ],
-    [
-     "NCLH",
-     -1.6
-    ],
-    [
-     "AAL",
-     -0.7
-    ]
-   ],
-   "ctx": "At close (AP)",
    "src": {
     "name": "BNN Bloomberg (AP, Wall Street close)",
     "url": "https://bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market"
@@ -618,20 +643,20 @@
   },
   {
    "k": "Jan hike odds",
-   "v": "85%",
-   "sub": "Later Tue, per Reuters; 83% morning (Kitco)",
+   "v": "~90%",
+   "sub": "Rate swaps, Wed (Bloomberg via Swissinfo)",
    "src": {
-    "name": "The Company Chronicle (Reuters, Kitco, gold settle)",
-    "url": "https://thecompanychronicle.com/story/gold-morning-bounce-fails-3564-settle-december-29-2026"
+    "name": "Swissinfo (Bloomberg markets wrap)",
+    "url": "https://www.swissinfo.ch/eng/stocks-edge-up-as-2026-nears-end,-yen-advances:-markets-wrap/92612489"
    }
   },
   {
    "k": "FOMC minutes",
-   "v": "Wed Dec 30",
-   "sub": "Early-December meeting (AP)",
+   "v": "Today 2 p.m. ET",
+   "sub": "December meeting (TipRanks)",
    "src": {
-    "name": "BNN Bloomberg (AP, Wall Street close)",
-    "url": "https://bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market"
+    "name": "TipRanks (futures, FOMC minutes)",
+    "url": "https://www.tipranks.com/news/u-s-markets-await-fed-minutes-and-2027-rate-clues-as-2026-winds-down"
    }
   },
   {
@@ -664,90 +689,90 @@
  ],
  "chain": [
   [
-   "Sat 26 Dec",
-   "Iran's military: four tankers caught fire after hitting mines near Hormuz (Reuters)"
+   "Mon 28 Dec",
+   "UKMTO: outbound tanker struck in Hormuz off Khasab, Oman (Reuters)"
   ],
   [
    "Mon 28 Dec",
-   "Ocean Freedom hit by drone; India says an Indian sailor killed (Baird Maritime via BBN)"
-  ],
-  [
-   "Mon 28 Dec",
-   "UKMTO: two tankers struck near Oman while transiting Hormuz (Reuters)"
-  ],
-  [
-   "Mon 28 Dec",
-   "Iran: no talks with US unless sanctions lifted and blockade ends (Reuters)"
-  ],
-  [
-   "Mon 28 Dec",
-   "IRGC: three tankers hit naval mines near Hormuz (state media via Iran Intl)"
+   "US military: destroyed Iranian sea drone suspected of mine-laying (Reuters)"
   ],
   [
    "Tue 29 Dec",
-   "Brent rose to $91.36, then settled at $89.37, −0.9% (BBN, AP)"
+   "UKMTO: projectile exploded near tanker 42 nm south of Al Faw, Iraq (Reuters)"
+  ],
+  [
+   "Tue 29 Dec",
+   "Brent settled $89.37, −0.87% (Reuters via Iran Intl)"
+  ],
+  [
+   "Wed 30 Dec",
+   "UKMTO: tankers hit in Hormuz inbound lane and near Jazan refinery (Gulf News)"
+  ],
+  [
+   "Wed 30 Dec",
+   "Brent $88.40, −1.09%, 06:27 UTC (OilPrice via Gulf News)"
   ]
  ],
  "coins": [
   {
    "sym": "BTC",
    "name": "Bitcoin",
-   "px": "$48,452",
-   "ch": 0.6,
+   "px": "$48,658",
+   "ch": 1.31,
    "cc": "#f7931a",
    "src": {
-    "name": "The Crypto Desk (Binance API, 10:41 UTC)",
-    "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-tuesday-29-december"
+    "name": "UkrMedia (crypto prices 09:30 UTC)",
+    "url": "https://ukrmedia.news/en/economics/bitcoin-price-december-30-2026-btc-usd/"
    },
-   "note": "Binance API via The Crypto Desk, 10:41 UTC Dec 29"
+   "note": "UkrMedia table 09:30 UTC Dec 30; % since 00:00 UTC"
   },
   {
    "sym": "ETH",
    "name": "Ethereum",
-   "px": "$1,554",
-   "ch": 1.5,
+   "px": "$1,573",
+   "ch": 2.39,
    "cc": "#8c9eff",
    "src": {
-    "name": "The Crypto Desk (Binance API, 10:41 UTC)",
-    "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-tuesday-29-december"
+    "name": "UkrMedia (crypto prices 09:30 UTC)",
+    "url": "https://ukrmedia.news/en/economics/bitcoin-price-december-30-2026-btc-usd/"
    },
-   "note": "Binance API via The Crypto Desk, 10:41 UTC Dec 29"
+   "note": "UkrMedia table 09:30 UTC Dec 30; % since 00:00 UTC"
   },
   {
    "sym": "XRP",
    "name": "XRP",
-   "px": "$0.7580",
-   "ch": -1.1,
+   "px": "$0.7552",
+   "ch": 0.76,
    "cc": "#9fb6c8",
    "src": {
-    "name": "The Crypto Desk (Binance API, 10:41 UTC)",
-    "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-tuesday-29-december"
+    "name": "UkrMedia (crypto prices 09:30 UTC)",
+    "url": "https://ukrmedia.news/en/economics/bitcoin-price-december-30-2026-btc-usd/"
    },
-   "note": "Binance API via The Crypto Desk, 10:41 UTC Dec 29"
+   "note": "UkrMedia table 09:30 UTC Dec 30; % since 00:00 UTC"
   },
   {
    "sym": "BNB",
    "name": "BNB",
-   "px": "$461.20",
-   "ch": 1.5,
+   "px": "$459.57",
+   "ch": 0.99,
    "cc": "#f3ba2f",
    "src": {
-    "name": "The Crypto Desk (Binance API, 10:41 UTC)",
-    "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-tuesday-29-december"
+    "name": "UkrMedia (crypto prices 09:30 UTC)",
+    "url": "https://ukrmedia.news/en/economics/bitcoin-price-december-30-2026-btc-usd/"
    },
-   "note": "Binance API via The Crypto Desk, 10:41 UTC Dec 29"
+   "note": "UkrMedia table 09:30 UTC Dec 30; % since 00:00 UTC"
   },
   {
    "sym": "SOL",
    "name": "Solana",
-   "px": "$59.63",
-   "ch": 1.9,
+   "px": "$60.49",
+   "ch": 2.04,
    "cc": "#14f195",
    "src": {
-    "name": "The Crypto Desk (Binance API, 10:41 UTC)",
-    "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-tuesday-29-december"
+    "name": "UkrMedia (crypto prices 09:30 UTC)",
+    "url": "https://ukrmedia.news/en/economics/bitcoin-price-december-30-2026-btc-usd/"
    },
-   "note": "Binance API via The Crypto Desk, 10:41 UTC Dec 29"
+   "note": "UkrMedia table 09:30 UTC Dec 30; % since 00:00 UTC"
   },
   {
    "sym": "DOGE",
@@ -764,35 +789,35 @@
  ],
  "cstats": [
   [
-   "$1.87T",
-   "Total crypto market cap, −0.39% 24h (CoinPaprika via Analytics Insight)",
-   {
-    "name": "Analytics Insight (prices 03:45 UTC)",
-    "url": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-dominance-holds-above-52-as-market-cap-stands-at-us-187t"
-   }
-  ],
-  [
-   "52.67%",
-   "BTC dominance (CoinPaprika via Analytics Insight)",
-   {
-    "name": "Analytics Insight (prices 03:45 UTC)",
-    "url": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-dominance-holds-above-52-as-market-cap-stands-at-us-187t"
-   }
-  ],
-  [
-   "+$147.9M",
-   "Spot BTC ETF net inflows Mon, third day in a row (SoSoValue via The Crypto Desk)",
-   {
-    "name": "The Crypto Desk (Binance API, 10:41 UTC)",
-    "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-tuesday-29-december"
-   }
-  ],
-  [
-   "$122M",
+   "$61.27M",
    "Futures liquidations 24h, mostly longs (Gate)",
    {
-    "name": "Gate daily report (Dec 29)",
-    "url": "https://www.gate.com/news/detail/BTC/gate-crypto-daily-market-report-december-29-2026-26551741"
+    "name": "Gate daily report (Dec 30)",
+    "url": "https://www.gate.com/news/detail/BTC/gate-crypto-daily-market-report-december-30-2026-26569544"
+   }
+  ],
+  [
+   "$277B",
+   "Total stablecoin supply, down nearly 8% y/y (UkrMedia)",
+   {
+    "name": "UkrMedia (crypto prices 09:30 UTC)",
+    "url": "https://ukrmedia.news/en/economics/bitcoin-price-december-30-2026-btc-usd/"
+   }
+  ],
+  [
+   "+$148M",
+   "Spot BTC ETF net inflows Dec 28, third straight day (KuCoin)",
+   {
+    "name": "KuCoin daily report (Dec 30)",
+    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-30-2026"
+   }
+  ],
+  [
+   "98 days",
+   "Coinbase Bitcoin Premium Index negative, a record streak (KuCoin)",
+   {
+    "name": "KuCoin daily report (Dec 30)",
+    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-30-2026"
    }
   ],
   [
@@ -804,14 +829,6 @@
    }
   ],
   [
-   "133,500 BTC",
-   "Spot BTC ETF net outflows in 2026 (Gate)",
-   {
-    "name": "Gate daily report (Dec 29)",
-    "url": "https://www.gate.com/news/detail/BTC/gate-crypto-daily-market-report-december-29-2026-26551741"
-   }
-  ],
-  [
    "1B XRP",
    "Ripple escrow release due New Year's Day (CryptoTicker)",
    {
@@ -820,7 +837,7 @@
    }
   ]
  ],
- "fear_greed": 12,
+ "fear_greed": 10,
  "platforms": [
   {
    "name": "Robinhood",
@@ -849,27 +866,23 @@
    "name": "Coinbase",
    "badge": "Base · USDC",
    "facts": [
-    "Court froze CFTC approval of Coinbase single-stock perpetuals Tue (Yahoo Finance)",
-    "CSO Lunglhofer: Christmas Day deposit bug used to take corporate cash; bug repaired",
-    "BitOK estimates $87.56M taken; Coinbase has not confirmed the figure (crypto.news)",
-    "Morgan Stanley cut to Underweight, KBW to Market Perform (24/7 Wall St.)"
+    "Coinbase: $87.5M of corporate funds lost in Dec 25 Solana deposit bug (BleepingComputer)",
+    "Coinbase: no customer funds affected; assets held 1:1",
+    "Balance monitoring flagged it in 8 min; fake credits halted in 34 min",
+    "CFTC plans to appeal freeze on Coinbase single-stock perps (Gate)"
    ],
    "sources": [
     {
-     "name": "Yahoo Finance (judge halts stock perpetuals)",
-     "url": "https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html"
+     "name": "BleepingComputer (Coinbase incident)",
+     "url": "https://bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers"
     },
     {
-     "name": "crypto.news (BitOK, Coinbase exploit)",
-     "url": "https://crypto.news/coinbase-hacker-probed-crypto-exchanges-19-months"
+     "name": "Gate daily report (Dec 30)",
+     "url": "https://www.gate.com/news/detail/BTC/gate-crypto-daily-market-report-december-30-2026-26569544"
     },
     {
-     "name": "Cybernews (Coinbase deposit bug)",
-     "url": "https://cybernews.com/news/coinbase-christmas-day-deposit-bug-funds-theft"
-    },
-    {
-     "name": "24/7 Wall St. (Coinbase charter, downgrades)",
-     "url": "https://247wallst.com/investing/2026/12/29/wall-street-downgraded-coinbase-right-after-it-landed-a-bank-charter-im-buying"
+     "name": "KuCoin daily report (Dec 30)",
+     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-30-2026"
     }
    ]
   },
@@ -879,7 +892,7 @@
    "facts": [
     "Coinbase holds an OCC national trust bank charter granted Nov 9 (24/7 Wall St.)",
     "EU bars business with all Kyrgyzstan-based crypto providers from Jan 7 (CryptoTicker)",
-    "Spot BTC ETFs: +$147.9M Mon; 133,500 BTC net outflows in 2026 (SoSoValue, Gate)"
+    "Spot BTC ETFs: +$148M Dec 28, third day of inflows (KuCoin); 133,500 BTC net outflows in 2026 (Gate)"
    ],
    "sources": [
     {
@@ -901,6 +914,10 @@
     {
      "name": "Gate daily report (Dec 29)",
      "url": "https://www.gate.com/news/detail/BTC/gate-crypto-daily-market-report-december-29-2026-26551741"
+    },
+    {
+     "name": "KuCoin daily report (Dec 30)",
+     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-30-2026"
     }
    ]
   }
@@ -912,26 +929,40 @@
    "sev": "hi",
    "lat": 39.2,
    "lon": -120.2,
-   "place": "US · Sierra Nevada, Lake Tahoe",
-   "title": "NWS blizzard warnings: 6–9 ft above 7,000 ft, to 4 a.m. PT Sat",
-   "text": "Gusts to 75 mph; ridgetop gusts over 100 mph at Tahoe (NWS Sacramento, Reno).",
+   "place": "US · Sierra Nevada, Lake Tahoe, Mono",
+   "title": "NWS blizzard warnings to 4 a.m. PT Sat: 6–9 ft above 7,000 ft",
+   "text": "Gusts to 75 mph; Tahoe ridges over 100 mph; NWS Reno: avoid travel.",
    "src": {
-    "name": "Nacionale (NWS winter storm warnings, Dec 29)",
-    "url": "https://www.nacionale.com/en/articles/where-are-winter-storm-warnings-tuesday-december-29-california-sierra-new-york"
+    "name": "The Watchers (NWS Sierra blizzard warnings)",
+    "url": "https://watchers.news/2026/12/29/sierra-nevada-blizzard-warning/"
    }
   },
   {
-   "id": "wx-norcal",
+   "id": "wx-cacoast",
+   "icon": "flood",
+   "sev": "md",
+   "lat": 37.77,
+   "lon": -122.42,
+   "place": "US · Bay Area to Los Angeles",
+   "title": "Flood and high wind warnings as atmospheric river peaks Wed",
+   "text": "Bay Area gusts near 70 mph; Bay shoreline coastal flood warning Wed morning (NWS).",
+   "src": {
+    "name": "TAG24 (NWS, California storms)",
+    "url": "https://www.tag24.com/en/topic/environment/storms-set-to-slam-california-ahead-of-new-years-day-3560797"
+   }
+  },
+  {
+   "id": "wx-wy",
    "icon": "snow",
    "sev": "md",
-   "lat": 41.5,
-   "lon": -122.4,
-   "place": "US · Siskiyou, Shasta, Lassen",
-   "title": "Winter storm warnings: 2–4 ft in Siskiyou, down to valley floors",
-   "text": "Shasta and southern Cascades 2–4 ft above 4,000 ft, up to 6 ft on peaks (NWS).",
+   "lat": 43.6,
+   "lon": -110.8,
+   "place": "US · Teton, Wyoming ranges",
+   "title": "NWS Riverton winter storm warning to 11 p.m. MST Thu",
+   "text": "10–16 in, 1–2 ft higher, locally near 3 ft; gusts to 40 mph.",
    "src": {
-    "name": "Nacionale (NWS winter storm warnings, Dec 29)",
-    "url": "https://www.nacionale.com/en/articles/where-are-winter-storm-warnings-tuesday-december-29-california-sierra-new-york"
+    "name": "Local News 8 (NWS Riverton warning)",
+    "url": "https://localnews8.com/weather/alerts-weather/2026/12/30/winter-storm-warning-issued-december-30-at-143am-mst-until-december-31-at-1100pm-mst-by-nws-riverton-wy-2/"
    }
   },
   {
@@ -939,27 +970,13 @@
    "icon": "snow",
    "sev": "md",
    "lat": 38.4,
-   "lon": -80.0,
-   "place": "US · central Appalachians · northern NY",
-   "title": "NWS: weaker offshore storm may bring more heavy Appalachian snow late Tue–Wed",
-   "text": "Over 2 ft already in central Appalachians; warnings for eastern NY, northern Maine (Bloomberg).",
+   "lon": -79.6,
+   "place": "US · Virginia to New England",
+   "title": "Nor'easter bomb cyclone: at least 4 dead, 27 in near Hightown, VA",
+   "text": "Passaic River at Little Falls passed major flood stage Mon (NWS, USGS).",
    "src": {
-    "name": "Insurance Journal (Bloomberg, 650,000 outages)",
-    "url": "https://www.insurancejournal.com/news/east/2026/12/29/897298.htm"
-   }
-  },
-  {
-   "id": "wx-safire",
-   "icon": "heat",
-   "sev": "md",
-   "lat": -35.5,
-   "lon": 140.5,
-   "place": "Australia · Victoria, South Australia",
-   "title": "Cool change after catastrophic fire danger; Victorian warnings downgraded",
-   "text": "BoM: Moomba 46.5°C Tue; winds ease by New Year's Eve (ABC AU).",
-   "src": {
-    "name": "ABC News Australia (Victoria fires wrap)",
-    "url": "https://www.abc.net.au/news/2026-12-29/close-call-for-victorian-bushfires/107521584"
+    "name": "The Watchers (nor'easter bomb cyclone)",
+    "url": "https://watchers.news/2026/12/29/east-coast-noreaster-bomb-cyclone/"
    }
   },
   {
@@ -993,15 +1010,6 @@
  ],
  "wxside": [
   {
-   "k": "Hottest (BoM)",
-   "v": "46.5°C",
-   "sub": "Moomba, SA, shortly before 3 p.m. Tue (ABC AU)",
-   "src": {
-    "name": "ABC News Australia live (CFA, CFS, BoM, Powercor)",
-    "url": "https://www.abc.net.au/news/2026-12-29/victoria-south-australia-extreme-heat-bushfire-danger/107541346"
-   }
-  },
-  {
    "k": "Sierra snow (NWS)",
    "v": "up to 11 ft",
    "sub": "Locally on the crest, I-80 and Hwy 50 zone (NWS Sacramento)",
@@ -1011,12 +1019,21 @@
    }
   },
   {
-   "k": "US outages",
-   "v": "650,000+",
-   "sub": "Northeast homes and businesses after nor'easter (Bloomberg)",
+   "k": "Avalanche danger",
+   "v": "Extreme",
+   "sub": "Sierra Avalanche Center rating (via TAG24)",
    "src": {
-    "name": "Insurance Journal (Bloomberg, 650,000 outages)",
-    "url": "https://www.insurancejournal.com/news/east/2026/12/29/897298.htm"
+    "name": "TAG24 (NWS, California storms)",
+    "url": "https://www.tag24.com/en/topic/environment/storms-set-to-slam-california-ahead-of-new-years-day-3560797"
+   }
+  },
+  {
+   "k": "Nor'easter drop",
+   "v": "26 hPa",
+   "sub": "1014 to 988 hPa, Dec 27–28 (NOAA WPC via The Watchers)",
+   "src": {
+    "name": "The Watchers (nor'easter bomb cyclone)",
+    "url": "https://watchers.news/2026/12/29/east-coast-noreaster-bomb-cyclone/"
    }
   }
  ],
@@ -1026,47 +1043,42 @@
    "name": "Middle East",
    "lat": 26.3,
    "lon": 56.4,
-   "place": "Hormuz · Gulf of Oman · Gaza · Lebanon",
+   "place": "Hormuz · Jazan · Lebanon",
    "stats": [
     [
-     "187",
-     "Maritime incidents confirmed since the war began, 32 seafarers killed (IMO)"
+     "39",
+     "AIS-visible vessels holding in Strait and Gulf watch box, 08:30 UTC (Straits)"
     ],
     [
-     "5",
-     "Hamas operatives the IDF says it killed in northern Gaza Tue (IDF via JPost)"
+     "53",
+     "tankers with Iranian crude held along Iran's coast by US blockade (UANI)"
     ]
    ],
    "facts": [
-    "IRGC Navy: three tankers hit mines near Hormuz (state media via Iran Intl)",
-    "CENTCOM: destroyed an Iranian maritime drone suspected of mine-laying (via Il Sole 24 Ore)",
-    "Gaza: 10-year-old girl killed by gunfire in Beit Lahiya (Wafa); IDF unaware of incident",
-    "Iran: no talks unless sanctions lifted and US blockade ends (Reuters)"
+    "UKMTO: tankers hit by projectiles in Hormuz and near Jazan Wed; crews safe",
+    "Iran rules out talks unless sanctions lifted and blockade ends (Reuters)",
+    "IDF killed Hezbollah chief of staff Bilal Abu Issa Dec 26; Hezbollah confirmed (CNN)"
    ],
    "sources": [
     {
-     "name": "Iran International (IRGC mines claim, IMO)",
-     "url": "https://www.iranintl.com/en/202612299619"
+     "name": "Gulf News (UKMTO, oil, Dec 30)",
+     "url": "https://gulfnews.com/world/mena/us-iran-war-what-uae-residents-need-to-know-today-dec-30-2026-as-tanker-attacks-spread-1.500800225"
     },
     {
-     "name": "Il Sole 24 Ore live (Middle East, Dec 29)",
-     "url": "https://en.ilsole24ore.com/art/middle-east-war-latest-news-29-december-iran-three-oil-tankers-strike-mines-in-the-strait-of-hormuz-AJ6qOczC"
+     "name": "Straits Daily Brief (Dec 30)",
+     "url": "https://straits.live/briefs/2026-12-30"
     },
     {
-     "name": "BBN Times (oil, Hormuz, Iran)",
-     "url": "https://www.bbntimes.com/financial/oil-price-today-brent-hormuz-attack-iran-terms"
+     "name": "Business Recorder (Reuters, oil, UKMTO)",
+     "url": "https://www.brecorder.com/news/40455779/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concerns"
     },
     {
-     "name": "Eastern Herald (Reuters, oil, UKMTO)",
-     "url": "https://easternherald.com/market/oil-prices-today-december-29-2026/"
+     "name": "Iran International (Reuters, oil settle)",
+     "url": "https://www.iranintl.com/en/202612299665"
     },
     {
-     "name": "Yahoo Finance (Reuters, oil 11:38 GMT)",
-     "url": "https://finance.yahoo.com/energy/articles/oil-prices-steady-traders-weigh-125158417.html"
-    },
-    {
-     "name": "Jerusalem Post live (Dec 29)",
-     "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/2026-12-29/live-updates-919640"
+     "name": "Yahoo News (CNN, Hezbollah commander strike)",
+     "url": "https://www.yahoo.com/news/world/articles/israel-says-targeted-hezbollah-military-222838544.html"
     }
    ]
   },
@@ -1075,38 +1087,42 @@
    "name": "Russia · Ukraine",
    "lat": 48.74,
    "lon": 37.58,
-   "place": "Zaporizhzhia · Sumy · Kharkiv",
+   "place": "Kyiv · Zaporizhzhia · Sumy",
    "stats": [
     [
-     "169",
-     "drones launched overnight, 130 downed or suppressed (Ukrainian Air Force)"
+     "1,400",
+     "POWs to be exchanged Dec 30–31, final part of 3,400 (Medinsky)"
     ],
     [
-     "9",
-     "oblasts with power disrupted, incl. Kyiv (Deputy Energy Minister Nekrasov)"
+     "~70",
+     "missiles Russia is preparing, per Ukraine's President's Office"
     ]
    ],
    "facts": [
-    "1,400-POW swap Wed; just over 3,400 exchanged this month (AP via ABC AU)",
-    "Two-day truce Dec 30–31; Ukraine MoD logged 7,383 ceasefire violations",
-    "At least 8 killed, 25 injured over the past day (local authorities)"
+    "More than 18,000 returned from captivity since 2022, per both sides (Reuters)",
+    "Zelenskyy: a NASAMS interceptor package has not yet been delivered (Storm)",
+    "Arakhamia: lists agreed; 700 Ukrainians to return (Defense Post)"
    ],
    "sources": [
     {
+     "name": "GV Wire (Reuters, 1,400 POW exchange)",
+     "url": "https://gvwire.com/2026/12/29/russia-ukraine-to-exchange-1400-prisoners-of-war-dec-30-31/"
+    },
+    {
+     "name": "Storm Media (AFP, POW swap, missile warning)",
+     "url": "https://world.storm.mg/articles/1195706"
+    },
+    {
+     "name": "The Defense Post (Arakhamia, swap lists)",
+     "url": "https://thedefensepost.com/2026/12/29/ukraine-russia-prisoner-swap/"
+    },
+    {
+     "name": "LIGA (Arakhamia statement)",
+     "url": "https://news.liga.net/en/war/news/ukraine-and-russia-to-exchange-prisoners-on-december-30"
+    },
+    {
      "name": "ABC News Australia (AP, POW swap, truces)",
      "url": "https://www.abc.net.au/news/2026-12-30/ukraine-russia-pow-swap-new-years/107544344"
-    },
-    {
-     "name": "Yahoo News (Kyiv Independent, daily toll)",
-     "url": "https://www.yahoo.com/news/world/articles/russian-attacks-kill-least-8-111251670.html"
-    },
-    {
-     "name": "Al Jazeera (Zaporizhzhia, prisoner swap)",
-     "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap"
-    },
-    {
-     "name": "Euronews (Sumy, prisoner swap)",
-     "url": "https://www.euronews.com/2026/12/29/russian-strikes-kill-three-in-ukraines-northeast-as-kyiv-and-moscow-prepare-prisoner-swap"
     }
    ]
   },
@@ -1151,6 +1167,10 @@
     {
      "name": "The Defense Post (IOM, OCHA, Gallabat)",
      "url": "https://thedefensepost.com/2026/12/29/sudan-gallabat-thousands-flee/"
+    },
+    {
+     "name": "The New Times (Sudan recalls ambassador)",
+     "url": "https://www.newtimes.co.rw/article/41535/news/international/sudan-recalls-ambassador-to-ethiopia-amid-diplomatic-tensions"
     }
    ]
   },
@@ -1162,20 +1182,28 @@
    "place": "Taiwan Strait",
    "stats": [
     [
-     "7",
-     "PLA aircraft sorties to 6 a.m. Tue, 5 crossed median line (MND)"
+     "5",
+     "PLA aircraft sorties to 6 a.m. Wed, 4 crossed median line (MND)"
     ],
     [
-     "152",
-     "PLA aircraft sorties in December through Dec 29 (MND reports, Taiwan Times tally)"
+     "151",
+     "PLA aircraft tracks in December to date (MND via Taiwan News)"
     ]
    ],
    "facts": [
-    "Dec 29 report: 7 aircraft, 6 PLAN vessels, no official ships (MND)",
-    "Dec 28 report: no aircraft, 6 PLAN vessels (MND via Taiwan Times)",
-    "Busiest December day: Dec 5, 23 sorties (Taiwan Times tally)"
+    "Dec 30 report: 5 PLAN vessels, 1 official ship, 1 balloon (MND)",
+    "Taiwan deployed aircraft, ships and coastal missile systems to monitor (MND)",
+    "Dec 29 report: 7 aircraft, 6 PLAN vessels (MND)"
    ],
    "sources": [
+    {
+     "name": "Taiwan News (MND, Dec 30)",
+     "url": "https://www.taiwannews.com.tw/news/6494435"
+    },
+    {
+     "name": "Defcon Level (MND statement Dec 30)",
+     "url": "https://www.defconlevel.com/alert/2026-12-30-5-sorties-of-pla-aircraft-5-plan-vessels-and-1-official-ship-operating-around-taiwan-detected-up-until-6-a-m-utc-8-today"
+    },
     {
      "name": "The Taiwan Times (MND daily tally, Dec)",
      "url": "https://thetaiwantimes.com/en/world-view/strait/2026-12"
@@ -1183,14 +1211,6 @@
     {
      "name": "webindia123 (ANI, Taiwan MND)",
      "url": "https://news.webindia123.com/news/Articles/World/20261229/4537927.html"
-    },
-    {
-     "name": "Daily Excelsior (ANI, Taiwan MND)",
-     "url": "https://www.dailyexcelsior.com/taiwan-detects-7-sorties-of-chinese-military-aircraft-6-naval-vessels-around-island/"
-    },
-    {
-     "name": "The Tribune (ANI, Taiwan MND Dec 24)",
-     "url": "https://www.tribuneindia.com/news/adiz-violations/taiwan-detects-23-pla-sorties-6-chinese-naval-vessels-around-island"
     }
    ]
   }
@@ -1202,34 +1222,34 @@
    "place": "UN, New York",
    "lat": 40.75,
    "lon": -73.97,
-   "headline": "UNSC emergency session on US strike on Cuba ends without a vote or joint statement",
+   "headline": "Guterres urges all to step back from military action; his term ends Thu, Catherine Pollard to be caretaker",
    "src": {
-    "name": "Cuba Headlines (AP, UNSC outcome)",
-    "url": "https://www.cubaheadlines.com/articles/349561"
+    "name": "PBS NewsHour (The latest on US strikes on Cuba)",
+    "url": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba"
    }
   },
   {
-   "id": "d-pa",
+   "id": "d-terms",
    "layer": "diplo",
-   "place": "Panama City",
-   "lat": 8.98,
-   "lon": -79.52,
-   "headline": "Panama offers to host a meeting between US and Cuban representatives",
+   "place": "United States",
+   "lat": 38.9,
+   "lon": -77.04,
+   "headline": "Trump says Rubio has been dispatched to deliver US terms to Cuba",
    "src": {
-    "name": "Cuba Headlines (AP, UNSC outcome)",
-    "url": "https://www.cubaheadlines.com/articles/349561"
+    "name": "ABC News live (Cuba strike)",
+    "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
    }
   },
   {
-   "id": "d-cuties",
+   "id": "d-nam",
    "layer": "diplo",
-   "place": "Havana",
-   "lat": 23.14,
-   "lon": -82.36,
-   "headline": "Cuba severs remaining ties with the US; State Department raises Cuba travel alert",
+   "place": "Kampala (NAM chair)",
+   "lat": 0.35,
+   "lon": 32.58,
+   "headline": "Non-Aligned Movement, chaired by Uganda, calls US strike on Cuba illegal and unjustified",
    "src": {
-    "name": "KSAT (AP, The Latest on Cuba)",
-    "url": "https://www.ksat.com/news/2026/12/29/the-latest-un-holds-emergency-meeting-over-us-attack-on-cuba/"
+    "name": "Rio Times Latin American Pulse (Dec 30)",
+    "url": "https://www.riotimesonline.com/latin-american-pulse-for-wednesday-december-30-2026"
    }
   },
   {
@@ -1238,10 +1258,10 @@
    "place": "Mexico City",
    "lat": 19.43,
    "lon": -99.13,
-   "headline": "Mexico asks to address the Council; Sheinbaum calls for nonintervention and lifting the embargo",
+   "headline": "Sheinbaum asks UN to reject US action on Cuba and lift curbs on fuel shipments to the island",
    "src": {
-    "name": "KSAT (AP, The Latest on Cuba)",
-    "url": "https://www.ksat.com/news/2026/12/29/the-latest-un-holds-emergency-meeting-over-us-attack-on-cuba/"
+    "name": "Rio Times Latin American Pulse (Dec 30)",
+    "url": "https://www.riotimesonline.com/latin-american-pulse-for-wednesday-december-30-2026"
    }
   },
   {
@@ -1258,6 +1278,48 @@
   }
  ],
  "latam": [
+  {
+   "id": "l-br",
+   "place": "Armação dos Búzios · São Paulo",
+   "flag": "Brazil",
+   "lat": -22.75,
+   "lon": -41.88,
+   "headline": "Búzios boat capsizing kills three; Santos goalkeeper missing",
+   "facts": [
+    "Town hall confirmed two women and a baby dead at Praia dos Ossos (Rio Times)",
+    "Search continues for Santos goalkeeper Diógenes Vinicius da Silva",
+    "Ibovespa 168,224.93, +0.74%; USD/BRL 5.67 (Rio Times board)"
+   ],
+   "sources": [
+    {
+     "name": "Rio Times Latin American Pulse (Dec 30)",
+     "url": "https://www.riotimesonline.com/latin-american-pulse-for-wednesday-december-30-2026"
+    }
+   ]
+  },
+  {
+   "id": "l-ar",
+   "place": "Buenos Aires",
+   "flag": "Argentina",
+   "lat": -34.6,
+   "lon": -58.38,
+   "headline": "Argentina soy export tax drops to 23.75% on Jan 1, first of 24 monthly cuts",
+   "facts": [
+    "Tax falls from 24%, reaches 21% in Dec 2027 and 15% a year later (Rio Times)",
+    "Blue dollar hit a record 1,720 pesos Dec 28 (Rio Times)",
+    "Bondholders due payment Jan 9 (Rio Times)"
+   ],
+   "sources": [
+    {
+     "name": "Rio Times Latin American Pulse (Dec 30)",
+     "url": "https://www.riotimesonline.com/latin-american-pulse-for-wednesday-december-30-2026"
+    },
+    {
+     "name": "Rio Times Latin American Pulse (Dec 29)",
+     "url": "https://www.riotimesonline.com/latin-american-pulse-for-tuesday-december-29-2026/"
+    }
+   ]
+  },
   {
    "id": "l-py",
    "place": "Asunción · Alberdi",
@@ -1282,62 +1344,21 @@
    ]
   },
   {
-   "id": "l-ar",
-   "place": "Buenos Aires · Clorinda",
-   "flag": "Argentina",
-   "lat": -34.6,
-   "lon": -58.38,
-   "headline": "Argentina: blue dollar at record 1,720 pesos; Milei backs US strike on Cuba",
-   "facts": [
-    "Bondholders due payment Jan 9; Fonplata lines up US$250M loan (Rio Times)",
-    "Clorinda river 9.32 m Fri; 1,233 families evacuated (Latin Times)"
-   ],
-   "sources": [
-    {
-     "name": "Rio Times Latin American Pulse (Dec 29)",
-     "url": "https://www.riotimesonline.com/latin-american-pulse-for-tuesday-december-29-2026/"
-    },
-    {
-     "name": "Latin Times (Paraguay, Argentina floods)",
-     "url": "https://www.latintimes.com/paraguay-river-record-flood-evacuations-603464"
-    }
-   ]
-  },
-  {
-   "id": "l-br",
-   "place": "Brasília",
-   "flag": "Brazil",
-   "lat": -15.79,
-   "lon": -47.88,
-   "headline": "Lula's open letter to the UN Security Council calls US action on Cuba unacceptable",
-   "facts": [
-    "Itamaraty called it a violation of international law (Rio Times)",
-    "Mid-December IPCA-15 inflation 5.08% y/y (IBGE via Rio Times)",
-    "Ibovespa 166,996.88; USD/BRL 5.68 (Rio Times)"
-   ],
-   "sources": [
-    {
-     "name": "Rio Times Latin American Pulse (Dec 29)",
-     "url": "https://www.riotimesonline.com/latin-american-pulse-for-tuesday-december-29-2026/"
-    }
-   ]
-  },
-  {
    "id": "l-reg",
-   "place": "Santiago · Bogotá · Lima",
+   "place": "Santiago · Bogotá",
    "flag": "Region",
    "lat": -33.45,
    "lon": -70.67,
-   "headline": "Regional roundup: Colombia backs US strike; Copa cancels Cuba flights; Chile spill probe",
+   "headline": "Regional roundup: Santiago water plants stay shut; Colombia moves to avert El Niño blackouts",
    "facts": [
-    "Chile: Kast blames Anglo American for Mapocho spill; IPSA 10,533.31 (Rio Times)",
-    "Colombia: COLCAP 2,327.19, −0.53% (Rio Times)",
-    "Copa Airlines and Aeroméxico cancelled Cuba flights (Rio Times)"
+    "Aguas Andinas: six plants shut until Mapocho manganese stays low (Rio Times)",
+    "Chile mining minister: compensation talks with Anglo American for farmers",
+    "IPSA 10,526.41, −0.06%; COLCAP 2,318.54, −0.37% (Rio Times board)"
    ],
    "sources": [
     {
-     "name": "Rio Times Latin American Pulse (Dec 29)",
-     "url": "https://www.riotimesonline.com/latin-american-pulse-for-tuesday-december-29-2026/"
+     "name": "Rio Times Latin American Pulse (Dec 30)",
+     "url": "https://www.riotimesonline.com/latin-american-pulse-for-wednesday-december-30-2026"
     }
    ]
   }
@@ -1363,10 +1384,10 @@
  "rumors": [],
  "ripple": {
   "origin": [
-   -82.35,
-   23.14
+   56.5,
+   26.4
   ],
   "to": [],
-  "label": "UNSC session on US strike on Havana ends with no resolution (AP)"
+  "label": "UKMTO: tankers hit in Hormuz and near Saudi Jazan refinery (Gulf News)"
  }
 }
