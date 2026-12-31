@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "Thu 31 Dec 2026 · 15:47 CT",
-  "updated": "2026-12-31T21:51:23Z",
+  "edition": "Thu 31 Dec 2026 · 17:47 CT",
+  "updated": "2026-12-31T23:49:17Z",
   "sweep_hours_ct": [
    5,
    11,
@@ -21,7 +21,7 @@
    "headline": "Iran's army says 13 ships hit mines near Hormuz over two nights; Trump says no decision yet on strikes",
    "facts": [
     "Iranian army via state media: 13 ships in a zone it calls prohibited; unverified (Reuters)",
-    "No ships named; US official says Iran stepped up missile and drone attacks (JPost)",
+    "JMIC: 22 vessels struck since Dec 1; official reports cite projectiles, not mines",
     "Trump to Axios: 'We haven't made a decision. No decisions yet.'",
     "Brent futures settled +7.13% at $90.33 (Reuters headline)"
    ],
@@ -33,6 +33,10 @@
     {
      "name": "Axios (Trump: no decision on Iran strikes)",
      "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision"
+    },
+    {
+     "name": "The Defense Post (JMIC: 22 ships struck in December)",
+     "url": "https://thedefensepost.com/2026/12/31/hormuz-ships-struck-december/"
     },
     {
      "name": "Jerusalem Post (decision 'within days')",
@@ -55,12 +59,12 @@
    "lat": 49.99,
    "lon": 36.23,
    "when": "Truce 23:01 Kyiv Wed 30 Dec to 23:01 Fri 1 Jan; swap Thu 31 Dec",
-   "headline": "Russia and Ukraine trade truce-breach accusations as 700 POWs are swapped in Belarus",
+   "headline": "Russia and Ukraine trade truce-breach claims as 700 POWs are swapped; Kursk governor says strike on Lgov killed 23",
    "facts": [
-    "Russian MoD: 420 Ukrainian violations; it noted reduced fire along the front",
+    "Russian MoD: 420 Ukrainian violations; it said firing eased along the front",
+    "Kursk Gov. Khinshtein: pre-truce strike on Lgov killed 23, wounded 39; no Ukrainian comment (Meduza)",
     "Kharkiv mayor Terekhov: drone hit a car, killing a child and injuring two",
-    "350 POWs per side handed over Thu in Belarus; US and UAE brokered (Moscow Times)",
-    "Arakhamia: next swap of 500 per side planned around Jan 7 (Al Jazeera)"
+    "350 POWs per side handed over in Belarus; Orthodox Christmas truce Jan 5–7 (Defense Post)"
    ],
    "sources": [
     {
@@ -74,6 +78,14 @@
     {
      "name": "Moscow Times (MoD truce claims, swap)",
      "url": "https://www.themoscowtimes.com/2026/12/31/russian-army-accuses-ukraine-of-violating-new-years-ceasefire-as-prisoner-swap-a812647"
+    },
+    {
+     "name": "Meduza (Lgov strike, truce begins)",
+     "url": "https://meduza.io/en/feature/2026/12/31/moscow-and-kyiv-begin-new-year-s-truce-a-day-after-ukrainian-strike-kills-23-in-russian-city"
+    },
+    {
+     "name": "The Defense Post (48-hour New Year ceasefire)",
+     "url": "https://thedefensepost.com/2026/12/31/ukraine-russia-new-year-ceasefire/"
     }
    ]
   },
@@ -224,10 +236,10 @@
    "name": "Shipping · Hormuz",
    "state": "Restricted",
    "s": "var(--down)",
-   "note": "Iran's army says 13 ships hit mines over two nights; unverified, none named.",
+   "note": "JMIC: 22 vessels struck since Dec 1, threat 'severe'; ~406 ships at anchor Thu.",
    "src": {
-    "name": "Arab News (Reuters, 13 ships hit mines)",
-    "url": "https://www.arabnews.pk/middle-east/iran-says-13-ships-hit-mines-near-hormuz-over-past-two-nights-3011559"
+    "name": "The Defense Post (JMIC: 22 ships struck in December)",
+    "url": "https://thedefensepost.com/2026/12/31/hormuz-ships-struck-december/"
    }
   },
   {
@@ -303,13 +315,13 @@
  ],
  "kpis": [
   {
-   "v": 13,
+   "v": 22,
    "fmt": "n",
-   "what": "ships Iran's army says hit mines over two nights (unverified, Reuters)",
+   "what": "vessels struck in Hormuz since Dec 1 (JMIC via Defense Post)",
    "c": "var(--c-news)",
    "src": {
-    "name": "Arab News (Reuters, 13 ships hit mines)",
-    "url": "https://www.arabnews.pk/middle-east/iran-says-13-ships-hit-mines-near-hormuz-over-past-two-nights-3011559"
+    "name": "The Defense Post (JMIC: 22 ships struck in December)",
+    "url": "https://thedefensepost.com/2026/12/31/hormuz-ships-struck-december/"
    }
   },
   {
@@ -333,13 +345,13 @@
    }
   },
   {
-   "v": 49040,
+   "v": 49213.78,
    "fmt": "n",
-   "what": "$ Bitcoin about 1:05 p.m. ET Thu (StockTitan)",
+   "what": "$ Bitcoin early evening ET Thu, −1.46% in 24h (Motley Fool)",
    "c": "var(--c-crypto)",
    "src": {
-    "name": "StockTitan (live, Dec 31 markets)",
-    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+    "name": "Motley Fool (crypto market, Dec 31)",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/crypto-market-today-dec-31-bitcoin-s-rally-fizzles-as-prices-slip-below-usd50-000-can-crypto-rebound-in-2027/"
    }
   },
   {
@@ -687,62 +699,62 @@
   {
    "sym": "BTC",
    "name": "Bitcoin",
-   "px": "$50,858",
-   "ch": 4.3,
+   "px": "$49,213.78",
+   "ch": -1.46,
    "cc": "#f7931a",
    "src": {
-    "name": "The Company Chronicle (crypto prices, Dec 31)",
-    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-31-2026"
+    "name": "Motley Fool (crypto market, Dec 31)",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/crypto-market-today-dec-31-bitcoin-s-rally-fizzles-as-prices-slip-below-usd50-000-can-crypto-rebound-in-2027/"
    },
-   "note": "Coinbase Exchange ~8:08 a.m. ET Dec 31; 24h %"
+   "note": "FMP via Motley Fool, early evening ET Dec 31; 24h %"
   },
   {
    "sym": "ETH",
    "name": "Ethereum",
-   "px": "$1,635.58",
-   "ch": 3.6,
+   "px": "$1,587.45",
+   "ch": -0.44,
    "cc": "#8c9eff",
    "src": {
-    "name": "The Company Chronicle (crypto prices, Dec 31)",
-    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-31-2026"
+    "name": "Motley Fool (crypto market, Dec 31)",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/crypto-market-today-dec-31-bitcoin-s-rally-fizzles-as-prices-slip-below-usd50-000-can-crypto-rebound-in-2027/"
    },
-   "note": "Coinbase Exchange ~8:08 a.m. ET Dec 31; 24h %"
+   "note": "FMP via Motley Fool, early evening ET Dec 31; 24h %"
   },
   {
    "sym": "XRP",
    "name": "XRP",
-   "px": "$0.7609",
-   "ch": 0.8,
+   "px": "$0.7401",
+   "ch": -0.2,
    "cc": "#9fb6c8",
    "src": {
-    "name": "The Company Chronicle (crypto prices, Dec 31)",
-    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-31-2026"
+    "name": "Motley Fool (crypto market, Dec 31)",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/crypto-market-today-dec-31-bitcoin-s-rally-fizzles-as-prices-slip-below-usd50-000-can-crypto-rebound-in-2027/"
    },
-   "note": "Coinbase Exchange ~8:08 a.m. ET Dec 31; 24h %"
+   "note": "CoinGecko via Motley Fool, 21:17 UTC Dec 31; 24h %"
   },
   {
    "sym": "BNB",
    "name": "BNB",
-   "px": "$475.50",
-   "ch": 3.08,
+   "px": "$460.32",
+   "ch": 1.1,
    "cc": "#f3ba2f",
    "src": {
-    "name": "Cryptonomist (BNB, Dec 31)",
-    "url": "https://en.cryptonomist.ch/2026/12/31/binance-price-s-bnb-gains-but-daily-december-31-2026/"
+    "name": "Motley Fool (crypto market, Dec 31)",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/crypto-market-today-dec-31-bitcoin-s-rally-fizzles-as-prices-slip-below-usd50-000-can-crypto-rebound-in-2027/"
    },
-   "note": "BNB/USDT ~12:46 UTC Dec 31; 24h %"
+   "note": "CoinGecko via Motley Fool, 21:17 UTC Dec 31; 24h %"
   },
   {
    "sym": "SOL",
    "name": "Solana",
-   "px": "$62.36",
-   "ch": 3.3,
+   "px": "$59.59",
+   "ch": -1.28,
    "cc": "#14f195",
    "src": {
-    "name": "The Company Chronicle (crypto prices, Dec 31)",
-    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-31-2026"
+    "name": "Motley Fool (crypto market, Dec 31)",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/crypto-market-today-dec-31-bitcoin-s-rally-fizzles-as-prices-slip-below-usd50-000-can-crypto-rebound-in-2027/"
    },
-   "note": "Coinbase Exchange ~8:08 a.m. ET Dec 31; 24h %"
+   "note": "FMP via Motley Fool, early evening ET Dec 31; 24h %"
   },
   {
    "sym": "DOGE",
@@ -800,10 +812,10 @@
   ],
   [
    "19",
-   "Crypto Fear & Greed at 00:00 UTC, up from 10; extreme fear (KuCoin)",
+   "Crypto Fear & Greed now, from 10 yesterday; extreme fear (Alternative.me)",
    {
-    "name": "KuCoin (crypto daily report, Dec 31)",
-    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-31-2026"
+    "name": "Alternative.me (Fear & Greed Index)",
+    "url": "https://alternative.me/crypto/fear-and-greed-index/"
    }
   ]
  ],
@@ -1021,19 +1033,23 @@
      "ships Iran's army says hit mines over two nights (unverified, Reuters)"
     ],
     [
-     "1",
-     "Indian sailor killed in drone attack on vessel Mon (New Delhi officials via Euronews)"
+     "22",
+     "vessels struck in Hormuz since Dec 1 (JMIC via Defense Post)"
     ]
    ],
    "facts": [
     "Trump to Axios Thu: 'No decisions yet' on renewed strikes",
     "Two sources to JPost: Trump to decide 'within days'",
-    "Israel's Security Cabinet met Thu evening (JPost)"
+    "CENTCOM says main routes cleared of mines; JMIC threat level 'severe'"
    ],
    "sources": [
     {
      "name": "Arab News (Reuters, 13 ships hit mines)",
      "url": "https://www.arabnews.pk/middle-east/iran-says-13-ships-hit-mines-near-hormuz-over-past-two-nights-3011559"
+    },
+    {
+     "name": "The Defense Post (JMIC: 22 ships struck in December)",
+     "url": "https://thedefensepost.com/2026/12/31/hormuz-ships-struck-december/"
     },
     {
      "name": "Axios (Trump: no decision on Iran strikes)",
@@ -1066,8 +1082,8 @@
     ]
    ],
    "facts": [
-    "Kharkiv mayor: child killed in drone strike on car Thu (Kyiv Post)",
-    "Third holiday truce due Jan 6–8 (Al Jazeera)",
+    "Kursk Gov. Khinshtein: pre-truce strike on Lgov killed 23 (Meduza)",
+    "Orthodox Christmas truce 11:01 p.m. Jan 5 to Jan 7 (Defense Post)",
     "Outage schedules of up to 4 rounds in most regions Thu (UNN, citing Ukrenergo)"
    ],
    "sources": [
@@ -1086,6 +1102,14 @@
     {
      "name": "UNN (Ukraine outage schedules, Dec 31)",
      "url": "https://unn.ua/en/news/on-december-31-outage-schedules-will-be-in-effect-in-ukraine-how-many-hours-will-the-power-be-out"
+    },
+    {
+     "name": "Meduza (Lgov strike, truce begins)",
+     "url": "https://meduza.io/en/feature/2026/12/31/moscow-and-kyiv-begin-new-year-s-truce-a-day-after-ukrainian-strike-kills-23-in-russian-city"
+    },
+    {
+     "name": "The Defense Post (48-hour New Year ceasefire)",
+     "url": "https://thedefensepost.com/2026/12/31/ukraine-russia-new-year-ceasefire/"
     }
    ]
   },
@@ -1108,9 +1132,13 @@
    "facts": [
     "UK's Miliband urged halt to RSF offensive into Gedaref from Ethiopia",
     "Sudan's envoy to Uganda warned of a food crisis as farmers flee",
-    "Ethiopia denies attacks were launched from its territory"
+    "Burhan: Sudan has evidence attacks on Blue Nile, Gedaref came from Ethiopia; Ethiopia denies"
    ],
    "sources": [
+    {
+     "name": "Sudan Tribune (Burhan on attacks from Ethiopia)",
+     "url": "https://sudantribune.com/article/323000"
+    },
     {
      "name": "Sudan Tribune (Gedaref hotel drone strike)",
      "url": "https://sudantribune.com/article/322974"
@@ -1233,6 +1261,18 @@
    "src": {
     "name": "Sudan Tribune (UK on Gedaref offensive)",
     "url": "https://sudantribune.com/article/322926"
+   }
+  },
+  {
+   "id": "d-sd-burhan",
+   "layer": "diplo",
+   "place": "Khartoum",
+   "lat": 15.6,
+   "lon": 32.53,
+   "headline": "Burhan, at independence anniversary, urges Ethiopia to stop backing militias; Ethiopia denies role",
+   "src": {
+    "name": "Sudan Tribune (Burhan on attacks from Ethiopia)",
+    "url": "https://sudantribune.com/article/323000"
    }
   }
  ],
@@ -1377,6 +1417,6 @@
    26.4
   ],
   "to": [],
-  "label": "Iran's army says 13 ships hit mines; Brent settles +7.13% at $90.33 (Reuters)"
+  "label": "JMIC: 22 vessels struck in Hormuz since Dec 1; Brent settled +7.13% at $90.33"
  }
 }
