@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "Fri 1 Jan 2027 · 11:47 CT",
-  "updated": "2027-01-01T17:59:48Z",
+  "edition": "Fri 1 Jan 2027 · 15:47 CT",
+  "updated": "2027-01-01T21:50:04Z",
   "sweep_hours_ct": [
    5,
    11,
@@ -21,7 +21,7 @@
    "headline": "Iran's army and IRGC say four more tankers caught fire in Hormuz; no maritime authority has confirmed",
    "facts": [
     "Army navy and IRGC navy each say two 'violating' tankers hit mines Fri; no ships named (IANS, Anadolu)",
-    "Army navy: 13 tankers exploded east of the strait over two nights (IANS)",
+    "UKMTO: a tanker reported an explosion ~9 nm north of Sohar, Oman, Dec 31 (Gulf News)",
     "Reuters could not verify the claims (Ynet); no maritime authority has confirmed (straits.live)",
     "Trump at Mar-a-Lago: 'Nothing imminent, but Iran is misbehaving' (i24NEWS)"
    ],
@@ -33,6 +33,10 @@
     {
      "name": "Anadolu (Iran says 2 tankers caught fire)",
      "url": "https://www.aa.com.tr/en/middle-east/-iran-says-2-oil-tankers-caught-fire-after-striking-naval-mine-in-strait-of-hormuz/4177853"
+    },
+    {
+     "name": "Gulf News (Trump: Iran 'misbehaving'; tanker blast off Oman)",
+     "url": "https://gulfnews.com/world/mena/middle-east-war-trump-says-iran-misbehaving-as-tehran-turns-locked-and-loaded-threat-on-us-tanker-explosion-off-oman-1.500802199"
     },
     {
      "name": "straits.live (Hormuz tracker, Jan 1)",
@@ -54,13 +58,13 @@
    "place": "Los Angeles · Pasadena · San Diego",
    "lat": 34.15,
    "lon": -118.14,
-   "when": "Worst of storm Fri 1 Jan, 6 a.m.–3 p.m. PT (NWS)",
-   "headline": "Southern California under level 4 of 4 flood risk on New Year's Day; Rose Bowl to be played in rain",
+   "when": "Fri 1 Jan; Rose Bowl moved to Sat 2 Jan, 1 p.m. PT",
+   "headline": "Rose Bowl postponed to Saturday for the first time as Southern California faces level 4 of 4 flood risk",
    "facts": [
     "About 35 million under a flood watch; first tornado watch for the region since 2005 (Weather.com)",
     "NWS: EF-0 tornado, peak winds 80 mph, hit Altadena Thu (ABC News)",
     "34,000+ California customers without power around 3 a.m., per PowerOutage.us (ABC News)",
-    "Rose Bowl, Texas vs Wake Forest, shortly after 5 p.m. PT; parade moved to Sat (MyNewsLA, Weather.com)"
+    "Texas vs Wake Forest now Sat 1 p.m. in Pasadena; organizers: 'The safety of everyone involved is paramount' (AP)"
    ],
    "sources": [
     {
@@ -76,8 +80,8 @@
      "url": "https://www.nbclosangeles.com/weather-news/live-updates-los-angeles-storm-rain-winds-new-years-day/3988239/"
     },
     {
-     "name": "MyNewsLA (Texas, Wake Forest in rainy Rose Bowl)",
-     "url": "https://mynewsla.com/sports/2027/01/01/texas-wake-forest-to-meet-in-rainy-rose-bowl/"
+     "name": "PBS NewsHour (AP: Rose Bowl postponed until Saturday)",
+     "url": "https://www.pbs.org/newshour/nation/rose-bowl-postponed-until-saturday-due-to-southern-california-storms-and-flooding"
     }
    ]
   },
@@ -87,15 +91,23 @@
    "place": "Brittany · Normandy · southern England",
    "lat": 48.2,
    "lon": -2.5,
-   "when": "Fri 1 Jan; Enedis figure as of 14:00 GMT",
-   "headline": "Storm Éric cuts power to about 400,000 households in France and halts trains across the north and west",
+   "when": "Fri 1 Jan; Enedis figure as of 1400 GMT",
+   "headline": "Storm Éric cuts power to about 500,000 households in France; Météo-France red rain alert for Gironde and Landes",
    "facts": [
-    "Enedis: about 400,000 households without power at 1400 GMT, hardest hit in Brittany (Reuters)",
-    "SNCF suspended services in large parts of western and northern France; TGV disruption (Reuters, AP)",
-    "Gusts to 140 km/h between Brittany and Normandy (LaPresse); UK Met Office snow warning",
-    "Cheltenham's New Year's Day race meeting cancelled (AP)"
+    "Enedis: about 500,000 households without power at 1400 GMT, 90,000 in Brittany (DW)",
+    "Météo-France red alert for Gironde, Landes from 18:00 to Sat morning (Connexion)",
+    "SNCF suspended services in large parts of western and northern France; Brittany cancelled all trains (DW, Connexion)",
+    "UK Met Office yellow snow warning for parts of Wales and southern England (DW)"
    ],
    "sources": [
+    {
+     "name": "Yahoo News UK (DW: Storm Eric cuts power across France)",
+     "url": "https://uk.news.yahoo.com/storm-eric-disrupts-travel-cuts-200400487.html"
+    },
+    {
+     "name": "Connexion France (Storm Eric alerts, 1,500 Enedis workers)",
+     "url": "https://www.connexionfrance.com/weather/storm-eric-hits-france-1500-electricity-workers-mobilised-to-deal-with-blackouts-amid-widespread-alerts/838519"
+    },
     {
      "name": "WTBX (Reuters: Storm Eric cuts power)",
      "url": "https://wtbx.com/2027/01/01/storm-eric-cuts-power-to-hundreds-of-thousands-in-france-disrupts-transport/"
@@ -111,18 +123,43 @@
    ]
   },
   {
+   "id": "gz-0101",
+   "layer": "news",
+   "place": "Gaza City · Deir al-Balah · Zawaida",
+   "lat": 31.42,
+   "lon": 34.35,
+   "when": "Fri 1 Jan, from just after midnight",
+   "headline": "Israeli strikes kill at least 20 in Gaza, highest daily toll since Eisenkot took office, Palestinian officials say",
+   "facts": [
+    "Reuters, citing Palestinian officials; Reuters could not verify the figure",
+    "Gaza City artillery strike killed medic Waleed Al-Khalili and family members; seven killed (Reuters)",
+    "Israeli military: troops fired at armed militants; reports of civilian harm under review",
+    "1,800+ killed since the October 2025 ceasefire, per Palestinian authorities"
+   ],
+   "sources": [
+    {
+     "name": "Arab News (Reuters: Gaza strikes kill 20, highest toll under Eisenkot)",
+     "url": "https://www.arabnews.com/middle-east/israeli-strikes-kill-at-least-18-in-gaza-highest-daily-toll-under-eisenkot-3018470"
+    },
+    {
+     "name": "PBS NewsHour (AP: Israeli strikes kill at least 14)",
+     "url": "https://www.pbs.org/newshour/world/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14"
+    }
+   ]
+  },
+  {
    "id": "ua-zap",
    "layer": "news",
    "place": "Kyiv · Belgorod · front line",
    "lat": 48.74,
    "lon": 37.58,
    "when": "Second US-brokered two-day truce, from Wed night",
-   "headline": "Ukraine says Russian attacks killed six civilians during New Year truce; both sides allege thousands of violations",
+   "headline": "Ukraine says Russian attacks killed six civilians during New Year truce; US European Command says truce remains in effect",
    "facts": [
     "Ukraine's military: 6 killed, 15 wounded since truce began (AP, BBC)",
-    "General Staff alleges 5,700+ Russian violations; Russian MoD alleges 4,000+ by Ukraine",
-    "Belgorod Gov. Shuvaev: five wounded, 25 drones downed in 24 hours (Meduza)",
-    "Third truce set for Jan 6–8, Orthodox Christmas (AP)"
+    "General Staff: 5,726 Russian violations by 8 a.m. Kyiv Fri; Russian MoD alleges 4,007 by Ukraine (Defense Post)",
+    "EUCOM: no long-range strikes reported; truce due to end 11:01 p.m. Kyiv Fri (Defense Post)",
+    "Kremlin signals new talks, possibly in Abu Dhabi, in January (Al Jazeera, Defense Post)"
    ],
    "sources": [
     {
@@ -134,48 +171,41 @@
      "url": "https://www.yahoo.com/news/world/articles/russian-attacks-kill-six-ukraine-142248343.html"
     },
     {
+     "name": "The Defense Post (US says Ukraine truce holding)",
+     "url": "https://thedefensepost.com/2027/01/01/us-says-ukraine-truce-holding-as-kyiv-moscow-report-thousands-of-violations/"
+    },
+    {
+     "name": "Al Jazeera (six civilians killed during truce)",
+     "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia"
+    },
+    {
      "name": "Meduza (truce violations, both sides)",
      "url": "https://meduza.io/en/feature/2027/01/01/the-u-s-military-has-recorded-no-long-range-strikes-during-russia-and-ukraine-s-new-year-s-truce-but-kyiv-says-russian-attacks-have-still-killed-six-civilians"
     }
    ]
   },
   {
-   "id": "gz-0101",
+   "id": "ca-tariff",
    "layer": "news",
-   "place": "Gaza City · Deir al-Balah · Zawaida",
-   "lat": 31.42,
-   "lon": 34.35,
-   "when": "Fri 1 Jan, from just after midnight",
-   "headline": "Israeli strikes kill at least 14 in Gaza, including seven members of one family, health officials say",
+   "place": "Washington · Ottawa",
+   "lat": 45.42,
+   "lon": -75.7,
+   "when": "Order signed Thu 31 Dec; start date pending Federal Register notice",
+   "headline": "Trump sets 35% tariff on Canadian cars and core parts, not the 50% threatened for Jan 1",
    "facts": [
-    "Shifa Hospital: artillery hit a Daraj apartment, killing seven of the Al-Khalili family",
-    "Strike in Deir al-Balah killed the local mayor's adult son; Israeli military says it targeted Hamas",
-    "AP: at least 100 killed since PM Eisenkot took office Dec 10; 1,800+ since Oct 2025 ceasefire"
+    "Up from 25%; takes effect within a week of Federal Register publication (IBTimes)",
+    "Carney: move 'entirely unjustified'; Canada reviewing the order (IBTimes, CryptoTicker)",
+    "Ontario Premier Doug Ford called for a matching 35% tariff on US vehicles",
+    "Canadian steel was already under a 50% US tariff (IBTimes)"
    ],
    "sources": [
     {
-     "name": "PBS NewsHour (AP: Israeli strikes kill at least 14)",
-     "url": "https://www.pbs.org/newshour/world/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14"
-    }
-   ]
-  },
-  {
-   "id": "fr-mont",
-   "layer": "news",
-   "place": "Montataire, France · Oldenzaal, Netherlands · Germany",
-   "lat": 49.26,
-   "lon": 2.43,
-   "when": "New Year's Eve, Thu 31 Dec",
-   "headline": "Bonfire blast near Creil injures more than 20; three fireworks deaths in the Netherlands and Germany",
-   "facts": [
-    "Montataire: more than 20 injured, six seriously, no deaths",
-    "Deaths in Oldenzaal (NL), Saterland and Karstadt (DE) from fireworks",
-    "Belgium: 378 arrests in Antwerp, 47 in Brussels (roundup citing BFMTV, NOS, Bild, VRT)"
-   ],
-   "sources": [
+     "name": "IBTimes Australia (Trump sets 35% Canada auto tariff)",
+     "url": "https://www.ibtimes.com.au/trump-raises-tariffs-canadian-cars-auto-parts-1882667"
+    },
     {
-     "name": "Bytes Europe (New Year's Eve incidents across Europe)",
-     "url": "https://www.byteseu.com/2620610/"
+     "name": "CryptoTicker (crypto market Jan 1: Canada tariffs)",
+     "url": "https://cryptoticker.io/en/crypto-market-january-1-2027/"
     }
    ]
   },
@@ -213,10 +243,10 @@
    "name": "Shipping · Hormuz",
    "state": "Restricted",
    "s": "var(--down)",
-   "note": "Iran claims 4 more tankers hit mines Fri (unconfirmed); UKMTO: traffic ~80% below pre-war, Dec 17–23.",
+   "note": "Iran claims 4 more tankers hit mines Fri (unconfirmed); UKMTO: tanker blast off Sohar Dec 31.",
    "src": {
-    "name": "straits.live (Hormuz tracker, Jan 1)",
-    "url": "https://straits.live/"
+    "name": "Gulf News (Trump: Iran 'misbehaving'; tanker blast off Oman)",
+    "url": "https://gulfnews.com/world/mena/middle-east-war-trump-says-iran-misbehaving-as-tehran-turns-locked-and-loaded-threat-on-us-tanker-explosion-off-oman-1.500802199"
    }
   },
   {
@@ -233,20 +263,20 @@
    "name": "France power · rail",
    "state": "Outages",
    "s": "var(--down)",
-   "note": "Enedis: ~400,000 households out at 1400 GMT; SNCF suspended many lines.",
+   "note": "Enedis: ~500,000 households out at 1400 GMT; red rain alert Gironde, Landes.",
    "src": {
-    "name": "WTBX (Reuters: Storm Eric cuts power)",
-    "url": "https://wtbx.com/2027/01/01/storm-eric-cuts-power-to-hundreds-of-thousands-in-france-disrupts-transport/"
+    "name": "Yahoo News UK (DW: Storm Eric cuts power across France)",
+    "url": "https://uk.news.yahoo.com/storm-eric-disrupts-travel-cuts-200400487.html"
    }
   },
   {
    "name": "Ukraine truce",
    "state": "Holding, disputed",
    "s": "var(--warn)",
-   "note": "Kyiv: 6 civilians killed; both sides allege thousands of violations.",
+   "note": "EUCOM: in effect, no long-range strikes; Kyiv: 6 civilians killed; ends 11:01 p.m. Kyiv Fri.",
    "src": {
-    "name": "KSAT (AP: Russian attacks kill 6 during truce)",
-    "url": "https://www.ksat.com/news/world/2027/01/01/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations/"
+    "name": "The Defense Post (US says Ukraine truce holding)",
+    "url": "https://thedefensepost.com/2027/01/01/us-says-ukraine-truce-holding-as-kyiv-moscow-report-thousands-of-violations/"
    }
   },
   {
@@ -261,22 +291,22 @@
   },
   {
    "name": "US auto tariffs · Canada",
-   "state": "Due Jan 1",
+   "state": "35% signed",
    "s": "var(--warn)",
-   "note": "50% on Canadian autos, parts, steel scheduled; no signed order as of Dec 30.",
+   "note": "Order signed Thu; starts within a week of Federal Register notice.",
    "src": {
-    "name": "Political.org (50% tariffs on Canada set for Jan 1)",
-    "url": "https://political.org/2026/12/31/50-u-s-tariffs-on-canadian-cars-auto-parts-and-steel-set-to-start-new-years-day/"
+    "name": "IBTimes Australia (Trump sets 35% Canada auto tariff)",
+    "url": "https://www.ibtimes.com.au/trump-raises-tariffs-canadian-cars-auto-parts-1882667"
    }
   },
   {
    "name": "Rose Bowl · Pasadena",
-   "state": "On, in rain",
-   "s": "var(--warn)",
-   "note": "Kickoff shortly after 5 p.m. PT; rainiest since 1955 expected.",
+   "state": "Postponed",
+   "s": "var(--down)",
+   "note": "First postponement; now Sat 2 Jan, 1 p.m. PT.",
    "src": {
-    "name": "MyNewsLA (Texas, Wake Forest in rainy Rose Bowl)",
-    "url": "https://mynewsla.com/sports/2027/01/01/texas-wake-forest-to-meet-in-rainy-rose-bowl/"
+    "name": "PBS NewsHour (AP: Rose Bowl postponed until Saturday)",
+    "url": "https://www.pbs.org/newshour/nation/rose-bowl-postponed-until-saturday-due-to-southern-california-storms-and-flooding"
    }
   },
   {
@@ -322,13 +352,13 @@
    }
   },
   {
-   "v": 14,
+   "v": 20,
    "fmt": "n",
-   "what": "killed in Israeli strikes in Gaza Fri (health officials via AP)",
+   "what": "killed in Israeli strikes in Gaza Fri (Palestinian officials via Reuters)",
    "c": "var(--c-war)",
    "src": {
-    "name": "PBS NewsHour (AP: Israeli strikes kill at least 14)",
-    "url": "https://www.pbs.org/newshour/world/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14"
+    "name": "Arab News (Reuters: Gaza strikes kill 20, highest toll under Eisenkot)",
+    "url": "https://www.arabnews.com/middle-east/israeli-strikes-kill-at-least-18-in-gaza-highest-daily-toll-under-eisenkot-3018470"
    }
   },
   {
@@ -342,13 +372,13 @@
    }
   },
   {
-   "v": 400000,
+   "v": 500000,
    "fmt": "n",
-   "what": "French households without power from Storm Éric (Enedis via Reuters)",
+   "what": "French households without power from Storm Éric (Enedis via DW)",
    "c": "var(--c-weather)",
    "src": {
-    "name": "WTBX (Reuters: Storm Eric cuts power)",
-    "url": "https://wtbx.com/2027/01/01/storm-eric-cuts-power-to-hundreds-of-thousands-in-france-disrupts-transport/"
+    "name": "Yahoo News UK (DW: Storm Eric cuts power across France)",
+    "url": "https://uk.news.yahoo.com/storm-eric-disrupts-travel-cuts-200400487.html"
    }
   }
  ],
@@ -856,7 +886,7 @@
    "lon": -118.24,
    "place": "US · Santa Barbara to San Diego",
    "title": "WPC level 4 of 4 flood risk Fri; 2–4 in coast and valleys, 4–6 in mountains",
-   "text": "NWS: EF-0 tornado hit Altadena Thu; evacuation warnings near burn scars; Studio City sinkhole (ABC, NBC LA).",
+   "text": "NWS: EF-0 tornado hit Altadena Thu; Rose Bowl postponed to Sat for first time (AP); evacuation warnings near burn scars.",
    "src": {
     "name": "ABC News (tornado strikes north of LA)",
     "url": "https://abcnews.com/US/southern-california-braces-new-years-storm-potentially-life/story?id=139278282"
@@ -883,11 +913,11 @@
    "lat": 47.5,
    "lon": -1.5,
    "place": "France · UK (Storm Éric)",
-   "title": "Météo-France top-level flood alert in southwest; gusts to 140 km/h Brittany–Normandy",
-   "text": "Enedis: ~400,000 households without power; Met Office yellow snow warning for Wales, Midlands, central south England (Reuters).",
+   "title": "Météo-France red rain alert for Gironde and Landes; ~500,000 French households without power",
+   "text": "Enedis figure at 1400 GMT, 90,000 in Brittany; Met Office yellow snow warning for Wales and southern England (DW).",
    "src": {
-    "name": "WTBX (Reuters: Storm Eric cuts power)",
-    "url": "https://wtbx.com/2027/01/01/storm-eric-cuts-power-to-hundreds-of-thousands-in-france-disrupts-transport/"
+    "name": "Yahoo News UK (DW: Storm Eric cuts power across France)",
+    "url": "https://uk.news.yahoo.com/storm-eric-disrupts-travel-cuts-200400487.html"
    }
   },
   {
@@ -975,14 +1005,14 @@
      "tankers Iran's army navy says exploded east of Hormuz over two nights (unconfirmed)"
     ],
     [
-     "14",
-     "killed in Israeli strikes in Gaza Fri (health officials via AP)"
+     "20",
+     "killed in Israeli strikes in Gaza Fri (Palestinian officials via Reuters)"
     ]
    ],
    "facts": [
     "Trump: 'Nothing imminent'; Araghchi: Iran 'ready for war'",
     "No maritime authority has confirmed Iran's mine claims (straits.live)",
-    "AP: 100+ killed in Gaza since Eisenkot took office Dec 10"
+    "Reuters: highest daily Gaza toll since Eisenkot took office Dec 10"
    ],
    "sources": [
     {
@@ -998,8 +1028,12 @@
      "url": "https://www.i24news.tv/en/news/international/artc-nothing-imminent-iran-is-misbehaving-trump-addresses-possible-strikes-at-his-new-year-s-party"
     },
     {
-     "name": "PBS NewsHour (AP: Israeli strikes kill at least 14)",
-     "url": "https://www.pbs.org/newshour/world/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14"
+     "name": "Arab News (Reuters: Gaza strikes kill 20, highest toll under Eisenkot)",
+     "url": "https://www.arabnews.com/middle-east/israeli-strikes-kill-at-least-18-in-gaza-highest-daily-toll-under-eisenkot-3018470"
+    },
+    {
+     "name": "Gulf News (Trump: Iran 'misbehaving'; tanker blast off Oman)",
+     "url": "https://gulfnews.com/world/mena/middle-east-war-trump-says-iran-misbehaving-as-tehran-turns-locked-and-loaded-threat-on-us-tanker-explosion-off-oman-1.500802199"
     }
    ]
   },
@@ -1015,14 +1049,14 @@
      "civilians killed since truce began (Ukraine's military)"
     ],
     [
-     "5,700+",
-     "truce violations alleged by Ukraine's General Staff; Russian MoD alleges 4,000+"
+     "5,726",
+     "truce violations alleged by Ukraine's General Staff; Russian MoD alleges 4,007"
     ]
    ],
    "facts": [
-    "Second of three US-brokered two-day truces; third Jan 6–8 (AP)",
-    "Zelensky: 78 exchanges have returned 3,738 prisoners (BBC)",
-    "Putin and Trump discussed Abu Dhabi talks in January (BBC)"
+    "EUCOM: truce in effect, no long-range strikes reported",
+    "Second of three US-brokered truces ends 11:01 p.m. Kyiv Fri",
+    "Zelensky: 78 exchanges have returned 3,738 prisoners (BBC)"
    ],
    "sources": [
     {
@@ -1032,6 +1066,10 @@
     {
      "name": "Yahoo News (BBC: Russian attacks kill six)",
      "url": "https://www.yahoo.com/news/world/articles/russian-attacks-kill-six-ukraine-142248343.html"
+    },
+    {
+     "name": "The Defense Post (US says Ukraine truce holding)",
+     "url": "https://thedefensepost.com/2027/01/01/us-says-ukraine-truce-holding-as-kyiv-moscow-report-thousands-of-violations/"
     },
     {
      "name": "Al Arabiya (AP, New Year ceasefire, 700 POWs)",
@@ -1058,7 +1096,7 @@
    "facts": [
     "UN rights chief: fighting risks spreading the war across the region",
     "Drone strike on Gadarif hotel killed 3 incl. Al Jazeera journalist, 18 hurt",
-    "Sudan calls Ethiopia an 'aggressor state'; Ethiopia denies backing RSF"
+    "Burhan: Gallabat attack was 'launched from inside Ethiopian territory'; Ethiopia denies"
    ],
    "sources": [
     {
@@ -1072,6 +1110,10 @@
     {
      "name": "NewsBreak (UN rights chief on Sudan spillover)",
      "url": "https://www.newsbreak.com/news/5101976548504-un-rights-chief-warns-sudan-fighting-on-ethiopia-border-risks-regional-spillover"
+    },
+    {
+     "name": "Sudan Tribune (Burhan: attacks launched from Ethiopia)",
+     "url": "https://sudantribune.com/article/323000"
     }
    ]
   },
@@ -1151,10 +1193,10 @@
    "place": "Ottawa · Washington",
    "lat": 45.42,
    "lon": -75.7,
-   "headline": "50% US tariffs on Canadian autos, parts and steel scheduled for Jan 1; no signed order reported as of Dec 30",
+   "headline": "Trump signs 35% tariff on Canadian cars and core parts; Carney calls it 'entirely unjustified'",
    "src": {
-    "name": "Political.org (50% tariffs on Canada set for Jan 1)",
-    "url": "https://political.org/2026/12/31/50-u-s-tariffs-on-canadian-cars-auto-parts-and-steel-set-to-start-new-years-day/"
+    "name": "IBTimes Australia (Trump sets 35% Canada auto tariff)",
+    "url": "https://www.ibtimes.com.au/trump-raises-tariffs-canadian-cars-auto-parts-1882667"
    }
   },
   {
@@ -1163,10 +1205,10 @@
    "place": "Khartoum · Addis Ababa",
    "lat": 15.6,
    "lon": 32.53,
-   "headline": "Sudan recalls ambassador to Ethiopia; Ethiopia denies backing the RSF",
+   "headline": "Burhan says Sudan has evidence eastern attacks were launched from Ethiopia; Ethiopia denies involvement",
    "src": {
-    "name": "Al Jazeera (Sudan war shifts to Ethiopian border)",
-    "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount"
+    "name": "Sudan Tribune (Burhan: attacks launched from Ethiopia)",
+    "url": "https://sudantribune.com/article/323000"
    }
   }
  ],
@@ -1275,6 +1317,20 @@
     "name": "Fact Crescendo (Mentos ingredients claim)",
     "url": "https://english.factcrescendo.com/2027/01/01/misleading-claims-suggest-that-ingredients-in-mentors-are-harmful-and-banned/"
    }
+  },
+  {
+   "text": "A claim says Putin issued an official 24-hour ultimatum to Trump to withdraw US troops from Cuba. Lead Stories rated it false.",
+   "src": {
+    "name": "MBFC (daily vetted fact checks, Jan 1)",
+    "url": "https://mediabiasfactcheck.com/2027/01/01/mbfcs-daily-vetted-fact-checks-for-01-01-2027/"
+   }
+  },
+  {
+   "text": "A claim says Maine Gov. Janet Mills issued an executive order barring state employees from using AI. Gigafact rated it false.",
+   "src": {
+    "name": "MBFC (daily vetted fact checks, Jan 1)",
+    "url": "https://mediabiasfactcheck.com/2027/01/01/mbfcs-daily-vetted-fact-checks-for-01-01-2027/"
+   }
   }
  ],
  "ripple": {
@@ -1283,6 +1339,6 @@
    26.4
   ],
   "to": [],
-  "label": "Iran's army and IRGC say four more tankers caught fire in Hormuz Fri (unconfirmed); Trump: 'nothing imminent'"
+  "label": "Iran's army and IRGC say four more tankers caught fire in Hormuz Fri (unconfirmed); UKMTO reported a tanker blast off Sohar Dec 31"
  }
 }
