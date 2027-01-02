@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "Sat 2 Jan 2027 · 05:47 CT",
-  "updated": "2027-01-02T11:57:00Z",
+  "edition": "Sat 2 Jan 2027 · 11:47 CT",
+  "updated": "2027-01-02T17:53:27Z",
   "sweep_hours_ct": [
    5,
    11,
@@ -14,182 +14,161 @@
   {
    "id": "ir-strike",
    "layer": "news",
-   "place": "Tehran · Mashhad · Isfahan · Fordo",
-   "lat": 35.69,
-   "lon": 51.39,
-   "when": "Overnight Fri 1 – Sat 2 Jan; CBS update 08:55 UTC",
-   "headline": "US officials say renewed US–Israeli strikes targeted Iran's supreme leader; his status is unconfirmed",
+   "place": "Mashhad · Tehran · Isfahan · Natanz",
+   "lat": 36.3,
+   "lon": 59.6,
+   "when": "Sat 2 Jan; TOI live blog to ~14:30 UTC",
+   "headline": "IDF says it struck supreme leader Mojtaba Khamenei in Mashhad; Iran denies he was killed",
    "facts": [
-    "Trump to NYT: '50-50, maybe 70-30' chance Khamenei and IRGC chief were killed (CBS)",
-    "Iranian state TV confirmed death of Saeed Jalili, supreme leader's SNSC representative (CBS)",
-    "Iranian Red Crescent: more than 27 provinces targeted; Isfahan official: at least 10 killed",
-    "Magen David Adom: 40 treated in Israel as of 00:45 GMT (Al Jazeera)"
+    "IDF's Defrin: 'We are following the results of the strike' (TOI)",
+    "IRGC chief Vahidi told IRINN by phone Khamenei is alive; he was not seen (TOI)",
+    "Iran health ministry: 97 killed in renewed strikes, hundreds wounded (TOI)",
+    "IDF: over 200 aircraft struck hundreds of targets, including Natanz (TOI)"
    ],
    "sources": [
     {
-     "name": "CBS News (live: renewed strikes on Iran, targeting supreme leader)",
-     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+     "name": "Times of Israel (live: IDF says it struck Mojtaba Khamenei; Iran denies)",
+     "url": "https://www.timesofisrael.com/israeli-sources-say-mojtaba-khamenei-irgc-chief-killed-in-overnight-strike-iran-denies-it/"
     },
     {
-     "name": "Al Jazeera (US and Israel attack Iran again: what we know)",
-     "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+     "name": "Yahoo News (IntelliNews: Iran bans tankers as Qatar clears ports)",
+     "url": "https://www.yahoo.com/news/world/articles/iran-bans-tankers-gulf-oil-110626846.html"
     },
     {
-     "name": "PBS NewsHour (AP live: US, Israel launch new strikes)",
-     "url": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran"
-    },
-    {
-     "name": "IntelliNews (Iran opens fire after blasts in Tehran, Mashhad)",
-     "url": "https://www.intellinews.com/iran-opens-fire-at-targets-after-blasts-hit-tehran-mashhad/"
+     "name": "Euronews (US and Israel launch strikes across Iran)",
+     "url": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation"
     }
    ]
   },
   {
    "id": "hz-1222",
    "layer": "news",
-   "place": "Strait of Hormuz · Gulf of Oman",
+   "place": "Strait of Hormuz · Ras Laffan · Mesaieed",
    "lat": 26.4,
    "lon": 56.5,
-   "when": "Sat 2 Jan; IRGC ban from 13:30 GMT",
-   "headline": "US suspends security support for Hormuz transits, Bloomberg reports; IRGC bans tankers from Gulf oil terminals",
+   "when": "Sat 2 Jan; IRGC ban from 17:00 Tehran",
+   "headline": "Iran's FM says Hormuz is closed; IRGC tanker ban takes effect; QatarEnergy suspends Ras Laffan and Mesaieed ports",
    "facts": [
-    "Shipowners told US cannot guarantee ship and crew safety (Bloomberg, unnamed sources)",
-    "IRGC: terminals letting tankers dock 'will be a legitimate target' (Iranian state TV, via Rio Times)",
-    "Loadings reportedly suspended at Sohar and Fujairah (Bloomberg sources)",
-    "CENTCOM: GBU-43 dropped on an IRGC island used to threaten shipping (Al Jazeera)"
+    "Araghchi to CNN: Strait of Hormuz 'was now closed' (Shipping Telegraph)",
+    "IRGC: terminals that violate the order 'will be considered a legitimate target'",
+    "QatarEnergy ordered all vessels, including gas carriers, to leave 'until further notice'",
+    "UKMTO reports elevated GNSS and AIS interference in the region"
    ],
    "sources": [
     {
-     "name": "LB.ua (Bloomberg: US suspends Hormuz security support)",
-     "url": "https://en.lb.ua/news/2027/01/02/57264_bloomberg_us_suspends_security.html"
+     "name": "Shipping Telegraph (Hormuz closed, Iran bans tanker berthing)",
+     "url": "https://shippingtelegraph.com/shipping-reports/hormuz-closed-iran-bans-tanker-berthing-in-gulf-after-us-israeli-attacks/"
     },
     {
-     "name": "Business Standard (Bloomberg: US suspends Hormuz transit support)",
-     "url": "https://business-standard.com/amp/world-news/us-suspends-transit-support-for-strait-of-hormuz-as-iran-strikes-resume-127010200426_1.html"
+     "name": "Yahoo News (IntelliNews: Iran bans tankers as Qatar clears ports)",
+     "url": "https://www.yahoo.com/news/world/articles/iran-bans-tankers-gulf-oil-110626846.html"
     },
     {
-     "name": "The Rio Times (Iran bans tankers from Gulf oil ports)",
-     "url": "https://www.riotimesonline.com/iran-bans-oil-tankers-gulf-oil-ports-revolutionary-guard/"
+     "name": "PiQ Markets (AI-generated: IRGC tanker ban; QatarEnergy halts ports)",
+     "url": "https://piqmarkets.com/story/iran-s-irgc-bans-tankers-from-gulf-terminals-qatarenergy-halts-ras-laffan-and-mesaieed"
     },
     {
-     "name": "Al Jazeera (US and Israel attack Iran again: what we know)",
-     "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
-    },
-    {
-     "name": "The Week (Indian seafarers missing after Hormuz tanker strike)",
-     "url": "https://theweek.in/news/middle-east/2027/01/01/two-indian-seafarers-missing-after-projectile-strikes-oil-tanker-in-strait-of-hormuz.html"
+     "name": "Times of Israel (live: IDF says it struck Mojtaba Khamenei; Iran denies)",
+     "url": "https://www.timesofisrael.com/israeli-sources-say-mojtaba-khamenei-irgc-chief-killed-in-overnight-strike-iran-denies-it/"
     }
    ]
   },
   {
    "id": "gulf-air",
    "layer": "news",
-   "place": "Dubai · UAE · Israel · Iraq",
+   "place": "Dubai · Tel Aviv · Iraq · Gulf",
    "lat": 25.25,
    "lon": 55.36,
-   "when": "Sat 2 Jan; Emirates update 12:25 UAE",
-   "headline": "Emirates cancels 88 Dubai flights after partial UAE airspace closure; Israel, Iran and Iraq close airspace",
+   "when": "Sat 2 Jan",
+   "headline": "About 230 Dubai International flights cancelled, FlightAware data show; Iraq closes airspace for 24 hours",
    "facts": [
-    "Dubai Airports: delays and cancellations at DXB and DWC after partial airspace closure (Reuters)",
-    "Interception debris in Nad Al Sheba: 1 killed; 2 wounded per Dubai Media Office, 12 per Aviation A2Z",
-    "Lufthansa Group suspends Amman, Baghdad, Beirut, Dubai, Erbil, Tel Aviv flights through Jan 4"
+    "FlightAware: just over 230 DXB cancellations (~20%), ~90 at Ben Gurion (via PiQ)",
+    "Saudia cancels Kuwait, Abu Dhabi, Dubai, Doha, Bahrain flights until Sun morning",
+    "UAE foreign ministry: an Indian national killed, 13 injured by debris (IntelliNews)"
    ],
    "sources": [
     {
-     "name": "Aviation A2Z (Emirates cancels 88 Dubai flights)",
-     "url": "https://aviationa2z.com/index.php/2027/01/02/emirates-cancels-88-dubai-flights-despite-reopening-check-in/"
+     "name": "PiQ Markets (AI-generated: IRGC tanker ban; QatarEnergy halts ports)",
+     "url": "https://piqmarkets.com/story/iran-s-irgc-bans-tankers-from-gulf-terminals-qatarenergy-halts-ras-laffan-and-mesaieed"
     },
     {
-     "name": "Free Malaysia Today (Reuters: Dubai airport delays, cancellations)",
-     "url": "https://www.freemalaysiatoday.com/category/business/2027/01/02/dubai-airport-says-some-flights-are-delayed-or-cancelled-amid-regional-developments"
+     "name": "Yahoo News (IntelliNews: Iran bans tankers as Qatar clears ports)",
+     "url": "https://www.yahoo.com/news/world/articles/iran-bans-tankers-gulf-oil-110626846.html"
     },
     {
-     "name": "Live and Let's Fly (Iran strikes trigger flight disruptions)",
-     "url": "https://liveandletsfly.com/iran-war-flight-disruptions-january-2027/"
+     "name": "Times of Israel (live: IDF says it struck Mojtaba Khamenei; Iran denies)",
+     "url": "https://www.timesofisrael.com/israeli-sources-say-mojtaba-khamenei-irgc-chief-killed-in-overnight-strike-iran-denies-it/"
+    }
+   ]
+  },
+  {
+   "id": "gulf-energy",
+   "layer": "news",
+   "place": "Israel · Basra · Kurdistan",
+   "lat": 30.5,
+   "lon": 47.8,
+   "when": "Sat 2 Jan",
+   "headline": "Israel declares gas-sector emergency; Iraqi oil transfers near Basra and Khor Mor gas output halted",
+   "facts": [
+    "Israel's energy minister declared a gas-sector emergency; some offshore fields halted (TOI)",
+    "About 1.2 bcf/day of Israeli gas exports to Egypt reportedly suspended (PiQ)",
+    "KRG: Dana Gas halt at Khor Mor cuts 3,000 MW (PiQ); WSJ: Basra-area transfers halted"
+   ],
+   "sources": [
+    {
+     "name": "Times of Israel (live: IDF says it struck Mojtaba Khamenei; Iran denies)",
+     "url": "https://www.timesofisrael.com/israeli-sources-say-mojtaba-khamenei-irgc-chief-killed-in-overnight-strike-iran-denies-it/"
     },
     {
-     "name": "CBS News (live: renewed strikes on Iran, targeting supreme leader)",
-     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+     "name": "PiQ Markets (AI-generated: IRGC tanker ban; QatarEnergy halts ports)",
+     "url": "https://piqmarkets.com/story/iran-s-irgc-bans-tankers-from-gulf-terminals-qatarenergy-halts-ras-laffan-and-mesaieed"
     }
    ]
   },
   {
    "id": "ua-zap",
    "layer": "news",
-   "place": "Sumy · Kharkiv · Kyiv",
-   "lat": 50.91,
-   "lon": 34.8,
-   "when": "From 18:00 Fri 1 Jan to 08:00 Sat 2 Jan Kyiv",
-   "headline": "Russia launches 107 drones and Kh-59/69 missiles at Ukraine after truce ends; Sumy apartment block hit",
+   "place": "Kryvyi Rih · Sumy · Kharkiv",
+   "lat": 47.91,
+   "lon": 33.39,
+   "when": "Sat 2 Jan; Ukrenergo update 15:59 Kyiv",
+   "headline": "Ukrenergo reports mass power outages in seven oblasts after Russian strikes; Kryvyi Rih without power",
    "facts": [
-    "Air Force: 92 drones downed or suppressed by 08:00; no missile intercept count given",
-    "Kyiv Post: Shahed hit nine-storey Sumy building; 11 injured, 54 rescued",
-    "Russian MoD says it struck a ship carrying Ukrainian military cargo in the Black Sea (Interfax)"
+    "Oblasts: Sumy, Poltava, Kharkiv, Kirovohrad, Dnipropetrovsk, Donetsk, Zaporizhzhia (KI)",
+    "At least 3 killed, incl. 2 in Barvinkove; 13 injured in Sumy (Ukrainian authorities via Euronews)",
+    "Zelensky: intelligence says Russia is preparing new massive missile strikes"
    ],
    "sources": [
     {
-     "name": "LB.ua (Russia attacks Ukraine with 107 drones, Kh-59/69 missiles)",
-     "url": "https://en.lb.ua/news/2027/01/02/57232_russia_attacks_ukraine_overnight.html"
+     "name": "Kyiv Independent (Zelensky, Trump discuss next ceasefire, air defence)",
+     "url": "https://kyivindependent.com/zelensky-calls-with-trump-to-discuss-next-ceasefire-with-russia-air-defenses/"
     },
     {
-     "name": "Kyiv Post (Russian drones, bombers attack as ceasefire ends)",
-     "url": "https://www.kyivpost.com/post/94366"
+     "name": "Euronews (Zelenskyy warns of new massive missile strikes)",
+     "url": "https://www.euronews.com/2027/01/02/zelenskyy-warns-russia-preparing-massive-new-missile-strikes-on-ukraine"
     },
     {
-     "name": "Yahoo News UK (Independent live: Russia says it struck cargo ship)",
-     "url": "https://uk.news.yahoo.com/ukraine-russia-war-latest-putin-110328588.html"
+     "name": "EMPR (Russia–Ukraine war updates, Jan 2)",
+     "url": "https://empr.media/news/war/russia-ukraine-war-updates-key-developments-as-of-january-2-2027/"
     }
    ]
   },
   {
    "id": "eu-eric",
    "layer": "news",
-   "place": "France · southern Germany",
+   "place": "France",
    "lat": 47.5,
    "lon": 2.0,
-   "when": "Enedis figure 08:00 Sat 2 Jan",
-   "headline": "Storm Éric: 350,000 French customers still without power; red alerts lifted, 13 departments on orange",
+   "when": "Enedis figure Sat 2 Jan midday",
+   "headline": "Storm Éric: about 290,000 French homes still without power at midday Saturday, down from 350,000 at 08:00",
    "facts": [
-    "Enedis: down from 550,000 peak Fri 19:00; 2,000+ staff mobilised (Connexion)",
-    "Five injured, two seriously, in Manche and Gironde; gust of 177 km/h in the Vosges",
-    "Baden-Württemberg: more than 1,000 emergency operations overnight (Pollar, citing tagesschau)"
+    "Enedis: peak of up to 550,000; ~2,000 technicians deployed (Entrevue)",
+    "Bourgogne-Franche-Comté 68,000; Normandie 38,500; Bretagne 35,000 still cut off"
    ],
    "sources": [
     {
-     "name": "Connexion (Storm Eric: 350,000 homes without power)",
-     "url": "https://connexionfrance.com/weather/storm-eric-in-france-five-injured-350000-homes-without-electricity/838565"
-    },
-    {
-     "name": "AOL (France 24: red alerts lifted, 350,000 still without power)",
-     "url": "https://www.aol.co.uk/articles/storm-eric-france-lifts-red-083313000.html"
-    },
-    {
-     "name": "Pollar (storm night in southern Germany)",
-     "url": "https://pollar.news/en/event/southern-germany-storm-night"
-    }
-   ]
-  },
-  {
-   "id": "ca-storm",
-   "layer": "news",
-   "place": "Los Angeles · San Diego · Pasadena",
-   "lat": 34.15,
-   "lon": -118.14,
-   "when": "Fri 1 Jan; rain forecast to end by sunrise Sat 2 Jan",
-   "headline": "Southern California storm brings water rescues and evacuation warnings in San Diego; Rose Parade set for 8 a.m. Sat",
-   "facts": [
-    "San Diego International Airport ground stop for thunderstorms Fri afternoon (KPBS)",
-    "SDPD: water rescues and evacuation warnings in Logan Heights, Otay Mesa, others",
-    "ABC: 3–6 in of rain forecast on coast and LA valleys, 6–10 in on slopes"
-   ],
-   "sources": [
-    {
-     "name": "ABC News (Rose Bowl, flood and mudslide threats in SoCal)",
-     "url": "https://abcnews.com/US/millions-extreme-flood-mudslide-threats-amid-west-coast/story?id=139296613"
-    },
-    {
-     "name": "KPBS (evacuation warnings as storm hits San Diego County)",
-     "url": "https://www.kpbs.org/news/public-safety/2027/01/01/severe-thunderstorm-warning-issued-for-san-diego-county"
+     "name": "Entrevue (Storm Éric: 290,000 homes without power Sat midday)",
+     "url": "https://entrevue.fr/societe/drames-et-catastrophes/tempete-eric-290-000-foyers-encore-sans-electricite-ce-samedi-midi"
     }
    ]
   },
@@ -199,29 +178,25 @@
    "place": "Global markets",
    "lat": 40.71,
    "lon": -74.01,
-   "when": "Prices 06:00 UTC Sat 2 Jan (CoinCodex)",
-   "headline": "Bitcoin falls to about $46,900, down 4.6% in 24 hours, after US–Israeli strikes on Iran",
+   "when": "Prices 13:06 UTC Sat 2 Jan (TokenPost)",
+   "headline": "Crypto market value falls 8.26% to $1.72 trillion in 24 hours; Bitcoin near $47,000",
    "facts": [
-    "BTC $46,890, −4.62%; ETH $1,525.89, −4.13% (CoinCodex)",
-    "$246.9M BTC futures liquidated in 24h, 92% longs (CoinGlass via Aktualita)",
-    "Fear & Greed 12, extreme fear (CoinGabbar)"
+    "BTC $46,984, −5.02%; ETH $1,527, −5.65% (TokenPost)",
+    "CoinGlass: $465M liquidated in 24h, nearly $400M longs (Altcoin Buzz)",
+    "Fear & Greed 12, extreme fear, from 19 Fri (alternative.me via Company Chronicle)"
    ],
    "sources": [
     {
-     "name": "CoinCodex (daily market update, Jan 2)",
-     "url": "https://coincodex.com/article/97797/daily-market-update-for-january-02-2027/"
+     "name": "TokenPost (crypto market value falls 8.26% to $1.72T)",
+     "url": "https://www.tokenpost.com/news/investing/85428"
     },
     {
-     "name": "Aktualita (BTC/USD today, CoinGlass data)",
-     "url": "https://aktualita.co/en/economy/btc-usd-bitcoin-price-today"
+     "name": "Altcoin Buzz (why is crypto down today)",
+     "url": "https://www.altcoinbuzz.io/why-is-crypto-down-today-bitcoin-iran-strikes"
     },
     {
-     "name": "CoinGabbar (why is crypto down today: Iran strikes)",
-     "url": "https://www.coingabbar.com/en/why-is-crypto-down-today-iran-war-btc-price"
-    },
-    {
-     "name": "Crypto Times (BTC drops to $46,800 after US-Israel strikes)",
-     "url": "https://www.cryptotimes.io/2027/01/02/bitcoin-price-today-bitcoin-enters-2027-near-46800-after-sharp-weekly-drop/"
+     "name": "The Company Chronicle (crypto prices today, Jan 2)",
+     "url": "https://thecompanychronicle.com/story/crypto-prices-today-january-2-2027"
     }
    ]
   }
@@ -231,142 +206,142 @@
    "name": "Iran · US/Israel strikes",
    "state": "Ongoing",
    "s": "var(--down)",
-   "note": "CENTCOM: 'The operations are ongoing.' Iran fires missiles at Israel, Gulf.",
+   "note": "IDF says it struck Mojtaba Khamenei; Iran denies he was killed.",
    "src": {
-    "name": "CBS News (live: renewed strikes on Iran, targeting supreme leader)",
-    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+    "name": "Times of Israel (live: IDF says it struck Mojtaba Khamenei; Iran denies)",
+    "url": "https://www.timesofisrael.com/israeli-sources-say-mojtaba-khamenei-irgc-chief-killed-in-overnight-strike-iran-denies-it/"
    }
   },
   {
-   "name": "Shipping · Hormuz",
-   "state": "No US escort",
+   "name": "Strait of Hormuz",
+   "state": "Closed (Iran)",
    "s": "var(--down)",
-   "note": "US suspends transit security support, Bloomberg reports.",
+   "note": "Araghchi says strait closed; US not escorting transits.",
    "src": {
-    "name": "LB.ua (Bloomberg: US suspends Hormuz security support)",
-    "url": "https://en.lb.ua/news/2027/01/02/57264_bloomberg_us_suspends_security.html"
+    "name": "Shipping Telegraph (Hormuz closed, Iran bans tanker berthing)",
+    "url": "https://shippingtelegraph.com/shipping-reports/hormuz-closed-iran-bans-tanker-berthing-in-gulf-after-us-israeli-attacks/"
    }
   },
   {
    "name": "Gulf oil terminals",
    "state": "IRGC ban",
    "s": "var(--down)",
-   "note": "Tankers barred from docking from 13:30 GMT Sat, IRGC says.",
+   "note": "Tanker berthing ban in force from 17:00 Tehran.",
    "src": {
-    "name": "The Rio Times (Iran bans tankers from Gulf oil ports)",
-    "url": "https://www.riotimesonline.com/iran-bans-oil-tankers-gulf-oil-ports-revolutionary-guard/"
+    "name": "Yahoo News (IntelliNews: Iran bans tankers as Qatar clears ports)",
+    "url": "https://www.yahoo.com/news/world/articles/iran-bans-tankers-gulf-oil-110626846.html"
    }
   },
   {
-   "name": "Dubai · Gulf airspace",
+   "name": "Qatar LNG ports",
+   "state": "Suspended",
+   "s": "var(--down)",
+   "note": "QatarEnergy halts Ras Laffan and Mesaieed port operations.",
+   "src": {
+    "name": "Shipping Telegraph (Hormuz closed, Iran bans tanker berthing)",
+    "url": "https://shippingtelegraph.com/shipping-reports/hormuz-closed-iran-bans-tanker-berthing-in-gulf-after-us-israeli-attacks/"
+   }
+  },
+  {
+   "name": "Gulf · Israel airspace",
    "state": "Cancellations",
    "s": "var(--down)",
-   "note": "Emirates: 88 DXB flights cancelled Sat; partial UAE airspace closure.",
+   "note": "~230 DXB, ~90 Ben Gurion cancellations; Iraq closed 24h.",
    "src": {
-    "name": "Aviation A2Z (Emirates cancels 88 Dubai flights)",
-    "url": "https://aviationa2z.com/index.php/2027/01/02/emirates-cancels-88-dubai-flights-despite-reopening-check-in/"
+    "name": "PiQ Markets (AI-generated: IRGC tanker ban; QatarEnergy halts ports)",
+    "url": "https://piqmarkets.com/story/iran-s-irgc-bans-tankers-from-gulf-terminals-qatarenergy-halts-ras-laffan-and-mesaieed"
    }
   },
   {
-   "name": "Israel · Iran · Iraq airspace",
-   "state": "Closed",
+   "name": "Iran internet",
+   "state": "~8%",
    "s": "var(--down)",
-   "note": "Iran closed to noon Sun; Iraq, southern Syria 24 hours.",
+   "note": "NetBlocks puts connectivity at about 8% of normal.",
    "src": {
-    "name": "Live and Let's Fly (Iran strikes trigger flight disruptions)",
-    "url": "https://liveandletsfly.com/iran-war-flight-disruptions-january-2027/"
+    "name": "The Rio Times (USA & Canada Intelligence Brief, Jan 2)",
+    "url": "https://www.riotimesonline.com/usa-canada-intelligence-brief-saturday-january-2-2027/"
    }
   },
   {
-   "name": "Ukraine air defence",
-   "state": "Under attack",
-   "s": "var(--down)",
-   "note": "107 drones and Kh-59/69 missiles overnight; 92 drones downed.",
-   "src": {
-    "name": "LB.ua (Russia attacks Ukraine with 107 drones, Kh-59/69 missiles)",
-    "url": "https://en.lb.ua/news/2027/01/02/57232_russia_attacks_ukraine_overnight.html"
-   }
-  },
-  {
-   "name": "France power · rail",
+   "name": "Ukraine power grid",
    "state": "Outages",
-   "s": "var(--warn)",
-   "note": "Enedis: 350,000 out at 08:00 Sat, from 550,000 peak.",
+   "s": "var(--down)",
+   "note": "Ukrenergo: mass outages in seven oblasts after strikes.",
    "src": {
-    "name": "Connexion (Storm Eric: 350,000 homes without power)",
-    "url": "https://connexionfrance.com/weather/storm-eric-in-france-five-injured-350000-homes-without-electricity/838565"
+    "name": "Kyiv Independent (Zelensky, Trump discuss next ceasefire, air defence)",
+    "url": "https://kyivindependent.com/zelensky-calls-with-trump-to-discuss-next-ceasefire-with-russia-air-defenses/"
    }
   },
   {
-   "name": "Southern California",
-   "state": "Clearing",
+   "name": "France power",
+   "state": "Restoring",
    "s": "var(--warn)",
-   "note": "Rain forecast to end by sunrise Sat; Rose Parade 8 a.m.",
+   "note": "Enedis: ~290,000 out at midday, from 550,000 peak.",
    "src": {
-    "name": "ABC News (Rose Bowl, flood and mudslide threats in SoCal)",
-    "url": "https://abcnews.com/US/millions-extreme-flood-mudslide-threats-amid-west-coast/story?id=139296613"
+    "name": "Entrevue (Storm Éric: 290,000 homes without power Sat midday)",
+    "url": "https://entrevue.fr/societe/drames-et-catastrophes/tempete-eric-290-000-foyers-encore-sans-electricite-ce-samedi-midi"
    }
   }
  ],
  "kpis": [
   {
-   "v": 27,
+   "v": 97,
    "fmt": "n",
-   "what": "Iranian provinces targeted, 'more than' (Iranian Red Crescent)",
+   "what": "killed in Iran in renewed strikes (Iran health ministry)",
    "c": "var(--c-news)",
    "src": {
-    "name": "Al Jazeera (US and Israel attack Iran again: what we know)",
-    "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+    "name": "Times of Israel (live: IDF says it struck Mojtaba Khamenei; Iran denies)",
+    "url": "https://www.timesofisrael.com/israeli-sources-say-mojtaba-khamenei-irgc-chief-killed-in-overnight-strike-iran-denies-it/"
    }
   },
   {
-   "v": 88,
+   "v": 230,
    "fmt": "n",
-   "what": "Emirates flights cancelled at Dubai Sat (Emirates, 12:25 UAE)",
+   "what": "Dubai International cancellations, 'just over' (FlightAware via PiQ)",
    "c": "var(--c-news)",
    "src": {
-    "name": "Aviation A2Z (Emirates cancels 88 Dubai flights)",
-    "url": "https://aviationa2z.com/index.php/2027/01/02/emirates-cancels-88-dubai-flights-despite-reopening-check-in/"
+    "name": "PiQ Markets (AI-generated: IRGC tanker ban; QatarEnergy halts ports)",
+    "url": "https://piqmarkets.com/story/iran-s-irgc-bans-tankers-from-gulf-terminals-qatarenergy-halts-ras-laffan-and-mesaieed"
    }
   },
   {
    "v": 90.33,
    "fmt": "n",
-   "what": "$ Brent, Thu settle, +7.1%; futures reopen Sun evening (Al Jazeera)",
+   "what": "$ Brent, Thu settle, +7.1%; futures reopen Sun evening",
    "c": "var(--c-markets)",
    "src": {
-    "name": "Al Jazeera (US and Israel attack Iran again: what we know)",
-    "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+    "name": "Yahoo News (IntelliNews: Iran bans tankers as Qatar clears ports)",
+    "url": "https://www.yahoo.com/news/world/articles/iran-bans-tankers-gulf-oil-110626846.html"
    }
   },
   {
-   "v": 46890,
+   "v": 46984,
    "fmt": "n",
-   "what": "$ Bitcoin, −4.62% in 24h, 06:00 UTC Sat (CoinCodex)",
+   "what": "$ Bitcoin, −5.02% in 24h, 13:06 UTC Sat (TokenPost)",
    "c": "var(--c-crypto)",
    "src": {
-    "name": "CoinCodex (daily market update, Jan 2)",
-    "url": "https://coincodex.com/article/97797/daily-market-update-for-january-02-2027/"
+    "name": "TokenPost (crypto market value falls 8.26% to $1.72T)",
+    "url": "https://www.tokenpost.com/news/investing/85428"
    }
   },
   {
-   "v": 107,
+   "v": 7,
    "fmt": "n",
-   "what": "Russian drones launched at Ukraine overnight (Ukraine Air Force)",
+   "what": "Ukrainian oblasts with mass power outages (Ukrenergo)",
    "c": "var(--c-war)",
    "src": {
-    "name": "LB.ua (Russia attacks Ukraine with 107 drones, Kh-59/69 missiles)",
-    "url": "https://en.lb.ua/news/2027/01/02/57232_russia_attacks_ukraine_overnight.html"
+    "name": "Kyiv Independent (Zelensky, Trump discuss next ceasefire, air defence)",
+    "url": "https://kyivindependent.com/zelensky-calls-with-trump-to-discuss-next-ceasefire-with-russia-air-defenses/"
    }
   },
   {
-   "v": 350000,
+   "v": 290000,
    "fmt": "n",
-   "what": "French customers still without power Sat 08:00 (Enedis)",
+   "what": "French homes without power Sat midday (Enedis)",
    "c": "var(--c-weather)",
    "src": {
-    "name": "Connexion (Storm Eric: 350,000 homes without power)",
-    "url": "https://connexionfrance.com/weather/storm-eric-in-france-five-injured-350000-homes-without-electricity/838565"
+    "name": "Entrevue (Storm Éric: 290,000 homes without power Sat midday)",
+    "url": "https://entrevue.fr/societe/drames-et-catastrophes/tempete-eric-290-000-foyers-encore-sans-electricite-ce-samedi-midi"
    }
   }
  ],
@@ -465,10 +440,10 @@
      7.1
     ]
    ],
-   "ctx": "Thu settle; oil futures shut for holiday, reopen Sun evening (Al Jazeera)",
+   "ctx": "Thu 31 Dec settle; futures have not traded since strikes began (IntelliNews)",
    "src": {
-    "name": "Al Jazeera (US and Israel attack Iran again: what we know)",
-    "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+    "name": "Yahoo News (IntelliNews: Iran bans tankers as Qatar clears ports)",
+    "url": "https://www.yahoo.com/news/world/articles/iran-bans-tankers-gulf-oil-110626846.html"
    }
   },
   {
@@ -639,12 +614,12 @@
    }
   },
   {
-   "k": "Jobless claims",
-   "v": "188K",
-   "sub": "Week to Dec 26; continuing 1.637M (StockTitan)",
+   "k": "Dec ISM mfg",
+   "v": "Jan 5",
+   "sub": "10:00 ET; ADP Jan 6 (Rio Times calendar)",
    "src": {
-    "name": "StockTitan (stock market today, Dec 31)",
-    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+    "name": "The Rio Times (USA & Canada Intelligence Brief, Jan 2)",
+    "url": "https://www.riotimesonline.com/usa-canada-intelligence-brief-saturday-january-2-2027/"
    }
   },
   {
@@ -660,154 +635,154 @@
  "chain": [
   [
    "Thu 31 Dec",
-   "Brent settles up 7.1% on reports of possible strikes (Al Jazeera)"
+   "Brent settles up 7.1% at $90.33 (IntelliNews)"
   ],
   [
-   "Fri 1 Jan evening ET",
-   "Trump: the US struck Iran in a missile, aerial and drone attack (AP)"
-  ],
-  [
-   "Overnight",
-   "US officials say strikes targeted the supreme leader (CBS)"
+   "Fri 1 Jan",
+   "US and Israel resume strikes on Iran; Trump announces attack (Euronews)"
   ],
   [
    "Overnight",
-   "Iran fires missiles at Israel; Saudi Arabia intercepts missiles toward al-Kharj (Al Jazeera)"
-  ],
-  [
-   "Sat ~04:20 UAE",
-   "Partial UAE airspace closure; Emirates later cancels 88 Dubai flights (Aviation A2Z)"
+   "Iran fires missiles and drones at Israel and US bases in the region (TOI)"
   ],
   [
    "Sat",
-   "US suspends Hormuz transit security support, Bloomberg reports"
+   "IDF says it struck Mojtaba Khamenei in Mashhad; Iran denies he was killed (TOI)"
   ],
   [
-   "Sat 13:30 GMT",
-   "IRGC ban on tankers at Gulf and Gulf of Oman terminals takes effect (Rio Times)"
+   "Sat",
+   "Araghchi says Strait of Hormuz is closed (Shipping Telegraph)"
+  ],
+  [
+   "Sat 17:00 Tehran",
+   "IRGC ban on tanker berthing at Gulf and Gulf of Oman terminals takes effect"
+  ],
+  [
+   "Sat",
+   "QatarEnergy suspends Ras Laffan and Mesaieed port operations (Shipping Telegraph)"
   ]
  ],
  "coins": [
   {
    "sym": "BTC",
    "name": "Bitcoin",
-   "px": "$46,890",
-   "ch": -4.62,
+   "px": "$46,984",
+   "ch": -5.02,
    "cc": "#f7931a",
    "src": {
-    "name": "CoinCodex (daily market update, Jan 2)",
-    "url": "https://coincodex.com/article/97797/daily-market-update-for-january-02-2027/"
+    "name": "TokenPost (crypto market value falls 8.26% to $1.72T)",
+    "url": "https://www.tokenpost.com/news/investing/85428"
    },
-   "note": "CoinCodex 06:00 UTC Sat 2 Jan; 24h %"
+   "note": "TokenPost 13:06 UTC Sat 2 Jan; 24h %"
   },
   {
    "sym": "ETH",
    "name": "Ethereum",
-   "px": "$1,525.89",
-   "ch": -4.13,
+   "px": "$1,527",
+   "ch": -5.65,
    "cc": "#8c9eff",
    "src": {
-    "name": "CoinCodex (daily market update, Jan 2)",
-    "url": "https://coincodex.com/article/97797/daily-market-update-for-january-02-2027/"
+    "name": "TokenPost (crypto market value falls 8.26% to $1.72T)",
+    "url": "https://www.tokenpost.com/news/investing/85428"
    },
-   "note": "CoinCodex 06:00 UTC Sat 2 Jan; 24h %"
+   "note": "TokenPost 13:06 UTC Sat 2 Jan; 24h %"
   },
   {
    "sym": "XRP",
    "name": "XRP",
-   "px": "$0.7176",
-   "ch": -3.22,
+   "px": "$0.720",
+   "ch": -3.79,
    "cc": "#9fb6c8",
    "src": {
-    "name": "CoinGabbar (why is crypto down today: Iran strikes)",
-    "url": "https://www.coingabbar.com/en/why-is-crypto-down-today-iran-war-btc-price"
+    "name": "TokenPost (crypto market value falls 8.26% to $1.72T)",
+    "url": "https://www.tokenpost.com/news/investing/85428"
    },
-   "note": "CoinGabbar, CoinMarketCap data 07:20 UTC Sat; 24h %"
+   "note": "TokenPost 13:06 UTC Sat 2 Jan; 24h %"
   },
   {
    "sym": "BNB",
    "name": "BNB",
-   "px": "$446.35",
-   "ch": -3.35,
+   "px": "$448.00",
+   "ch": -3.45,
    "cc": "#f3ba2f",
    "src": {
-    "name": "CoinCodex (daily market update, Jan 2)",
-    "url": "https://coincodex.com/article/97797/daily-market-update-for-january-02-2027/"
+    "name": "TokenPost (crypto market value falls 8.26% to $1.72T)",
+    "url": "https://www.tokenpost.com/news/investing/85428"
    },
-   "note": "CoinCodex 06:00 UTC Sat 2 Jan; 24h %"
+   "note": "TokenPost 13:06 UTC Sat 2 Jan; 24h %"
   },
   {
    "sym": "SOL",
    "name": "Solana",
    "px": "$57.49",
-   "ch": -4.33,
+   "ch": -5.6,
    "cc": "#14f195",
    "src": {
-    "name": "CoinGabbar (why is crypto down today: Iran strikes)",
-    "url": "https://www.coingabbar.com/en/why-is-crypto-down-today-iran-war-btc-price"
+    "name": "TokenPost (crypto market value falls 8.26% to $1.72T)",
+    "url": "https://www.tokenpost.com/news/investing/85428"
    },
-   "note": "CoinGabbar, CoinMarketCap data 07:20 UTC Sat; 24h %"
+   "note": "TokenPost 13:06 UTC Sat 2 Jan; 24h %"
   },
   {
    "sym": "DOGE",
    "name": "Dogecoin",
-   "px": "$0.04381",
-   "ch": -0.36,
+   "px": "$0.0437",
+   "ch": -6.12,
    "cc": "#c2a633",
    "src": {
-    "name": "CoinGlass (Dogecoin 2027 historical data)",
-    "url": "https://www.coinglass.com/currencies/DOGE/historical-data/2027"
+    "name": "TokenPost (crypto market value falls 8.26% to $1.72T)",
+    "url": "https://www.tokenpost.com/news/investing/85428"
    },
-   "note": "CoinGlass, ~06:45 UTC Sat; change since 00:00 UTC (Fri −4.71%)"
+   "note": "TokenPost 13:06 UTC Sat 2 Jan; 24h %"
   }
  ],
  "cstats": [
   [
-   "$1.73T",
-   "Total crypto market value, −3.45% (CoinCodex, 06:00 UTC)",
+   "$1.72T",
+   "Total crypto market value, −8.26% in 24h (TokenPost, 13:06 UTC)",
    {
-    "name": "CoinCodex (daily market update, Jan 2)",
-    "url": "https://coincodex.com/article/97797/daily-market-update-for-january-02-2027/"
+    "name": "TokenPost (crypto market value falls 8.26% to $1.72T)",
+    "url": "https://www.tokenpost.com/news/investing/85428"
    }
   ],
   [
-   "54.70%",
-   "Bitcoin dominance (CoinCodex)",
+   "54.8%",
+   "Bitcoin dominance (TokenPost)",
    {
-    "name": "CoinCodex (daily market update, Jan 2)",
-    "url": "https://coincodex.com/article/97797/daily-market-update-for-january-02-2027/"
+    "name": "TokenPost (crypto market value falls 8.26% to $1.72T)",
+    "url": "https://www.tokenpost.com/news/investing/85428"
    }
   ],
   [
-   "$517.1M",
-   "Crypto liquidations, 24h; longs 86.7% (CoinGlass via CoinGabbar)",
+   "$465M",
+   "Liquidations, 24h, 92,515 traders; ~$400M longs (CoinGlass via Altcoin Buzz)",
    {
-    "name": "CoinGabbar (why is crypto down today: Iran strikes)",
-    "url": "https://www.coingabbar.com/en/why-is-crypto-down-today-iran-war-btc-price"
+    "name": "Altcoin Buzz (why is crypto down today)",
+    "url": "https://www.altcoinbuzz.io/why-is-crypto-down-today-bitcoin-iran-strikes"
    }
   ],
   [
-   "$246.9M",
-   "BTC futures liquidated, 24h to 01:08 UTC; longs $227.4M (CoinGlass via Aktualita)",
+   "$325.8M",
+   "Liquidations on Binance, Bybit, OKX, 24h; longs $278.9M (TokenPost)",
    {
-    "name": "Aktualita (BTC/USD today, CoinGlass data)",
-    "url": "https://aktualita.co/en/economy/btc-usd-bitcoin-price-today"
+    "name": "TokenPost (crypto market value falls 8.26% to $1.72T)",
+    "url": "https://www.tokenpost.com/news/investing/85428"
    }
   ],
   [
-   "$33.02B",
-   "BTC futures open interest, −5.28% (CoinGlass via Aktualita)",
+   "$283B",
+   "Stablecoin market value (CoinGecko via Altcoin Buzz)",
    {
-    "name": "Aktualita (BTC/USD today, CoinGlass data)",
-    "url": "https://aktualita.co/en/economy/btc-usd-bitcoin-price-today"
+    "name": "Altcoin Buzz (why is crypto down today)",
+    "url": "https://www.altcoinbuzz.io/why-is-crypto-down-today-bitcoin-iran-strikes"
    }
   ],
   [
    "12",
-   "Crypto Fear & Greed, extreme fear; 19 Fri (CoinGabbar)",
+   "Crypto Fear & Greed, extreme fear; 19 Fri (alternative.me via Company Chronicle)",
    {
-    "name": "CoinGabbar (why is crypto down today: Iran strikes)",
-    "url": "https://www.coingabbar.com/en/why-is-crypto-down-today-iran-war-btc-price"
+    "name": "The Company Chronicle (crypto prices today, Jan 2)",
+    "url": "https://thecompanychronicle.com/story/crypto-prices-today-january-2-2027"
    }
   ]
  ],
@@ -831,13 +806,13 @@
    "name": "Coinbase",
    "badge": "Base · USDC",
    "facts": [
-    "No Coinbase or Base announcements in this sweep's sources",
-    "USDC $0.9997 (CoinCodex ticker)"
+    "BTC 24h range on Coinbase Exchange $46,346–$49,517 (Company Chronicle)",
+    "Coinbase put its Christmas Day hack loss at ~$87.5M of corporate funds (via Company Chronicle)"
    ],
    "sources": [
     {
-     "name": "CoinCodex (daily market update, Jan 2)",
-     "url": "https://coincodex.com/article/97797/daily-market-update-for-january-02-2027/"
+     "name": "The Company Chronicle (crypto prices today, Jan 2)",
+     "url": "https://thecompanychronicle.com/story/crypto-prices-today-january-2-2027"
     }
    ]
   },
@@ -845,72 +820,30 @@
    "name": "Wall Street rails",
    "badge": "Banks · ETFs · custody",
    "facts": [
-    "US markets shut Fri 1 Jan and the weekend; no new ETF flow data in this sweep's sources",
-    "BTC futures open interest $33.02B, −5.28% (CoinGlass via Aktualita)"
+    "US spot BTC ETF net flows Dec 31: −$32.34M; Dec 30: +$53.15M (SoSoValue via CoinGabbar)",
+    "US markets shut for the weekend; next flow data after Mon 4 Jan session"
    ],
    "sources": [
     {
-     "name": "Aktualita (BTC/USD today, CoinGlass data)",
-     "url": "https://aktualita.co/en/economy/btc-usd-bitcoin-price-today"
+     "name": "CoinGabbar (Bitcoin news today)",
+     "url": "https://www.coingabbar.com/en/bitcoin-news-today"
     }
    ]
   }
  ],
  "wx": [
   {
-   "id": "wx-socal",
-   "icon": "flood",
-   "sev": "md",
-   "lat": 34.05,
-   "lon": -118.24,
-   "place": "US · Los Angeles to San Diego",
-   "title": "Storm winding down; rain forecast to end across Southern California by sunrise Saturday",
-   "text": "ABC: 3–6 in coast and valleys, 6–10 in on Transverse Range slopes; up to a foot of snow at Big Bear.",
-   "src": {
-    "name": "ABC News (Rose Bowl, flood and mudslide threats in SoCal)",
-    "url": "https://abcnews.com/US/millions-extreme-flood-mudslide-threats-amid-west-coast/story?id=139296613"
-   }
-  },
-  {
-   "id": "wx-sd",
-   "icon": "flood",
-   "sev": "md",
-   "lat": 32.72,
-   "lon": -117.16,
-   "place": "US · San Diego County",
-   "title": "Evacuation warnings and water rescues in San Diego; airport ground stop Friday",
-   "text": "SDG&E outages of 1,100–3,400 customers in several areas Fri afternoon (KPBS).",
-   "src": {
-    "name": "KPBS (evacuation warnings as storm hits San Diego County)",
-    "url": "https://www.kpbs.org/news/public-safety/2027/01/01/severe-thunderstorm-warning-issued-for-san-diego-county"
-   }
-  },
-  {
    "id": "wx-eric",
    "icon": "flood",
    "sev": "md",
-   "lat": 44.84,
-   "lon": -0.58,
+   "lat": 47.24,
+   "lon": 6.02,
    "place": "France (Storm Éric)",
-   "title": "Red alerts lifted for Gironde and Landes; 13 departments remain on orange",
-   "text": "100–130 mm in 24h in parts of Gironde; river overflow at Langoiran (Connexion, France 24).",
+   "title": "Power restoration continues; Bourgogne-Franche-Comté hardest hit with 68,000 homes out",
+   "text": "Enedis: ~290,000 without power Sat midday nationwide, from a 550,000 peak (Entrevue).",
    "src": {
-    "name": "Connexion (Storm Eric: 350,000 homes without power)",
-    "url": "https://connexionfrance.com/weather/storm-eric-in-france-five-injured-350000-homes-without-electricity/838565"
-   }
-  },
-  {
-   "id": "wx-alps",
-   "icon": "snow",
-   "sev": "md",
-   "lat": 45.9,
-   "lon": 6.87,
-   "place": "French Alps",
-   "title": "Heavy snow and high avalanche risk in the Alps (Météo-France)",
-   "text": "Six Alpine departments among those on orange alert.",
-   "src": {
-    "name": "AOL (France 24: red alerts lifted, 350,000 still without power)",
-    "url": "https://www.aol.co.uk/articles/storm-eric-france-lifts-red-083313000.html"
+    "name": "Entrevue (Storm Éric: 290,000 homes without power Sat midday)",
+    "url": "https://entrevue.fr/societe/drames-et-catastrophes/tempete-eric-290-000-foyers-encore-sans-electricite-ce-samedi-midi"
    }
   },
   {
@@ -919,26 +852,54 @@
    "sev": "md",
    "lat": -12.2,
    "lon": 136.8,
-   "place": "Australia · Gulf of Carpentaria",
-   "title": "BoM: tropical low has moderate chance of becoming a cyclone by Sunday",
-   "text": "Expected into the Gulf around Jan 3–4; flood isolation possible for Kowanyama, Normanton (Particle).",
+   "place": "Australia · Gulf of Carpentaria (05U)",
+   "title": "BoM: moderate chance of a cyclone from Sunday as the low moves into the Gulf",
+   "text": "Strong wind warning for NE Gulf Sun, to 30 kt; Normanton, Kowanyama flood-prone (Meteo24, citing BoM).",
    "src": {
-    "name": "Particle (BoM monitors two tropical lows)",
-    "url": "https://particle.news/story/bom-monitors-two-tropical-lows-threatening-northern-australia"
+    "name": "Meteo24News (Australia tropical lows 05U, 06U)",
+    "url": "https://meteo24news.gr/english-edition/australia-tropical-lows-05u-06u-queensland-cyclone-risk-january-2027/"
    }
   },
   {
    "id": "wx-coral",
    "icon": "trop",
    "sev": "lo",
-   "lat": -15.0,
-   "lon": 160.0,
+   "lat": -10.0,
+   "lon": 154.0,
    "place": "Coral Sea (06U)",
-   "title": "Second tropical low has high chance of strengthening; models show it turning east toward Fiji",
-   "text": "Per BoM outlooks summarised by Particle.",
+   "title": "BoM rates high chance of a tropical cyclone; track expected to turn east, away from Queensland",
+   "text": "Near 10°S 154°E, 1009 hPa at 18:00 UTC Fri per BoM high-seas bulletin (Meteo24).",
    "src": {
-    "name": "Particle (BoM monitors two tropical lows)",
-    "url": "https://particle.news/story/bom-monitors-two-tropical-lows-threatening-northern-australia"
+    "name": "Meteo24News (Australia tropical lows 05U, 06U)",
+    "url": "https://meteo24news.gr/english-edition/australia-tropical-lows-05u-06u-queensland-cyclone-risk-january-2027/"
+   }
+  },
+  {
+   "id": "wx-ntheat",
+   "icon": "heat",
+   "sev": "md",
+   "lat": -14.47,
+   "lon": 132.26,
+   "place": "Australia · NT Daly and Gregory",
+   "title": "BoM severe heatwave warning; maximums in the mid-30s to mid-40s °C",
+   "text": "Heavy rain and storms forecast for north-east Arnhem Land and Cape York (ABC).",
+   "src": {
+    "name": "ABC News Australia (NT tropical low could become cyclone)",
+    "url": "https://www.abc.net.au/news/2027-01-01/nt-bom-tropical-low-moderate-chance-cyclone/107549724"
+   }
+  },
+  {
+   "id": "wx-peru",
+   "icon": "flood",
+   "sev": "md",
+   "lat": -8.11,
+   "lon": -79.03,
+   "place": "Peru · 22 regions and Callao",
+   "title": "60-day state of emergency over El Niño rains declared Jan 1 (official gazette)",
+   "text": "Emergency covers districts in 22 regions and Callao (Rio Times).",
+   "src": {
+    "name": "The Rio Times (Latin American Pulse, Jan 2)",
+    "url": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-january-2-2027/"
    }
   },
   {
@@ -967,21 +928,21 @@
    }
   },
   {
-   "k": "Vosges gust",
-   "v": "177 km/h",
-   "sub": "Peak Storm Éric gust; 140 km/h on the Brittany coast (Connexion)",
+   "k": "Éric peak outages",
+   "v": "550,000",
+   "sub": "Enedis peak; ~260,000+ restored since (Entrevue)",
    "src": {
-    "name": "Connexion (Storm Eric: 350,000 homes without power)",
-    "url": "https://connexionfrance.com/weather/storm-eric-in-france-five-injured-350000-homes-without-electricity/838565"
+    "name": "Entrevue (Storm Éric: 290,000 homes without power Sat midday)",
+    "url": "https://entrevue.fr/societe/drames-et-catastrophes/tempete-eric-290-000-foyers-encore-sans-electricite-ce-samedi-midi"
    }
   },
   {
    "k": "Tropical lows",
    "v": "2",
-   "sub": "BoM tracking 05U (Gulf of Carpentaria) and 06U (Coral Sea) (Particle)",
+   "sub": "BoM tracking 05U (Gulf of Carpentaria) and 06U (Coral Sea) (Meteo24)",
    "src": {
-    "name": "Particle (BoM monitors two tropical lows)",
-    "url": "https://particle.news/story/bom-monitors-two-tropical-lows-threatening-northern-australia"
+    "name": "Meteo24News (Australia tropical lows 05U, 06U)",
+    "url": "https://meteo24news.gr/english-edition/australia-tropical-lows-05u-06u-queensland-cyclone-risk-january-2027/"
    }
   }
  ],
@@ -991,38 +952,34 @@
    "name": "Middle East",
    "lat": 35.69,
    "lon": 51.39,
-   "place": "Tehran · Hormuz · Gulf",
+   "place": "Iran · Hormuz · Gulf · Israel",
    "stats": [
     [
-     "27+",
-     "Iranian provinces targeted (Iranian Red Crescent)"
+     "97",
+     "killed in Iran in renewed strikes (Iran health ministry)"
     ],
     [
-     "40",
-     "people treated in Israel, to 00:45 GMT (Magen David Adom)"
+     "5",
+     "ballistic missiles shot down toward Al-Kharj (Saudi defence ministry)"
     ]
    ],
    "facts": [
-    "US officials: strikes targeted supreme leader; Trump says fate known in 24–48 hours (CBS)",
-    "Saudi MoD intercepted missiles fired toward al-Kharj; counts differ (Al Jazeera: 2, CBS: 5)",
-    "IAEA: Iran reports no rise in off-site radiation after Fordo attack (CBS)"
+    "IDF says it struck Mojtaba Khamenei in Mashhad; Iran denies he was killed (TOI)",
+    "US Embassy in Riyadh hit, two officials say; five drone attacks on US Embassy Baghdad (TOI)",
+    "QatarEnergy suspends Ras Laffan and Mesaieed; Araghchi says Hormuz closed"
    ],
    "sources": [
     {
-     "name": "CBS News (live: renewed strikes on Iran, targeting supreme leader)",
-     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+     "name": "Times of Israel (live: IDF says it struck Mojtaba Khamenei; Iran denies)",
+     "url": "https://www.timesofisrael.com/israeli-sources-say-mojtaba-khamenei-irgc-chief-killed-in-overnight-strike-iran-denies-it/"
     },
     {
-     "name": "Al Jazeera (US and Israel attack Iran again: what we know)",
-     "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+     "name": "Yahoo News (IntelliNews: Iran bans tankers as Qatar clears ports)",
+     "url": "https://www.yahoo.com/news/world/articles/iran-bans-tankers-gulf-oil-110626846.html"
     },
     {
-     "name": "PBS NewsHour (AP live: US, Israel launch new strikes)",
-     "url": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran"
-    },
-    {
-     "name": "LB.ua (Bloomberg: US suspends Hormuz security support)",
-     "url": "https://en.lb.ua/news/2027/01/02/57264_bloomberg_us_suspends_security.html"
+     "name": "Shipping Telegraph (Hormuz closed, Iran bans tanker berthing)",
+     "url": "https://shippingtelegraph.com/shipping-reports/hormuz-closed-iran-bans-tanker-berthing-in-gulf-after-us-israeli-attacks/"
     }
    ]
   },
@@ -1031,34 +988,34 @@
    "name": "Russia · Ukraine",
    "lat": 48.74,
    "lon": 37.58,
-   "place": "Sumy · Kharkiv · front line",
+   "place": "Kryvyi Rih · Sumy · Kharkiv · front line",
    "stats": [
     [
-     "107",
-     "drones launched overnight (Ukraine Air Force)"
+     "16",
+     "civilians killed after the holiday truce ended (Ukraine General Staff)"
     ],
     [
-     "92",
-     "drones downed or suppressed by 08:00 (Ukraine Air Force)"
+     "9,775",
+     "truce violations alleged against Russia (Ukraine General Staff)"
     ]
    ],
    "facts": [
-    "Truce expired 21:00 GMT Fri; missile alerts in Kyiv minutes later (Independent)",
-    "Sumy: 11 injured in drone hit on apartment block (Kyiv Post)",
-    "Russian MoD alleges 3,840 Ukrainian drone strikes during truce (Independent, unverified)"
+    "Zelensky and Trump discussed a 'third phase' truce; next set for Jan 5–7 (KI)",
+    "Zelensky says Russia is preparing new massive missile strikes (Euronews)",
+    "Ukrenergo: mass power outages in seven oblasts"
    ],
    "sources": [
     {
-     "name": "LB.ua (Russia attacks Ukraine with 107 drones, Kh-59/69 missiles)",
-     "url": "https://en.lb.ua/news/2027/01/02/57232_russia_attacks_ukraine_overnight.html"
+     "name": "Kyiv Independent (Zelensky, Trump discuss next ceasefire, air defence)",
+     "url": "https://kyivindependent.com/zelensky-calls-with-trump-to-discuss-next-ceasefire-with-russia-air-defenses/"
     },
     {
-     "name": "Kyiv Post (Russian drones, bombers attack as ceasefire ends)",
-     "url": "https://www.kyivpost.com/post/94366"
+     "name": "Euronews (Zelenskyy warns of new massive missile strikes)",
+     "url": "https://www.euronews.com/2027/01/02/zelenskyy-warns-russia-preparing-massive-new-missile-strikes-on-ukraine"
     },
     {
-     "name": "Yahoo News UK (Independent live: Russia says it struck cargo ship)",
-     "url": "https://uk.news.yahoo.com/ukraine-russia-war-latest-putin-110328588.html"
+     "name": "EMPR (Russia–Ukraine war updates, Jan 2)",
+     "url": "https://empr.media/news/war/russia-ukraine-war-updates-key-developments-as-of-january-2-2027/"
     }
    ]
   },
@@ -1067,30 +1024,34 @@
    "name": "Africa · Sudan",
    "lat": 14.03,
    "lon": 35.38,
-   "place": "Gedaref · Gallabat",
+   "place": "Gedaref · Gallabat · Blue Nile",
    "stats": [
     [
-     "150,000+",
-     "fled in December (UN via Al Jazeera)"
+     "~8,000",
+     "displaced across fighting areas (Gedaref state government source)"
     ],
     [
-     "55,000+",
-     "refugees at risk in Gedaref (UN via Africanews)"
+     "4,975",
+     "displaced from Gallabat town on 25 Dec (IOM)"
     ]
    ],
    "facts": [
-    "Drones hit a Gedaref hotel: 3 killed, 18 hurt; government blames the RSF (Al Jazeera)",
-    "RSF fighters reported approaching Gallabat on the Ethiopian border (AFP)",
-    "Army declared Ethiopia an 'aggressor state'; Ethiopia denies backing RSF"
+    "Army regained Jabal Makla in Blue Nile on Fri 1 Jan, field sources say (Sudan Tribune)",
+    "Defence and Security Council named Ethiopia an 'aggressor state'; Ethiopia denies a role",
+    "Second Infantry Division engaged 25+ drones over Gedaref Wed, field source says"
    ],
    "sources": [
     {
-     "name": "Al Jazeera (Sudan war shifts to Ethiopian border)",
-     "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount"
+     "name": "Mada Masr (RSF opens Gadarif front; Ethiopia named 'aggressor state')",
+     "url": "https://www.madamasr.com/en/2027/01/02/news/u/after-rsf-opens-new-gadarif-front-sudan-designates-ethiopia-aggressor-state-bolsters-defenses-minnawi-ibrahim-row-threatens-to-split-joint-forces-military-destroys-key-radar-in/"
     },
     {
-     "name": "Africanews (Sudanese flee fighting in Gedaref)",
-     "url": "https://www.africanews.com/2027/01/01/sudanese-forced-to-abandon-their-elderly-as-they-flee-fighting-in-gedaref/"
+     "name": "Sudan Tribune (army regains Jabal Makla, Blue Nile)",
+     "url": "https://sudantribune.com/article/323006"
+    },
+    {
+     "name": "Sudan Tribune (IOM: 6,000+ flee Gallabat areas)",
+     "url": "https://sudantribune.com/article/322794"
     }
    ]
   },
@@ -1111,13 +1072,18 @@
     ]
    ],
    "facts": [
-    "MND Jan 2 release; no aircraft count given in this report",
-    "Taiwan responded with aircraft, navy vessels and coastal missile systems (MND)"
+    "MND has tracked 10 Chinese naval vessels so far in January",
+    "December tallies: Chinese aircraft 152 times, ships 249 times (MND)",
+    "No aircraft count given in the Jan 2 report"
    ],
    "sources": [
     {
-     "name": "The American Quorum (Taiwan reports five Chinese naval ships)",
-     "url": "https://www.theamericanquorum.com/taiwan-reports-five-chinese-naval-ships-as-pentagon-assessment-raises-pressure-on-us-deterrence/"
+     "name": "Taiwan News (Taiwan tracks 5 Chinese naval vessels, Jan 2)",
+     "url": "https://www.taiwannews.com.tw/news/6495555"
+    },
+    {
+     "name": "Taiwan News (Taiwan tracks 5 Chinese naval vessels, Jan 1)",
+     "url": "https://www.taiwannews.com.tw/news/6495297"
     }
    ]
   }
@@ -1129,58 +1095,58 @@
    "place": "New York",
    "lat": 40.75,
    "lon": -73.97,
-   "headline": "Iran's UN mission requested an emergency Security Council meeting",
+   "headline": "Iran's UN mission asked for an emergency Security Council meeting; no session time announced",
    "src": {
-    "name": "CBS News (live: renewed strikes on Iran, targeting supreme leader)",
-    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+    "name": "Iran International (Iran calls for emergency UNSC meeting)",
+    "url": "https://www.iranintl.com/en/202701029075"
    }
   },
   {
-   "id": "d-saudi",
+   "id": "d-pak",
    "layer": "diplo",
-   "place": "Riyadh",
-   "lat": 24.71,
-   "lon": 46.68,
-   "headline": "Saudi Arabia voiced 'grave concerns' and called for Qatar and Pakistan to resume mediation",
+   "place": "Islamabad",
+   "lat": 33.69,
+   "lon": 73.05,
+   "headline": "Pakistan's navy chief says Pakistan is ready to host US–Iran talks again",
    "src": {
-    "name": "Al Jazeera (US and Israel attack Iran again: what we know)",
-    "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+    "name": "Yahoo News (IntelliNews: Iran bans tankers as Qatar clears ports)",
+    "url": "https://www.yahoo.com/news/world/articles/iran-bans-tankers-gulf-oil-110626846.html"
    }
   },
   {
-   "id": "d-uk-us",
+   "id": "d-qatar",
    "layer": "diplo",
-   "place": "London · Washington",
+   "place": "Doha",
+   "lat": 25.29,
+   "lon": 51.53,
+   "headline": "Qatar's foreign ministry condemned the escalation as QatarEnergy cleared its ports",
+   "src": {
+    "name": "Shipping Telegraph (Hormuz closed, Iran bans tanker berthing)",
+    "url": "https://shippingtelegraph.com/shipping-reports/hormuz-closed-iran-bans-tanker-berthing-in-gulf-after-us-israeli-attacks/"
+   }
+  },
+  {
+   "id": "d-imo",
+   "layer": "diplo",
+   "place": "London",
    "lat": 51.5,
-   "lon": -0.13,
-   "headline": "UK PM Burnham's office says he pressed Trump for all alternatives to military action",
+   "lon": -0.12,
+   "headline": "IMO Secretary-General Dominguez: 'Diplomacy remains the only pathway to peace'",
    "src": {
-    "name": "PBS NewsHour (AP live: US, Israel launch new strikes)",
-    "url": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran"
+    "name": "Shipping Telegraph (Hormuz closed, Iran bans tanker berthing)",
+    "url": "https://shippingtelegraph.com/shipping-reports/hormuz-closed-iran-bans-tanker-berthing-in-gulf-after-us-israeli-attacks/"
    }
   },
   {
-   "id": "d-isr",
+   "id": "d-cong",
    "layer": "diplo",
-   "place": "Jerusalem",
-   "lat": 31.77,
-   "lon": 35.21,
-   "headline": "Israeli PM Gadi Eisenkot says diplomacy with Tehran has been exhausted",
+   "place": "Washington",
+   "lat": 38.89,
+   "lon": -77.01,
+   "headline": "120th Congress convenes Sun 3 Jan; Democrats plan a war-powers resolution",
    "src": {
-    "name": "Al Jazeera (US and Israel attack Iran again: what we know)",
-    "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
-   }
-  },
-  {
-   "id": "d-ita",
-   "layer": "diplo",
-   "place": "Rome",
-   "lat": 41.9,
-   "lon": 12.5,
-   "headline": "Italy's Deputy PM Tajani asked all parties to avoid further escalation",
-   "src": {
-    "name": "Al Jazeera (US and Israel attack Iran again: what we know)",
-    "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+    "name": "The Rio Times (USA & Canada Intelligence Brief, Jan 2)",
+    "url": "https://www.riotimesonline.com/usa-canada-intelligence-brief-saturday-january-2-2027/"
    }
   }
  ],
@@ -1191,11 +1157,11 @@
    "flag": "Brazil",
    "lat": -15.79,
    "lon": -47.88,
-   "headline": "Brazil's minimum wage rises 7.5% to R$1,743; Lula's swearing-in set for Tue 5 Jan",
+   "headline": "Brazil's minimum wage rises 7.5% to R$1,743; Petrobras cuts January jet fuel price 20.9%",
    "facts": [
     "Government decree raised the wage by R$122 from Jan 1 (Rio Times)",
-    "Petrobras cut average January jet fuel price 20.9%",
-    "Correio Braziliense expects 300,000–500,000 at the inauguration"
+    "Márcio Elias Rosa replaces José Múcio as defence minister from Jan 5",
+    "Ibovespa last 168,104.04; USD/BRL 5.71; exchanges reopen Mon 4 Jan"
    ],
    "sources": [
     {
@@ -1203,23 +1169,28 @@
      "url": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-january-2-2027/"
     },
     {
-     "name": "The Rio Times (LatAm daily guide, Jan 2)",
-     "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-saturday-january-2-2027/"
+     "name": "The Rio Times (Latin America Defense Monitor, Dec 27–Jan 2)",
+     "url": "https://www.riotimesonline.com/latin-america-defense-monitor-december-27-january-2-2027/"
     }
    ]
   },
   {
    "id": "l-co",
-   "place": "Pamplona · La Guajira",
+   "place": "Pamplona · La Guajira · Guaviare",
    "flag": "Colombia",
    "lat": 7.38,
    "lon": -72.65,
-   "headline": "ELN car bomb at Pamplona army base kills two civilians, mayor says",
+   "headline": "Defence minister says three FARC-dissident bomb plots foiled, including 100+ kg car bomb",
    "facts": [
-    "Attack about 5:40 a.m. Jan 1; an 80-year-old woman and a child killed (Mayor Faber)",
-    "President de la Espriella says 31 killed in air strike on a La Guajira armed-group camp"
+    "Plot in San José del Guaviare, Minister Jorge Mora said Jan 2 (Rio Times)",
+    "Pamplona car bomb Jan 1 killed two civilians; reports differ on the second victim's age",
+    "President de la Espriella: 31 killed in La Guajira air strike"
    ],
    "sources": [
+    {
+     "name": "The Rio Times (Latin America Defense Monitor, Dec 27–Jan 2)",
+     "url": "https://www.riotimesonline.com/latin-america-defense-monitor-december-27-january-2-2027/"
+    },
     {
      "name": "The Rio Times (Latin American Pulse, Jan 2)",
      "url": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-january-2-2027/"
@@ -1232,10 +1203,11 @@
    "flag": "Argentina",
    "lat": -34.6,
    "lon": -58.38,
-   "headline": "Argentina's soy export tax now 23.75%, next cut to 23.5% on Feb 1",
+   "headline": "Argentina's soy export tax cut to 23.75% from Jan 1",
    "facts": [
-    "BCRA wholesale 1,628.81 per dollar; blue rate 1,715 early Jan 2 (DolarApi)",
-    "Buenos Aires subway fare up 3.5% to ARS 2,034 (Bloomberg Línea)"
+    "Sociedad Rural estimates US$380M more for farmers in 2027 (its own estimate)",
+    "12 of 24 Danish F-16s have arrived; six more expected early 2027",
+    "USD/ARS 1,628 on the Rio Times markets board"
    ],
    "sources": [
     {
@@ -1243,27 +1215,31 @@
      "url": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-january-2-2027/"
     },
     {
-     "name": "The Rio Times (LatAm daily guide, Jan 2)",
-     "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-saturday-january-2-2027/"
+     "name": "The Rio Times (Latin America Defense Monitor, Dec 27–Jan 2)",
+     "url": "https://www.riotimesonline.com/latin-america-defense-monitor-december-27-january-2-2027/"
     }
    ]
   },
   {
    "id": "l-reg",
-   "place": "Lima · Santiago",
+   "place": "Lima · Santiago · Quito",
    "flag": "Region",
    "lat": -12.05,
    "lon": -77.04,
-   "headline": "Regional roundup: Peru declares El Niño emergency; US 15% tariff on refined copper hits Chile",
+   "headline": "Regional roundup: Peru El Niño emergency; US copper tariff hits Chile; Ecuador curfew from Jan 4",
    "facts": [
-    "Peru: 60-day emergency in districts of 22 regions and Callao (official gazette)",
-    "INEI: Lima prices +7.46% in 2026, highest since 2022",
-    "Chile mining minister Mas: 'a negotiation will probably come' with the US"
+    "Peru: 60-day emergency in 22 regions and Callao; Lima prices +7.46% in 2026 (INEI)",
+    "Chile: 15% US refined-copper tariff from Jan 1, 30% from Jan 2028",
+    "Ecuador Decree 576: midnight–5 a.m. curfew in six provinces, Jan 4–10"
    ],
    "sources": [
     {
      "name": "The Rio Times (Latin American Pulse, Jan 2)",
      "url": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-january-2-2027/"
+    },
+    {
+     "name": "The Rio Times (Latin America Defense Monitor, Dec 27–Jan 2)",
+     "url": "https://www.riotimesonline.com/latin-america-defense-monitor-december-27-january-2-2027/"
     }
    ]
   }
@@ -1322,13 +1298,21 @@
    ],
    [
     51.53,
-    25.29
+    25.9
    ],
    [
     44.37,
     33.31
+   ],
+   [
+    48.08,
+    28.93
+   ],
+   [
+    46.68,
+    24.71
    ]
   ],
-  "label": "US–Israeli strikes on Iran; Iranian missiles and drones toward Israel, Saudi Arabia, UAE, Qatar, Iraq"
+  "label": "US–Israeli strikes on Iran; Iranian missiles and drones toward Israel, Saudi Arabia, UAE, Qatar, Iraq, Kuwait"
  }
 }
